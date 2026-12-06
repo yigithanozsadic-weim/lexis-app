@@ -1,0 +1,1281 @@
+{
+  "day": 2,
+  "exam": "YDS",
+  "title": "YDS Gün 2 — Küresel Politika, Bilimsel Kanıt ve Akademik İlişkiler",
+  "level": "C1-C2",
+  "dailyTarget": 10,
+  "questionCounts": {
+    "test1": 25,
+    "test2": 25,
+    "reviewTest": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-d2-w01",
+      "word": "eradicate",
+      "pos": "verb",
+      "meaning_tr": "kökünü kazımak, tamamen ortadan kaldırmak",
+      "synonyms": [
+        "eliminate",
+        "exterminate",
+        "wipe out",
+        "abolish"
+      ],
+      "example_en": "Coordinated global immunization campaigns succeeded in helping health authorities eradicate smallpox by the late twentieth century.",
+      "example_tr": "Koordineli küresel aşılama kampanyaları, sağlık otoritelerinin yirminci yüzyılın sonlarına kadar çiçek hastalığının kökünü kazımasına yardımcı oldu.",
+      "antonyms": [
+        "preserve",
+        "foster",
+        "establish"
+      ],
+      "collocations": [
+        "eradicate poverty",
+        "eradicate a disease",
+        "completely eradicate"
+      ]
+    },
+    {
+      "id": "yds-d2-w02",
+      "word": "jeopardize",
+      "pos": "verb",
+      "meaning_tr": "tehlikeye atmak, riske sokmak",
+      "synonyms": [
+        "endanger",
+        "imperil",
+        "risk",
+        "compromise"
+      ],
+      "example_en": "Unilateral tariff escalations could jeopardize decades of multilateral trade integration across the Pacific Rim.",
+      "example_tr": "Tek taraflı gümrük vergisi artışları, Pasifik Havzası boyunca onlarca yıllık çok taraflı ticaret entegrasyonunu tehlikeye atabilir.",
+      "antonyms": [
+        "safeguard",
+        "protect",
+        "secure"
+      ],
+      "collocations": [
+        "jeopardize national security",
+        "jeopardize the agreement",
+        "jeopardize livelihoods"
+      ]
+    },
+    {
+      "id": "yds-d2-w03",
+      "word": "hamper",
+      "pos": "verb",
+      "meaning_tr": "engellemek, aksatmak, güçleştirmek",
+      "synonyms": [
+        "hinder",
+        "impede",
+        "obstruct",
+        "curb"
+      ],
+      "example_en": "Fragmented railway standards and bureaucratic customs delays continue to hamper cross-border freight efficiency.",
+      "example_tr": "Parçalı demiryolu standartları ve bürokratik gümrük gecikmeleri, sınır ötesi yük taşımacılığı verimliliğini aksatmaya devam etmektedir.",
+      "antonyms": [
+        "facilitate",
+        "expedite",
+        "assist"
+      ],
+      "collocations": [
+        "hamper recovery",
+        "hamper economic growth",
+        "severely hamper"
+      ]
+    },
+    {
+      "id": "yds-d2-w04",
+      "word": "deficiency",
+      "pos": "noun",
+      "meaning_tr": "eksiklik, yetersizlik, noksanlık",
+      "synonyms": [
+        "inadequacy",
+        "insufficiency",
+        "shortage",
+        "deficit"
+      ],
+      "example_en": "Nutritional screenings revealed that chronic iodine deficiency remains a preventable cause of developmental delays in mountainous districts.",
+      "example_tr": "Beslenme taramaları, kronik iyot eksikliğinin dağlık bölgelerde gelişimsel gecikmelerin önlenebilir bir nedeni olmaya devam ettiğini ortaya koydu.",
+      "antonyms": [
+        "sufficiency",
+        "abundance",
+        "surplus"
+      ],
+      "collocations": [
+        "vitamin deficiency",
+        "iron deficiency",
+        "structural deficiency"
+      ]
+    },
+    {
+      "id": "yds-d2-w05",
+      "word": "implication",
+      "pos": "noun",
+      "meaning_tr": "olası etki/sonuç, çıkarım, ima",
+      "synonyms": [
+        "consequence",
+        "ramification",
+        "connotation",
+        "inference"
+      ],
+      "example_en": "Advances in autonomous weapon systems carry profound ethical and legal implications for international humanitarian law.",
+      "example_tr": "Otonom silah sistemlerindeki gelişmeler, uluslararası insancıl hukuk açısından derin etik ve hukuki sonuçlar taşımaktadır.",
+      "antonyms": [
+        "explicit statement",
+        "irrelevance"
+      ],
+      "collocations": [
+        "far-reaching implications",
+        "policy implications",
+        "ethical implications"
+      ]
+    },
+    {
+      "id": "yds-d2-w06",
+      "word": "plausible",
+      "pos": "adjective",
+      "meaning_tr": "makul, akla yatkın, inandırıcı görünen",
+      "synonyms": [
+        "credible",
+        "reasonable",
+        "believable",
+        "conceivable"
+      ],
+      "example_en": "Geophysicists proposed a plausible mechanism explaining how deep mantle plumes trigger sporadic volcanic eruptions far from plate boundaries.",
+      "example_tr": "Jeofizikçiler, derin manto sorguçlarının levha sınırlarından uzakta düzensiz volkanik patlamaları nasıl tetiklediğini açıklayan makul bir mekanizma önerdi.",
+      "antonyms": [
+        "implausible",
+        "far-fetched",
+        "absurd"
+      ],
+      "collocations": [
+        "a plausible explanation",
+        "biologically plausible",
+        "plausible scenario"
+      ]
+    },
+    {
+      "id": "yds-d2-w07",
+      "word": "indispensable",
+      "pos": "adjective",
+      "meaning_tr": "vazgeçilmez, elzem, olmazsa olmaz",
+      "synonyms": [
+        "essential",
+        "vital",
+        "crucial",
+        "imperative"
+      ],
+      "example_en": "Peer review remains an indispensable safeguard for maintaining methodological rigor in empirical scientific publishing.",
+      "example_tr": "Hakem değerlendirmesi, deneysel bilimsel yayıncılıkta metodolojik titizliği korumak için vazgeçilmez bir güvence olmaya devam etmektedir.",
+      "antonyms": [
+        "dispensable",
+        "redundant",
+        "superfluous"
+      ],
+      "collocations": [
+        "indispensable tool",
+        "indispensable component",
+        "prove indispensable"
+      ]
+    },
+    {
+      "id": "yds-d2-w08",
+      "word": "virtually",
+      "pos": "adverb",
+      "meaning_tr": "neredeyse, hemen hemen, fiilen",
+      "synonyms": [
+        "nearly",
+        "almost",
+        "practically",
+        "all but"
+      ],
+      "example_en": "Before the invention of the printing press, hand-copied scholarly manuscripts were virtually inaccessible to ordinary citizens.",
+      "example_tr": "Matbaanın icadından önce, elle kopyalanan bilimsel el yazmaları sıradan vatandaşlar için neredeyse erişilemezdi.",
+      "antonyms": [
+        "hardly",
+        "barely",
+        "scarcely"
+      ],
+      "collocations": [
+        "virtually impossible",
+        "virtually identical",
+        "virtually every"
+      ]
+    },
+    {
+      "id": "yds-d2-w09",
+      "word": "conversely",
+      "pos": "adverb",
+      "meaning_tr": "aksine, tersine, öte yandan",
+      "synonyms": [
+        "contrarily",
+        "inversely",
+        "on the contrary",
+        "oppositely"
+      ],
+      "example_en": "Restrictive monetary policies tend to cool consumer inflation; conversely, prolonged interest rate cuts often stimulate household borrowing.",
+      "example_tr": "Sıkı para politikaları tüketici enflasyonunu soğutma eğilimindedir; aksine, uzun süreli faiz indirimleri genellikle hane halkı borçlanmasını teşvik eder.",
+      "antonyms": [
+        "similarly",
+        "likewise",
+        "correspondingly"
+      ],
+      "collocations": [
+        "conversely, when",
+        "higher rates; conversely"
+      ]
+    },
+    {
+      "id": "yds-d2-w10",
+      "word": "stem from",
+      "pos": "phrasal verb",
+      "meaning_tr": "-den kaynaklanmak, -den doğmak",
+      "synonyms": [
+        "originate from",
+        "arise from",
+        "derive from",
+        "result from"
+      ],
+      "example_en": "Persistent teacher attrition in underserved districts appears to stem from heavy administrative workloads rather than salary levels alone.",
+      "example_tr": "Yetersiz hizmet alan bölgelerdeki kalıcı öğretmen kaybı, yalnızca maaş düzeylerinden ziyade ağır idari iş yükünden kaynaklanıyor görünmektedir.",
+      "antonyms": [
+        "lead to",
+        "give rise to",
+        "bring about"
+      ],
+      "collocations": [
+        "stem from a lack of",
+        "primarily stem from",
+        "stem directly from"
+      ]
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-d2-s1-q01",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "Agricultural agencies released sterile male insects across the valley in an effort to ---- the invasive pest population without toxic sprays.",
+        "options": {
+          "A": "nurture",
+          "B": "eradicate",
+          "C": "accumulate",
+          "D": "cultivate",
+          "E": "allocate"
+        },
+        "answer": "B",
+        "explanation": "İstilacı zararlı popülasyonunun 'kökünü kazımak / tamamen yok etmek' anlamında eradicate doğru fiildir."
+      },
+      {
+        "id": "yds-d2-s1-q02",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "Decades of universal primary schooling helped the republic ---- adult illiteracy even in its most remote mountain villages.",
+        "options": {
+          "A": "amplify",
+          "B": "perpetuate",
+          "C": "eradicate",
+          "D": "endorse",
+          "E": "initiate"
+        },
+        "answer": "C",
+        "explanation": "Yetişkin okuryazarlık eksikliğini 'ortadan kaldırmak / yok etmek' için eradicate kullanılır."
+      },
+      {
+        "id": "yds-d2-s1-q03",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "Strict anti-bribery audits and transparent procurement portals were introduced to ---- systemic corruption within municipal agencies.",
+        "options": {
+          "A": "sustain",
+          "B": "provoke",
+          "C": "eradicate",
+          "D": "compile",
+          "E": "foster"
+        },
+        "answer": "C",
+        "explanation": "Sistematik yolsuzluğun 'kökünü kazımak' (eradicate) hedeflenmektedir."
+      },
+      {
+        "id": "yds-d2-s1-q04",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "Leaking confidential diplomatic cables during delicate ceasefire talks can ---- months of painstaking mediation.",
+        "options": {
+          "A": "alleviate",
+          "B": "jeopardize",
+          "C": "safeguard",
+          "D": "reinforce",
+          "E": "validate"
+        },
+        "answer": "B",
+        "explanation": "Gizli diplomatik belgelerin sızdırılması arabuluculuk çabalarını 'tehlikeye atabilir' (jeopardize)."
+      },
+      {
+        "id": "yds-d2-s1-q05",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "Ecologists warn that unregulated groundwater extraction may ---- the survival of migratory bird wetlands.",
+        "options": {
+          "A": "enrich",
+          "B": "fortify",
+          "C": "stabilize",
+          "D": "jeopardize",
+          "E": "conserve"
+        },
+        "answer": "D",
+        "explanation": "Kontrolsüz yeraltı suyu çekimi sulak alanların hayatta kalmasını 'riske sokabilir / tehlikeye atabilir' (jeopardize)."
+      },
+      {
+        "id": "yds-d2-s1-q06",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "Skipping mandatory phase-three clinical trials would seriously ---- patient safety and erode public trust in regulatory agencies.",
+        "options": {
+          "A": "jeopardize",
+          "B": "facilitate",
+          "C": "bolster",
+          "D": "guarantee",
+          "E": "reconcile"
+        },
+        "answer": "A",
+        "explanation": "Faz-3 deneylerini atlamak hasta güvenliğini ciddi biçimde 'tehlikeye atar' (jeopardize)."
+      },
+      {
+        "id": "yds-d2-s1-q07",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "Dense volcanic ash clouds continued to ---- rescue helicopter operations across the archipelago for three consecutive days.",
+        "options": {
+          "A": "simplify",
+          "B": "stimulate",
+          "C": "hamper",
+          "D": "promote",
+          "E": "expedite"
+        },
+        "answer": "C",
+        "explanation": "Yoğun volkanik kül bulutları kurtarma helikopterlerinin operasyonlarını 'engellemiş / aksatmıştır' (hamper)."
+      },
+      {
+        "id": "yds-d2-s1-q08",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "Outdated broadband infrastructure in rural municipalities continues to ---- the adoption of remote telehealth consultations.",
+        "options": {
+          "A": "cultivate",
+          "B": "accelerate",
+          "C": "empower",
+          "D": "hamper",
+          "E": "generate"
+        },
+        "answer": "D",
+        "explanation": "Eski genişbant altyapısı uzaktan sağlık hizmetlerinin benimsenmesini 'güçleştirmekte / aksatmaktadır' (hamper)."
+      },
+      {
+        "id": "yds-d2-s1-q09",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "Strict export controls on laboratory reagents began to ---- collaborative biomedical research between partner universities.",
+        "options": {
+          "A": "encourage",
+          "B": "advance",
+          "C": "streamline",
+          "D": "hamper",
+          "E": "endorse"
+        },
+        "answer": "D",
+        "explanation": "İhracat kısıtlamalarının ortak biyomedikal araştırmaları 'engellediği / aksattığı' (hamper) anlatılmaktadır."
+      },
+      {
+        "id": "yds-d2-s1-q10",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "Pediatricians routinely screen infants for iron ---- because untreated low levels can impair early neural development.",
+        "options": {
+          "A": "deficiency",
+          "B": "prosperity",
+          "C": "excess",
+          "D": "abundance",
+          "E": "surplus"
+        },
+        "answer": "A",
+        "explanation": "Bebeklerde demir 'eksikliği / yetersizliği' (deficiency) taraması yapıldığı belirtilmektedir."
+      },
+      {
+        "id": "yds-d2-s1-q11",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "An independent engineering panel attributed the bridge collapse to a structural ---- in the original steel gusset plates.",
+        "options": {
+          "A": "triumph",
+          "B": "solidarity",
+          "C": "incentive",
+          "D": "privilege",
+          "E": "deficiency"
+        },
+        "answer": "E",
+        "explanation": "Çelik bağlantı plakalarındaki yapısal 'eksiklik / kusur' anlamında deficiency kullanılır."
+      },
+      {
+        "id": "yds-d2-s1-q12",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "Botanists diagnosed the yellowing of orchard leaves as a classic symptom of magnesium ---- in acidic soils.",
+        "options": {
+          "A": "enlargement",
+          "B": "expansion",
+          "C": "deficiency",
+          "D": "saturation",
+          "E": "accumulation"
+        },
+        "answer": "C",
+        "explanation": "Asidik topraklarda magnezyum 'eksikliği' (deficiency) yaprak sararmasına yol açar."
+      },
+      {
+        "id": "yds-d2-s1-q13",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "The discovery of liquid water beneath an icy moon's crust has an extraordinary ---- for the search for extraterrestrial microbial life.",
+        "options": {
+          "A": "exhaustion",
+          "B": "interruption",
+          "C": "prohibition",
+          "D": "hesitation",
+          "E": "implication"
+        },
+        "answer": "E",
+        "explanation": "Buzlu bir uydunun altında sıvı su bulunmasının dünya dışı yaşam arayışı için olağanüstü bir 'sonucu / etkisi / anlamı' (implication) vardır."
+      },
+      {
+        "id": "yds-d2-s1-q14",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "Economists debated the long-term ---- of rapid workplace automation for entry-level white-collar employment.",
+        "options": {
+          "A": "excavation",
+          "B": "implication",
+          "C": "detention",
+          "D": "confiscation",
+          "E": "allusion"
+        },
+        "answer": "B",
+        "explanation": "Otomasyonun beyaz yakalı istihdamı üzerindeki uzun vadeli 'olası sonucu / etkisi' (implication) tartışılmaktadır."
+      },
+      {
+        "id": "yds-d2-s1-q15",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "Every methodological choice in longitudinal survey design carries a direct ---- for how broadly the findings can be generalized.",
+        "options": {
+          "A": "recession",
+          "B": "implication",
+          "C": "complaint",
+          "D": "commodity",
+          "E": "departure"
+        },
+        "answer": "B",
+        "explanation": "Araştırma tasarımındaki her metodolojik seçimin bulguların genellenebilirliği üzerinde doğrudan bir 'etkisi / sonucu' (implication) vardır."
+      },
+      {
+        "id": "yds-d2-s1-q16",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "Although several competing theories exist regarding the collapse of the Bronze Age cities, prolonged multi-year drought remains the most ---- explanation.",
+        "options": {
+          "A": "hostile",
+          "B": "negligent",
+          "C": "plausible",
+          "D": "obsolete",
+          "E": "absurd"
+        },
+        "answer": "C",
+        "explanation": "En 'makul / akla yatkın' (plausible) açıklama anlamında doğru sıfattır."
+      },
+      {
+        "id": "yds-d2-s1-q17",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "Pharmacologists verified that the proposed cellular pathway was biologically ---- before investing in animal models.",
+        "options": {
+          "A": "plausible",
+          "B": "illiterate",
+          "C": "barren",
+          "D": "arrogant",
+          "E": "fraudulent"
+        },
+        "answer": "A",
+        "explanation": "Biyolojik olarak 'makul / olası' (biologically plausible) bilimsel makalelerde sık geçen bir eşdizimdir."
+      },
+      {
+        "id": "yds-d2-s1-q18",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "Pollinating insects are ---- to global food security, as more than seventy percent of leading agricultural crops depend on them.",
+        "options": {
+          "A": "optional",
+          "B": "redundant",
+          "C": "trivial",
+          "D": "indispensable",
+          "E": "superfluous"
+        },
+        "answer": "D",
+        "explanation": "Küresel gıda güvenliği için 'vazgeçilmez / elzem' (indispensable) anlamı bağlama tam oturur."
+      },
+      {
+        "id": "yds-d2-s1-q19",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "High-resolution satellite telemetry has become an ---- instrument for tracking illegal deforestation in the Amazon Basin.",
+        "options": {
+          "A": "indispensable",
+          "B": "expendable",
+          "C": "ambiguous",
+          "D": "defective",
+          "E": "irrelevant"
+        },
+        "answer": "A",
+        "explanation": "Yasa dışı ormansızlaşmayı izlemek için 'vazgeçilmez' (indispensable) bir araç haline gelmiştir."
+      },
+      {
+        "id": "yds-d2-s1-q20",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "After the desalination pipeline was completed, seasonal drinking-water rationing was ---- eliminated across the arid province.",
+        "options": {
+          "A": "virtually",
+          "B": "bitterly",
+          "C": "loosely",
+          "D": "harshly",
+          "E": "scarcely"
+        },
+        "answer": "A",
+        "explanation": "Su kısıtlamasının 'neredeyse / fiilen' (virtually) ortadan kaldırıldığı ifade edilmektedir."
+      },
+      {
+        "id": "yds-d2-s1-q21",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "Despite originating on opposite sides of the continent, the two medieval trade ledgers proved to be ---- identical in accounting structure.",
+        "options": {
+          "A": "narrowly",
+          "B": "vaguely",
+          "C": "barely",
+          "D": "reluctantly",
+          "E": "virtually"
+        },
+        "answer": "E",
+        "explanation": "'Virtually identical' (neredeyse özdeş) YDS'de sık test edilen klasik bir zarf-sıfat eşdizimidir."
+      },
+      {
+        "id": "yds-d2-s1-q22",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "High soil salinity suppresses root water uptake in most cereal crops; ----, halophyte plants thrive in coastal salt marshes.",
+        "options": {
+          "A": "moreover",
+          "B": "likewise",
+          "C": "similarly",
+          "D": "conversely",
+          "E": "consequently"
+        },
+        "answer": "D",
+        "explanation": "İki zıt durumun karşıtlığını kurmak için 'aksine / tersine' (conversely) bağlaç zarfı kullanılır."
+      },
+      {
+        "id": "yds-d2-s1-q23",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "Students who skim digital texts rapidly often struggle with deep comprehension; ----, learners who annotate printed passages retain complex arguments better.",
+        "options": {
+          "A": "therefore",
+          "B": "additionally",
+          "C": "conversely",
+          "D": "similarly",
+          "E": "accordingly"
+        },
+        "answer": "C",
+        "explanation": "Hızlı göz gezdirenler ile not alarak okuyanlar arasında tam karşıtlık kurulduğu için conversely uygundur."
+      },
+      {
+        "id": "yds-d2-s1-q24",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "Clinical trials suggest that many chronic tension headaches ---- prolonged ergonomic strain in the neck and upper shoulders.",
+        "options": {
+          "A": "give rise to",
+          "B": "result in",
+          "C": "lead to",
+          "D": "stem from",
+          "E": "bring about"
+        },
+        "answer": "D",
+        "explanation": "Baş ağrılarının sebebini göstermek için '-den kaynaklanmak' (stem from) gerekir; diğer şıklar sebep→sonuç yönünde ters çalışır."
+      },
+      {
+        "id": "yds-d2-s1-q25",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "Historians argue that the fiscal crisis of the late seventeenth century did not ---- a single poor harvest, but from decades of costly warfare.",
+        "options": {
+          "A": "stem from",
+          "B": "take over",
+          "C": "carry out",
+          "D": "set up",
+          "E": "call off"
+        },
+        "answer": "A",
+        "explanation": "Krizin tek bir kötü hasattan değil uzun savaşlardan 'kaynaklandığı' (stem from) belirtilmektedir."
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-d2-s2-q01",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "In the sentence 'Public health coalitions aim to **eradicate** polio in the remaining endemic pockets within five years,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "wipe out",
+          "B": "bring about",
+          "C": "hold back",
+          "D": "put up with",
+          "E": "keep up with"
+        },
+        "answer": "A",
+        "explanation": "'Eradicate' (kökünü kazımak) fiilinin en güçlü phrasal verb eş anlamlısı 'wipe out' (tamamen yok etmek) ifadesidir."
+      },
+      {
+        "id": "yds-d2-s2-q02",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "Invasive lionfish reproduce so prolifically in Caribbean waters that marine authorities concede it is nearly impossible to ---- them completely.",
+        "options": {
+          "A": "inherit",
+          "B": "accommodate",
+          "C": "simulate",
+          "D": "eradicate",
+          "E": "validate"
+        },
+        "answer": "D",
+        "explanation": "İstilacı türleri tamamen 'yok etmek / kökünü kazımak' (eradicate) neredeyse imkansızdır."
+      },
+      {
+        "id": "yds-d2-s2-q03",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "In the sentence 'Deferred maintenance on aging dams could **jeopardize** downstream communities during extreme floods,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "endanger",
+          "B": "alleviate",
+          "C": "constitute",
+          "D": "corroborate",
+          "E": "safeguard"
+        },
+        "answer": "A",
+        "explanation": "'Jeopardize' (tehlikeye atmak) fiilinin doğrudan eş anlamlısı 'endanger' (tehlikeye sokmak) fiilidir."
+      },
+      {
+        "id": "yds-d2-s2-q04",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "Falsifying even a single laboratory chart can permanently ---- a scientist's academic credibility and institutional funding.",
+        "options": {
+          "A": "subsidize",
+          "B": "jeopardize",
+          "C": "enhance",
+          "D": "justify",
+          "E": "fortify"
+        },
+        "answer": "B",
+        "explanation": "Akademik saygınlığı ve fonları kalıcı olarak 'tehlikeye atmak' anlamında jeopardize doğru seçimdir."
+      },
+      {
+        "id": "yds-d2-s2-q05",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "In the sentence 'Severe supply-chain bottlenecks continue to **hamper** the rollout of offshore wind turbines,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "endorse",
+          "B": "accelerate",
+          "C": "impede",
+          "D": "yield",
+          "E": "facilitate"
+        },
+        "answer": "C",
+        "explanation": "'Hamper' (engellemek, aksatmak) fiilinin YDS'de sık eşleştirilen eş anlamlısı 'impede' (engellemek) fiilidir."
+      },
+      {
+        "id": "yds-d2-s2-q06",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "Lack of standardized data-sharing protocols across municipal hospitals can ---- rapid epidemiological tracking during an outbreak.",
+        "options": {
+          "A": "resolve",
+          "B": "reinforce",
+          "C": "hamper",
+          "D": "verify",
+          "E": "promote"
+        },
+        "answer": "C",
+        "explanation": "Salgın sırasında hızlı takibi 'aksatabilir / güçleştirebilir' (hamper)."
+      },
+      {
+        "id": "yds-d2-s2-q07",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "In the sentence 'Soil analyses confirmed that nitrogen **deficiency** was responsible for the stunted barley harvest,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "insufficiency",
+          "B": "precision",
+          "C": "compliance",
+          "D": "surplus",
+          "E": "abundance"
+        },
+        "answer": "A",
+        "explanation": "'Deficiency' (eksiklik, yetersizlik) isminin doğrudan eş anlamlısı 'insufficiency' sözcüğüdür."
+      },
+      {
+        "id": "yds-d2-s2-q08",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "Accreditation inspectors cited a serious ---- in laboratory ventilation systems before renewing the university's safety permit.",
+        "options": {
+          "A": "proficiency",
+          "B": "consensus",
+          "C": "incentive",
+          "D": "milestone",
+          "E": "deficiency"
+        },
+        "answer": "E",
+        "explanation": "Havalandırma sistemlerindeki ciddi bir 'eksiklik / yetersizlik' (deficiency) raporlanmıştır."
+      },
+      {
+        "id": "yds-d2-s2-q09",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "In the sentence 'The Supreme Court ruling carries far-reaching **implications** for digital privacy rights across the country,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "precautions",
+          "B": "ramifications",
+          "C": "deficiencies",
+          "D": "exemptions",
+          "E": "resemblances"
+        },
+        "answer": "B",
+        "explanation": "'Implication' (olası sonuç, etki) isminin ileri akademik eş anlamlısı 'ramification' (yaygın sonuç/etki) sözcüğüdür."
+      },
+      {
+        "id": "yds-d2-s2-q10",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "Neuroscientists emphasized the clinical ---- of discovering that adult hippocampal neurogenesis responds positively to aerobic exercise.",
+        "options": {
+          "A": "deprivation",
+          "B": "indifference",
+          "C": "extinction",
+          "D": "implication",
+          "E": "confiscation"
+        },
+        "answer": "D",
+        "explanation": "Bu keşfin klinik 'sonucu / anlamı / etkisi' (implication) vurgulanmaktadır."
+      },
+      {
+        "id": "yds-d2-s2-q11",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "In the sentence 'Detectives rejected the suspect's alibi because it did not offer a **plausible** timeline of events,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "arbitrary",
+          "B": "credible",
+          "C": "erroneous",
+          "D": "redundant",
+          "E": "dubious"
+        },
+        "answer": "B",
+        "explanation": "'Plausible' (makul, akla yatkın, inandırıcı) sıfatının en yakın eş anlamlısı 'credible' sözcüğüdür."
+      },
+      {
+        "id": "yds-d2-s2-q12",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "Climate scenarios modeled by the intergovernmental panel outline several ---- pathways for limiting global warming below two degrees.",
+        "options": {
+          "A": "absurd",
+          "B": "negligent",
+          "C": "futile",
+          "D": "hostile",
+          "E": "plausible"
+        },
+        "answer": "E",
+        "explanation": "Küresel ısınmayı sınırlamaya yönelik birkaç 'makul / mümkün' (plausible) senaryo çizilmektedir."
+      },
+      {
+        "id": "yds-d2-s2-q13",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "Literary historians now view the newly discovered correspondence as ---- proof that the two poets exchanged drafts anonymously.",
+        "options": {
+          "A": "plausible",
+          "B": "irrelevant",
+          "C": "erratic",
+          "D": "trivial",
+          "E": "barren"
+        },
+        "answer": "A",
+        "explanation": "Akla yatkın ve inandırıcı kanıt anlamında 'plausible' doğru sıfattır."
+      },
+      {
+        "id": "yds-d2-s2-q14",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "In the sentence 'Accurate meteorological forecasting is **indispensable** for modern commercial aviation safety,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "vital",
+          "B": "optional",
+          "C": "marginal",
+          "D": "trivial",
+          "E": "superfluous"
+        },
+        "answer": "A",
+        "explanation": "'Indispensable' (vazgeçilmez, elzem) sıfatının doğrudan eş anlamlısı 'vital' (hayati, elzem) sözcüğüdür."
+      },
+      {
+        "id": "yds-d2-s2-q15",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "Bilingual field interpreters proved ---- during the ethnographic interviews conducted in isolated highland settlements.",
+        "options": {
+          "A": "negligible",
+          "B": "redundant",
+          "C": "indispensable",
+          "D": "ambiguous",
+          "E": "detrimental"
+        },
+        "answer": "C",
+        "explanation": "Saha görüşmelerinde iki dilli tercümanların 'vazgeçilmez' (indispensable) olduğu belirtilmektedir."
+      },
+      {
+        "id": "yds-d2-s2-q16",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "Reliable cold-chain refrigeration is ---- for distributing temperature-sensitive mRNA vaccines to tropical clinics.",
+        "options": {
+          "A": "indispensable",
+          "B": "obsolete",
+          "C": "arbitrary",
+          "D": "expendable",
+          "E": "scarce"
+        },
+        "answer": "A",
+        "explanation": "Aşıların bozulmadan dağıtılması için soğuk zincir 'olmazsa olmaz / vazgeçilmezdir' (indispensable)."
+      },
+      {
+        "id": "yds-d2-s2-q17",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "In the sentence 'Within two decades of the railway's arrival, traditional stagecoach routes had **virtually** vanished,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "scarcely",
+          "B": "narrowly",
+          "C": "practically",
+          "D": "deliberately",
+          "E": "reluctantly"
+        },
+        "answer": "C",
+        "explanation": "'Virtually' (neredeyse, fiilen) zarfının en temel eş anlamlısı 'practically' (hemen hemen) zarfıdır."
+      },
+      {
+        "id": "yds-d2-s2-q18",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "Deep-sea hydrothermal vents support thriving ecosystems in environments that receive ---- no sunlight at all.",
+        "options": {
+          "A": "bitterly",
+          "B": "vividly",
+          "C": "harshly",
+          "D": "excessively",
+          "E": "virtually"
+        },
+        "answer": "E",
+        "explanation": "'Virtually no' (neredeyse hiç) akademik İngilizcede çok yaygın bir kalıptır."
+      },
+      {
+        "id": "yds-d2-s2-q19",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "Because the medieval cipher lacked a surviving key, cryptographers considered the manuscript ---- impossible to decode until machine learning intervened.",
+        "options": {
+          "A": "cautiously",
+          "B": "mildly",
+          "C": "rarely",
+          "D": "virtually",
+          "E": "loosely"
+        },
+        "answer": "D",
+        "explanation": "'Virtually impossible' (neredeyse imkansız) kalıbı sınavlarda sıkça sorulur."
+      },
+      {
+        "id": "yds-d2-s2-q20",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "In the sentence 'Dense urban neighborhoods reduce per-capita car dependency; **conversely**, sprawling suburbs increase commuting emissions,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "as a consequence",
+          "B": "on the contrary",
+          "C": "in addition",
+          "D": "in the same way",
+          "E": "for instance"
+        },
+        "answer": "B",
+        "explanation": "'Conversely' (aksine, tersine) iki durum arasındaki zıt yönlü ilişkiyi kurar; 'on the contrary' en yakın karşılığıdır."
+      },
+      {
+        "id": "yds-d2-s2-q21",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "Warm ocean currents keep northwestern Europe's winters relatively mild; ----, regions at similar latitudes in eastern Canada endure frigid temperatures.",
+        "options": {
+          "A": "likewise",
+          "B": "conversely",
+          "C": "furthermore",
+          "D": "therefore",
+          "E": "hence"
+        },
+        "answer": "B",
+        "explanation": "Benzer enlemlerdeki iki bölgenin zıt iklim özellikleri 'conversely' ile bağlanır."
+      },
+      {
+        "id": "yds-d2-s2-q22",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "High-trust organizations delegate decisions smoothly to frontline teams; ----, low-trust bureaucracies rely on slow multi-layered approvals.",
+        "options": {
+          "A": "conversely",
+          "B": "subsequently",
+          "C": "similarly",
+          "D": "accordingly",
+          "E": "moreover"
+        },
+        "answer": "A",
+        "explanation": "Yüksek güven ve düşük güven kültürlerinin zıtlığını göstermek için conversely kullanılır."
+      },
+      {
+        "id": "yds-d2-s2-q23",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "In the sentence 'Many adolescent anxiety disorders **stem from** an interplay of genetic predisposition and chronic academic stress,' the bold phrase is closest in meaning to ----.",
+        "options": {
+          "A": "originate from",
+          "B": "result in",
+          "C": "break through",
+          "D": "dispense with",
+          "E": "call for"
+        },
+        "answer": "A",
+        "explanation": "'Stem from' (-den kaynaklanmak) ifadesinin doğrudan eş anlamlısı 'originate from' (-den doğmak/kaynaklanmak) ifadesidir."
+      },
+      {
+        "id": "yds-d2-s2-q24",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "Software engineers determined that the recurring server outages did not ---- hardware failure, but from a memory leak in the latest patch.",
+        "options": {
+          "A": "give off",
+          "B": "stem from",
+          "C": "bring about",
+          "D": "put aside",
+          "E": "ward off"
+        },
+        "answer": "B",
+        "explanation": "Kesintilerin donanım arızasından değil bellek sızıntısından 'kaynaklandığı' (stem from) anlatılır."
+      },
+      {
+        "id": "yds-d2-s2-q25",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "Geopolitical tensions in the river basin largely ---- competing demands for hydroelectric power and downstream agricultural irrigation.",
+        "options": {
+          "A": "turn down",
+          "B": "make up for",
+          "C": "account for",
+          "D": "stem from",
+          "E": "lead to"
+        },
+        "answer": "D",
+        "explanation": "Jeopolitik gerilimlerin (çoğul özne) rekabet eden taleplerden 'kaynaklandığı' (stem from) ifade edilmektedir."
+      }
+    ],
+    "reviewTest": [
+      {
+        "id": "yds-d2-s3-q01",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w01",
+        "targetWord": "eradicate",
+        "stem": "Despite decades of targeted antimicrobial research, hospital authorities have struggled to completely ---- drug-resistant bacterial strains from intensive care units.",
+        "options": {
+          "A": "accommodate",
+          "B": "cultivate",
+          "C": "eradicate",
+          "D": "proliferate",
+          "E": "substantiate"
+        },
+        "answer": "C",
+        "explanation": "'Despite' zıtlığına rağmen dirençli bakteri suşlarının kökünü tamamen 'kazımakta / yok etmekte' (eradicate) zorlanılmıştır."
+      },
+      {
+        "id": "yds-d2-s3-q02",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w02",
+        "targetWord": "jeopardize",
+        "stem": "Analysts cautioned that politicizing independent statistical bureaus would ---- investor confidence and distort sovereign credit ratings.",
+        "options": {
+          "A": "alleviate",
+          "B": "safeguard",
+          "C": "bolster",
+          "D": "jeopardize",
+          "E": "corroborate"
+        },
+        "answer": "D",
+        "explanation": "İstatistik kurumlarının siyasallaşması yatırımcı güvenini 'tehlikeye atar' (jeopardize)."
+      },
+      {
+        "id": "yds-d2-s3-q03",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w03",
+        "targetWord": "hamper",
+        "stem": "Although the coastal highway was rebuilt swiftly after the landslide, persistent regulatory disputes continued to ---- regional port expansion.",
+        "options": {
+          "A": "hamper",
+          "B": "expedite",
+          "C": "fortify",
+          "D": "stimulate",
+          "E": "facilitate"
+        },
+        "answer": "A",
+        "explanation": "Süregelen mevzuat anlaşmazlıkları liman genişlemesini 'aksatmaya / engellemeye' (hamper) devam etmiştir."
+      },
+      {
+        "id": "yds-d2-s3-q04",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w04",
+        "targetWord": "deficiency",
+        "stem": "Longitudinal cohort studies confirm that prolonged vitamin B12 ---- can manifest as reversible peripheral neuropathy if diagnosed early.",
+        "options": {
+          "A": "deficiency",
+          "B": "surplus",
+          "C": "prevalence",
+          "D": "abundance",
+          "E": "legitimacy"
+        },
+        "answer": "A",
+        "explanation": "Uzun süreli B12 vitamini 'eksikliği' (deficiency) nöropatiye yol açabilir."
+      },
+      {
+        "id": "yds-d2-s3-q05",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w05",
+        "targetWord": "implication",
+        "stem": "Beyond its immediate medical utility, whole-genome sequencing raises a profound ethical ---- regarding genetic discrimination by insurers.",
+        "options": {
+          "A": "implication",
+          "B": "excavation",
+          "C": "discrepancy",
+          "D": "abolition",
+          "E": "deprivation"
+        },
+        "answer": "A",
+        "explanation": "Sigortacılar açısından genetik ayrımcılığa dair derin bir etik 'sonuç / etki' (implication) doğurmaktadır."
+      },
+      {
+        "id": "yds-d2-s3-q06",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w06",
+        "targetWord": "plausible",
+        "stem": "When forensic historians compared the two medieval chronicles, only the Venetian merchant's diary offered a ---- account of the famine's chronology.",
+        "options": {
+          "A": "obsolete",
+          "B": "negligible",
+          "C": "erroneous",
+          "D": "redundant",
+          "E": "plausible"
+        },
+        "answer": "E",
+        "explanation": "İki kronik karşılaştırıldığında yalnızca Venedikli tüccarın günlüğü 'makul / akla yatkın' (plausible) bir anlatım sunmuştur."
+      },
+      {
+        "id": "yds-d2-s3-q07",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w07",
+        "targetWord": "indispensable",
+        "stem": "Far from being a luxury, early phonetic screening has proven ---- in identifying reading disabilities before students fall permanently behind.",
+        "options": {
+          "A": "indispensable",
+          "B": "superfluous",
+          "C": "ambiguous",
+          "D": "dispensable",
+          "E": "detrimental"
+        },
+        "answer": "A",
+        "explanation": "'Far from being a luxury' (lüks olmaktan uzak) ipucu, taramanın 'vazgeçilmez / elzem' (indispensable) olduğunu gösterir."
+      },
+      {
+        "id": "yds-d2-s3-q08",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w08",
+        "targetWord": "virtually",
+        "stem": "Because the alpine glacier receded faster than projected, several historic mountaineering trails have become ---- impassable during late summer.",
+        "options": {
+          "A": "virtually",
+          "B": "reluctantly",
+          "C": "vaguely",
+          "D": "narrowly",
+          "E": "scarcely"
+        },
+        "answer": "A",
+        "explanation": "Dağcılık parkurlarının yaz sonunda 'neredeyse / fiilen' (virtually) geçilmez hale geldiği belirtilmektedir."
+      },
+      {
+        "id": "yds-d2-s3-q09",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w09",
+        "targetWord": "conversely",
+        "stem": "Countries that diversify their export baskets tend to weather commodity shocks smoothly; ----, economies reliant on a single raw material suffer sharp fiscal contractions.",
+        "options": {
+          "A": "conversely",
+          "B": "similarly",
+          "C": "likewise",
+          "D": "consequently",
+          "E": "furthermore"
+        },
+        "answer": "A",
+        "explanation": "İhracatını çeşitlendiren ülkeler ile tek hammaddeye bağımlı ülkeler arasında keskin karşıtlık 'conversely' ile kurulur."
+      },
+      {
+        "id": "yds-d2-s3-q10",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d2-w10",
+        "targetWord": "stem from",
+        "stem": "Public policy scholars emphasize that rising urban housing shortages largely ---- restrictive zoning rules rather than a lack of buildable land.",
+        "options": {
+          "A": "dispose of",
+          "B": "abide by",
+          "C": "stem from",
+          "D": "bring about",
+          "E": "give rise to"
+        },
+        "answer": "C",
+        "explanation": "Konut kıtlığının inşaat arazisi eksikliğinden değil kısıtlayıcı imar kurallarından 'kaynaklandığı' (stem from) vurgulanmaktadır."
+      }
+    ]
+  }
+}

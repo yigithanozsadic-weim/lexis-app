@@ -38,10 +38,10 @@ lexisappv1/
 ├─ data/
 │  ├─ manifest.json        Hangi sınavın hangi gün paketleri olduğu + içerik sürümü
 │  └─ days/
-│     ├─ yds/day-01.json   YDS Gün 1 (10 kelime, 25 + 25 + 10 soru)
-│     └─ ydt/day-01.json   YDT Gün 1 (geçici demo verisi, 25 + 25 + 20 soru)
+│     ├─ yds/day-01.json, day-02.json   YDS Gün 1-2 (her gün 10 kelime, 25 + 25 + 10 soru)
+│     └─ ydt/day-01.json, day-02.json   YDT Gün 1-2 (her gün 10 kelime, 25 + 25 + 10 soru)
 ├─ activation-server/      İsteğe bağlı basit anahtar sunucusu (remote mod)
-└─ scripts/                check-data.js, reset.js
+└─ scripts/                check-data.js, convert-pack.js, reset.js
 ```
 
 ## Yerel veri
@@ -88,7 +88,7 @@ Gerçek dağıtımda bu sunucu internette barındırılmalı ve `serverUrl` gün
 
 ## Yeni gün eklemek
 
-1. Paketi `data/days/<yds|ydt>/day-XX.json` olarak ekle (biçim `data/days/yds/day-01.json` ile aynı: `words`, `tests.test1` 25, `tests.test2` 25, `tests.reviewTest` en az 10).
+1. Paketi `data/days/<yds|ydt>/day-XX.json` olarak ekle (biçim `data/days/yds/day-01.json` ile aynı: `words`, `tests.test1` 25, `tests.test2` 25, `tests.reviewTest` en az 10). İçerik üreticisinin biçimindeki paketler (`turkish`, `exampleEn`, `tests.test3`, `options: [{key,text}]`, `targetWordId`) `node scripts/convert-pack.js <dosya.json> ...` ile otomatik çevrilir. Her sorunun `targetWordId` alanı, yanlış/boş bırakıldığında Zor Kelimelerim'e eklenen kelimeyi belirler.
 2. `data/manifest.json` içinde ilgili sınavın `days` listesine `{ "day": X, "dailyTarget": 10, "file": "days/yds/day-XX.json" }` ekle ve `contentVersion` değerini artır.
 3. `npm run check-data` ile doğrula. Hatalar paketi kullanılamaz yapar; uyarılar (çift boşluk, "closest in meaning", tek tip cevap dağılımı) YDS standardı içindir.
 

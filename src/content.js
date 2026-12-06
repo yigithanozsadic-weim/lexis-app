@@ -11,8 +11,20 @@
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const TYPE_LABELS = {
   vocabulary: 'Kelime Bilgisi',
-  sentence_completion: 'Cümle Tamamlama'
+  sentence_completion: 'Cümle Tamamlama',
+  context_cloze: 'Bağlamda Kelime',
+  synonym_context: 'Eş Anlam',
+  exam_mini: 'Sınav Tipi'
 };
+
+// Sorunun hedef kelime kimlikleri. targetWordId(s) varsa doğrudan kullanılır,
+// yoksa (eski paketler) targetWord(s) metni paketteki kelimeyle eşleştirilir.
+function targetIds(q, idByWord, wordIds) {
+  const direct = q.targetWordIds || (q.targetWordId ? [q.targetWordId] : null);
+  if (direct) return direct.map((id) => (wordIds.has(id) ? id : null));
+  const texts = q.targetWords || (q.targetWord ? [q.targetWord] : []);
+  return texts.map((t) => idByWord[String(t).toLowerCase()] || null);
+}
 const REQUIRED_COUNTS = { test1: 25, test2: 25 };
 const MIN_REVIEW = 10;
 
@@ -34,11 +46,16 @@ function validatePack(pack, entry) {
   if (!Array.isArray(pack.words) || !pack.words.length) errors.push(`${where}: kelime listesi boş`);
 
   const byWord = {};
+  const idByWord = {};
+  const wordIds = new Set();
   (pack.words || []).forEach((w) => {
     if (!w.id || !w.word || !w.meaning_tr || !Array.isArray(w.synonyms) || !w.example_en || !w.example_tr) {
       errors.push(`${where}: eksik kelime alanı (${w.id || w.word || '?'})`);
     }
+    if (wordIds.has(w.id)) errors.push(`${where}: tekrarlanan kelime id ${w.id}`);
+    wordIds.add(w.id);
     byWord[String(w.word).toLowerCase()] = w;
+    idByWord[String(w.word).toLowerCase()] = w.id;
   });
   if (pack.dailyTarget && pack.words && pack.words.length !== pack.dailyTarget) {
     errors.push(`${where}: dailyTarget ${pack.dailyTarget} ama ${pack.words.length} kelime var`);
@@ -56,15 +73,15 @@ function validatePack(pack, entry) {
       const id = q.id || '?';
       if (seen.has(id)) errors.push(`${where}: tekrarlanan soru id ${id}`);
       seen.add(id);
-      if (!q.stem || !q.explanation || !q.distractorNote) errors.push(`${where}: ${id} eksik alan`);
+      if (!q.stem || !q.explanation) errors.push(`${where}: ${id} eksik alan`);
       if (!q.options || LETTERS.some((l) => !q.options[l])) errors.push(`${where}: ${id} A-E şıkları eksik`);
       if (!LETTERS.includes(q.answer)) errors.push(`${where}: ${id} geçersiz cevap`);
       if (!TYPE_LABELS[q.type]) errors.push(`${where}: ${id} bilinmeyen soru tipi '${q.type}'`);
-      const targets = q.targetWords || (q.targetWord ? [q.targetWord] : []);
+      const targets = targetIds(q, idByWord, wordIds);
       if (!targets.length) errors.push(`${where}: ${id} hedef kelime yok`);
       targets.forEach((t) => {
-        if (!byWord[String(t).toLowerCase()]) errors.push(`${where}: ${id} hedef kelime pakette yok: ${t}`);
-        else covered.add(String(t).toLowerCase());
+        if (!t) errors.push(`${where}: ${id} hedef kelime pakette yok: ${q.targetWordId || q.targetWord}`);
+        else covered.add(t);
       });
       // YDS standardı uyarıları (paketi engellemez)
       const blanks = (String(q.stem).match(/----/g) || []).length;
@@ -77,24 +94,24 @@ function validatePack(pack, entry) {
     const unused = LETTERS.filter((l) => !dist[l]);
     if (list.length >= 10 && unused.length) warnings.push(`${where}: ${key} içinde doğru cevap hiç ${unused.join(', ')} değil (dağılım ${JSON.stringify(dist)})`);
     if (key !== 'reviewTest') {
-      const missing = Object.keys(byWord).filter((w) => !covered.has(w));
+      const missing = Object.keys(byWord).filter((w) => !covered.has(idByWord[w]));
       if (missing.length) warnings.push(`${where}: ${key} şu kelimeleri hedeflemiyor: ${missing.join(', ')}`);
     }
   });
   return { errors, warnings };
 }
 
-function adaptQuestion(q, idByWord) {
-  const targets = q.targetWords || [q.targetWord];
+// target: yanlış/boş bırakılınca Zor Kelimelerim'e eklenen ve zayıf kelime analizinde kullanılan kelime kimlikleri.
+function adaptQuestion(q, idByWord, wordIds) {
   return {
     id: q.id,
     type: TYPE_LABELS[q.type],
     text: q.stem,
     options: q.options,
     answer: q.answer,
-    target: targets.map((t) => idByWord[String(t).toLowerCase()]),
+    target: targetIds(q, idByWord, wordIds),
     explanation: q.explanation,
-    distractor: q.distractorNote
+    distractor: q.distractorNote || ''
   };
 }
 
@@ -123,7 +140,9 @@ function buildContent(manifest, readPack, log = console) {
         break;
       }
       const idByWord = {};
+      const wordIds = new Set(pack.words.map((w) => w.id));
       pack.words.forEach((w) => {
+        if (words[w.id]) report.warnings.push(`${exam} gün ${entry.day}: kelime id başka bir pakette de var: ${w.id}`);
         idByWord[w.word.toLowerCase()] = w.id;
         words[w.id] = {
           id: w.id,
@@ -138,9 +157,9 @@ function buildContent(manifest, readPack, log = console) {
       });
       const setKey = `${exam}-day-${String(pack.day).padStart(2, '0')}`;
       sets[setKey] = {
-        test1: pack.tests.test1.map((q) => adaptQuestion(q, idByWord)),
-        test2: pack.tests.test2.map((q) => adaptQuestion(q, idByWord)),
-        review: pack.tests.reviewTest.map((q) => adaptQuestion(q, idByWord))
+        test1: pack.tests.test1.map((q) => adaptQuestion(q, idByWord, wordIds)),
+        test2: pack.tests.test2.map((q) => adaptQuestion(q, idByWord, wordIds)),
+        review: pack.tests.reviewTest.map((q) => adaptQuestion(q, idByWord, wordIds))
       };
       exams[exam].days.push({
         day: pack.day,

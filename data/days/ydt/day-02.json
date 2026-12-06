@@ -1,0 +1,1283 @@
+{
+  "day": 2,
+  "exam": "YDT",
+  "title": "YDT Gün 2 — Eğitim, Teknoloji, Tarih ve Sınav Çekirdek Kelimeleri",
+  "level": "B1+-C1",
+  "dailyTarget": 10,
+  "questionCounts": {
+    "test1": 25,
+    "test2": 25,
+    "reviewTest": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "ydt-d2-w01",
+      "word": "enhance",
+      "pos": "verb",
+      "meaning_tr": "geliştirmek, artırmak, iyileştirmek, zenginleştirmek",
+      "synonyms": [
+        "improve",
+        "boost",
+        "strengthen",
+        "enrich"
+      ],
+      "example_en": "Getting at least eight hours of sleep each night can significantly enhance focus and memory during exam week.",
+      "example_tr": "Her gece en az sekiz saat uyumak, sınav haftasında odaklanmayı ve hafızayı önemli ölçüde geliştirebilir.",
+      "antonyms": [
+        "weaken",
+        "reduce",
+        "diminish"
+      ],
+      "collocations": [
+        "enhance performance",
+        "enhance memory",
+        "enhance quality of life"
+      ]
+    },
+    {
+      "id": "ydt-d2-w02",
+      "word": "acquire",
+      "pos": "verb",
+      "meaning_tr": "edinmek, kazanmak, elde etmek",
+      "synonyms": [
+        "obtain",
+        "gain",
+        "attain",
+        "pick up"
+      ],
+      "example_en": "Young children can acquire a second language remarkably fast when they hear it spoken naturally every day.",
+      "example_tr": "Küçük çocuklar her gün doğal olarak konuşulduğunu duyduklarında ikinci bir dili şaşırtıcı hızda edinebilirler.",
+      "antonyms": [
+        "lose",
+        "forfeit",
+        "give up"
+      ],
+      "collocations": [
+        "acquire a skill",
+        "acquire knowledge",
+        "acquire a language"
+      ]
+    },
+    {
+      "id": "ydt-d2-w03",
+      "word": "consume",
+      "pos": "verb",
+      "meaning_tr": "tüketmek, harcamak, yiyip içmek",
+      "synonyms": [
+        "use up",
+        "spend",
+        "deplete",
+        "ingest"
+      ],
+      "example_en": "Older refrigerators often consume twice as much electricity as modern energy-efficient models.",
+      "example_tr": "Eski buzdolapları genellikle modern enerji tasarruflu modellere kıyasla iki kat daha fazla elektrik tüketir.",
+      "antonyms": [
+        "save",
+        "conserve",
+        "produce"
+      ],
+      "collocations": [
+        "consume energy",
+        "consume water",
+        "consume calories"
+      ]
+    },
+    {
+      "id": "ydt-d2-w04",
+      "word": "evidence",
+      "pos": "noun",
+      "meaning_tr": "kanıt, delil, bulgu, belirti",
+      "synonyms": [
+        "proof",
+        "clue",
+        "indication",
+        "sign"
+      ],
+      "example_en": "Fossil footprints preserved in volcanic ash provide clear evidence that early humans walked upright millions of years ago.",
+      "example_tr": "Volkanik külde korunmuş fosil ayak izleri, ilk insanların milyonlarca yıl önce dik yürüdüğüne dair açık kanıt sunar.",
+      "antonyms": [
+        "guess",
+        "rumor",
+        "speculation"
+      ],
+      "collocations": [
+        "strong evidence",
+        "scientific evidence",
+        "lack of evidence"
+      ]
+    },
+    {
+      "id": "ydt-d2-w05",
+      "word": "drawback",
+      "pos": "noun",
+      "meaning_tr": "sakınca, dezavantaj, kusur, olumsuz yön",
+      "synonyms": [
+        "disadvantage",
+        "downside",
+        "flaw",
+        "setback"
+      ],
+      "example_en": "Working remotely saves commuting time, yet its main drawback is that employees sometimes feel isolated from teammates.",
+      "example_tr": "Uzaktan çalışmak yol süresinden tasarruf sağlar; ancak en büyük dezavantajı çalışanların bazen ekip arkadaşlarından kopuk hissetmesidir.",
+      "antonyms": [
+        "advantage",
+        "benefit",
+        "strength"
+      ],
+      "collocations": [
+        "main drawback",
+        "major drawback",
+        "serious drawback"
+      ]
+    },
+    {
+      "id": "ydt-d2-w06",
+      "word": "crucial",
+      "pos": "adjective",
+      "meaning_tr": "çok önemli, hayati, kritik, belirleyici",
+      "synonyms": [
+        "vital",
+        "essential",
+        "critical",
+        "key"
+      ],
+      "example_en": "Honeybees play a crucial role in agriculture by pollinating countless fruit trees and vegetable crops.",
+      "example_tr": "Bal arıları sayısız meyve ağacını ve sebze ürününü tozlaştırarak tarımda hayati bir rol oynar.",
+      "antonyms": [
+        "trivial",
+        "minor",
+        "unimportant"
+      ],
+      "collocations": [
+        "play a crucial role",
+        "crucial factor",
+        "crucial decision"
+      ]
+    },
+    {
+      "id": "ydt-d2-w07",
+      "word": "accurate",
+      "pos": "adjective",
+      "meaning_tr": "doğru, hatasız, kesin, titiz",
+      "synonyms": [
+        "exact",
+        "precise",
+        "correct",
+        "reliable"
+      ],
+      "example_en": "Sailors in the eighteenth century relied on marine chronometers to calculate their accurate position at sea.",
+      "example_tr": "On sekizinci yüzyıldaki denizciler, denizdeki kesin konumlarını hesaplamak için deniz kronometrelerine güveniyordu.",
+      "antonyms": [
+        "inaccurate",
+        "erroneous",
+        "wrong"
+      ],
+      "collocations": [
+        "accurate measurement",
+        "accurate information",
+        "accurate prediction"
+      ]
+    },
+    {
+      "id": "ydt-d2-w08",
+      "word": "dramatically",
+      "pos": "adverb",
+      "meaning_tr": "çarpıcı biçimde, büyük ölçüde, keskin şekilde",
+      "synonyms": [
+        "sharply",
+        "strikingly",
+        "remarkably",
+        "drastically"
+      ],
+      "example_en": "Global smartphone ownership has risen dramatically over the past fifteen years, transforming daily communication.",
+      "example_tr": "Küresel akıllı telefon sahipliği son on beş yılda çarpıcı biçimde artarak günlük iletişimi dönüştürdü.",
+      "antonyms": [
+        "slightly",
+        "mildly",
+        "barely"
+      ],
+      "collocations": [
+        "increase dramatically",
+        "change dramatically",
+        "drop dramatically"
+      ]
+    },
+    {
+      "id": "ydt-d2-w09",
+      "word": "merely",
+      "pos": "adverb",
+      "meaning_tr": "yalnızca, sadece, sırf",
+      "synonyms": [
+        "only",
+        "simply",
+        "solely",
+        "purely"
+      ],
+      "example_en": "A good museum does not merely display old objects; it tells the human stories behind them.",
+      "example_tr": "İyi bir müze yalnızca eski nesneleri sergilemez; onların arkasındaki insan hikâyelerini de anlatır.",
+      "antonyms": [
+        "completely",
+        "largely",
+        "chiefly"
+      ],
+      "collocations": [
+        "not merely ... but also",
+        "merely a coincidence",
+        "merely because"
+      ]
+    },
+    {
+      "id": "ydt-d2-w10",
+      "word": "bring about",
+      "pos": "phrasal verb",
+      "meaning_tr": "yol açmak, sebep olmak, meydana getirmek",
+      "synonyms": [
+        "cause",
+        "lead to",
+        "trigger",
+        "give rise to"
+      ],
+      "example_en": "The invention of the steam engine helped bring about rapid industrial growth across nineteenth-century Europe.",
+      "example_tr": "Buhar makinesinin icadı, on dokuzuncu yüzyıl Avrupası boyunca hızlı bir sanayi büyümesine yol açtı.",
+      "antonyms": [
+        "prevent",
+        "stop",
+        "halt"
+      ],
+      "collocations": [
+        "bring about change",
+        "bring about improvements",
+        "bring about a revolution"
+      ]
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "ydt-d2-s1-q01",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "Adding natural daylight and indoor plants to classrooms has been shown to ---- students' mood and concentration.",
+        "options": {
+          "A": "weaken",
+          "B": "damage",
+          "C": "cancel",
+          "D": "enhance",
+          "E": "reduce"
+        },
+        "answer": "D",
+        "explanation": "Doğal gün ışığı ve bitkilerin öğrencilerin odaklanmasını 'iyileştirdiği / artırdığı' (enhance) belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q02",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "Chefs often add a pinch of fresh herbs right before serving to ---- the flavor of a homemade soup.",
+        "options": {
+          "A": "decrease",
+          "B": "hide",
+          "C": "enhance",
+          "D": "ruin",
+          "E": "erase"
+        },
+        "answer": "C",
+        "explanation": "Taze otların çorbanın lezzetini 'zenginleştirmek / artırmak' (enhance) için eklendiği ifade edilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q03",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "High-resolution maps and audio guides greatly ---- visitors' understanding of historical monuments.",
+        "options": {
+          "A": "limit",
+          "B": "ignore",
+          "C": "forbid",
+          "D": "enhance",
+          "E": "block"
+        },
+        "answer": "D",
+        "explanation": "Sesli rehberler ziyaretçilerin anıtları kavrayışını büyük ölçüde 'geliştirir / artırır' (enhance)."
+      },
+      {
+        "id": "ydt-d2-s1-q04",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "Apprentices spent several years working alongside master carpenters to ---- the techniques of fine furniture making.",
+        "options": {
+          "A": "forget",
+          "B": "acquire",
+          "C": "lose",
+          "D": "abandon",
+          "E": "refuse"
+        },
+        "answer": "B",
+        "explanation": "Çıraklar mobilya yapım tekniklerini 'edinmek / kazanmak' (acquire) için yıllarca ustalarla çalışmıştır."
+      },
+      {
+        "id": "ydt-d2-s1-q05",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "During their university internship, engineering students ---- practical problem-solving skills that textbooks alone cannot teach.",
+        "options": {
+          "A": "remove",
+          "B": "waste",
+          "C": "acquire",
+          "D": "cancel",
+          "E": "deny"
+        },
+        "answer": "C",
+        "explanation": "Staj sırasında pratik beceriler 'edinmek / kazanmak' (acquire) anlamı bağlama uygundur."
+      },
+      {
+        "id": "ydt-d2-s1-q06",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "The municipal museum recently raised funds to ---- a rare collection of Ottoman calligraphy manuscripts.",
+        "options": {
+          "A": "break",
+          "B": "sell",
+          "C": "hide",
+          "D": "acquire",
+          "E": "destroy"
+        },
+        "answer": "D",
+        "explanation": "Müzenin nadir bir koleksiyonu 'edinmek / satın alıp bünyesine katmak' (acquire) için fon topladığı anlatılır."
+      },
+      {
+        "id": "ydt-d2-s1-q07",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "Nutritionists recommend that athletes ---- plenty of water before, during, and after intense summer training.",
+        "options": {
+          "A": "waste",
+          "B": "produce",
+          "C": "consume",
+          "D": "invent",
+          "E": "avoid"
+        },
+        "answer": "C",
+        "explanation": "Sporcuların bol su 'tüketmesi' (consume) önerilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q08",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "A single long-haul commercial flight can ---- thousands of liters of aviation fuel within a few hours.",
+        "options": {
+          "A": "consume",
+          "B": "save",
+          "C": "repair",
+          "D": "protect",
+          "E": "create"
+        },
+        "answer": "A",
+        "explanation": "Uzun mesafeli bir uçuşun binlerce litre yakıt 'tüketebileceği' (consume) belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q09",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "Giant pandas spend up to twelve hours a day eating because they must ---- large quantities of bamboo to get enough energy.",
+        "options": {
+          "A": "sell",
+          "B": "consume",
+          "C": "collect",
+          "D": "plant",
+          "E": "avoid"
+        },
+        "answer": "B",
+        "explanation": "Dev pandaların yeterli enerji almak için büyük miktarda bambu 'tüketmesi' (consume) gerekir."
+      },
+      {
+        "id": "ydt-d2-s1-q10",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "Scientists have found compelling ---- that ancient Mars once had flowing rivers and shallow lakes on its surface.",
+        "options": {
+          "A": "excuse",
+          "B": "rumor",
+          "C": "evidence",
+          "D": "guess",
+          "E": "complaint"
+        },
+        "answer": "C",
+        "explanation": "Mars'ta bir zamanlar nehirler bulunduğuna dair ikna edici 'kanıt / bulgu' (evidence) bulunmuştur."
+      },
+      {
+        "id": "ydt-d2-s1-q11",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "Without reliable ---- from witnesses or security cameras, the detective could not prove who entered the office.",
+        "options": {
+          "A": "evidence",
+          "B": "celebration",
+          "C": "apology",
+          "D": "permission",
+          "E": "fiction"
+        },
+        "answer": "A",
+        "explanation": "Güvenilir 'delil / kanıt' (evidence) olmadan dedektif gerçeği ispatlayamamıştır."
+      },
+      {
+        "id": "ydt-d2-s1-q12",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "Recent studies provide strong ---- that regular brisk walking lowers the risk of heart disease in adults.",
+        "options": {
+          "A": "doubt",
+          "B": "mystery",
+          "C": "evidence",
+          "D": "error",
+          "E": "silence"
+        },
+        "answer": "C",
+        "explanation": "Düzenli yürüyüşün kalp hastalığı riskini düşürdüğüne dair güçlü 'kanıt' (evidence) sunulmaktadır."
+      },
+      {
+        "id": "ydt-d2-s1-q13",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "Electric bicycles make steep hills effortless to climb, but one noticeable ---- is their heavy battery weight.",
+        "options": {
+          "A": "miracle",
+          "B": "benefit",
+          "C": "drawback",
+          "D": "reward",
+          "E": "strength"
+        },
+        "answer": "C",
+        "explanation": "Elektrikli bisikletlerin ağır bataryası belirgin bir 'dezavantaj / sakınca' (drawback) olarak belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q14",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "Living right in the city center offers easy access to theaters and cafes; however, constant street noise is a serious ----.",
+        "options": {
+          "A": "drawback",
+          "B": "gift",
+          "C": "privilege",
+          "D": "advantage",
+          "E": "comfort"
+        },
+        "answer": "A",
+        "explanation": "'However' zıtlığıyla sürekli sokak gürültüsünün ciddi bir 'sakınca / olumsuz yön' (drawback) olduğu vurgulanır."
+      },
+      {
+        "id": "ydt-d2-s1-q15",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "Despite its quick cooking speed, the main ---- of the portable camp stove is that it runs out of gas quickly in cold wind.",
+        "options": {
+          "A": "drawback",
+          "B": "victory",
+          "C": "profit",
+          "D": "talent",
+          "E": "success"
+        },
+        "answer": "A",
+        "explanation": "'Despite' zıtlığıyla ana 'dezavantajın' (drawback) soğuk rüzgârda gazın çabuk bitmesi olduğu anlatılır."
+      },
+      {
+        "id": "ydt-d2-s1-q16",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "Proper warm-up exercises are ---- before weightlifting because they prepare muscles and prevent sudden strains.",
+        "options": {
+          "A": "useless",
+          "B": "boring",
+          "C": "crucial",
+          "D": "optional",
+          "E": "trivial"
+        },
+        "answer": "C",
+        "explanation": "Kasları hazırlamak ve sakatlığı önlemek için ısınma egzersizleri 'çok önemli / hayati' (crucial) niteliktedir."
+      },
+      {
+        "id": "ydt-d2-s1-q17",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "Clear communication between pilots and air traffic controllers plays a ---- role in safe landings during stormy weather.",
+        "options": {
+          "A": "crucial",
+          "B": "harmless",
+          "C": "minor",
+          "D": "careless",
+          "E": "tiny"
+        },
+        "answer": "A",
+        "explanation": "'Play a crucial role' (hayati bir rol oynamak) YDT sınavlarının en klasik kalıplarındandır."
+      },
+      {
+        "id": "ydt-d2-s1-q18",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "Weather satellites have made five-day storm forecasts far more ---- than they were thirty years ago.",
+        "options": {
+          "A": "vague",
+          "B": "careless",
+          "C": "accurate",
+          "D": "wrong",
+          "E": "false"
+        },
+        "answer": "C",
+        "explanation": "Hava tahminlerinin otuz yıl öncesine göre çok daha 'doğru / isabetli' (accurate) hale geldiği belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q19",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "Before publishing the biography, the editor checked every historical date twice to make sure the book was completely ----.",
+        "options": {
+          "A": "faulty",
+          "B": "imaginary",
+          "C": "accurate",
+          "D": "rough",
+          "E": "mistaken"
+        },
+        "answer": "C",
+        "explanation": "Kitabın tamamen 'hatasız / doğru' (accurate) olduğundan emin olmak için tarihler iki kez kontrol edilmiştir."
+      },
+      {
+        "id": "ydt-d2-s1-q20",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "After the town banned single-use plastic bags, plastic litter along the local beaches dropped ---- within a single summer.",
+        "options": {
+          "A": "slightly",
+          "B": "slowly",
+          "C": "barely",
+          "D": "weakly",
+          "E": "dramatically"
+        },
+        "answer": "E",
+        "explanation": "Plastik atıkların tek bir yazda 'çarpıcı biçimde / büyük ölçüde' (dramatically) azaldığı vurgulanmaktadır."
+      },
+      {
+        "id": "ydt-d2-s1-q21",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "The arrival of affordable printing presses changed European literacy rates ---- over the sixteenth and seventeenth centuries.",
+        "options": {
+          "A": "scarcely",
+          "B": "dramatically",
+          "C": "mildly",
+          "D": "faintly",
+          "E": "hardly"
+        },
+        "answer": "B",
+        "explanation": "Okuryazarlık oranlarını 'büyük ölçüde / çarpıcı biçimde' (dramatically) değiştirdiği anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d2-s1-q22",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "Learning a foreign language is not ---- about memorizing grammar rules; it also involves understanding another culture.",
+        "options": {
+          "A": "merely",
+          "B": "completely",
+          "C": "heavily",
+          "D": "totally",
+          "E": "largely"
+        },
+        "answer": "A",
+        "explanation": "'Not merely ... (but also)' yapısıyla yabancı dil öğrenmenin 'yalnızca / sadece' (merely) gramer ezberlemek olmadığı belirtilir."
+      },
+      {
+        "id": "ydt-d2-s1-q23",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "When the hiker saw the bear in the distance, she did not panic; she ---- stepped back calmly and walked away.",
+        "options": {
+          "A": "merely",
+          "B": "deeply",
+          "C": "greatly",
+          "D": "angrily",
+          "E": "loudly"
+        },
+        "answer": "A",
+        "explanation": "Paniklemek yerine 'sadece / yalnızca' (merely) sakince geri adım attığı ifade edilmektedir."
+      },
+      {
+        "id": "ydt-d2-s1-q24",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "Small daily habits, such as reading for twenty minutes before bed, can ---- remarkable improvements in vocabulary over a year.",
+        "options": {
+          "A": "give up",
+          "B": "call off",
+          "C": "turn down",
+          "D": "bring about",
+          "E": "put out"
+        },
+        "answer": "D",
+        "explanation": "Küçük günlük alışkanlıkların kelime bilgisinde dikkate değer gelişmelere 'yol açabileceği' (bring about) anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d2-s1-q25",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "Community clean-up campaigns and stricter recycling laws helped ---- a cleaner riverfront for local residents.",
+        "options": {
+          "A": "break down",
+          "B": "run out of",
+          "C": "cut off",
+          "D": "bring about",
+          "E": "fall behind"
+        },
+        "answer": "D",
+        "explanation": "Daha temiz bir nehir kıyısının 'meydana gelmesini sağlamak / yol açmak' için bring about kullanılır."
+      }
+    ],
+    "test2": [
+      {
+        "id": "ydt-d2-s2-q01",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "In the sentence 'Interactive science labs help **enhance** students' curiosity far more effectively than lectures alone,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "limit",
+          "B": "boost",
+          "C": "ignore",
+          "D": "cancel",
+          "E": "weaken"
+        },
+        "answer": "B",
+        "explanation": "'Enhance' (artırmak, geliştirmek) fiilinin YDT'de en sık eşleştirilen eş anlamlısı 'boost' (artırmak, yükseltmek) fiilidir."
+      },
+      {
+        "id": "ydt-d2-s2-q02",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "Adding subtitles in English can ---- vocabulary recognition while learners watch documentaries.",
+        "options": {
+          "A": "enhance",
+          "B": "prevent",
+          "C": "erase",
+          "D": "drop",
+          "E": "harm"
+        },
+        "answer": "A",
+        "explanation": "Altyazıların kelime tanımayı 'geliştirebileceği / artırabileceği' (enhance) belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s2-q03",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "In the sentence 'Through volunteer work abroad, students **acquire** valuable cross-cultural communication skills,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "lose",
+          "B": "avoid",
+          "C": "waste",
+          "D": "reject",
+          "E": "obtain"
+        },
+        "answer": "E",
+        "explanation": "'Acquire' (edinmek, kazanmak) fiilinin en doğrudan eş anlamlısı 'obtain' (elde etmek) fiilidir."
+      },
+      {
+        "id": "ydt-d2-s2-q04",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "Over years of patient observation in the Serengeti, wildlife biologists ---- deep insight into lion migration patterns.",
+        "options": {
+          "A": "cancel",
+          "B": "oppose",
+          "C": "destroy",
+          "D": "forfeit",
+          "E": "acquire"
+        },
+        "answer": "E",
+        "explanation": "Uzun gözlemler sonucu derin bilgi 'edinmek / kazanmak' (acquire) anlamı kurulmuştur."
+      },
+      {
+        "id": "ydt-d2-s2-q05",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "In the sentence 'Large data centers **consume** massive amounts of electricity to keep servers cool around the clock,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "use up",
+          "B": "turn down",
+          "C": "put off",
+          "D": "give away",
+          "E": "look after"
+        },
+        "answer": "A",
+        "explanation": "'Consume' (tüketmek) fiilinin en temel phrasal verb eş anlamlısı 'use up' (tüketmek, bitirmek) ifadesidir."
+      },
+      {
+        "id": "ydt-d2-s2-q06",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "Modern hybrid vehicles are designed to ---- far less petrol during stop-and-go city driving.",
+        "options": {
+          "A": "manufacture",
+          "B": "consume",
+          "C": "protect",
+          "D": "repair",
+          "E": "donate"
+        },
+        "answer": "B",
+        "explanation": "Hibrit araçların şehir içinde çok daha az benzin 'tüketmek' (consume) üzere tasarlandığı anlatılır."
+      },
+      {
+        "id": "ydt-d2-s2-q07",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "In the sentence 'Archaeologists uncovered pottery shards that serve as clear **evidence** of ancient trade between the islands,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "mistake",
+          "B": "proof",
+          "C": "fiction",
+          "D": "rumor",
+          "E": "doubt"
+        },
+        "answer": "B",
+        "explanation": "'Evidence' (kanıt, delil) isminin doğrudan eş anlamlısı 'proof' sözcüğüdür."
+      },
+      {
+        "id": "ydt-d2-s2-q08",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "Although the legend spoke of a sunken palace beneath the lake, divers found no physical ---- to support the story.",
+        "options": {
+          "A": "entertainment",
+          "B": "comfort",
+          "C": "salary",
+          "D": "evidence",
+          "E": "apology"
+        },
+        "answer": "D",
+        "explanation": "Hikâyeyi destekleyecek fiziksel bir 'kanıt' (evidence) bulunamadığı ifade edilmektedir."
+      },
+      {
+        "id": "ydt-d2-s2-q09",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "In the sentence 'High-speed trains are comfortable and punctual, though ticket price remains a **drawback** for budget travelers,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "strength",
+          "B": "privilege",
+          "C": "solution",
+          "D": "benefit",
+          "E": "disadvantage"
+        },
+        "answer": "E",
+        "explanation": "'Drawback' (sakınca, olumsuz yön) isminin doğrudan eş anlamlısı 'disadvantage' sözcüğüdür."
+      },
+      {
+        "id": "ydt-d2-s2-q10",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "One major ---- of relying exclusively on wind turbines is that electricity output falls sharply on calm, windless days.",
+        "options": {
+          "A": "triumph",
+          "B": "drawback",
+          "C": "guarantee",
+          "D": "reward",
+          "E": "advantage"
+        },
+        "answer": "B",
+        "explanation": "Rüzgârsız günlerde üretimin düşmesi önemli bir 'dezavantaj / sakınca' (drawback) olarak sunulmaktadır."
+      },
+      {
+        "id": "ydt-d2-s2-q11",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "In the sentence 'Clean drinking water is **crucial** for preventing infectious outbreaks in densely populated areas,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "harmless",
+          "B": "minor",
+          "C": "essential",
+          "D": "optional",
+          "E": "trivial"
+        },
+        "answer": "C",
+        "explanation": "'Crucial' (hayati, çok önemli) sıfatının en yakın eş anlamlısı 'essential' (temel, elzem) sözcüğüdür."
+      },
+      {
+        "id": "ydt-d2-s2-q12",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "Time management becomes a ---- skill during the YDT exam, where students must answer eighty questions in two hours.",
+        "options": {
+          "A": "boring",
+          "B": "trivial",
+          "C": "careless",
+          "D": "crucial",
+          "E": "useless"
+        },
+        "answer": "D",
+        "explanation": "Sınavda zaman yönetiminin 'kritik / çok önemli' (crucial) bir beceri olduğu belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s2-q13",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "Early childhood nutrition is ---- because the human brain develops faster during the first five years than at any other stage.",
+        "options": {
+          "A": "optional",
+          "B": "weak",
+          "C": "crucial",
+          "D": "ordinary",
+          "E": "minor"
+        },
+        "answer": "C",
+        "explanation": "İlk beş yılda beyin gelişimi nedeniyle erken çocukluk beslenmesi 'hayati' (crucial) önem taşır."
+      },
+      {
+        "id": "ydt-d2-s2-q14",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "In the sentence 'Digital thermometers provide a much more **accurate** body temperature reading than checking a forehead by hand,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "vague",
+          "B": "precise",
+          "C": "wrong",
+          "D": "careless",
+          "E": "rough"
+        },
+        "answer": "B",
+        "explanation": "'Accurate' (doğru, hatasız) sıfatının en yakın eş anlamlısı 'precise' (kesin, tam) sözcüğüdür."
+      },
+      {
+        "id": "ydt-d2-s2-q15",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "Journalists have a professional duty to verify sources so that their news reports remain fair and ----.",
+        "options": {
+          "A": "accurate",
+          "B": "misleading",
+          "C": "careless",
+          "D": "imaginary",
+          "E": "false"
+        },
+        "answer": "A",
+        "explanation": "Haberlerin adil ve 'doğru / hatasız' (accurate) kalması için kaynaklar doğrulanır."
+      },
+      {
+        "id": "ydt-d2-s2-q16",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "GPS navigation apps rely on signals from multiple satellites simultaneously to display an ---- street location.",
+        "options": {
+          "A": "broken",
+          "B": "doubtful",
+          "C": "accurate",
+          "D": "vague",
+          "E": "inexact"
+        },
+        "answer": "C",
+        "explanation": "Sokak konumunu 'doğru / kesin' (accurate) biçimde göstermek için birden fazla uydudan sinyal alınır."
+      },
+      {
+        "id": "ydt-d2-s2-q17",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "In the sentence 'Life expectancy worldwide has increased **dramatically** since the discovery of antibiotics and modern vaccines,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "sharply",
+          "B": "slightly",
+          "C": "barely",
+          "D": "weakly",
+          "E": "rarely"
+        },
+        "answer": "A",
+        "explanation": "'Dramatically' (çarpıcı biçimde, büyük ölçüde) zarfının bağlamdaki en yakın karşılığı 'sharply' (keskin biçimde) zarfıdır."
+      },
+      {
+        "id": "ydt-d2-s2-q18",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "When a major volcano erupts and sends ash high into the stratosphere, regional summer temperatures can drop ----.",
+        "options": {
+          "A": "politely",
+          "B": "dramatically",
+          "C": "gently",
+          "D": "hardly",
+          "E": "mildly"
+        },
+        "answer": "B",
+        "explanation": "Volkanik patlama sonrası sıcaklıkların 'çarpıcı biçimde' (dramatically) düşebileceği anlatılır."
+      },
+      {
+        "id": "ydt-d2-s2-q19",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "Online translation tools have improved ---- in recent years, though human editors are still needed for literary nuance.",
+        "options": {
+          "A": "poorly",
+          "B": "faintly",
+          "C": "narrowly",
+          "D": "dramatically",
+          "E": "scarcely"
+        },
+        "answer": "D",
+        "explanation": "Çeviri araçlarının son yıllarda 'büyük ölçüde / çarpıcı biçimde' (dramatically) geliştiği ifade edilir."
+      },
+      {
+        "id": "ydt-d2-s2-q20",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "In the sentence 'The historic lighthouse is no longer used for navigation; it now serves **merely** as a tourist attraction,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "deeply",
+          "B": "completely",
+          "C": "chiefly",
+          "D": "solely",
+          "E": "greatly"
+        },
+        "answer": "D",
+        "explanation": "'Merely' (yalnızca, sadece) zarfının doğrudan eş anlamlısı 'solely' (sadece, tek başına) zarfıdır."
+      },
+      {
+        "id": "ydt-d2-s2-q21",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "Scientists proved that the strange lights in the desert sky were ---- weather balloons reflecting the sunset.",
+        "options": {
+          "A": "merely",
+          "B": "heavily",
+          "C": "strongly",
+          "D": "greatly",
+          "E": "deeply"
+        },
+        "answer": "A",
+        "explanation": "Garip ışıkların 'yalnızca / sadece' (merely) meteoroloji balonları olduğu kanıtlanmıştır."
+      },
+      {
+        "id": "ydt-d2-s2-q22",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "True leadership is not ---- about giving orders; it requires listening carefully and earning the trust of a team.",
+        "options": {
+          "A": "largely",
+          "B": "rapidly",
+          "C": "vastly",
+          "D": "merely",
+          "E": "wholly"
+        },
+        "answer": "D",
+        "explanation": "'Not merely ...' yapısıyla gerçek liderliğin 'yalnızca' (merely) emir vermek olmadığı vurgulanır."
+      },
+      {
+        "id": "ydt-d2-s2-q23",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "In the sentence 'Improved sanitation and clean water systems helped **bring about** a huge drop in childhood diseases,' the bold phrase is closest in meaning to ----.",
+        "options": {
+          "A": "give up",
+          "B": "lead to",
+          "C": "put up with",
+          "D": "turn down",
+          "E": "call off"
+        },
+        "answer": "B",
+        "explanation": "'Bring about' (yol açmak, sebep olmak) phrasal verb'ünün doğrudan eş anlamlısı 'lead to' ifadesidir."
+      },
+      {
+        "id": "ydt-d2-s2-q24",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "The invention of refrigerated shipping containers managed to ---- a global revolution in fresh food trade.",
+        "options": {
+          "A": "look after",
+          "B": "run out of",
+          "C": "bring about",
+          "D": "turn off",
+          "E": "break into"
+        },
+        "answer": "C",
+        "explanation": "Soğutmalı konteynerlerin küresel gıda ticaretinde bir devrime 'yol açtığı / meydana getirdiği' (bring about) anlatılır."
+      },
+      {
+        "id": "ydt-d2-s2-q25",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "Educational reformers hope that smaller class sizes will ---- stronger student participation across public schools.",
+        "options": {
+          "A": "bring about",
+          "B": "put out",
+          "C": "fall apart",
+          "D": "settle down",
+          "E": "pass away"
+        },
+        "answer": "A",
+        "explanation": "Daha küçük sınıfların daha güçlü katılıma 'yol açması / sağlaması' (bring about) umulmaktadır."
+      }
+    ],
+    "reviewTest": [
+      {
+        "id": "ydt-d2-s3-q01",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w01",
+        "targetWord": "enhance",
+        "stem": "By combining short daily quizzes with visual flashcards, learners can ---- long-term vocabulary recall without feeling overwhelmed.",
+        "options": {
+          "A": "prevent",
+          "B": "abandon",
+          "C": "enhance",
+          "D": "weaken",
+          "E": "consume"
+        },
+        "answer": "C",
+        "explanation": "Kısa testler ve kartlar uzun süreli kelime hatırlamayı 'geliştirir / artırır' (enhance)."
+      },
+      {
+        "id": "ydt-d2-s3-q02",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w02",
+        "targetWord": "acquire",
+        "stem": "Even though teenagers grow up surrounded by digital devices, they still need guidance to ---- strong critical reading habits.",
+        "options": {
+          "A": "forbid",
+          "B": "acquire",
+          "C": "cancel",
+          "D": "consume",
+          "E": "ignore"
+        },
+        "answer": "B",
+        "explanation": "Eleştirel okuma alışkanlıklarını 'edinmek / kazanmak' (acquire) için rehberliğe ihtiyaç vardır."
+      },
+      {
+        "id": "ydt-d2-s3-q03",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w03",
+        "targetWord": "consume",
+        "stem": "To lower monthly energy bills, households are advised to unplug idle electronics that quietly ---- power overnight.",
+        "options": {
+          "A": "invent",
+          "B": "consume",
+          "C": "enhance",
+          "D": "acquire",
+          "E": "protect"
+        },
+        "answer": "B",
+        "explanation": "Boşta duran elektronik cihazların gece boyunca sessizce güç 'tükettiği' (consume) belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s3-q04",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w04",
+        "targetWord": "evidence",
+        "stem": "Tree rings preserved in ancient wooden beams offer historians reliable ---- about droughts that struck the region centuries ago.",
+        "options": {
+          "A": "evidence",
+          "B": "obstacle",
+          "C": "apology",
+          "D": "drawback",
+          "E": "permission"
+        },
+        "answer": "A",
+        "explanation": "Ağaç halkaları yüzyıllar önceki kuraklıklara dair güvenilir 'kanıt / bulgu' (evidence) sunar."
+      },
+      {
+        "id": "ydt-d2-s3-q05",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w05",
+        "targetWord": "drawback",
+        "stem": "While online courses give learners complete flexibility over their schedules, the lack of face-to-face classroom interaction can be a significant ----.",
+        "options": {
+          "A": "success",
+          "B": "solution",
+          "C": "benefit",
+          "D": "evidence",
+          "E": "drawback"
+        },
+        "answer": "E",
+        "explanation": "'While' zıtlığıyla yüz yüze etkileşim eksikliğinin önemli bir 'dezavantaj / sakınca' (drawback) olabileceği vurgulanmaktadır."
+      },
+      {
+        "id": "ydt-d2-s3-q06",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w06",
+        "targetWord": "crucial",
+        "stem": "Getting prompt medical attention during the first hour after a stroke is ---- for minimizing long-term brain injury.",
+        "options": {
+          "A": "accurate",
+          "B": "trivial",
+          "C": "ordinary",
+          "D": "optional",
+          "E": "crucial"
+        },
+        "answer": "E",
+        "explanation": "İnme sonrası ilk saatte tıbbi müdahale 'hayati / çok önemli' (crucial) niteliktedir."
+      },
+      {
+        "id": "ydt-d2-s3-q07",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w07",
+        "targetWord": "accurate",
+        "stem": "Chemists calibrate laboratory scales before every experiment because even a tiny error can prevent them from getting ---- results.",
+        "options": {
+          "A": "accurate",
+          "B": "hostile",
+          "C": "crucial",
+          "D": "careless",
+          "E": "vague"
+        },
+        "answer": "A",
+        "explanation": "Hassas terazilerin 'doğru / hatasız' (accurate) sonuçlar elde etmek için kalibre edildiği ifade edilmektedir."
+      },
+      {
+        "id": "ydt-d2-s3-q08",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w08",
+        "targetWord": "dramatically",
+        "stem": "After the city built dedicated bus lanes across major bridges, average rush-hour travel times fell ---- within just two months.",
+        "options": {
+          "A": "mildly",
+          "B": "barely",
+          "C": "merely",
+          "D": "faintly",
+          "E": "dramatically"
+        },
+        "answer": "E",
+        "explanation": "Özel otobüs şeritleri sonrası yolculuk sürelerinin 'çarpıcı biçimde / büyük ölçüde' (dramatically) düştüğü anlatılır."
+      },
+      {
+        "id": "ydt-d2-s3-q09",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w09",
+        "targetWord": "merely",
+        "stem": "The documentary proved that bees do not ---- produce honey; they also maintain the balance of countless wild flowering ecosystems.",
+        "options": {
+          "A": "dramatically",
+          "B": "totally",
+          "C": "deeply",
+          "D": "merely",
+          "E": "heavily"
+        },
+        "answer": "D",
+        "explanation": "Arıların 'yalnızca / sadece' (merely) bal üretmediği, ekosistem dengesini de koruduğu belirtilmektedir."
+      },
+      {
+        "id": "ydt-d2-s3-q10",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d2-w10",
+        "targetWord": "bring about",
+        "stem": "History shows that expanding access to public libraries and free education can ---- lasting social progress across an entire generation.",
+        "options": {
+          "A": "come across",
+          "B": "bring about",
+          "C": "turn down",
+          "D": "put off",
+          "E": "give up"
+        },
+        "answer": "B",
+        "explanation": "Halk kütüphaneleri ve ücretsiz eğitimin kalıcı toplumsal ilerlemeye 'yol açabileceği / meydana getirebileceği' (bring about) vurgulanır."
+      }
+    ]
+  }
+}

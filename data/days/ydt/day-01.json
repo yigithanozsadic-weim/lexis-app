@@ -1,1363 +1,1282 @@
 {
   "day": 1,
   "exam": "YDT",
-  "title": "Gün 1 - Örnek YDT Seti (geçici demo verisi)",
+  "title": "YDT Gün 1 — Doğa, Kültür, Günlük Bilim ve Temel Sınav Kelimeleri",
+  "level": "B1+-C1",
   "dailyTarget": 10,
   "questionCounts": {
     "test1": 25,
     "test2": 25,
-    "reviewTest": 20,
-    "total": 70
+    "reviewTest": 10,
+    "total": 60
   },
   "words": [
     {
-      "id": "ydt-d01-w01",
+      "id": "ydt-d1-w01",
+      "word": "preserve",
+      "pos": "verb",
+      "meaning_tr": "korumak, muhafaza etmek, saklamak",
+      "synonyms": [
+        "protect",
+        "conserve",
+        "maintain",
+        "safeguard"
+      ],
+      "example_en": "Local volunteers work together every summer to preserve the historic stone bridges along the valley.",
+      "example_tr": "Yerel gönüllüler, vadi boyunca uzanan tarihi taş köprüleri korumak için her yaz birlikte çalışıyor.",
+      "antonyms": [
+        "destroy",
+        "damage",
+        "neglect"
+      ],
+      "collocations": [
+        "preserve cultural heritage",
+        "preserve wildlife",
+        "preserve food"
+      ]
+    },
+    {
+      "id": "ydt-d1-w02",
+      "word": "detect",
+      "pos": "verb",
+      "meaning_tr": "tespit etmek, fark etmek, saptamak",
+      "synonyms": [
+        "identify",
+        "discover",
+        "spot",
+        "notice"
+      ],
+      "example_en": "Modern smoke alarms can detect even tiny traces of carbon monoxide before residents wake up.",
+      "example_tr": "Modern duman alarmları, ev sakinleri uyanmadan önce çok küçük miktardaki karbonmonoksit izlerini bile tespit edebilir.",
+      "antonyms": [
+        "overlook",
+        "miss",
+        "ignore"
+      ],
+      "collocations": [
+        "detect early signs",
+        "detect movement",
+        "detect a problem"
+      ]
+    },
+    {
+      "id": "ydt-d1-w03",
+      "word": "persuade",
+      "pos": "verb",
+      "meaning_tr": "ikna etmek, inandırmak",
+      "synonyms": [
+        "convince",
+        "win over",
+        "urge",
+        "talk into"
+      ],
+      "example_en": "The coach tried to persuade the injured captain to rest for two weeks before returning to the pitch.",
+      "example_tr": "Antrenör, sakatlanan kaptanı sahaya dönmeden önce iki hafta dinlenmeye ikna etmeye çalıştı.",
+      "antonyms": [
+        "discourage",
+        "dissuade",
+        "deter"
+      ],
+      "collocations": [
+        "persuade someone to",
+        "hard to persuade",
+        "persuade customers"
+      ]
+    },
+    {
+      "id": "ydt-d1-w04",
+      "word": "obstacle",
+      "pos": "noun",
+      "meaning_tr": "engel, güçlük, mani",
+      "synonyms": [
+        "barrier",
+        "hurdle",
+        "difficulty",
+        "impediment"
+      ],
+      "example_en": "Limited access to high-speed internet remains a major obstacle for students living in remote mountain villages.",
+      "example_tr": "Yüksek hızlı internete sınırlı erişim, uzak dağ köylerinde yaşayan öğrenciler için büyük bir engel olmaya devam ediyor.",
+      "antonyms": [
+        "advantage",
+        "aid",
+        "opportunity"
+      ],
+      "collocations": [
+        "overcome an obstacle",
+        "major obstacle",
+        "pose an obstacle"
+      ]
+    },
+    {
+      "id": "ydt-d1-w05",
+      "word": "exposure",
+      "pos": "noun",
+      "meaning_tr": "maruz kalma, etkisinde kalma",
+      "synonyms": [
+        "contact",
+        "subjection",
+        "vulnerability",
+        "uncovering"
+      ],
+      "example_en": "Dermatologists advise wearing sunscreen outdoors because excessive exposure to ultraviolet rays increases skin cancer risk.",
+      "example_tr": "Dermatologlar, ultraviyole ışınlara aşırı maruz kalmanın cilt kanseri riskini artırması nedeniyle dışarıda güneş kremi sürülmesini öneriyor.",
+      "antonyms": [
+        "protection",
+        "shelter",
+        "immunity"
+      ],
+      "collocations": [
+        "sun exposure",
+        "exposure to noise",
+        "prolonged exposure"
+      ]
+    },
+    {
+      "id": "ydt-d1-w06",
       "word": "abundant",
       "pos": "adjective",
-      "meaning_tr": "bol, bereketli, çok miktarda",
+      "meaning_tr": "bol, bereketli, çok miktarda bulunan",
       "synonyms": [
         "plentiful",
         "ample",
-        "copious",
-        "profuse"
+        "rich",
+        "copious"
       ],
-      "example_en": "The region has abundant natural resources, including oil and natural gas.",
-      "example_tr": "Bölge, petrol ve doğal gaz dahil bol miktarda doğal kaynağa sahiptir."
+      "example_en": "Thanks to heavy spring rains, farmers across the plateau enjoyed an abundant harvest of apples and cherries.",
+      "example_tr": "Yoğun bahar yağmurları sayesinde yayladaki çiftçiler bol bir elma ve kiraz hasadı elde etti.",
+      "antonyms": [
+        "scarce",
+        "rare",
+        "insufficient"
+      ],
+      "collocations": [
+        "abundant supply",
+        "abundant wildlife",
+        "abundant natural resources"
+      ]
     },
     {
-      "id": "ydt-d01-w02",
-      "word": "alleviate",
-      "pos": "verb",
-      "meaning_tr": "hafifletmek, azaltmak (acı, sıkıntı, sorun)",
-      "synonyms": [
-        "ease",
-        "relieve",
-        "lessen",
-        "soothe"
-      ],
-      "example_en": "The new medication helped alleviate the patient's chronic pain.",
-      "example_tr": "Yeni ilaç, hastanın kronik ağrısını hafifletmeye yardımcı oldu."
-    },
-    {
-      "id": "ydt-d01-w03",
-      "word": "ambiguous",
+      "id": "ydt-d1-w07",
+      "word": "vulnerable",
       "pos": "adjective",
-      "meaning_tr": "belirsiz, muğlak, birden fazla anlama gelebilen",
+      "meaning_tr": "savunmasız, hassas, kırılgan, korunmasız",
       "synonyms": [
-        "unclear",
-        "vague",
-        "equivocal",
-        "obscure"
+        "susceptible",
+        "exposed",
+        "defenseless",
+        "fragile"
       ],
-      "example_en": "The wording of the contract was so ambiguous that both parties interpreted it differently.",
-      "example_tr": "Sözleşmenin ifadesi o kadar muğlaktı ki iki taraf onu farklı yorumladı."
+      "example_en": "Young sea turtles are especially vulnerable to seabirds during the short walk from their nests to the ocean.",
+      "example_tr": "Yavru deniz kaplumbağaları, yuvalarından okyanusa yaptıkları kısa yürüyüş sırasında deniz kuşlarına karşı özellikle savunmasızdır.",
+      "antonyms": [
+        "resistant",
+        "immune",
+        "protected"
+      ],
+      "collocations": [
+        "vulnerable to",
+        "vulnerable groups",
+        "highly vulnerable"
+      ]
     },
     {
-      "id": "ydt-d01-w04",
-      "word": "consequence",
-      "pos": "noun",
-      "meaning_tr": "sonuç, netice (çoğunlukla olumsuz)",
+      "id": "ydt-d1-w08",
+      "word": "gradually",
+      "pos": "adverb",
+      "meaning_tr": "yavaş yavaş, kademeli olarak, azar azar",
       "synonyms": [
-        "result",
-        "outcome",
-        "effect",
-        "repercussion"
+        "slowly",
+        "steadily",
+        "progressively",
+        "bit by bit"
       ],
-      "example_en": "Deforestation has serious consequences for the global climate.",
-      "example_tr": "Ormansızlaşmanın küresel iklim için ciddi sonuçları vardır."
+      "example_en": "After moving to a new city, Elena gradually built a close circle of friends through her weekend book club.",
+      "example_tr": "Yeni bir şehre taşındıktan sonra Elena, hafta sonu kitap kulübü aracılığıyla yavaş yavaş yakın bir arkadaş çevresi kurdu.",
+      "antonyms": [
+        "suddenly",
+        "abruptly",
+        "instantly"
+      ],
+      "collocations": [
+        "gradually increase",
+        "gradually disappear",
+        "change gradually"
+      ]
     },
     {
-      "id": "ydt-d01-w05",
-      "word": "deteriorate",
-      "pos": "verb",
-      "meaning_tr": "kötüleşmek, bozulmak, değer kaybetmek",
+      "id": "ydt-d1-w09",
+      "word": "rarely",
+      "pos": "adverb",
+      "meaning_tr": "nadiren, seyrek olarak, pek az",
       "synonyms": [
-        "worsen",
-        "decline",
-        "degenerate",
-        "decay"
+        "seldom",
+        "scarcely",
+        "infrequently",
+        "hardly ever"
       ],
-      "example_en": "His health began to deteriorate rapidly after the accident.",
-      "example_tr": "Kazadan sonra sağlığı hızla kötüleşmeye başladı."
+      "example_en": "Snow leopards live at such high altitudes that wildlife photographers rarely manage to film them in the wild.",
+      "example_tr": "Kar leoparları o kadar yüksek rakımlarda yaşar ki doğa fotoğrafçıları onları vahşi doğada nadiren görüntüleyebilir.",
+      "antonyms": [
+        "frequently",
+        "often",
+        "regularly"
+      ],
+      "collocations": [
+        "rarely seen",
+        "rarely occur",
+        "very rarely"
+      ]
     },
     {
-      "id": "ydt-d01-w06",
-      "word": "discrepancy",
-      "pos": "noun",
-      "meaning_tr": "tutarsızlık, uyuşmazlık, fark",
+      "id": "ydt-d1-w10",
+      "word": "come across",
+      "pos": "phrasal verb",
+      "meaning_tr": "rastlamak, tesadüfen karşılaşmak, denk gelmek",
       "synonyms": [
-        "inconsistency",
-        "disparity",
-        "mismatch",
-        "difference"
+        "encounter",
+        "run into",
+        "stumble upon",
+        "meet by chance"
       ],
-      "example_en": "Auditors found a discrepancy between the reported and actual figures.",
-      "example_tr": "Denetçiler, raporlanan rakamlarla gerçek rakamlar arasında bir tutarsızlık buldu."
-    },
-    {
-      "id": "ydt-d01-w07",
-      "word": "enhance",
-      "pos": "verb",
-      "meaning_tr": "artırmak, geliştirmek, iyileştirmek",
-      "synonyms": [
-        "improve",
-        "boost",
-        "strengthen",
-        "augment"
+      "example_en": "While organizing her grandfather's library, Maya happened to come across a handwritten travel journal from 1954.",
+      "example_tr": "Maya, dedesinin kütüphanesini düzenlerken 1954 yılından kalma el yazması bir seyahat günlüğüne tesadüfen rastladı.",
+      "antonyms": [
+        "avoid",
+        "miss",
+        "evade"
       ],
-      "example_en": "Regular exercise can enhance both memory and concentration.",
-      "example_tr": "Düzenli egzersiz hem hafızayı hem de konsantrasyonu geliştirebilir."
-    },
-    {
-      "id": "ydt-d01-w08",
-      "word": "feasible",
-      "pos": "adjective",
-      "meaning_tr": "uygulanabilir, yapılabilir, mümkün",
-      "synonyms": [
-        "viable",
-        "practicable",
-        "achievable",
-        "workable"
-      ],
-      "example_en": "Engineers concluded that building a bridge across the strait was technically feasible.",
-      "example_tr": "Mühendisler, boğaz üzerine köprü inşa etmenin teknik olarak uygulanabilir olduğu sonucuna vardı."
-    },
-    {
-      "id": "ydt-d01-w09",
-      "word": "hinder",
-      "pos": "verb",
-      "meaning_tr": "engellemek, sekteye uğratmak, zorlaştırmak",
-      "synonyms": [
-        "impede",
-        "obstruct",
-        "hamper",
-        "hold back"
-      ],
-      "example_en": "Heavy snow hindered the rescue efforts in the mountains.",
-      "example_tr": "Yoğun kar, dağlardaki kurtarma çalışmalarını sekteye uğrattı."
-    },
-    {
-      "id": "ydt-d01-w10",
-      "word": "mitigate",
-      "pos": "verb",
-      "meaning_tr": "hafifletmek, etkisini azaltmak",
-      "synonyms": [
-        "lessen",
-        "reduce",
-        "temper",
-        "cushion"
-      ],
-      "example_en": "Planting trees in cities can mitigate the effects of urban heat.",
-      "example_tr": "Şehirlere ağaç dikmek, kentsel ısının etkilerini hafifletebilir."
+      "collocations": [
+        "come across an old photo",
+        "come across a word",
+        "come across an article"
+      ]
     }
   ],
   "tests": {
     "test1": [
       {
-        "id": "d1-t1-01",
+        "id": "ydt-d1-s1-q01",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "abundant",
-        "stem": "Thanks to the ---- rainfall this spring, farmers in the region expect a record harvest.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "Ancient Egyptians used natural salts and resins to ---- bodies for thousands of years inside desert tombs.",
         "options": {
-          "A": "scarce",
-          "B": "ambiguous",
-          "C": "feasible",
-          "D": "abundant",
-          "E": "obsolete"
+          "A": "ignore",
+          "B": "destroy",
+          "C": "pollute",
+          "D": "abandon",
+          "E": "preserve"
+        },
+        "answer": "E",
+        "explanation": "Antik Mısırlılar bedenleri binlerce yıl boyunca 'korumak / muhafaza etmek' (preserve) için doğal tuzlar ve reçineler kullanmıştır."
+      },
+      {
+        "id": "ydt-d1-s1-q02",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "National parks are established mainly to ---- endangered forests and prevent illegal hunting.",
+        "options": {
+          "A": "consume",
+          "B": "damage",
+          "C": "waste",
+          "D": "preserve",
+          "E": "divide"
         },
         "answer": "D",
-        "explanation": "'abundant' (bol) yağış, rekor hasat beklentisini mantıklı kılar: 'Bu bahar bol yağış sayesinde bölgedeki çiftçiler rekor hasat bekliyor.'",
-        "distractorNote": "'scarce' (kıt) tam zıt anlamlıdır; kıt yağış rekor hasatla çelişir. 'feasible' (uygulanabilir) yağış için kullanılmaz."
+        "explanation": "Milli parklar tehlike altındaki ormanları 'korumak' (preserve) amacıyla kurulur."
       },
       {
-        "id": "d1-t1-02",
+        "id": "ydt-d1-s1-q03",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "abundant",
-        "stem": "In the sentence 'Evidence supporting the theory is abundant,' the word 'abundant' is closest in meaning to ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "Adding lemon juice to sliced apples helps ---- their fresh color and stops them from turning brown quickly.",
         "options": {
-          "A": "limited",
-          "B": "plentiful",
-          "C": "doubtful",
-          "D": "recent",
-          "E": "costly"
+          "A": "remove",
+          "B": "spoil",
+          "C": "break",
+          "D": "erase",
+          "E": "preserve"
         },
-        "answer": "B",
-        "explanation": "'abundant' = 'plentiful' (bol, çok). Cümle: 'Teoriyi destekleyen kanıt boldur.'",
-        "distractorNote": "'limited' (sınırlı) zıt anlamlıdır. 'doubtful' (şüpheli) 'evidence' kelimesiyle çağrışım yaptığı için cazip görünür ama anlamı farklıdır."
+        "answer": "E",
+        "explanation": "Limon suyu elmaların taze rengini 'muhafaza etmeye / korumaya' (preserve) yardımcı olur."
       },
       {
-        "id": "d1-t1-03",
+        "id": "ydt-d1-s1-q04",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "alleviate",
-        "stem": "The government introduced new subsidies to ---- the financial burden on low-income families.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "Bats emit high-frequency sound waves that allow them to ---- insects even in total darkness.",
         "options": {
-          "A": "alleviate",
-          "B": "deteriorate",
-          "C": "hinder",
-          "D": "enhance",
-          "E": "conceal"
-        },
-        "answer": "A",
-        "explanation": "Sübvansiyonlar mali yükü 'alleviate' (hafifletmek) için getirilir: 'Hükümet, düşük gelirli ailelerin mali yükünü hafifletmek için yeni destekler getirdi.'",
-        "distractorNote": "'enhance' (artırmak) olumlu bir fiil gibi görünür ama 'yükü artırmak' anlamı verir. 'deteriorate' nesne almayan (geçişsiz) kullanımıyla da uymaz."
-      },
-      {
-        "id": "d1-t1-04",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "alleviate",
-        "stem": "'Cold compresses can alleviate swelling after an injury.' The word 'alleviate' is closest in meaning to ----.",
-        "options": {
-          "A": "cause",
-          "B": "worsen",
-          "C": "ease",
+          "A": "cancel",
+          "B": "prevent",
+          "C": "avoid",
           "D": "detect",
-          "E": "measure"
-        },
-        "answer": "C",
-        "explanation": "'alleviate' = 'ease' (hafifletmek, rahatlatmak). Soğuk kompres yaralanma sonrası şişliği hafifletir.",
-        "distractorNote": "'worsen' (kötüleştirmek) zıt anlamlıdır. 'detect' ve 'measure' tıbbi bağlam çağrışımı yapar ama anlam taşımaz."
-      },
-      {
-        "id": "d1-t1-05",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "The minister's statement was so ---- that journalists could not tell whether he supported the reform or not.",
-        "options": {
-          "A": "abundant",
-          "B": "explicit",
-          "C": "feasible",
-          "D": "precise",
-          "E": "ambiguous"
-        },
-        "answer": "E",
-        "explanation": "Gazetecilerin bakanın reformu destekleyip desteklemediğini anlayamaması açıklamanın 'ambiguous' (muğlak) olduğunu gösterir.",
-        "distractorNote": "'explicit' ve 'precise' (açık, net) zıt anlamlıdır; 'could not tell' ifadesi belirsizlik gerektirir."
-      },
-      {
-        "id": "d1-t1-06",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "Which of the following is closest in meaning to 'ambiguous'?",
-        "options": {
-          "A": "obvious",
-          "B": "unclear",
-          "C": "harmful",
-          "D": "generous",
-          "E": "temporary"
-        },
-        "answer": "B",
-        "explanation": "'ambiguous' = 'unclear' (belirsiz, anlaşılmaz).",
-        "distractorNote": "'obvious' (apaçık) zıt anlamlıdır ve soruyu hızlı okuyan öğrenciyi yanıltır."
-      },
-      {
-        "id": "d1-t1-07",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "consequence",
-        "stem": "One ---- of rising sea levels is that many coastal cities may face frequent flooding.",
-        "options": {
-          "A": "discrepancy",
-          "B": "remedy",
-          "C": "consequence",
-          "D": "feasibility",
-          "E": "cause"
-        },
-        "answer": "C",
-        "explanation": "Sık su baskınları, deniz seviyesinin yükselmesinin bir 'consequence'ıdır (sonucu).",
-        "distractorNote": "'cause' (neden) sonuç-neden karışıklığından yararlanır; su baskını yükselmenin nedeni değil sonucudur. 'remedy' (çare) anlamı ters çevirir."
-      },
-      {
-        "id": "d1-t1-08",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "consequence",
-        "stem": "'Students must understand the consequences of plagiarism.' The word 'consequences' is closest in meaning to ----.",
-        "options": {
-          "A": "results",
-          "B": "origins",
-          "C": "definitions",
-          "D": "advantages",
-          "E": "rules"
-        },
-        "answer": "A",
-        "explanation": "'consequences' = 'results' (sonuçlar). Öğrenciler intihalin sonuçlarını anlamalıdır.",
-        "distractorNote": "'origins' (kökenler) sonucun tersi olan başlangıcı ifade eder. 'rules' akademik bağlam nedeniyle cazip görünür."
-      },
-      {
-        "id": "d1-t1-09",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "deteriorate",
-        "stem": "Without regular maintenance, the old bridge will continue to ---- until it becomes unsafe.",
-        "options": {
-          "A": "enhance",
-          "B": "flourish",
-          "C": "mitigate",
-          "D": "deteriorate",
-          "E": "alleviate"
+          "E": "forget"
         },
         "answer": "D",
-        "explanation": "Bakımsız eski köprü güvensiz hale gelene kadar 'deteriorate' eder (bozulur).",
-        "distractorNote": "'flourish' (gelişmek, serpilmek) zıt anlamlıdır. 'mitigate' ve 'alleviate' nesne gerektiren fiillerdir ve anlamca da uymaz."
+        "explanation": "Yarasalar karanlıkta böcekleri 'tespit etmek / algılamak' (detect) için yüksek frekanslı ses dalgaları kullanır."
       },
       {
-        "id": "d1-t1-10",
+        "id": "ydt-d1-s1-q05",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "deteriorate",
-        "stem": "'Relations between the two countries deteriorated after the incident.' The word 'deteriorated' is closest in meaning to ----.",
-        "options": {
-          "A": "improved",
-          "B": "began",
-          "C": "continued",
-          "D": "stabilized",
-          "E": "worsened"
-        },
-        "answer": "E",
-        "explanation": "'deteriorated' = 'worsened' (kötüleşti). Olaydan sonra iki ülke arasındaki ilişkiler kötüleşti.",
-        "distractorNote": "'improved' (iyileşti) tam zıttır. 'stabilized' (istikrar kazandı) olay sonrası beklenen bir durum gibi görünse de anlamı farklıdır."
-      },
-      {
-        "id": "d1-t1-11",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "Researchers noticed a significant ---- between the results of the laboratory tests and the field observations.",
-        "options": {
-          "A": "consequence",
-          "B": "discrepancy",
-          "C": "similarity",
-          "D": "abundance",
-          "E": "agreement"
-        },
-        "answer": "B",
-        "explanation": "'a discrepancy between A and B' kalıbı iki şey arasındaki tutarsızlığı ifade eder: laboratuvar sonuçları ile saha gözlemleri uyuşmuyordu.",
-        "distractorNote": "'similarity' ve 'agreement' 'between' ile kullanılabilir ama 'noticed a significant' vurgusu dikkat çekici bir farkı ima eder. 'consequence' 'between' kalıbıyla uyumsuzdur."
-      },
-      {
-        "id": "d1-t1-12",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "The word 'discrepancy' is closest in meaning to ----.",
-        "options": {
-          "A": "inconsistency",
-          "B": "consensus",
-          "C": "delay",
-          "D": "improvement",
-          "E": "shortage"
-        },
-        "answer": "A",
-        "explanation": "'discrepancy' = 'inconsistency' (tutarsızlık, uyuşmazlık).",
-        "distractorNote": "'consensus' (fikir birliği) zıt anlamlıdır. 'shortage' (eksiklik) rakam farkı çağrışımıyla yanıltabilir."
-      },
-      {
-        "id": "d1-t1-13",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "The company invested in staff training to ---- the quality of its customer service.",
-        "options": {
-          "A": "hinder",
-          "B": "deteriorate",
-          "C": "enhance",
-          "D": "undermine",
-          "E": "neglect"
-        },
-        "answer": "C",
-        "explanation": "Personel eğitimine yatırım, müşteri hizmetinin kalitesini 'enhance' etmek (artırmak) içindir.",
-        "distractorNote": "'hinder', 'undermine' ve 'neglect' olumsuz anlamlıdır; yatırımın amacıyla çelişir."
-      },
-      {
-        "id": "d1-t1-14",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "'Spices are used to enhance the flavour of food.' The word 'enhance' is closest in meaning to ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "Trained rescue dogs can ---- a human scent buried deep beneath snow after an avalanche.",
         "options": {
           "A": "hide",
-          "B": "reduce",
-          "C": "change",
-          "D": "improve",
-          "E": "test"
-        },
-        "answer": "D",
-        "explanation": "'enhance' = 'improve' (iyileştirmek, güçlendirmek). Baharatlar yemeğin lezzetini artırmak için kullanılır.",
-        "distractorNote": "'change' (değiştirmek) genel bir ifadedir; 'enhance' olumlu yönde değiştirmek demektir. 'hide' baharatın kokuyu bastırması çağrışımıyla cazip görünür."
-      },
-      {
-        "id": "d1-t1-15",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "feasible",
-        "stem": "Before starting construction, engineers must determine whether the project is financially ----.",
-        "options": {
-          "A": "ambiguous",
-          "B": "abundant",
-          "C": "reluctant",
-          "D": "obsolete",
-          "E": "feasible"
-        },
-        "answer": "E",
-        "explanation": "Projenin mali açıdan 'feasible' (uygulanabilir) olup olmadığı inşaattan önce belirlenmelidir. 'financially feasible' sık kullanılan bir eşdizimdir.",
-        "distractorNote": "'reluctant' (isteksiz) insanlar için kullanılır, projeler için değil. 'obsolete' (modası geçmiş) henüz başlamamış bir projeye uymaz."
-      },
-      {
-        "id": "d1-t1-16",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "feasible",
-        "stem": "'It is not feasible to finish the work in two days.' The word 'feasible' is closest in meaning to ----.",
-        "options": {
-          "A": "necessary",
-          "B": "possible",
-          "C": "legal",
-          "D": "pleasant",
-          "E": "urgent"
+          "B": "detect",
+          "C": "repair",
+          "D": "reject",
+          "E": "invent"
         },
         "answer": "B",
-        "explanation": "'feasible' = 'possible' (mümkün, yapılabilir). İşi iki günde bitirmek mümkün değil.",
-        "distractorNote": "'necessary' (gerekli) cümleye anlamca oturur gibi görünür ('gerekli değil') ama 'feasible' yapılabilirlik bildirir."
+        "explanation": "Kurtarma köpekleri çığ altındaki insan kokusunu 'tespit edebilir' (detect)."
       },
       {
-        "id": "d1-t1-17",
+        "id": "ydt-d1-s1-q06",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "Strong winds ---- the firefighters' attempts to bring the forest fire under control.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "Regular eye exams help doctors ---- vision problems early, when treatment is much simpler.",
         "options": {
-          "A": "hindered",
-          "B": "enhanced",
-          "C": "alleviated",
-          "D": "facilitated",
-          "E": "mitigated"
-        },
-        "answer": "A",
-        "explanation": "Kuvvetli rüzgâr, itfaiyecilerin yangını kontrol altına alma çabalarını 'hindered' (engelledi).",
-        "distractorNote": "'facilitated' (kolaylaştırdı) tam zıttır. 'mitigated' (hafifletti) olumlu bir etki bildirdiği için rüzgârın rolüyle çelişir."
-      },
-      {
-        "id": "d1-t1-18",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "'Lack of funding may hinder scientific progress.' The word 'hinder' is closest in meaning to ----.",
-        "options": {
-          "A": "speed up",
-          "B": "finance",
-          "C": "obstruct",
-          "D": "predict",
-          "E": "announce"
-        },
-        "answer": "C",
-        "explanation": "'hinder' = 'obstruct' (engellemek). Fon eksikliği bilimsel ilerlemeyi engelleyebilir.",
-        "distractorNote": "'speed up' (hızlandırmak) zıt anlamlıdır. 'finance' cümledeki 'funding' kelimesinin çağrışımıyla tuzak oluşturur."
-      },
-      {
-        "id": "d1-t1-19",
-        "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "mitigate",
-        "stem": "Coastal communities are building sea walls to ---- the impact of storm surges.",
-        "options": {
-          "A": "aggravate",
-          "B": "deteriorate",
-          "C": "discover",
-          "D": "mitigate",
-          "E": "hinder"
+          "A": "refuse",
+          "B": "delay",
+          "C": "cause",
+          "D": "detect",
+          "E": "create"
         },
         "answer": "D",
-        "explanation": "Deniz duvarları fırtına dalgalarının etkisini 'mitigate' etmek (hafifletmek) için yapılır. 'mitigate the impact/effects' tipik bir kalıptır.",
-        "distractorNote": "'hinder' anlamca yakın görünür ama 'hinder the impact' doğal bir eşdizim değildir; 'hinder' bir eylemi/ilerlemeyi engeller. 'aggravate' (kötüleştirmek) zıttır."
+        "explanation": "Düzenli göz muayeneleri görme sorunlarını erkenden 'saptamaya / tespit etmeye' (detect) yardımcı olur."
       },
       {
-        "id": "d1-t1-20",
+        "id": "ydt-d1-s1-q07",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "mitigate",
-        "stem": "'Measures were taken to mitigate the risks.' The word 'mitigate' is closest in meaning to ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "Advertisers often use catchy slogans and celebrity endorsements to ---- consumers to try new products.",
         "options": {
-          "A": "increase",
-          "B": "ignore",
-          "C": "calculate",
-          "D": "share",
-          "E": "reduce"
-        },
-        "answer": "E",
-        "explanation": "'mitigate' = 'reduce' (azaltmak, hafifletmek). Riskleri azaltmak için önlemler alındı.",
-        "distractorNote": "'calculate' (hesaplamak) risk bağlamında sık geçtiği için cazip görünür. 'increase' zıt anlamlıdır."
-      },
-      {
-        "id": "d1-t1-21",
-        "section": "test1",
-        "type": "sentence_completion",
-        "targetWord": "feasible",
-        "stem": "Although the plan seemed attractive on paper, ----.",
-        "options": {
-          "A": "it was abundant in natural resources",
-          "B": "experts doubted whether it was feasible in practice",
-          "C": "its consequences were entirely positive",
-          "D": "the evidence for it was clear and unambiguous",
-          "E": "it enhanced public trust immediately"
+          "A": "prevent",
+          "B": "persuade",
+          "C": "forbid",
+          "D": "punish",
+          "E": "warn"
         },
         "answer": "B",
-        "explanation": "'Although' zıtlık bağlacıdır: plan kâğıt üzerinde çekiciydi AMA uzmanlar uygulamada yapılabilir olup olmadığından şüphe ediyordu.",
-        "distractorNote": "C, D ve E olumlu ifadelerdir; 'although' ile kurulan zıtlık ilişkisini sağlamaz. A ise anlamsal olarak plana uymaz."
+        "explanation": "Reklamcılar tüketicileri yeni ürünler denemeye 'ikna etmek' (persuade) için sloganlar ve ünlüler kullanır."
       },
       {
-        "id": "d1-t1-22",
+        "id": "ydt-d1-s1-q08",
         "section": "test1",
-        "type": "sentence_completion",
-        "targetWord": "alleviate",
-        "stem": "The doctor prescribed a mild painkiller ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "After an hour of calm discussion, Deniz managed to ---- his parents to let him join the summer exchange program.",
         "options": {
-          "A": "to alleviate the patient's discomfort",
-          "B": "so that the patient's condition would deteriorate",
-          "C": "although the pain had been hindered",
-          "D": "because there was a discrepancy in the bill",
-          "E": "unless the symptoms were abundant"
+          "A": "persuade",
+          "B": "blame",
+          "C": "cancel",
+          "D": "ignore",
+          "E": "accuse"
         },
         "answer": "A",
-        "explanation": "Doktor, hastanın rahatsızlığını hafifletmek (alleviate) için hafif bir ağrı kesici yazdı. Amaç bildiren 'to' yapısı anlamı tamamlar.",
-        "distractorNote": "B amaç yapısı kurar ama 'kötüleşsin diye' anlamı mantıksızdır. C'deki 'pain had been hindered' doğal bir kullanım değildir."
+        "explanation": "Ailesini değişim programına katılmasına izin vermeleri için 'ikna etmeyi' (persuade) başarmıştır."
       },
       {
-        "id": "d1-t1-23",
+        "id": "ydt-d1-s1-q09",
         "section": "test1",
-        "type": "sentence_completion",
-        "targetWord": "ambiguous",
-        "stem": "Since the instructions were rather ambiguous, ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "Public health posters aim to ---- young drivers to fasten their seatbelts on every short trip.",
         "options": {
-          "A": "everyone completed the task without any questions",
-          "B": "the manager praised them for their clarity",
-          "C": "several employees interpreted them in different ways",
-          "D": "the project was finished ahead of schedule",
-          "E": "no discrepancy appeared in the results"
+          "A": "persuade",
+          "B": "arrest",
+          "C": "insult",
+          "D": "confuse",
+          "E": "divide"
         },
-        "answer": "C",
-        "explanation": "Talimatlar muğlak olduğu için (since = çünkü) birçok çalışan onları farklı şekillerde yorumladı. Neden-sonuç ilişkisi doğrudur.",
-        "distractorNote": "A, B ve E açık talimatların sonucudur; 'ambiguous' ile çelişir. 'discrepancy' kelimesi tanıdık olduğu için E cazip görünebilir."
+        "answer": "A",
+        "explanation": "Genç sürücüleri emniyet kemeri takmaya 'ikna etmek' (persuade) amaçlanmaktadır."
       },
       {
-        "id": "d1-t1-24",
+        "id": "ydt-d1-s1-q10",
         "section": "test1",
-        "type": "sentence_completion",
-        "targetWord": "deteriorate",
-        "stem": "If the air pollution in the city is not reduced, ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "Fear of making grammar mistakes is often the biggest ---- preventing learners from speaking English fluently.",
         "options": {
-          "A": "the consequences will mitigate themselves",
-          "B": "it will enhance the quality of life",
-          "C": "residents will enjoy abundant clean air",
-          "D": "the problem will become more feasible",
-          "E": "public health is likely to deteriorate further"
+          "A": "hobby",
+          "B": "solution",
+          "C": "reward",
+          "D": "benefit",
+          "E": "obstacle"
         },
         "answer": "E",
-        "explanation": "Hava kirliliği azaltılmazsa halk sağlığının daha da kötüleşmesi (deteriorate) muhtemeldir. Koşul-sonuç ilişkisi mantıklıdır.",
-        "distractorNote": "B ve C olumlu sonuçlar bildirir; koşulla çelişir. D'de 'problem becomes feasible' anlamsız bir eşdizimdir."
+        "explanation": "Hata yapma korkusu akıcı konuşmanın önündeki en büyük 'engel' (obstacle) olarak tanımlanmaktadır."
       },
       {
-        "id": "d1-t1-25",
+        "id": "ydt-d1-s1-q11",
         "section": "test1",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "The new irrigation system will not only ---- crop yields but also ---- the effects of drought.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "Heavy snowfall placed an unexpected ---- in the way of hikers trying to reach the mountain shelter before dark.",
         "options": {
-          "A": "hinder / enhance",
-          "B": "deteriorate / alleviate",
-          "C": "mitigate / hinder",
-          "D": "enhance / mitigate",
-          "E": "alleviate / deteriorate"
+          "A": "privilege",
+          "B": "obstacle",
+          "C": "comfort",
+          "D": "gift",
+          "E": "shortcut"
         },
-        "answer": "D",
-        "explanation": "Yeni sulama sistemi hem ürün verimini artıracak (enhance) hem de kuraklığın etkilerini hafifletecek (mitigate). 'not only ... but also' iki olumlu etkiyi birleştirir.",
-        "distractorNote": "C'de 'mitigate crop yields' verimi azaltmak anlamına gelir. A ve E'de fiiller ters sıralanmıştır; birinci boşluk olumlu, ikinci boşluk 'etkileri azaltma' anlamı ister.",
-        "targetWords": [
-          "enhance",
-          "mitigate"
-        ]
+        "answer": "B",
+        "explanation": "Yoğun kar yağışı yürüyüşçülerin önüne beklenmedik bir 'engel' (obstacle) çıkarmıştır."
+      },
+      {
+        "id": "ydt-d1-s1-q12",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "With strong teamwork and careful budgeting, the student club overcame every financial ---- before opening night.",
+        "options": {
+          "A": "discount",
+          "B": "obstacle",
+          "C": "celebration",
+          "D": "prize",
+          "E": "victory"
+        },
+        "answer": "B",
+        "explanation": "'Overcome an obstacle' (bir engeli aşmak) YDT'de çok sık çıkan bir kalıptır."
+      },
+      {
+        "id": "ydt-d1-s1-q13",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "Long-term ---- to loud music through headphones can gradually damage the delicate hair cells inside the inner ear.",
+        "options": {
+          "A": "solution",
+          "B": "freedom",
+          "C": "shelter",
+          "D": "relief",
+          "E": "exposure"
+        },
+        "answer": "E",
+        "explanation": "Kulaklıkla yüksek sese uzun süre 'maruz kalma' (exposure) iç kulağa zarar verir."
+      },
+      {
+        "id": "ydt-d1-s1-q14",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "Daily ---- to authentic spoken English through podcasts helps high school students improve their listening speed.",
+        "options": {
+          "A": "absence",
+          "B": "escape",
+          "C": "refusal",
+          "D": "denial",
+          "E": "exposure"
+        },
+        "answer": "E",
+        "explanation": "İngilizceye düzenli 'maruz kalma' (exposure) dinleme hızını geliştirir."
+      },
+      {
+        "id": "ydt-d1-s1-q15",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "Cold symptoms usually appear two or three days after ---- to a contagious respiratory virus.",
+        "options": {
+          "A": "exposure",
+          "B": "arrival",
+          "C": "protection",
+          "D": "treatment",
+          "E": "recovery"
+        },
+        "answer": "A",
+        "explanation": "Virüse 'maruz kalmadan' (exposure to) 2-3 gün sonra belirtiler ortaya çıkar."
+      },
+      {
+        "id": "ydt-d1-s1-q16",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w06",
+        "targetWord": "abundant",
+        "stem": "Coastal villages in Norway grew wealthy partly because fish stocks in the northern seas were once extremely ----.",
+        "options": {
+          "A": "empty",
+          "B": "scarce",
+          "C": "missing",
+          "D": "rare",
+          "E": "abundant"
+        },
+        "answer": "E",
+        "explanation": "Kuzey denizlerindeki balık stoklarının son derece 'bol' (abundant) olması vurgulanmaktadır."
+      },
+      {
+        "id": "ydt-d1-s1-q17",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w06",
+        "targetWord": "abundant",
+        "stem": "Solar power is an attractive option in desert nations where sunshine is ---- throughout the entire year.",
+        "options": {
+          "A": "abundant",
+          "B": "tiny",
+          "C": "absent",
+          "D": "limited",
+          "E": "weak"
+        },
+        "answer": "A",
+        "explanation": "Güneş ışığının yıl boyunca 'bol / bereketli' (abundant) olduğu çöl ülkeleri anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d1-s1-q18",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "Elderly people and newborn babies are particularly ---- to extreme heatwaves during summer months.",
+        "options": {
+          "A": "safe",
+          "B": "vulnerable",
+          "C": "tough",
+          "D": "immune",
+          "E": "resistant"
+        },
+        "answer": "B",
+        "explanation": "Yaşlılar ve yenidoğanlar sıcak hava dalgalarına karşı özellikle 'savunmasız / hassastır' (vulnerable to)."
+      },
+      {
+        "id": "ydt-d1-s1-q19",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "Without strong passwords and two-factor authentication, personal email accounts remain ---- to cyberattacks.",
+        "options": {
+          "A": "invisible",
+          "B": "protected",
+          "C": "harmless",
+          "D": "secure",
+          "E": "vulnerable"
+        },
+        "answer": "E",
+        "explanation": "Kişisel hesapların siber saldırılara karşı 'savunmasız / açık' (vulnerable) kalacağı belirtilmektedir."
+      },
+      {
+        "id": "ydt-d1-s1-q20",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "As spring arrives in the northern hemisphere, daylight hours ---- grow longer and average temperatures rise.",
+        "options": {
+          "A": "abruptly",
+          "B": "suddenly",
+          "C": "violently",
+          "D": "instantly",
+          "E": "gradually"
+        },
+        "answer": "E",
+        "explanation": "Gündüz sürelerinin baharla birlikte 'yavaş yavaş / kademeli olarak' (gradually) uzadığı anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d1-s1-q21",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "With consistent daily practice, beginners ---- build the stamina needed to run a full ten-kilometer race.",
+        "options": {
+          "A": "hardly",
+          "B": "gradually",
+          "C": "falsely",
+          "D": "never",
+          "E": "barely"
+        },
+        "answer": "B",
+        "explanation": "Düzenli antrenmanla dayanıklılığın 'kademeli olarak' (gradually) kazanıldığı belirtilir."
+      },
+      {
+        "id": "ydt-d1-s1-q22",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "Because the Atacama Desert is one of the driest places on Earth, measurable rain ---- falls there.",
+        "options": {
+          "A": "frequently",
+          "B": "always",
+          "C": "regularly",
+          "D": "constantly",
+          "E": "rarely"
+        },
+        "answer": "E",
+        "explanation": "Dünyanın en kurak yerlerinden birinde yağmurun 'nadiren' (rarely) yağdığı ifade edilmektedir."
+      },
+      {
+        "id": "ydt-d1-s1-q23",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "Although the retired professor still reads medical journals every morning, he ---- attends international conferences anymore.",
+        "options": {
+          "A": "often",
+          "B": "rarely",
+          "C": "commonly",
+          "D": "repeatedly",
+          "E": "usually"
+        },
+        "answer": "B",
+        "explanation": "'Although' zıtlığıyla dergileri okumaya devam etse de konferanslara artık 'nadiren' (rarely) katıldığı anlatılır."
+      },
+      {
+        "id": "ydt-d1-s1-q24",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "When reading classical novels in English, students often ---- unfamiliar idioms that require checking a dictionary.",
+        "options": {
+          "A": "give up",
+          "B": "turn off",
+          "C": "come across",
+          "D": "put out",
+          "E": "call off"
+        },
+        "answer": "C",
+        "explanation": "Klasik roman okurken bilinmeyen deyimlere 'rastlamak / denk gelmek' anlamında 'come across' kullanılır."
+      },
+      {
+        "id": "ydt-d1-s1-q25",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "During their weekend hike in the forest, the campers were surprised to ---- an abandoned stone windmill.",
+        "options": {
+          "A": "take off",
+          "B": "look after",
+          "C": "come across",
+          "D": "run out of",
+          "E": "break down"
+        },
+        "answer": "C",
+        "explanation": "Orman yürüyüşünde terk edilmiş bir yel değirmenine 'tesadüfen rastlamak' (come across) doğru seçimdir."
       }
     ],
     "test2": [
       {
-        "id": "d1-t2-01",
+        "id": "ydt-d1-s2-q01",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "abundant",
-        "stem": "Fish were once so ---- in these waters that local fishermen never worried about their daily catch.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "In the sentence 'Museum curators control lighting and humidity carefully to **preserve** fragile oil paintings,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "abundant",
-          "B": "rare",
-          "C": "ambiguous",
-          "D": "hindered",
-          "E": "feasible"
-        },
-        "answer": "A",
-        "explanation": "Balıklar o kadar 'abundant' (bol) idi ki balıkçılar günlük avlarını hiç dert etmezdi. 'so ... that' yapısı sonucu açıklar.",
-        "distractorNote": "'rare' (nadir) zıt anlamlıdır; balıkçıların endişelenmemesiyle çelişir."
-      },
-      {
-        "id": "d1-t2-02",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "abundant",
-        "stem": "Which of the following is OPPOSITE in meaning to 'abundant'?",
-        "options": {
-          "A": "plentiful",
-          "B": "ample",
-          "C": "scarce",
-          "D": "copious",
-          "E": "rich"
+          "A": "sell",
+          "B": "destroy",
+          "C": "protect",
+          "D": "replace",
+          "E": "hide"
         },
         "answer": "C",
-        "explanation": "'abundant' (bol) kelimesinin zıt anlamlısı 'scarce' (kıt, az bulunan) kelimesidir.",
-        "distractorNote": "Diğer tüm seçenekler eş anlamlıdır. Soruda 'OPPOSITE' (zıt) istendiğini gözden kaçıran öğrenci eş anlamlı bir seçeneği işaretler."
+        "explanation": "'Preserve' (korumak, muhafaza etmek) fiilinin YDT'deki en temel eş anlamlısı 'protect' fiilidir."
       },
       {
-        "id": "d1-t2-03",
+        "id": "ydt-d1-s2-q02",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "alleviate",
-        "stem": "Building more public transport lines could help ---- traffic congestion in the city centre.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "Traditional storytelling festivals play a vital role in helping small communities ---- their native languages for future generations.",
         "options": {
-          "A": "deteriorate",
-          "B": "enhance",
-          "C": "complicate",
-          "D": "abound",
-          "E": "alleviate"
+          "A": "preserve",
+          "B": "abolish",
+          "C": "shorten",
+          "D": "forget",
+          "E": "interrupt"
+        },
+        "answer": "A",
+        "explanation": "Yerel dilleri gelecek nesiller için 'korumak / yaşatmak' (preserve) anlamı bağlama tam oturur."
+      },
+      {
+        "id": "ydt-d1-s2-q03",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "In the sentence 'Satellite sensors can **detect** forest fires minutes after smoke first rises above the trees,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "identify",
+          "B": "prevent",
+          "C": "erase",
+          "D": "start",
+          "E": "ignore"
+        },
+        "answer": "A",
+        "explanation": "'Detect' (tespit etmek, saptamak) fiilinin en yakın eş anlamlısı 'identify' (tespit etmek/tanımlamak) fiilidir."
+      },
+      {
+        "id": "ydt-d1-s2-q04",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "Experienced art restorers can quickly ---- subtle differences between an original canvas and a modern copy.",
+        "options": {
+          "A": "deny",
+          "B": "break",
+          "C": "detect",
+          "D": "invent",
+          "E": "hide"
+        },
+        "answer": "C",
+        "explanation": "Orijinal tablo ile kopya arasındaki ince farkları 'fark etmek / tespit etmek' için detect kullanılır."
+      },
+      {
+        "id": "ydt-d1-s2-q05",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "In the sentence 'Scientists presented clear charts to **persuade** city officials to expand public bicycle lanes,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "convince",
+          "B": "criticize",
+          "C": "delay",
+          "D": "forbid",
+          "E": "discourage"
+        },
+        "answer": "A",
+        "explanation": "'Persuade' (ikna etmek) fiilinin doğrudan eş anlamlısı 'convince' fiilidir."
+      },
+      {
+        "id": "ydt-d1-s2-q06",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "No matter how many brochures the travel agent showed us, he could not ---- our grandfather to board an airplane.",
+        "options": {
+          "A": "replace",
+          "B": "punish",
+          "C": "prevent",
+          "D": "forget",
+          "E": "persuade"
         },
         "answer": "E",
-        "explanation": "Daha fazla toplu taşıma hattı şehir merkezindeki trafik sıkışıklığını 'alleviate' etmeye (hafifletmeye) yardımcı olabilir.",
-        "distractorNote": "'enhance traffic congestion' sıkışıklığı artırmak demektir. 'complicate' (karmaşıklaştırmak) da olumsuz bir etki bildirir."
+        "explanation": "Dedeyi uçağa binmeye 'ikna edememiştir' (persuade)."
       },
       {
-        "id": "d1-t2-04",
+        "id": "ydt-d1-s2-q07",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "alleviate",
-        "stem": "'Volunteers worked day and night to alleviate the suffering of the refugees.' The word 'alleviate' is closest in meaning to ----.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "In the sentence 'Lack of affordable childcare remains a serious **obstacle** for parents returning to full-time work,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "record",
-          "B": "relieve",
-          "C": "increase",
-          "D": "ignore",
-          "E": "explain"
+          "A": "solution",
+          "B": "advantage",
+          "C": "reward",
+          "D": "barrier",
+          "E": "opportunity"
+        },
+        "answer": "D",
+        "explanation": "'Obstacle' (engel) isminin doğrudan eş anlamlısı 'barrier' (bariyer, engel) sözcüğüdür."
+      },
+      {
+        "id": "ydt-d1-s2-q08",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "For nineteenth-century explorers, crossing the freezing mountain pass in winter proved to be an almost impossible ----.",
+        "options": {
+          "A": "prize",
+          "B": "obstacle",
+          "C": "entertainment",
+          "D": "vacation",
+          "E": "friendship"
         },
         "answer": "B",
-        "explanation": "'alleviate' = 'relieve' (hafifletmek, rahatlatmak). Gönüllüler mültecilerin acısını hafifletmek için çalıştı.",
-        "distractorNote": "'record' (kaydetmek) ve 'explain' gazetecilik bağlamı çağrıştırır; 'increase' zıt anlamlıdır."
+        "explanation": "Kışın donmuş dağ geçidini aşmak neredeyse imkansız bir 'engel' (obstacle) olmuştur."
       },
       {
-        "id": "d1-t2-05",
+        "id": "ydt-d1-s2-q09",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "The exam question was criticized for being ----, as it could be answered correctly in two different ways.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "In the sentence 'Early **exposure** to musical instruments can strengthen children's rhythm and memory skills,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "feasible",
-          "B": "consistent",
-          "C": "obvious",
-          "D": "ambiguous",
+          "A": "protection",
+          "B": "distance",
+          "C": "contact",
+          "D": "isolation",
+          "E": "refusal"
+        },
+        "answer": "C",
+        "explanation": "Bu bağlamda 'exposure to' bir şeyle 'temas / maruz kalma' (contact) anlamını verir."
+      },
+      {
+        "id": "ydt-d1-s2-q10",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "Workers handling industrial chemicals must wear protective goggles to prevent eye ---- during lab experiments.",
+        "options": {
+          "A": "safety",
+          "B": "improvement",
+          "C": "happiness",
+          "D": "exposure",
+          "E": "comfort"
+        },
+        "answer": "D",
+        "explanation": "Kimyasallara göz 'maruziyetini' (exposure) önlemek için koruyucu gözlük takılır."
+      },
+      {
+        "id": "ydt-d1-s2-q11",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w06",
+        "targetWord": "abundant",
+        "stem": "In the sentence 'The rainforest canopy provides **abundant** food and shelter for thousands of bird species,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "limited",
+          "B": "insufficient",
+          "C": "plentiful",
+          "D": "scarce",
+          "E": "rare"
+        },
+        "answer": "C",
+        "explanation": "'Abundant' (bol, bereketli) sıfatının en yaygın YDT eş anlamlısı 'plentiful' sözcüğüdür."
+      },
+      {
+        "id": "ydt-d1-s2-q12",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w06",
+        "targetWord": "abundant",
+        "stem": "Early human settlements were usually built near river valleys where fresh water and fertile soil were ----.",
+        "options": {
+          "A": "missing",
+          "B": "tiny",
+          "C": "abundant",
+          "D": "scarce",
+          "E": "absent"
+        },
+        "answer": "C",
+        "explanation": "Tatlı su ve verimli toprağın 'bol' (abundant) olduğu nehir vadileri anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d1-s2-q13",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w06",
+        "targetWord": "abundant",
+        "stem": "Geothermal energy is ---- in Iceland, allowing the country to heat most of its homes cleanly without fossil fuels.",
+        "options": {
+          "A": "impossible",
+          "B": "useless",
+          "C": "rare",
+          "D": "insufficient",
           "E": "abundant"
         },
-        "answer": "D",
-        "explanation": "İki farklı şekilde doğru cevaplanabilen soru 'ambiguous' (muğlak, iki anlamlı) olarak eleştirilir.",
-        "distractorNote": "'obvious' (apaçık) ve 'consistent' (tutarlı) eleştiri bağlamına uymaz; olumlu ya da nötr niteliklerdir."
+        "answer": "E",
+        "explanation": "İzlanda'da jeotermal enerjinin 'bol' (abundant) olduğu vurgulanmaktadır."
       },
       {
-        "id": "d1-t2-06",
+        "id": "ydt-d1-s2-q14",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "'The results of the survey remain ambiguous.' The word 'ambiguous' is closest in meaning to ----.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "In the sentence 'Coastal towns built on low wetlands are highly **vulnerable** to rising sea levels,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "uncertain",
-          "B": "final",
-          "C": "positive",
-          "D": "published",
-          "E": "accurate"
-        },
-        "answer": "A",
-        "explanation": "'ambiguous' = 'uncertain' (belirsiz). Anket sonuçları belirsizliğini koruyor.",
-        "distractorNote": "'final' (kesin) ve 'accurate' (doğru) belirsizliğin tersini ifade eder. 'published' anket bağlamıyla çağrışım yapar."
-      },
-      {
-        "id": "d1-t2-07",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "consequence",
-        "stem": "Losing his job was a direct ---- of his repeated failure to meet deadlines.",
-        "options": {
-          "A": "discrepancy",
-          "B": "motive",
-          "C": "consequence",
-          "D": "alternative",
-          "E": "enhancement"
+          "A": "resistant",
+          "B": "immune",
+          "C": "susceptible",
+          "D": "invincible",
+          "E": "secure"
         },
         "answer": "C",
-        "explanation": "İşini kaybetmesi, teslim tarihlerine sürekli uymamasının doğrudan 'consequence'ıydı (sonucu). 'a direct consequence of' yaygın bir kalıptır.",
-        "distractorNote": "'motive' (güdü, neden) neden tarafını anlatır; burada sonuç gerekir. 'discrepancy' anlamsal olarak bağlantısızdır."
+        "explanation": "'Vulnerable' (savunmasız, hassas) sıfatının sınavlarda sık sorulan eş anlamlısı 'susceptible' sözcüğüdür."
       },
       {
-        "id": "d1-t2-08",
+        "id": "ydt-d1-s2-q15",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "consequence",
-        "stem": "Forests have been cleared rapidly to make room for farmland. As a ----, many species have lost their natural habitats.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "Coral reefs become ---- to bleaching whenever ocean temperatures stay abnormally warm for several weeks.",
         "options": {
-          "A": "discrepancy",
-          "B": "feasibility",
-          "C": "precaution",
-          "D": "remedy",
-          "E": "consequence"
+          "A": "safe",
+          "B": "strong",
+          "C": "independent",
+          "D": "immune",
+          "E": "vulnerable"
         },
         "answer": "E",
-        "explanation": "'As a consequence' = 'sonuç olarak'. Ormanların hızla temizlenmesinin sonucu olarak pek çok tür doğal yaşam alanını kaybetti.",
-        "distractorNote": "'precaution' (önlem) ve 'remedy' (çare) olumsuz sonucu düzelten kavramlardır; 'As a ...' kalıbıyla burada anlam kurmaz."
+        "explanation": "Mercan resiflerinin ağarmaya karşı 'savunmasız / hassas' (vulnerable to) hale geldiği belirtilmektedir."
       },
       {
-        "id": "d1-t2-09",
+        "id": "ydt-d1-s2-q16",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "deteriorate",
-        "stem": "The patient's condition ---- overnight, so the doctors moved him to the intensive care unit.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "During economic downturns, small family-owned bakeries are often more ---- to rising flour prices than large supermarket chains.",
         "options": {
-          "A": "enhanced",
-          "B": "deteriorated",
-          "C": "alleviated",
-          "D": "recovered",
-          "E": "mitigated"
-        },
-        "answer": "B",
-        "explanation": "Hastanın yoğun bakıma alınması durumunun gece boyunca 'deteriorated' (kötüleştiğini) gösterir.",
-        "distractorNote": "'recovered' (iyileşti) zıttır; yoğun bakım kararıyla çelişir. 'enhanced', 'alleviated', 'mitigated' nesne isteyen geçişli fiillerdir."
-      },
-      {
-        "id": "d1-t2-10",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "deteriorate",
-        "stem": "Which of the following is closest in meaning to 'deteriorate'?",
-        "options": {
-          "A": "expand",
-          "B": "repair",
-          "C": "arrive",
-          "D": "decline",
-          "E": "persist"
-        },
-        "answer": "D",
-        "explanation": "'deteriorate' = 'decline' (gerilemek, kötüleşmek).",
-        "distractorNote": "'repair' (onarmak) zıt bir süreci anlatır. 'persist' (sürmek) bir durumun devamını bildirir, kötüleşmesini değil."
-      },
-      {
-        "id": "d1-t2-11",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "There is often a ---- between what people say they will do and what they actually do.",
-        "options": {
-          "A": "discrepancy",
-          "B": "consequence",
-          "C": "coincidence",
-          "D": "harmony",
-          "E": "abundance"
-        },
-        "answer": "A",
-        "explanation": "İnsanların yapacağını söyledikleri ile gerçekte yaptıkları arasında genellikle bir 'discrepancy' (tutarsızlık) vardır.",
-        "distractorNote": "'harmony' (uyum) zıt anlamlıdır. 'coincidence' (tesadüf) 'between' ile kullanılabilecek gibi görünür ama anlamı uymaz."
-      },
-      {
-        "id": "d1-t2-12",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "'The bank is investigating a discrepancy in his account.' The word 'discrepancy' is closest in meaning to ----.",
-        "options": {
-          "A": "deposit",
-          "B": "password",
-          "C": "mismatch",
-          "D": "interest",
-          "E": "loan"
+          "A": "wealthy",
+          "B": "indifferent",
+          "C": "vulnerable",
+          "D": "resistant",
+          "E": "powerful"
         },
         "answer": "C",
-        "explanation": "'discrepancy' = 'mismatch' (uyuşmazlık). Banka hesabındaki bir uyuşmazlığı inceliyor.",
-        "distractorNote": "'deposit', 'interest', 'loan' banka bağlamına ait kelimelerdir ve bağlam tuzağı oluşturur; hiçbiri 'tutarsızlık' anlamı taşımaz."
+        "explanation": "Küçük işletmelerin fiyat artışlarına karşı daha 'kırılgan / savunmasız' (vulnerable) olduğu ifade edilmektedir."
       },
       {
-        "id": "d1-t2-13",
+        "id": "ydt-d1-s2-q17",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "Adding images and charts can significantly ---- the readability of a report.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "In the sentence 'Over several centuries, Latin **gradually** evolved into modern Romance languages such as Spanish and Italian,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "hinder",
-          "B": "diminish",
-          "C": "deteriorate",
-          "D": "obscure",
-          "E": "enhance"
-        },
-        "answer": "E",
-        "explanation": "Görsel ve grafik eklemek bir raporun okunabilirliğini önemli ölçüde 'enhance' eder (artırır).",
-        "distractorNote": "'hinder', 'diminish' ve 'obscure' olumsuz etki bildirir. 'significantly' zarfı her iki yönde de kullanılabildiği için bağlamı dikkatle okumak gerekir."
-      },
-      {
-        "id": "d1-t2-14",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "'The new law is designed to enhance consumer protection.' The word 'enhance' is closest in meaning to ----.",
-        "options": {
-          "A": "weaken",
-          "B": "strengthen",
-          "C": "replace",
-          "D": "examine",
-          "E": "postpone"
-        },
-        "answer": "B",
-        "explanation": "'enhance' = 'strengthen' (güçlendirmek). Yeni yasa tüketicinin korunmasını güçlendirmek için tasarlandı.",
-        "distractorNote": "'weaken' (zayıflatmak) zıt anlamlıdır. 'replace' (yerine koymak) yasa bağlamında akla gelse de anlamı farklıdır."
-      },
-      {
-        "id": "d1-t2-15",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "feasible",
-        "stem": "Moving the entire factory to another city within a month is simply not ----.",
-        "options": {
-          "A": "ambiguous",
-          "B": "abundant",
-          "C": "deteriorated",
-          "D": "feasible",
-          "E": "reluctant"
+          "A": "instantly",
+          "B": "suddenly",
+          "C": "accidentally",
+          "D": "progressively",
+          "E": "abruptly"
         },
         "answer": "D",
-        "explanation": "Tüm fabrikayı bir ay içinde başka şehre taşımak 'feasible' (yapılabilir) değildir. 'simply not feasible' güçlü bir olumsuzluk kalıbıdır.",
-        "distractorNote": "'reluctant' (isteksiz) yalnızca kişiler için kullanılır. 'ambiguous' bir eylemin yapılabilirliğini değil, anlamın belirsizliğini anlatır."
+        "explanation": "'Gradually' (yavaş yavaş, kademeli olarak) zarfının en yakın eş anlamlısı 'progressively' zarfıdır."
       },
       {
-        "id": "d1-t2-16",
+        "id": "ydt-d1-s2-q18",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "feasible",
-        "stem": "Which of the following is closest in meaning to 'feasible'?",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "Physiotherapists recommend increasing exercise intensity ---- after a knee injury rather than rushing back to full speed.",
         "options": {
-          "A": "viable",
-          "B": "valuable",
-          "C": "visible",
-          "D": "flexible",
-          "E": "fashionable"
+          "A": "suddenly",
+          "B": "recklessly",
+          "C": "rarely",
+          "D": "harshly",
+          "E": "gradually"
         },
-        "answer": "A",
-        "explanation": "'feasible' = 'viable' (uygulanabilir, yaşayabilir).",
-        "distractorNote": "'visible' ve 'valuable' ses benzerliği ve '-ble' eki nedeniyle yanıltıcıdır; anlamları 'görünür' ve 'değerli'dir."
+        "answer": "E",
+        "explanation": "Diz sakatlığı sonrası egzersiz yoğunluğunun 'kademeli olarak' (gradually) artırılması önerilir."
       },
       {
-        "id": "d1-t2-17",
+        "id": "ydt-d1-s2-q19",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "Language barriers can ---- effective communication between doctors and their patients.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "As digital streaming grew more convenient, physical DVD rental shops ---- disappeared from neighborhood streets.",
         "options": {
-          "A": "enhance",
-          "B": "facilitate",
-          "C": "hinder",
-          "D": "alleviate",
-          "E": "abound"
+          "A": "immediately",
+          "B": "barely",
+          "C": "gradually",
+          "D": "falsely",
+          "E": "loudly"
         },
         "answer": "C",
-        "explanation": "Dil engelleri doktorlar ile hastalar arasındaki etkili iletişimi 'hinder' edebilir (engelleyebilir).",
-        "distractorNote": "'facilitate' (kolaylaştırmak) ve 'enhance' (geliştirmek) 'barriers' kelimesiyle çelişir."
+        "explanation": "DVD kiralama dükkanlarının 'yavaş yavaş' (gradually) ortadan kalktığı anlatılmaktadır."
       },
       {
-        "id": "d1-t2-18",
+        "id": "ydt-d1-s2-q20",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "'Poor lighting hindered the police investigation at the crime scene.' The word 'hindered' is closest in meaning to ----.",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "In the sentence 'Deep-sea giant squids **rarely** rise near the ocean surface, making them difficult to study,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "completed",
-          "B": "supported",
-          "C": "revealed",
-          "D": "followed",
-          "E": "hampered"
-        },
-        "answer": "E",
-        "explanation": "'hindered' = 'hampered' (sekteye uğrattı, engelledi). Yetersiz aydınlatma soruşturmayı zorlaştırdı.",
-        "distractorNote": "'supported' (destekledi) zıttır. 'revealed' (ortaya çıkardı) soruşturma bağlamı nedeniyle cazip görünür."
-      },
-      {
-        "id": "d1-t2-19",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "mitigate",
-        "stem": "Wearing protective equipment can ---- the risk of serious injury in the workplace.",
-        "options": {
-          "A": "aggravate",
-          "B": "mitigate",
-          "C": "deteriorate",
-          "D": "abound",
-          "E": "enhance"
-        },
-        "answer": "B",
-        "explanation": "Koruyucu ekipman giymek, iş yerinde ciddi yaralanma riskini 'mitigate' eder (azaltır).",
-        "distractorNote": "'enhance the risk' riski artırmak demektir; olumlu fiil olduğu için yanıltıcıdır. 'aggravate' (kötüleştirmek) zıttır."
-      },
-      {
-        "id": "d1-t2-20",
-        "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "mitigate",
-        "stem": "Which of the following is OPPOSITE in meaning to 'mitigate'?",
-        "options": {
-          "A": "lessen",
-          "B": "soften",
-          "C": "ease",
-          "D": "aggravate",
-          "E": "reduce"
-        },
-        "answer": "D",
-        "explanation": "'mitigate' (hafifletmek) kelimesinin zıttı 'aggravate' (ağırlaştırmak, kötüleştirmek) kelimesidir.",
-        "distractorNote": "Diğer seçeneklerin tamamı eş anlamlıdır; 'OPPOSITE' ifadesini gözden kaçıranlar bunlardan birini seçer."
-      },
-      {
-        "id": "d1-t2-21",
-        "section": "test2",
-        "type": "sentence_completion",
-        "targetWord": "discrepancy",
-        "stem": "Unless the discrepancy in the financial records is explained, ----.",
-        "options": {
-          "A": "the company's profits will be abundant",
-          "B": "the records will be perfectly consistent",
-          "C": "the auditors will refuse to approve the annual report",
-          "D": "the investors will enhance their trust in the firm",
-          "E": "the problem will have no consequences at all"
+          "A": "constantly",
+          "B": "commonly",
+          "C": "seldom",
+          "D": "regularly",
+          "E": "frequently"
         },
         "answer": "C",
-        "explanation": "'Unless' = 'if not'. Mali kayıtlardaki tutarsızlık açıklanmazsa denetçiler yıllık raporu onaylamayı reddedecek. Olumsuz koşul olumsuz sonuca bağlanır.",
-        "distractorNote": "B, tutarsızlıkla doğrudan çelişir. D ve E olumlu/nötr sonuçlardır; 'unless' ile kurulan uyarı anlamına uymaz."
+        "explanation": "'Rarely' (nadiren) zarfının doğrudan eş anlamlısı 'seldom' zarfıdır."
       },
       {
-        "id": "d1-t2-22",
+        "id": "ydt-d1-s2-q21",
         "section": "test2",
-        "type": "sentence_completion",
-        "targetWord": "abundant",
-        "stem": "Because the soil in this valley is fertile and water is abundant, ----.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "Even though thousands of people visit the national park every month, wild lynxes are ---- spotted along the main trails.",
         "options": {
-          "A": "farming has been the main economic activity for centuries",
-          "B": "agriculture has never been feasible in the region",
-          "C": "local farmers struggle to grow even basic crops",
-          "D": "the land deteriorated into a desert long ago",
-          "E": "people have always had to import their food"
-        },
-        "answer": "A",
-        "explanation": "Toprak verimli ve su bol olduğu için (because) yüzyıllardır tarım ana ekonomik faaliyet olmuştur. Neden-sonuç uyumludur.",
-        "distractorNote": "B, C, D ve E verimli toprak ve bol suyla çelişen sonuçlardır; bunlar 'although' ile kurulsaydı anlamlı olabilirdi."
-      },
-      {
-        "id": "d1-t2-23",
-        "section": "test2",
-        "type": "sentence_completion",
-        "targetWord": "consequence",
-        "stem": "----, the committee decided to postpone the final decision.",
-        "options": {
-          "A": "Because the proposal was completely feasible",
-          "B": "Since everyone agreed on every detail",
-          "C": "Although the risks had been fully mitigated",
-          "D": "As the plan would enhance the city's budget",
-          "E": "As the proposal's long-term consequences were still unclear"
-        },
-        "answer": "E",
-        "explanation": "Önerinin uzun vadeli sonuçları hâlâ belirsiz olduğu için komite nihai kararı ertelemeye karar verdi. Erteleme için mantıklı bir gerekçe sunar.",
-        "distractorNote": "A, B ve D erteleme yerine onay gerektiren gerekçelerdir. C 'although' ile zıtlık kurar ama 'riskler giderilmiş olsa da ertelendi' anlamı zayıf ve gerekçesizdir."
-      },
-      {
-        "id": "d1-t2-24",
-        "section": "test2",
-        "type": "sentence_completion",
-        "targetWord": "hinder",
-        "stem": "Many experts argue that renewable energy can help mitigate climate change; however, ----.",
-        "options": {
-          "A": "it produces abundant clean electricity",
-          "B": "high installation costs still hinder its widespread use",
-          "C": "it has enhanced air quality in many cities",
-          "D": "solar panels have become cheaper than ever",
-          "E": "governments strongly support its development"
+          "A": "commonly",
+          "B": "rarely",
+          "C": "always",
+          "D": "heavily",
+          "E": "usually"
         },
         "answer": "B",
-        "explanation": "'however' zıtlık bildirir: Yenilenebilir enerji iklim değişikliğini hafifletebilir; ancak yüksek kurulum maliyetleri hâlâ yaygın kullanımını engelliyor.",
-        "distractorNote": "A, C, D ve E yenilenebilir enerjinin olumlu yönlerini sürdürür; 'however' sonrasında beklenen olumsuz bilgiyi vermez.",
-        "targetWords": [
-          "hinder",
-          "mitigate"
-        ]
+        "explanation": "'Even though' zıtlığıyla binlerce ziyaretçiye rağmen vaşakların 'nadiren' (rarely) görüldüğü belirtilir."
       },
       {
-        "id": "d1-t2-25",
+        "id": "ydt-d1-s2-q22",
         "section": "test2",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "Poor nutrition can ---- children's physical development, while a balanced diet can ---- their ability to learn.",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "First-draft essays ---- achieve perfection without careful revision and feedback from a reader.",
         "options": {
-          "A": "enhance / hinder",
-          "B": "alleviate / deteriorate",
-          "C": "mitigate / abound",
-          "D": "hinder / enhance",
-          "E": "deteriorate / mitigate"
+          "A": "frequently",
+          "B": "readily",
+          "C": "constantly",
+          "D": "always",
+          "E": "rarely"
         },
-        "answer": "D",
-        "explanation": "Kötü beslenme çocukların gelişimini engelleyebilir (hinder), dengeli beslenme ise öğrenme yeteneklerini artırabilir (enhance). 'while' iki zıt durumu karşılaştırır.",
-        "distractorNote": "A doğru kelimeleri ters sırada verir; kelimeleri tanıyıp sıraya dikkat etmeyenler bu seçeneğe düşer. E'de 'deteriorate' geçişsiz kullanıldığı için nesne alamaz.",
-        "targetWords": [
-          "hinder",
-          "enhance"
-        ]
+        "answer": "E",
+        "explanation": "İlk taslak makalelerin düzeltme olmadan 'nadiren' (rarely) mükemmel olduğu vurgulanmaktadır."
+      },
+      {
+        "id": "ydt-d1-s2-q23",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "In the sentence 'Tourists exploring Istanbul's side streets often **come across** century-old fountains hidden between modern cafés,' the bold phrase is closest in meaning to ----.",
+        "options": {
+          "A": "put aside",
+          "B": "stumble upon",
+          "C": "give up",
+          "D": "carry out",
+          "E": "call off"
+        },
+        "answer": "B",
+        "explanation": "'Come across' (tesadüfen rastlamak) ifadesinin en yakın eş anlamlısı 'stumble upon' (denk gelmek) ifadesidir."
+      },
+      {
+        "id": "ydt-d1-s2-q24",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "If you ---- any spelling errors while proofreading the school magazine, please highlight them in yellow.",
+        "options": {
+          "A": "get over",
+          "B": "come across",
+          "C": "look up to",
+          "D": "put up with",
+          "E": "run out of"
+        },
+        "answer": "B",
+        "explanation": "Yazım hatalarına 'rastlarsanız' (come across) onları işaretleyin anlamı kurulmuştur."
+      },
+      {
+        "id": "ydt-d1-s2-q25",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "Marine archaeologists diving off the Aegean coast happened to ---- dozens of intact amphorae from a sunken merchant ship.",
+        "options": {
+          "A": "come across",
+          "B": "break out",
+          "C": "settle down",
+          "D": "pass away",
+          "E": "turn down"
+        },
+        "answer": "A",
+        "explanation": "Dalgıçların batık gemiden kalma amforalara 'tesadüfen rastladığı' (come across) anlatılmaktadır."
       }
     ],
     "reviewTest": [
       {
-        "id": "d1-r-01",
+        "id": "ydt-d1-s3-q01",
         "section": "reviewTest",
-        "type": "vocabulary",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w01",
+        "targetWord": "preserve",
+        "stem": "Unless local authorities restrict heavy tourist traffic around the ancient ruins, wind and vibration will make it impossible to ---- the stone carvings.",
+        "options": {
+          "A": "detect",
+          "B": "disturb",
+          "C": "persuade",
+          "D": "consume",
+          "E": "preserve"
+        },
+        "answer": "E",
+        "explanation": "'Unless' koşuluyla taş oymaları 'korumanın / muhafaza etmenin' (preserve) imkansızlaşacağı vurgulanmaktadır."
+      },
+      {
+        "id": "ydt-d1-s3-q02",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w02",
+        "targetWord": "detect",
+        "stem": "Modern telescopes orbiting Earth are sensitive enough to ---- faint planets circling stars hundreds of light-years away.",
+        "options": {
+          "A": "preserve",
+          "B": "detect",
+          "C": "persuade",
+          "D": "prevent",
+          "E": "abandon"
+        },
+        "answer": "B",
+        "explanation": "Uzak yıldızların çevresindeki sönük gezegenleri 'tespit edecek' (detect) kadar hassas teleskoplar anlatılmaktadır."
+      },
+      {
+        "id": "ydt-d1-s3-q03",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w03",
+        "targetWord": "persuade",
+        "stem": "By showing how solar panels cut monthly utility bills in half, the community group managed to ---- twenty homeowners to join the green initiative.",
+        "options": {
+          "A": "detect",
+          "B": "prohibit",
+          "C": "neglect",
+          "D": "persuade",
+          "E": "oppose"
+        },
+        "answer": "D",
+        "explanation": "Elektrik faturalarının yarıya indiğini göstererek ev sahiplerini 'ikna etmeyi' (persuade) başarmışlardır."
+      },
+      {
+        "id": "ydt-d1-s3-q04",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w04",
+        "targetWord": "obstacle",
+        "stem": "Although the young violinist had extraordinary talent, the high cost of travel initially stood as a major ---- to competing abroad.",
+        "options": {
+          "A": "advantage",
+          "B": "obstacle",
+          "C": "exposure",
+          "D": "outcome",
+          "E": "tradition"
+        },
+        "answer": "B",
+        "explanation": "Yüksek seyahat masrafının yurt dışında yarışmanın önünde büyük bir 'engel' (obstacle) oluşturduğu belirtilmektedir."
+      },
+      {
+        "id": "ydt-d1-s3-q05",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w05",
+        "targetWord": "exposure",
+        "stem": "Health experts warn that prolonged ---- to bright phone screens right before bedtime interferes with the body's natural sleep cycle.",
+        "options": {
+          "A": "achievement",
+          "B": "obstacle",
+          "C": "exposure",
+          "D": "distance",
+          "E": "recovery"
+        },
+        "answer": "C",
+        "explanation": "Yatmadan önce parlak ekranlara uzun süre 'maruz kalma' (exposure) uyku döngüsünü bozar."
+      },
+      {
+        "id": "ydt-d1-s3-q06",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w06",
         "targetWord": "abundant",
-        "stem": "Oil is ---- in the Middle East, which has shaped the region's economy for decades.",
+        "stem": "Unlike arid desert regions where water must be carefully rationed, the northern coastal valleys enjoy ---- rainfall nearly every month.",
         "options": {
           "A": "scarce",
-          "B": "abundant",
-          "C": "ambiguous",
-          "D": "feasible",
-          "E": "deteriorated"
+          "B": "silent",
+          "C": "vulnerable",
+          "D": "fragile",
+          "E": "abundant"
         },
-        "answer": "B",
-        "explanation": "Orta Doğu'da petrol 'abundant' (bol) olduğu için bölge ekonomisini on yıllardır şekillendirmiştir.",
-        "distractorNote": "'scarce' (kıt) zıt anlamlıdır; kıt bir kaynak ekonomiyi bu kadar belirleyemez."
+        "answer": "E",
+        "explanation": "'Unlike arid desert regions' zıtlığıyla kuzey vadilerinin 'bol' (abundant) yağış aldığı ifade edilmektedir."
       },
       {
-        "id": "d1-r-02",
+        "id": "ydt-d1-s3-q07",
         "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "abundant",
-        "stem": "'Opportunities for young graduates are abundant in the technology sector.' The word 'abundant' is closest in meaning to ----.",
-        "options": {
-          "A": "temporary",
-          "B": "unpaid",
-          "C": "competitive",
-          "D": "numerous",
-          "E": "hidden"
-        },
-        "answer": "D",
-        "explanation": "'abundant' = 'numerous' (çok sayıda). Teknoloji sektöründe genç mezunlar için fırsatlar boldur.",
-        "distractorNote": "'competitive' (rekabetçi) sektör bağlamında akla gelir ama miktar bildirmez."
-      },
-      {
-        "id": "d1-r-03",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "alleviate",
-        "stem": "Meditation is often recommended to ---- stress and anxiety.",
-        "options": {
-          "A": "alleviate",
-          "B": "deteriorate",
-          "C": "enhance",
-          "D": "hinder",
-          "E": "abound"
-        },
-        "answer": "A",
-        "explanation": "Meditasyon stres ve kaygıyı 'alleviate' etmek (hafifletmek) için önerilir.",
-        "distractorNote": "'enhance stress' stresi artırmak anlamına gelir. 'hinder' bir süreci engeller, duyguyu hafifletmez."
-      },
-      {
-        "id": "d1-r-04",
-        "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "alleviate",
-        "stem": "To alleviate the housing shortage in the city, ----.",
-        "options": {
-          "A": "rents have risen sharply over the past year",
-          "B": "many families have moved to the suburbs",
-          "C": "the council approved the construction of 5,000 new homes",
-          "D": "the population is expected to double",
-          "E": "there is a discrepancy in official housing statistics"
-        },
-        "answer": "C",
-        "explanation": "Konut sıkıntısını hafifletmek için (amaç) belediye 5.000 yeni konut inşasını onayladı. Amaç cümlesi bilinçli bir eylemle tamamlanmalıdır.",
-        "distractorNote": "A ve D sorunun kendisini veya ağırlaşmasını anlatır, çözüm değildir. B bir sonuç olabilir ama 'to alleviate' amacıyla yapılmış planlı bir eylem değildir."
-      },
-      {
-        "id": "d1-r-05",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "Clear road signs are essential because ---- signs may confuse drivers.",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w07",
+        "targetWord": "vulnerable",
+        "stem": "Because island birds evolved without land predators for millennia, they proved tragically ---- when rats and cats arrived on trading ships.",
         "options": {
           "A": "abundant",
-          "B": "feasible",
-          "C": "enhanced",
-          "D": "explicit",
-          "E": "ambiguous"
-        },
-        "answer": "E",
-        "explanation": "Muğlak (ambiguous) tabelalar sürücülerin kafasını karıştırabileceği için net tabelalar şarttır. 'clear' ile 'ambiguous' karşıtlığı ipucudur.",
-        "distractorNote": "'explicit' (açık) 'clear' ile eş anlamlıdır; kafa karıştırmaz. 'abundant signs' çok tabela demektir ama 'clear' ile karşıtlık kurmaz."
-      },
-      {
-        "id": "d1-r-06",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "ambiguous",
-        "stem": "'His reply to the reporter's question was deliberately ambiguous.' The word 'ambiguous' is closest in meaning to ----.",
-        "options": {
-          "A": "rude",
-          "B": "vague",
-          "C": "brief",
-          "D": "honest",
-          "E": "angry"
-        },
-        "answer": "B",
-        "explanation": "'ambiguous' = 'vague' (belirsiz, muğlak). Muhabirin sorusuna verdiği cevap kasıtlı olarak muğlaktı.",
-        "distractorNote": "'brief' (kısa) kaçamak cevaplar için akla gelebilir ama uzunluk bildirir, belirsizlik değil. 'rude' ve 'angry' 'deliberately' kelimesinin çağrışımıyla yanıltır."
-      },
-      {
-        "id": "d1-r-07",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "consequence",
-        "stem": "Smoking can have serious ---- for both the smoker and the people around them.",
-        "options": {
-          "A": "discrepancies",
-          "B": "remedies",
-          "C": "abundances",
-          "D": "consequences",
-          "E": "feasibilities"
+          "B": "ordinary",
+          "C": "confident",
+          "D": "vulnerable",
+          "E": "resistant"
         },
         "answer": "D",
-        "explanation": "Sigara içmenin hem içen kişi hem çevresindekiler için ciddi 'consequences' (sonuçları) olabilir. 'have serious consequences for' yaygın kalıptır.",
-        "distractorNote": "'remedies' (çareler) olumsuz bir alışkanlığın ürettiği şey değildir. 'discrepancies' anlamca bağlantısızdır."
+        "explanation": "Kara yırtıcıları olmadan evrimleştikleri için sonradan gelen türlere karşı 'savunmasız' (vulnerable) kalmışlardır."
       },
       {
-        "id": "d1-r-08",
+        "id": "ydt-d1-s3-q08",
         "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "consequence",
-        "stem": "The economic crisis had far-reaching consequences; ----.",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w08",
+        "targetWord": "gradually",
+        "stem": "After the new subway line opened, morning traffic congestion along the main avenue ---- eased over the following six months.",
         "options": {
-          "A": "thousands of businesses went bankrupt and unemployment soared",
-          "B": "however, nobody was affected by it",
-          "C": "the economy had been growing steadily before it",
-          "D": "its causes are still being debated",
-          "E": "experts had predicted it years earlier"
+          "A": "gradually",
+          "B": "suddenly",
+          "C": "rarely",
+          "D": "bitterly",
+          "E": "harshly"
         },
         "answer": "A",
-        "explanation": "Noktalı virgülden sonra 'geniş kapsamlı sonuçlar' örneklenmelidir: binlerce işletme iflas etti ve işsizlik fırladı.",
-        "distractorNote": "B sonuçlarla çelişir. C, D ve E krizle ilgili doğru olabilecek bilgiler verir ama 'consequences' açıklaması değildir; D özellikle neden-sonuç karışıklığı yaratır."
+        "explanation": "Altı aylık süreçte trafik yoğunluğunun 'yavaş yavaş / kademeli olarak' (gradually) hafiflediği belirtilmektedir."
       },
       {
-        "id": "d1-r-09",
+        "id": "ydt-d1-s3-q09",
         "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "deteriorate",
-        "stem": "Old paintings can ---- quickly if they are exposed to direct sunlight and humidity.",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w09",
+        "targetWord": "rarely",
+        "stem": "Because deep cave ecosystems receive no sunlight and very little food, species living there ---- reproduce more than once every few years.",
         "options": {
-          "A": "enhance",
-          "B": "flourish",
-          "C": "deteriorate",
-          "D": "alleviate",
-          "E": "mitigate"
-        },
-        "answer": "C",
-        "explanation": "Eski tablolar doğrudan güneş ışığına ve neme maruz kalırsa hızla 'deteriorate' eder (bozulur).",
-        "distractorNote": "'flourish' (gelişmek) zıttır. 'enhance', 'alleviate', 'mitigate' geçişli fiillerdir ve burada nesne yoktur."
-      },
-      {
-        "id": "d1-r-10",
-        "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "deteriorate",
-        "stem": "As the weather conditions deteriorated, ----.",
-        "options": {
-          "A": "the climbers enjoyed a clear view of the summit",
-          "B": "the sky became perfectly blue",
-          "C": "more tourists arrived to go hiking",
-          "D": "the rescue helicopter took off without difficulty",
-          "E": "the climbers decided to return to the base camp"
-        },
-        "answer": "E",
-        "explanation": "Hava koşulları kötüleştikçe tırmanıcılar ana kampa dönmeye karar verdi. Kötüleşmeye mantıklı bir tepki verilir.",
-        "distractorNote": "A, B, C ve D iyi hava koşullarına uygun sonuçlardır; 'deteriorated' ile çelişir."
-      },
-      {
-        "id": "d1-r-11",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "The police became suspicious when they noticed a ---- between the two witnesses' statements.",
-        "options": {
-          "A": "consequence",
-          "B": "discrepancy",
-          "C": "harmony",
-          "D": "remedy",
-          "E": "abundance"
+          "A": "regularly",
+          "B": "rarely",
+          "C": "constantly",
+          "D": "gradually",
+          "E": "frequently"
         },
         "answer": "B",
-        "explanation": "Polis iki tanığın ifadeleri arasında 'discrepancy' (tutarsızlık) fark edince şüphelendi.",
-        "distractorNote": "'harmony' (uyum) şüphe uyandırmaz, aksine güven verir. 'consequence' 'between' kalıbıyla kullanılmaz."
+        "explanation": "Besin ve güneş ışığı azlığı nedeniyle mağara canlılarının 'nadiren' (rarely) ürediği anlatılmaktadır."
       },
       {
-        "id": "d1-r-12",
+        "id": "ydt-d1-s3-q10",
         "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "discrepancy",
-        "stem": "Which of the following is closest in meaning to 'discrepancy'?",
+        "type": "exam_mini",
+        "targetWordId": "ydt-d1-w10",
+        "targetWord": "come across",
+        "stem": "While searching the university archives for nineteenth-century maps, the history student was thrilled to ---- an uncatalogued letter signed by Charles Darwin.",
         "options": {
-          "A": "discovery",
-          "B": "description",
-          "C": "disaster",
-          "D": "disparity",
-          "E": "discipline"
-        },
-        "answer": "D",
-        "explanation": "'discrepancy' = 'disparity' (eşitsizlik, fark, uyuşmazlık).",
-        "distractorNote": "Tüm seçenekler 'dis-' ile başlar; görsel benzerlik tuzağıdır. 'discovery' (keşif) ve 'description' (tanım) anlamca ilgisizdir."
-      },
-      {
-        "id": "d1-r-13",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "enhance",
-        "stem": "Research suggests that learning a second language may ---- children's problem-solving skills.",
-        "options": {
-          "A": "enhance",
-          "B": "hinder",
-          "C": "deteriorate",
-          "D": "mitigate",
-          "E": "conceal"
-        },
-        "answer": "A",
-        "explanation": "İkinci dil öğrenmek çocukların problem çözme becerilerini 'enhance' edebilir (geliştirebilir).",
-        "distractorNote": "'mitigate skills' becerileri azaltmak anlamına gelir. 'hinder' olumsuzdur ve araştırmanın olumlu tonuyla çelişir."
-      },
-      {
-        "id": "d1-r-14",
-        "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "enhance",
-        "stem": "In order to enhance their chances of being accepted to a good university, ----.",
-        "options": {
-          "A": "many students stop studying in their final year",
-          "B": "the number of universities has decreased",
-          "C": "many students take part in volunteer projects and extracurricular activities",
-          "D": "application fees have increased considerably",
-          "E": "some universities have ambiguous admission rules"
-        },
-        "answer": "C",
-        "explanation": "İyi bir üniversiteye kabul edilme şanslarını artırmak için (amaç) pek çok öğrenci gönüllü projelere ve ders dışı etkinliklere katılır.",
-        "distractorNote": "A amaçla çelişir. B, D ve E öğrencilerin bilinçli eylemi değildir; 'in order to' yapısının öznesi öğrenciler olmalıdır."
-      },
-      {
-        "id": "d1-r-15",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "feasible",
-        "stem": "Scientists are investigating whether it is ---- to grow vegetables on Mars.",
-        "options": {
-          "A": "ambiguous",
-          "B": "abundant",
-          "C": "reluctant",
-          "D": "deteriorated",
-          "E": "feasible"
+          "A": "put off",
+          "B": "run out of",
+          "C": "give up",
+          "D": "call off",
+          "E": "come across"
         },
         "answer": "E",
-        "explanation": "Bilim insanları Mars'ta sebze yetiştirmenin 'feasible' (mümkün, uygulanabilir) olup olmadığını araştırıyor. 'it is feasible to do something' kalıbı.",
-        "distractorNote": "'reluctant' kişiler için kullanılır. 'it is ambiguous to grow' doğal bir yapı değildir."
-      },
-      {
-        "id": "d1-r-16",
-        "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "feasible",
-        "stem": "The committee rejected the proposal because ----.",
-        "options": {
-          "A": "it was supported by most of the members",
-          "B": "it was not economically feasible given the limited budget",
-          "C": "it would enhance the company's reputation",
-          "D": "it had been prepared very carefully",
-          "E": "its benefits were abundant"
-        },
-        "answer": "B",
-        "explanation": "Komite öneriyi reddetti çünkü sınırlı bütçe göz önüne alındığında ekonomik açıdan uygulanabilir değildi. Ret için geçerli bir gerekçedir.",
-        "distractorNote": "A, C, D ve E öneriyi destekleyen nedenlerdir; 'rejected' ile çelişir."
-      },
-      {
-        "id": "d1-r-17",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "Excessive bureaucracy can ---- foreign investment in developing countries.",
-        "options": {
-          "A": "enhance",
-          "B": "facilitate",
-          "C": "alleviate",
-          "D": "hinder",
-          "E": "abound"
-        },
-        "answer": "D",
-        "explanation": "Aşırı bürokrasi gelişmekte olan ülkelerde yabancı yatırımı 'hinder' edebilir (engelleyebilir).",
-        "distractorNote": "'facilitate' (kolaylaştırmak) zıttır. 'alleviate investment' yatırımın bir sıkıntı olduğunu ima eder ve anlamsızdır."
-      },
-      {
-        "id": "d1-r-18",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "hinder",
-        "stem": "'A serious knee injury hindered his performance throughout the season.' The word 'hindered' is closest in meaning to ----.",
-        "options": {
-          "A": "impeded",
-          "B": "improved",
-          "C": "measured",
-          "D": "ended",
-          "E": "recorded"
-        },
-        "answer": "A",
-        "explanation": "'hindered' = 'impeded' (engelledi, sekteye uğrattı). Diz sakatlığı sezon boyunca performansını olumsuz etkiledi.",
-        "distractorNote": "'ended' (bitirdi) fazla güçlüdür; 'hinder' tamamen durdurmak değil zorlaştırmaktır. 'improved' zıttır."
-      },
-      {
-        "id": "d1-r-19",
-        "section": "reviewTest",
-        "type": "vocabulary",
-        "targetWord": "mitigate",
-        "stem": "Governments must take urgent action to ---- the negative effects of rising unemployment.",
-        "options": {
-          "A": "aggravate",
-          "B": "enhance",
-          "C": "mitigate",
-          "D": "deteriorate",
-          "E": "abound"
-        },
-        "answer": "C",
-        "explanation": "Hükümetler artan işsizliğin olumsuz etkilerini 'mitigate' etmek (hafifletmek) için acil önlem almalıdır.",
-        "distractorNote": "'enhance the negative effects' olumsuz etkileri artırmak demektir. 'aggravate' (ağırlaştırmak) zıttır."
-      },
-      {
-        "id": "d1-r-20",
-        "section": "reviewTest",
-        "type": "sentence_completion",
-        "targetWord": "mitigate",
-        "stem": "Although the new dam will mitigate the risk of flooding, ----.",
-        "options": {
-          "A": "it will also provide electricity for the region",
-          "B": "local residents strongly welcome the project",
-          "C": "it will protect nearby farmland from water damage",
-          "D": "the government has already completed it",
-          "E": "it may seriously harm the river's ecosystem"
-        },
-        "answer": "E",
-        "explanation": "'Although' zıtlık gerektirir: Baraj sel riskini azaltacak olsa da nehrin ekosistemine ciddi zarar verebilir.",
-        "distractorNote": "A, B ve C barajın olumlu yönlerini sürdürür; zıtlık kurmaz. D ise zaman açısından 'will mitigate' ile çelişir."
+        "explanation": "Arşivde kataloglanmamış bir mektuba 'tesadüfen rastlamak' (come across) bağlama tam uymaktadır."
       }
     ]
   }

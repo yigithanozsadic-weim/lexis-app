@@ -19,6 +19,8 @@
   // ---------- Yardımcılar ----------
   const esc = (s) => String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  // Soru metni: önce kaçış, sonra **kelime** -> kalın (eş anlam sorularındaki vurgulu kelime).
+  const qText = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
   function save() {
     window.lexis.saveProgress(S.progress);
@@ -342,7 +344,7 @@
         <div>
           <div class="card question-card">
             <div class="q-meta"><span class="badge">${esc(q.type)}</span><span class="muted">Soru ${t.current + 1} / ${t.ids.length}</span></div>
-            <div class="q-text">${esc(q.text)}</div>
+            <div class="q-text">${qText(q.text)}</div>
             <div class="options">
               ${L.map((letter) => `
                 <button class="option ${chosen === letter ? 'selected' : ''}" data-action="answer" data-letter="${letter}">
@@ -446,7 +448,7 @@
     return `
       <div class="card review-item ${cls}">
         <div class="ri-head"><span class="badge">${no}. soru · ${esc(q.type)}</span><span class="ri-status ${status}">${statusText}</span></div>
-        <div class="q-text" style="font-size:16px;margin-bottom:0">${esc(q.text)}</div>
+        <div class="q-text" style="font-size:16px;margin-bottom:0">${qText(q.text)}</div>
         <div class="ri-options">
           ${L.map((l) => {
             let c = '';
@@ -460,7 +462,7 @@
           <span>Doğru cevap: <strong style="color:var(--success)">${q.answer}</strong></span>
         </div>
         <div class="ri-box exp"><b>Açıklama</b>${esc(q.explanation)}</div>
-        <div class="ri-box trap"><b>Çeldirici notu</b>${esc(q.distractor)}</div>
+        ${q.distractor ? `<div class="ri-box trap"><b>Çeldirici notu</b>${esc(q.distractor)}</div>` : ''}
         ${status !== 'ok' ? `<div class="ri-foot">
           <button class="btn btn-sm ${allHard ? 'btn-ghost' : 'btn-soft'}" data-action="add-hard-list" data-words="${q.target.join(',')}" ${allHard ? 'disabled' : ''}>
             ${allHard ? '★ Zor Kelimelerimde' : '☆ ' + q.target.map((id) => esc(words()[id].word)).join(', ') + ' → Zor Kelimelerim'}
