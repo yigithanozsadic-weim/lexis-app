@@ -1,0 +1,35 @@
+# Bağımlılıklar ve derleme çıktıları (büyük; npm install / npm run dist ile yeniden üretilir)
+node_modules/
+dist/
+out/
+builder-debug.yml
+
+# Güncelleme ve geçici dosyalar
+*.bak
+*.update
+*.download
+*.tmp
+*.log
+
+# Yerel kullanıcı verileri (normalde %APPDATA%\Lexis App altında durur; yanlışlıkla kopyalanırsa)
+license.json
+device.json
+progress.json
+mock-activation-registry.json
+update-state.json
+updates/
+
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+Desktop.ini
+.DS_Store

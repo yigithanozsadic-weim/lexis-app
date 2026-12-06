@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.06-1",
+  "exams": {
+    "YDS": {
+      "days": [
+        { "day": 1, "dailyTarget": 10, "file": "days/yds/day-01.json" }
+      ]
+    },
+    "YDT": {
+      "days": [
+        { "day": 1, "dailyTarget": 10, "file": "days/ydt/day-01.json" }
+      ]
+    }
+  }
+}

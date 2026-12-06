@@ -1,0 +1,30 @@
+{
+  "activation": {
+    "mode": "supabase",
+    "supabase": {
+      "url": "https://sproausxmqlqsrhyqzmf.supabase.co/rest/v1/",
+      "anonKey": "sb_publishable_WgIWkVS9iXHSaSecrcfosA_Jc49NlTu",
+      "table": "licenses",
+      "rpcFunction": "activate_license",
+      "rpc": "auto"
+    },
+    "serverUrl": "http://localhost:4600/api/activate",
+    "connectivityUrls": [
+      "https://www.msftconnecttest.com/connecttest.txt",
+      "https://www.google.com/generate_204"
+    ],
+    "timeoutMs": 8000
+  },
+  "update": {
+    "enabled": true,
+    "owner": "yigithanozsadic-weim",
+    "repo": "lexis-app",
+    "metadataAsset": "lexis-update.json",
+    "assetPattern": "^LexisApp-Portable-.+\\.exe$",
+    "checkDelayMs": 2500,
+    "timeoutMs": 10000,
+    "confirmTimeoutSec": 120
+  },
+  "dailyGoal": 10,
+  "dailyGoalOptions": [10, 20]
+}

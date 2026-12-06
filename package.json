@@ -1,0 +1,58 @@
+{
+  "name": "lexis-app",
+  "productName": "Lexis App",
+  "version": "1.0.1",
+  "description": "YDS / YDT kelime ve sınav çalışma uygulaması",
+  "main": "main.js",
+  "author": "Lexis",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "check-data": "node scripts/check-data.js",
+    "server": "node activation-server/server.js",
+    "reset:license": "node scripts/reset.js --license",
+    "reset:all": "node scripts/reset.js --all",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.lexis.app",
+    "productName": "Lexis App",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "config.json",
+      "src/**/*",
+      "renderer/**/*",
+      "data/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "LexisApp-Portable-${version}.exe"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "yigithanozsadic-weim",
+        "repo": "lexis-app",
+        "releaseType": "release"
+      }
+    ],
+    "afterAllArtifactBuild": "scripts/update-metadata.js"
+  },
+  "allowScripts": {
+    "electron@33.2.1": true
+  }
+}
