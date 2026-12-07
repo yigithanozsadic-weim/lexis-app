@@ -103,6 +103,17 @@ Gerçek dağıtımda bu sunucu internette barındırılmalı ve `serverUrl` gün
 2. `data/manifest.json -> exams.YDS.units` listesine `{ "unit": X, "file": "units/yds/yds_unit_XXX.json", "title": "..." }` ekle ve `contentVersion` değerini artır. Küratörlü tekrar dosyası için `reviews` listesine `{ "type": "weekly" | "monthly", "index": N, "file": "reviews/yds/..." }`.
 3. `npm run check-data` ile doğrula (ünite numaraları ardışık olmalı; aynı kelimenin başka ünitede tekrarı uyarı olarak gösterilir).
 
+Adım 2-3'ü tek komutla yapmak için: `npm run add-unit -- <yds_unit_005.json> [...]` (dosyayı kopyalar, manifest'e ekler, `contentVersion`'ı artırır, doğrular; doğrulama başarısızsa her şeyi geri alır).
+
+### Kelime sırası (sıklık planı)
+
+`content/yds-word-plan.json`, `content/master_yds_5000.txt` listesinin kaynak PDF'lerdeki görünme sıklığına göre sıralanmış halidir (yöntem ve katmanlar dosyanın `method` alanında). Özel isimler/gürültü çıkarıldı; A1-B1 temel kelimeler kuyruğun sonuna alındı. Kaynak PDF'ler telif nedeniyle repoya konmaz; `content/kaynak-linkleri.txt` araştırma bağlantılarını tutar.
+
+- `npm run next-units -- 2` → sıradaki 2 ünitenin kelimelerini gösterir (mevcut ünitelerdeki kelimeleri otomatik atlar).
+- Ünite içeriği `content/units-src/yds_unit_XXX.js` kaynak dosyasında yazılır; `node scripts/build-unit.js content/units-src/yds_unit_XXX.js` bunu `data/units/yds/` altına derler (kimlikler, dengeli A-E cevap dağılımı ve önceki ünitelerden geri dönen kelimeler otomatik), ardından `npm run add-unit -- data/units/yds/yds_unit_XXX.json`.
+- Üretim partisi: istek başına 1-2 ünite (ünite başına 10 kelime × 3 örnek cümle + 25/25/10 soru). Örnek cümleler ve sorular özgün yazılır; kaynak kitapların cümle ve soruları kopyalanmaz.
+- D katmanı (kaynak sinyali zayıf kelimeler) eklenmeden önce akademik sıklığa göre partiler halinde yeniden sıralanır.
+
 YDT gün paketleri için: `data/days/ydt/day-XX.json` + manifest `days` listesi; üretici biçimi `node scripts/convert-pack.js <dosya.json>` ile çevrilebilir.
 
 Kelime kimlikleri (`yds-d1-w01`, `yds-u003-w01`) ve soru kimlikleri bir kez yayınlandıktan sonra değiştirilmemeli; Zor Kelimelerim, yarım kalan testler ve tekrar oturumları bu kimliklere bağlıdır. Ünite 1-2 eski `yds-d1-*` / `yds-d2-*` kimliklerini korur.

@@ -223,7 +223,7 @@
     return `
       <div class="activation-wrap">
         <div class="card activation-card">
-          <div class="brand"><div class="brand-mark">L<span>.</span></div><div class="brand-name">Lexis App</div></div>
+          ${brand('brand-lg')}
           <p>Uygulamayı kullanmaya başlamak için ürün anahtarını gir. İlk aktivasyon için internet bağlantısı gerekir; sonrasında uygulama çevrimdışı çalışır.</p>
           <form id="act-form" class="field">
             <label for="key">Ürün anahtarı</label>
@@ -265,21 +265,21 @@
     const d = S.ui.examDraft;
     return `
       <div class="activation-wrap">
-        <div class="card" style="width:620px;max-width:100%;padding:40px">
-          <div class="brand"><div class="brand-mark">L<span>.</span></div><div class="brand-name">Lexis App</div></div>
-          <h2 style="margin-top:26px">Hangi sınava hazırlanıyorsun?</h2>
-          <p class="muted" style="margin:6px 0 0">Seçimini daha sonra Ayarlar'dan değiştirebilirsin. Her sınavın ilerlemesi ayrı tutulur.</p>
+        <div class="card exam-card">
+          ${brand('brand-lg')}
+          <h2 class="exam-title">Hangi sınava hazırlanıyorsun?</h2>
+          <p class="muted lead">Seçimini daha sonra Ayarlar'dan değiştirebilirsin. Her sınavın ilerlemesi ayrı tutulur.</p>
           <div class="exam-options">
             <button class="exam-option ${d === 'YDS' ? 'selected' : ''}" data-action="pick-exam" data-exam="YDS">
-              <h3>YDS</h3><p>Yabancı Dil Bilgisi Seviye Tespit Sınavı</p>
+              <span class="exam-check">${icon('check')}</span><h3>YDS</h3><p>Yabancı Dil Bilgisi Seviye Tespit Sınavı</p>
             </button>
             <button class="exam-option ${d === 'YDT' ? 'selected' : ''}" data-action="pick-exam" data-exam="YDT">
-              <h3>YDT</h3><p>Yabancı Dil Testi (YKS 3. Oturum)</p>
+              <span class="exam-check">${icon('check')}</span><h3>YDT</h3><p>Yabancı Dil Testi (YKS 3. Oturum)</p>
             </button>
           </div>
-          <div class="card goal-card" style="box-shadow:none;background:var(--surface-soft);margin-top:16px;padding:16px 18px">
+          <div class="goal-card">
             <div><div class="stat-label">Günlük kelime hedefi</div>
-              <div class="muted" style="font-size:13px;margin-top:2px">${goalHint()}</div></div>
+              <div class="muted small">${goalHint()}</div></div>
             ${goalSeg()}
           </div>
           <div class="next-bar">
@@ -290,36 +290,77 @@
   }
 
   // ---------- Günlük hedef (10 / 20 kelime) ----------
-  function goalSeg() {
-    return `<div class="seg">${S.dailyGoalOptions.map((n) => `<button class="${S.dailyGoal === n ? 'active' : ''}" data-action="set-goal" data-goal="${n}">${n} kelime</button>`).join('')}</div>`;
+  function goalSeg(cls) {
+    return `<div class="seg ${cls || ''}">${S.dailyGoalOptions.map((n) => `<button class="${S.dailyGoal === n ? 'active' : ''}" data-action="set-goal" data-goal="${n}">${n} kelime</button>`).join('')}</div>`;
   }
 
   function goalHint() {
     return '10 kelime: her gün 1 ünite · 20 kelime: her gün 2 ünite (YDS). YDT günlük setleri şimdilik 10 kelimedir.';
   }
 
+  // ---------- Marka ve ikonlar ----------
+  function brand(size) {
+    return `<div class="brand ${size || ''}"><img class="brand-logo" src="assets/logo.png" alt="">
+      <div><div class="brand-name">lexis</div><div class="brand-sub">YDS · YDT Kelime</div></div></div>`;
+  }
+
+  const ICON_PATHS = {
+    home: '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+    study: '<path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6.5A2.5 2.5 0 0 0 4 20.5 2.5 2.5 0 0 0 6.5 23H19v-5"/><path d="M8 7h7M8 11h5"/>',
+    hard: '<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/>',
+    settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+    book: '<path d="M2 5.5C4.5 4 8 4 12 6c4-2 7.5-2 10-.5V19c-2.5-1.5-6-1.5-10 .5-4-2-7.5-2-10-.5z"/><path d="M12 6v13.5"/>',
+    brain: '<path d="M9 4a3 3 0 0 0-3 3v.2A3 3 0 0 0 4 10a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17a3 3 0 0 0 3 3 3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z"/><path d="M15 4a3 3 0 0 1 3 3v.2a3 3 0 0 1 2 2.8 3 3 0 0 1-1 2.2 3 3 0 0 1-1 4.8 3 3 0 0 1-3 3 3 3 0 0 1-3-3"/>',
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+    calendar: '<rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/>',
+    flame: '<path d="M12 22c4 0 7-2.7 7-6.8 0-3.6-2.4-5.8-4.2-8.2-.5 2-1.6 3.2-2.8 3.6C12.6 7.2 11 4.3 8.6 2c.2 3.3-3.6 6.4-3.6 11.2C5 19.3 8 22 12 22z"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    play: '<path d="M7 4.5v15l12-7.5z"/>'
+  };
+  const icon = (name, cls) => `<svg class="ico ${cls || ''}" viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[name] || ''}</svg>`;
+
+  // İnce ilerleme çubuğu (satır içi stil kullanmadan; CSP style-src 'self').
+  const bar = (pct, cls) => `<svg class="bar ${cls || ''}" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+    <rect class="bar-bg" width="100" height="6" rx="3"/><rect class="bar-fg" width="${Math.max(0, Math.min(100, pct))}" height="6" rx="3"/></svg>`;
+
+  // Dairesel ilerleme halkası.
+  function ring(pct, big, small) {
+    const r = 54;
+    const c = 2 * Math.PI * r;
+    const off = c * (1 - Math.max(0, Math.min(100, pct)) / 100);
+    return `<div class="ring">
+      <svg viewBox="0 0 132 132" aria-hidden="true"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#5EF0F7"/><stop offset="1" stop-color="#FF6FAE"/></linearGradient></defs>
+        <circle class="ring-bg" cx="66" cy="66" r="${r}"/>
+        <circle class="ring-fg" cx="66" cy="66" r="${r}" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 66 66)"/></svg>
+      <div class="ring-c"><b>${big}</b><span>${small}</span></div></div>`;
+  }
+
   // ---------- Ana yerleşim ----------
   function viewLayout(inner) {
     const nav = [
-      ['home', '⌂', 'Ana Sayfa'],
-      ['study', '✎', 'Günlük Çalışma'],
-      ['hard', '★', 'Zor Kelimelerim', S.progress.hardWords.length],
-      ['settings', '⚙', 'Ayarlar']
+      ['home', 'home', 'Ana Sayfa'],
+      ['study', 'study', 'Günlük Çalışma'],
+      ['hard', 'hard', 'Zor Kelimelerim', S.progress.hardWords.length],
+      ['settings', 'settings', 'Ayarlar']
     ];
     return `
       <div class="layout">
         <aside class="sidebar">
-          <div class="brand"><div class="brand-mark">L<span>.</span></div><div class="brand-name">Lexis App</div></div>
-          ${nav.map(([id, icon, label, count]) => `
+          ${brand()}
+          <nav class="nav">${nav.map(([id, ic, label, count]) => `
             <button class="nav-item ${S.view === id ? 'active' : ''}" data-action="nav" data-view="${id}">
-              <span class="nav-icon">${icon}</span>${label}
+              ${icon(ic, 'nav-icon')}<span>${label}</span>
               ${count ? `<span class="nav-count">${count}</span>` : ''}
-            </button>`).join('')}
+            </button>`).join('')}</nav>
+          <div class="side-spacer"></div>
           <div class="update-slot" data-update-slot>${updateButton()}</div>
-          <div class="sidebar-foot">
-            Sınav: <strong>${esc(S.progress.exam)}</strong><br>
-            Günlük hedef: <strong>${S.dailyGoal} kelime</strong>
+          <div class="side-goal">
+            <div class="side-label">Günlük hedef</div>
+            ${goalSeg('seg-dark')}
+            <div class="side-exam"><span>Sınav</span><strong>${esc(S.progress.exam)}</strong></div>
           </div>
+          <div class="side-foot"><span class="live-dot"></span>Lisans etkin · v${esc(S.version)}</div>
         </aside>
         <main class="content" id="content"><div class="page">${inner}</div></main>
       </div>`;
@@ -335,19 +376,76 @@
     result3: 'Tekrar Analizi'
   };
 
-  function stageChips(stage) {
-    const groups = [['flashcards', 'Kelime Kartları'], ['test1', '1. Test'], ['test2', '2. Test'], ['review', 'Tekrar Testi']];
+  // Günün dört adımı: kartlar, 1. test, 2. test, tekrar testi (durum + ilerleme çubuğu).
+  function stageFlow(sess, ctx) {
     const order = Study.STAGES;
-    const idx = stage ? order.indexOf(stage) : -1;
-    return `<div class="steps">${groups.map(([key, label]) => {
+    const idx = sess ? order.indexOf(sess.stage) : -1;
+    const n = ctx ? ctx.words.length : 0;
+    const steps = [
+      ['flashcards', 'Kelime Kartları', `${n} kart`],
+      ['test1', '1. Test', '25 soru'],
+      ['test2', '2. Test', '25 soru'],
+      ['review', 'Tekrar Testi', '10 soru']
+    ];
+    return `<div class="flow">${steps.map(([key, label, sub], i) => {
       const k = order.indexOf(key);
       const resultIdx = key === 'flashcards' ? k : k + 1;
       let cls = '';
-      if (idx > resultIdx) cls = 'done';
-      else if (idx >= k) cls = 'current';
-      return `<div class="step-chip ${cls}"><span class="dot"></span>${label}</div>`;
+      let pct = 0;
+      let info = sub;
+      const t = sess && sess.tests ? sess.tests[key] : null;
+      if (idx > resultIdx) {
+        cls = 'done'; pct = 100;
+        if (t && t.finished && ctx) info = `%${Study.score(t, ctx.qmap).percent} başarı`;
+        else if (key === 'flashcards') info = 'Tamamlandı';
+      } else if (idx >= k) {
+        cls = 'current';
+        if (key === 'flashcards') { pct = n ? ((sess.cardIndex + 1) / n) * 100 : 0; info = `${sess.cardIndex + 1} / ${n} kart`; }
+        else if (t) { const a = Object.keys(t.answers).length; pct = (a / t.ids.length) * 100; info = `${a} / ${t.ids.length} cevaplandı`; }
+        else { pct = 100; info = 'Analiz hazır'; }
+      }
+      return `<div class="flow-step ${cls}"><div class="flow-n">${cls === 'done' ? icon('check') : i + 1}</div>
+        <b>${label}</b><span>${info}</span>${bar(pct)}</div>`;
     }).join('')}</div>`;
   }
+
+  const POS_SHORT = { verb: 'v.', noun: 'n.', adjective: 'adj.', adverb: 'adv.' };
+  const posShort = (pos) => POS_SHORT[pos] || (/phrasal|phrase/i.test(pos || '') ? 'phr.' : '');
+  const wordChips = (list) => `<div class="word-list">${list.map((w) => `<span class="chip">${esc(w.word)}${posShort(w.pos) ? `<em>${posShort(w.pos)}</em>` : ''}</span>`).join('')}</div>`;
+
+  // Ana sayfa istatistikleri (geçmiş kayıtlarından hesaplanır).
+  const dayKey = (d) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  function homeStats(st) {
+    const hist = st.history;
+    const done = new Set(hist.map((h) => dayKey(new Date(h.completedAt))));
+    let streak = 0;
+    const cur = new Date();
+    if (!done.has(dayKey(cur))) cur.setDate(cur.getDate() - 1);
+    while (done.has(dayKey(cur))) { streak++; cur.setDate(cur.getDate() - 1); }
+    const today = new Date();
+    const monday = new Date(today);
+    monday.setDate(today.getDate() - ((today.getDay() + 6) % 7));
+    const week = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'].map((label, i) => {
+      const d = new Date(monday); d.setDate(monday.getDate() + i);
+      return { label, done: done.has(dayKey(d)), today: dayKey(d) === dayKey(today) };
+    });
+    let solved = 0; let pctSum = 0; let pctN = 0;
+    hist.forEach((h) => Object.entries(h.scores || {}).forEach(([k, s]) => {
+      solved += s.total || 0;
+      if (k === 'test1' || k === 'test2') { pctSum += s.percent || 0; pctN++; }
+    }));
+    const studied = hist.reduce((n, h) => n + (h.wordCount || S.dailyGoal), 0);
+    const cfg = S.data.words.exams[S.progress.exam] || {};
+    const available = unitMode()
+      ? (cfg.units || []).length * 10
+      : (cfg.days || []).reduce((n, d) => n + Math.min(S.dailyGoal, (d.words || []).length), 0);
+    return { streak, week, solved, avg: pctN ? Math.round(pctSum / pctN) : null, studied, available };
+  }
+
+  const unitTitle = (n) => {
+    const u = ((S.data.words.exams[S.progress.exam] || {}).units || []).find((x) => x.unit === n);
+    return u && u.title ? u.title.replace(/^.*?—\s*/, '') : '';
+  };
 
   // ---------- Ana Sayfa ----------
   function viewHome() {
@@ -355,46 +453,90 @@
     const st = examState();
     const sess = st.session;
     const rv = unitMode() ? Study.pendingReview(S.data, S.progress, S.dailyGoal) : null;
-    const studied = st.history.reduce((n, h) => n + (h.wordCount || S.dailyGoal), 0);
-    const hero = rv
-      ? `<div class="card hero">
-           <div>
-             <h2>${Study.REVIEW_LABELS[rv.type]} Genel Tekrar hazır</h2>
-             <p>${rv.stage && rv.stage !== 'overview' ? 'Kaldığın yer: ' + REVIEW_STAGE_LABELS[rv.stage] : `Gün ${rv.fromDay}–${rv.toDay} kelimeleri · ardından 2 × 25 soruluk kontrol testi.`}</p>
-           </div>
-           <button class="btn btn-lg" data-action="nav" data-view="study">${rv.stage && rv.stage !== 'overview' ? 'Devam Et' : 'Tekrara Başla'}</button>
-         </div>`
-      : ctx
-      ? `<div class="card hero">
-           <div>
-             <h2>Gün ${ctx.dayNo} · ${ctx.words.length} yeni kelime${ctx.day.units ? ` · ${unitsLabel(ctx.day.units)}` : ''}</h2>
-             <p>${sess ? `Kaldığın yer: ${STAGE_LABELS[sess.stage]}` : 'Bugünkü çalışma seni bekliyor: kartlar, iki test ve tekrar.'}</p>
-           </div>
-           <button class="btn btn-lg" data-action="nav" data-view="study">${sess ? 'Devam Et' : 'Çalışmaya Başla'}</button>
-         </div>`
-      : `<div class="card hero"><div><h2>Tüm setler tamamlandı</h2><p>Yeni kelime setleri eklendiğinde kaldığın yerden devam edeceksin.</p></div></div>`;
+    const hs = homeStats(st);
+    const pct = hs.available ? Math.min(100, Math.round((hs.studied / hs.available) * 100)) : 0;
+    const ringHtml = ring(pct, `%${pct}`, `${esc(S.progress.exam)} yolculuğu<br>${Math.min(hs.studied, hs.available)} / ${hs.available} kelime`);
+    const exam = esc(S.progress.exam);
+    let hero;
+    if (rv) {
+      const started = rv.stage && rv.stage !== 'overview';
+      hero = `<div class="card hero">
+          <div class="hero-body">
+            <span class="hero-tag">${Study.REVIEW_LABELS[rv.type].toUpperCase()} GENEL TEKRAR</span>
+            <h2>${Study.REVIEW_LABELS[rv.type]} Genel Tekrar hazır</h2>
+            <p>${started ? 'Kaldığın yer: ' + REVIEW_STAGE_LABELS[rv.stage] : `Gün ${rv.fromDay}–${rv.toDay} kelimelerini gözden geçir, ardından 2 × 25 soruluk kontrol testini çöz.`}</p>
+            <div class="hero-actions"><button class="btn btn-white btn-lg" data-action="nav" data-view="study">${icon('play')}${started ? 'Devam Et' : 'Tekrara Başla'}</button></div>
+          </div>${ringHtml}</div>`;
+    } else if (ctx) {
+      const title = ctx.day.units && ctx.day.units.length === 1 ? unitTitle(ctx.day.units[0]) : '';
+      hero = `<div class="card hero">
+          <div class="hero-body">
+            <span class="hero-tag">GÜN ${ctx.dayNo}${ctx.day.units ? ' · ' + unitsLabel(ctx.day.units).toLocaleUpperCase('tr-TR') : ''}</span>
+            <h2>${sess ? 'Kaldığın yerden devam et' : `Bugün ${ctx.words.length} yeni kelime seni bekliyor`}</h2>
+            <p>${sess ? `Şu anki adım: ${STAGE_LABELS[sess.stage]}.` : 'Kartlarla öğren, iki testle pekiştir, tekrar testiyle kalıcı hale getir.'}${title ? ` <span class="hero-topic">${esc(title)}</span>` : ''}</p>
+            <div class="hero-actions">
+              <button class="btn btn-white btn-lg" data-action="nav" data-view="study">${icon('play')}${sess ? 'Devam Et' : 'Çalışmaya Başla'}</button>
+              <button class="btn btn-glass btn-lg" data-action="nav" data-view="hard">Zor Kelimelerim</button>
+            </div>
+          </div>${ringHtml}</div>`;
+    } else {
+      hero = `<div class="card hero"><div class="hero-body"><span class="hero-tag">TEBRİKLER</span>
+          <h2>Tüm setler tamamlandı</h2><p>Yeni kelime setleri eklendiğinde kaldığın yerden devam edeceksin.</p>
+          <div class="hero-actions"><button class="btn btn-white btn-lg" data-action="nav" data-view="hard">Zor Kelimelerimi Çalış</button></div>
+        </div>${ringHtml}</div>`;
+    }
 
-    const last = st.history.slice(-5).reverse();
+    let nextReview = '';
+    if (unitMode()) {
+      const rvs = Study.reviewState(st);
+      const left = Math.max(0, 7 - (st.history.length - rvs.lastWeeklyAt));
+      nextReview = rv ? 'Hazır' : `${left} gün`;
+    }
+    const weekCard = `<div class="card week-card">
+        <h3>Bu hafta</h3>
+        <div class="streak"><span class="streak-n">${hs.streak}</span><span class="muted">${hs.streak ? 'gün üst üste çalıştın' : 'gün seri · bugün başla!'}</span></div>
+        <div class="week">${hs.week.map((d) => `<div><i class="${d.done ? 'd' : d.today ? 't' : ''}"></i>${d.label}</div>`).join('')}</div>
+        <div class="mini">
+          <div><b>${hs.avg == null ? '—' : '%' + hs.avg}</b><span>Ortalama başarı</span></div>
+          ${unitMode() ? `<div><b>${nextReview}</b><span>Haftalık tekrara</span></div>` : `<div><b>${ctx ? 'Gün ' + ctx.dayNo : '—'}</b><span>Sıradaki set</span></div>`}
+        </div>
+      </div>`;
+
+    const tiles = [
+      ['book', 'cyan', unitMode() ? Study.unitIndexOf(st) : st.history.length, unitMode() ? 'Tamamlanan ünite' : 'Tamamlanan gün'],
+      ['brain', 'violet', hs.studied, 'Çalışılan kelime'],
+      ['hard', 'pink', S.progress.hardWords.length, 'Zor kelime'],
+      ['target', 'amber', hs.solved, 'Çözülen soru']
+    ];
+
+    const last = st.history.slice(-4).reverse();
+    const pctPill = (label, s) => (s ? `<i class="${s.percent < 70 ? 'low' : ''}">${label} %${s.percent}</i>` : '');
+    const reviewBanner = unitMode()
+      ? `<div class="review-banner">${icon('calendar')}<div><b>${rv ? `${Study.REVIEW_LABELS[rv.type]} Genel Tekrar hazır` : 'Haftalık Genel Tekrar'}</b>
+          <span>${rv ? '2 × 25 soruluk kontrol testi seni bekliyor' : `${nextReview} sonra açılır · 2 × 25 soruluk kontrol testi`}</span></div></div>`
+      : '';
+
     return `
-      <div class="page-head"><div><h1>Merhaba!</h1><p>${esc(S.progress.exam)} hazırlığında bugün de bir adım ileri.</p></div></div>
-      ${hero}
-      <div class="grid-3" style="margin-bottom:16px">
-        <div class="card"><div class="stat-label">Tamamlanan gün</div><div class="stat-value">${st.history.length}</div><div class="stat-sub">${studied} kelime çalışıldı</div></div>
-        <div class="card"><div class="stat-label">Zor kelimelerim</div><div class="stat-value">${S.progress.hardWords.length}</div><div class="stat-sub">Kartlarla tekrar et</div></div>
-        <div class="card"><div class="stat-label">Sıradaki set</div><div class="stat-value">${ctx ? 'Gün ' + ctx.dayNo : '—'}</div><div class="stat-sub">Kaldığın yerden devam eder</div></div>
+      <div class="page-head home-head"><div><h1>Merhaba!</h1><p>${exam} hazırlığında bugün de bir adım ileri.</p></div>
+        <div class="head-chips"><span class="hchip">${icon('flame')}${hs.streak} gün seri</span><span class="hchip">${icon('book')}${hs.studied} kelime</span></div></div>
+      <div class="home-top">${hero}${weekCard}</div>
+      <div class="tiles">${tiles.map(([ic, tone, v, label]) => `
+        <div class="card tile"><div class="tile-ico ${tone}">${icon(ic)}</div><div><div class="stat-value">${v}</div><div class="stat-label">${label}</div></div></div>`).join('')}
       </div>
-      <div class="grid-2">
+      <div class="home-bottom">
         <div class="card">
-          <h3 style="font-size:16px">Bugünün akışı</h3>
-          ${stageChips(sess ? sess.stage : null)}
-          ${ctx ? `<div class="word-list" style="margin-top:18px">${ctx.words.map((w) => `<span class="chip">${esc(w.word)}</span>`).join('')}</div>` : ''}
+          <div class="card-head"><h3>Bugünün akışı</h3>${ctx ? `<span class="card-meta">${ctx.day.units ? unitsLabel(ctx.day.units) + ' · ' : ''}${ctx.words.length} kelime</span>` : ''}</div>
+          ${stageFlow(sess, ctx)}
+          ${ctx ? wordChips(ctx.words) : ''}
         </div>
         <div class="card">
-          <h3 style="font-size:16px;margin-bottom:6px">Son çalışmalar</h3>
-          ${last.length ? last.map((h) => `
-            <div class="history-row"><span><strong>Gün ${h.day}</strong> · ${new Date(h.completedAt).toLocaleDateString('tr-TR')}</span>
-            <span class="muted">1. Test %${h.scores.test1 ? h.scores.test1.percent : 0} · 2. Test %${h.scores.test2 ? h.scores.test2.percent : 0}</span></div>`).join('')
-            : '<p class="muted" style="margin:8px 0 0">Henüz tamamlanmış bir gün yok. İlk gününe başlayınca sonuçların burada görünecek.</p>'}
+          ${reviewBanner}
+          <div class="card-head ${reviewBanner ? 'spaced' : ''}"><h3>Son çalışmalar</h3></div>
+          ${last.length ? `<div class="hist">${last.map((h) => `
+            <div class="hist-row"><div class="hist-day">G${h.day}</div>
+              <div class="hist-txt"><b>${h.units ? unitsLabel(h.units) : 'Gün ' + h.day}</b><span>${new Date(h.completedAt).toLocaleDateString('tr-TR')}</span></div>
+              <div class="hist-sc">${pctPill('T1', h.scores.test1)}${pctPill('T2', h.scores.test2)}</div></div>`).join('')}</div>`
+            : '<p class="muted empty-note">Henüz tamamlanmış bir gün yok. İlk gününe başlayınca sonuçların burada görünecek.</p>'}
         </div>
       </div>`;
   }
@@ -435,7 +577,7 @@
     return `
       <div class="page-head"><div><h1>Gün ${ctx.dayNo} · Kelime Kartları</h1><p>Kelimeleri sırayla incele; bittiğinde sorulara geç.</p></div>
         <span class="badge">${i + 1} / ${ctx.words.length}</span></div>
-      <div class="progress" style="margin-bottom:16px"><div style="width:${((i + 1) / ctx.words.length) * 100}%"></div></div>
+      ${bar(((i + 1) / ctx.words.length) * 100, 'bar-page')}
       ${flashcard(w)}
       <div class="flash-nav">
         <button class="btn btn-ghost" data-action="card-prev" ${i === 0 ? 'disabled' : ''}>← Önceki</button>
@@ -464,6 +606,7 @@
     return `
       <div class="page-head"><div><h1>${title}</h1><p>${subtitle}</p></div>
         <span class="badge badge-navy">${answered} / ${t.ids.length} cevaplandı</span></div>
+      ${bar((answered / t.ids.length) * 100, 'bar-page')}
       <div class="test-layout">
         <div>
           <div class="card question-card">
@@ -553,11 +696,11 @@
     if (key === 'test2') {
       const weights = Study.weakWeights(sess, ctx.qmap, ctx.words.map((w) => w.id), S.progress.hardWords);
       const list = Study.weakWordList(weights);
-      weakInfo = `<div class="card" style="margin-bottom:14px">
-        <h3 style="font-size:16px">Tekrar testinin odaklanacağı kelimeler</h3>
+      weakInfo = `<div class="card weak-card">
+        <h3>Tekrar testinin odaklanacağı kelimeler</h3>
         ${list.length
           ? `<div class="word-list">${list.map((id) => `<span class="chip">${esc(words()[id].word)}</span>`).join('')}</div>`
-          : '<p class="muted" style="margin:6px 0 0">Hiç hatan yok! Tekrar testi günün kelimelerini genel olarak pekiştirecek.</p>'}
+          : '<p class="muted empty-note">Hiç hatan yok! Tekrar testi günün kelimelerini genel olarak pekiştirecek.</p>'}
       </div>`;
     }
     return resultView(`${TEST_TITLES[key]} · Cevap Anahtarı`, t, ctx.qmap, next, weakInfo);
@@ -602,7 +745,7 @@
     return `
       <div class="card review-item ${cls}">
         <div class="ri-head"><span class="badge">${no}. soru · ${esc(q.type)}</span><span class="ri-status ${status}">${statusText}</span></div>
-        <div class="q-text" style="font-size:16px;margin-bottom:0">${qText(q.text)}</div>
+        <div class="q-text q-text-sm">${qText(q.text)}</div>
         <div class="ri-options">
           ${L.map((l) => {
             let c = '';
@@ -613,7 +756,7 @@
         </div>
         <div class="ri-answers">
           <span>Senin cevabın: <strong>${chosen || '—'}</strong></span>
-          <span>Doğru cevap: <strong style="color:var(--success)">${q.answer}</strong></span>
+          <span>Doğru cevap: <strong class="ok-text">${q.answer}</strong></span>
         </div>
         <div class="ri-box exp"><b>Açıklama</b>${esc(q.explanation)}</div>
         ${q.distractor ? `<div class="ri-box trap"><b>Çeldirici notu</b>${esc(q.distractor)}</div>` : ''}
@@ -647,11 +790,11 @@
       return `
         <div class="page-head"><div><h1>Gün ${ctx.dayNo}</h1><p>${esc(S.progress.exam)} · ${ctx.words.length} kelime${unitInfo}</p></div></div>
         <div class="card">
-          <h3 style="font-size:17px">Bugünün planı</h3>
-          <p class="muted" style="margin:6px 0 0">Önce ${ctx.words.length} kelimelik kartları incele, ardından 25 soruluk iki test ve hatalarına odaklanan 10 soruluk tekrar testini çöz.</p>
-          ${stageChips(null)}
-          <div class="word-list" style="margin-top:18px">${ctx.words.map((w) => `<span class="chip">${esc(w.word)}</span>`).join('')}</div>
-          <div class="next-bar"><button class="btn btn-primary btn-lg" data-action="start-day">Çalışmaya Başla</button></div>
+          <div class="card-head"><h3>Bugünün planı</h3>${ctx.day.units && ctx.day.units.length === 1 && unitTitle(ctx.day.units[0]) ? `<span class="card-meta">${esc(unitTitle(ctx.day.units[0]))}</span>` : ''}</div>
+          <p class="muted lead">Önce ${ctx.words.length} kelimelik kartları incele, ardından 25 soruluk iki test ve hatalarına odaklanan 10 soruluk tekrar testini çöz.</p>
+          ${stageFlow(null, ctx)}
+          ${wordChips(ctx.words)}
+          <div class="next-bar"><button class="btn btn-primary btn-lg" data-action="start-day">${icon('play')}Çalışmaya Başla</button></div>
         </div>`;
     }
     switch (sess.stage) {
@@ -706,7 +849,7 @@
     return `
       <div class="page-head"><div><h1>${label} Genel Tekrar · ${period}</h1>
         <p>Gün ${rs.fromDay}–${rs.toDay} · ${unitsLabel(rs.units)} · Önce kelimeleri gözden geçir, ardından 2 × 25 soruluk kontrol testini çöz.</p></div></div>
-      <div class="grid-3" style="margin-bottom:16px">
+      <div class="grid-3 mb">
         <div class="card"><div class="stat-label">Tekrar edilecek kelime</div><div class="stat-value">${all.length}</div><div class="stat-sub">${unitsLabel(rs.units)}</div></div>
         <div class="card"><div class="stat-label">Zor kelimeler</div><div class="stat-value">${hardCount}</div><div class="stat-sub">Listenin başında gösterilir</div></div>
         <div class="card"><div class="stat-label">Kontrol testi</div><div class="stat-value">${total} soru</div><div class="stat-sub">${rs.source === 'curated' ? 'Hazır kontrol seti' : 'Bu dönemin sorularından seçildi'}</div></div>
@@ -728,9 +871,9 @@
             <div class="rv-meaning">${esc(w.meaning)}</div>
             <div class="rv-syn">${w.synonyms.slice(0, 4).map(esc).join(' · ')}</div>
           </div>`).join('')
-          : '<div class="card empty-state" style="grid-column:1/-1"><p>Bu filtrede kelime yok.</p></div>'}
+          : '<div class="card empty-state full-row"><p>Bu filtrede kelime yok.</p></div>'}
       </div>
-      <div class="next-bar" style="gap:12px">
+      <div class="next-bar">
         <button class="btn btn-ghost" data-action="rv-skip">Tekrarı Atla</button>
         <button class="btn btn-primary btn-lg" data-action="rv-go-cp1">Kontrol Testi 1'e Geç →</button>
       </div>`;

@@ -61,7 +61,8 @@ function createWindow() {
     minWidth: 1040,
     minHeight: 680,
     title: 'Lexis App',
-    backgroundColor: '#F3F6F9',
+    backgroundColor: '#F3F5FB',
+    icon: path.join(__dirname, 'renderer', 'assets', 'logo.png'),
     show: false,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

@@ -1,0 +1,2561 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 6,
+  "dayMapping": {
+    "mode10": 6,
+    "mode20": 3,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 6 — Etki, Sonuç ve Toplumsal Davranış",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u006-w01",
+      "word": "convey",
+      "pos": "verb",
+      "turkish": "iletmek, aktarmak, ifade etmek; taşımak",
+      "synonyms": [
+        "communicate",
+        "express",
+        "transmit",
+        "impart"
+      ],
+      "antonyms": [
+        "conceal",
+        "withhold"
+      ],
+      "collocations": [
+        "convey a message",
+        "convey information",
+        "convey meaning"
+      ],
+      "examples": [
+        {
+          "en": "Facial expressions can convey emotions more quickly and accurately than words.",
+          "tr": "Yüz ifadeleri duyguları kelimelerden daha hızlı ve doğru biçimde iletebilir."
+        },
+        {
+          "en": "The report failed to convey the urgency of the situation to policymakers.",
+          "tr": "Rapor, durumun aciliyetini politika yapıcılara aktaramadı."
+        },
+        {
+          "en": "Pipelines convey natural gas from the Caspian region to markets in southern Europe.",
+          "tr": "Boru hatları doğal gazı Hazar bölgesinden Güney Avrupa'daki pazarlara taşır."
+        }
+      ],
+      "sourceRegister": "Linguistics / Media"
+    },
+    {
+      "id": "yds-u006-w02",
+      "word": "enable",
+      "pos": "verb",
+      "turkish": "olanak sağlamak, mümkün kılmak, imkân vermek",
+      "synonyms": [
+        "allow",
+        "permit",
+        "empower",
+        "facilitate"
+      ],
+      "antonyms": [
+        "prevent",
+        "hinder",
+        "prohibit"
+      ],
+      "collocations": [
+        "enable someone to do",
+        "enable access",
+        "enable growth"
+      ],
+      "examples": [
+        {
+          "en": "Satellite imaging enables scientists to monitor deforestation in remote areas almost in real time.",
+          "tr": "Uydu görüntüleme, bilim insanlarının uzak bölgelerdeki ormansızlaşmayı neredeyse gerçek zamanlı izlemesine olanak sağlar."
+        },
+        {
+          "en": "Scholarships enabled thousands of students from low-income families to attend university.",
+          "tr": "Burslar, düşük gelirli ailelerden binlerce öğrencinin üniversiteye gitmesini mümkün kıldı."
+        },
+        {
+          "en": "Flexible working hours enable parents to balance their careers with childcare responsibilities.",
+          "tr": "Esnek çalışma saatleri, ebeveynlerin kariyerlerini çocuk bakımı sorumluluklarıyla dengelemelerine imkân verir."
+        }
+      ],
+      "sourceRegister": "Technology / Education"
+    },
+    {
+      "id": "yds-u006-w03",
+      "word": "boost",
+      "pos": "verb",
+      "turkish": "artırmak, güçlendirmek, desteklemek",
+      "synonyms": [
+        "increase",
+        "enhance",
+        "raise",
+        "strengthen"
+      ],
+      "antonyms": [
+        "reduce",
+        "weaken",
+        "undermine"
+      ],
+      "collocations": [
+        "boost the economy",
+        "boost productivity",
+        "boost confidence"
+      ],
+      "examples": [
+        {
+          "en": "The central bank cut interest rates in an attempt to boost consumer spending.",
+          "tr": "Merkez bankası, tüketici harcamalarını artırmak amacıyla faiz oranlarını düşürdü."
+        },
+        {
+          "en": "Regular exercise is known to boost the immune system and improve mood.",
+          "tr": "Düzenli egzersizin bağışıklık sistemini güçlendirdiği ve ruh halini iyileştirdiği bilinmektedir."
+        },
+        {
+          "en": "Winning the international award boosted the young researcher's confidence considerably.",
+          "tr": "Uluslararası ödülü kazanmak genç araştırmacının özgüvenini önemli ölçüde artırdı."
+        }
+      ],
+      "sourceRegister": "Economics / Health"
+    },
+    {
+      "id": "yds-u006-w04",
+      "word": "neglect",
+      "pos": "verb",
+      "turkish": "ihmal etmek, savsaklamak, göz ardı etmek",
+      "synonyms": [
+        "ignore",
+        "overlook",
+        "disregard"
+      ],
+      "antonyms": [
+        "attend to",
+        "care for",
+        "maintain"
+      ],
+      "collocations": [
+        "neglect one's duties",
+        "neglect children",
+        "neglect maintenance"
+      ],
+      "examples": [
+        {
+          "en": "Many historic buildings were neglected for decades and are now in danger of collapse.",
+          "tr": "Birçok tarihi bina on yıllarca ihmal edildi ve şimdi çökme tehlikesiyle karşı karşıya."
+        },
+        {
+          "en": "Early studies neglected the role of social factors in the spread of the disease.",
+          "tr": "İlk çalışmalar, hastalığın yayılmasında sosyal etkenlerin rolünü göz ardı etti."
+        },
+        {
+          "en": "Parents who work long hours may unintentionally neglect their children's emotional needs.",
+          "tr": "Uzun saatler çalışan ebeveynler, çocuklarının duygusal ihtiyaçlarını farkında olmadan ihmal edebilir."
+        }
+      ],
+      "sourceRegister": "Social Policy"
+    },
+    {
+      "id": "yds-u006-w05",
+      "word": "impact",
+      "pos": "noun",
+      "turkish": "etki, tesir; darbe",
+      "synonyms": [
+        "effect",
+        "influence",
+        "repercussion",
+        "consequence"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "have an impact on",
+        "environmental impact",
+        "profound impact"
+      ],
+      "examples": [
+        {
+          "en": "The study examined the impact of social media use on adolescents' self-esteem.",
+          "tr": "Çalışma, sosyal medya kullanımının ergenlerin özsaygısı üzerindeki etkisini inceledi."
+        },
+        {
+          "en": "Tourism has had a profound impact on the economy of the island.",
+          "tr": "Turizm, adanın ekonomisi üzerinde derin bir etki bıraktı."
+        },
+        {
+          "en": "Environmental impact assessments are now required before large construction projects begin.",
+          "tr": "Büyük inşaat projeleri başlamadan önce artık çevresel etki değerlendirmeleri zorunludur."
+        }
+      ],
+      "sourceRegister": "Social Science / Environment"
+    },
+    {
+      "id": "yds-u006-w06",
+      "word": "consequence",
+      "pos": "noun",
+      "turkish": "sonuç, netice; önem",
+      "synonyms": [
+        "result",
+        "outcome",
+        "effect",
+        "repercussion"
+      ],
+      "antonyms": [
+        "cause",
+        "origin",
+        "source"
+      ],
+      "collocations": [
+        "as a consequence of",
+        "serious consequences",
+        "unintended consequences"
+      ],
+      "examples": [
+        {
+          "en": "Rising sea levels are a direct consequence of global warming.",
+          "tr": "Yükselen deniz seviyeleri küresel ısınmanın doğrudan bir sonucudur."
+        },
+        {
+          "en": "The policy had unintended consequences for small farmers who could not afford the new equipment.",
+          "tr": "Politika, yeni ekipmanı karşılayamayan küçük çiftçiler için istenmeyen sonuçlar doğurdu."
+        },
+        {
+          "en": "As a consequence of the strike, hundreds of flights were cancelled.",
+          "tr": "Grev sonucunda yüzlerce uçuş iptal edildi."
+        }
+      ],
+      "sourceRegister": "Policy / Climate"
+    },
+    {
+      "id": "yds-u006-w07",
+      "word": "reluctant",
+      "pos": "adjective",
+      "turkish": "isteksiz, gönülsüz",
+      "synonyms": [
+        "unwilling",
+        "hesitant",
+        "disinclined",
+        "loath"
+      ],
+      "antonyms": [
+        "willing",
+        "eager",
+        "keen"
+      ],
+      "collocations": [
+        "reluctant to admit",
+        "reluctant to invest",
+        "reluctant participant"
+      ],
+      "examples": [
+        {
+          "en": "Many patients are reluctant to discuss mental health problems with their doctors.",
+          "tr": "Birçok hasta, ruh sağlığı sorunlarını doktorlarıyla konuşmaya isteksizdir."
+        },
+        {
+          "en": "Banks became reluctant to lend money to small businesses during the economic downturn.",
+          "tr": "Ekonomik durgunluk döneminde bankalar küçük işletmelere borç vermeye gönülsüz hale geldi."
+        },
+        {
+          "en": "The minister was reluctant to admit that the reform had failed.",
+          "tr": "Bakan, reformun başarısız olduğunu kabul etmekte isteksizdi."
+        }
+      ],
+      "sourceRegister": "Psychology / Economics"
+    },
+    {
+      "id": "yds-u006-w08",
+      "word": "adverse",
+      "pos": "adjective",
+      "turkish": "olumsuz, ters, zararlı, elverişsiz",
+      "synonyms": [
+        "harmful",
+        "negative",
+        "detrimental",
+        "unfavourable"
+      ],
+      "antonyms": [
+        "beneficial",
+        "favourable",
+        "positive"
+      ],
+      "collocations": [
+        "adverse effects",
+        "adverse weather conditions",
+        "adverse reaction"
+      ],
+      "examples": [
+        {
+          "en": "The drug was withdrawn after reports of serious adverse effects on the heart.",
+          "tr": "İlaç, kalp üzerinde ciddi olumsuz etkiler bildirilmesinin ardından piyasadan çekildi."
+        },
+        {
+          "en": "Adverse weather conditions forced the expedition to turn back before reaching the summit.",
+          "tr": "Elverişsiz hava koşulları, keşif ekibini zirveye ulaşmadan geri dönmeye zorladı."
+        },
+        {
+          "en": "Researchers found no evidence that moderate coffee consumption has an adverse impact on health.",
+          "tr": "Araştırmacılar, ölçülü kahve tüketiminin sağlık üzerinde olumsuz bir etkisi olduğuna dair kanıt bulamadı."
+        }
+      ],
+      "sourceRegister": "Medicine"
+    },
+    {
+      "id": "yds-u006-w09",
+      "word": "relatively",
+      "pos": "adverb",
+      "turkish": "nispeten, görece, oldukça",
+      "synonyms": [
+        "comparatively",
+        "fairly",
+        "reasonably",
+        "somewhat"
+      ],
+      "antonyms": [
+        "absolutely",
+        "extremely"
+      ],
+      "collocations": [
+        "relatively small",
+        "relatively new",
+        "relatively few"
+      ],
+      "examples": [
+        {
+          "en": "Wind power is still a relatively expensive source of energy in some landlocked countries.",
+          "tr": "Rüzgâr enerjisi, denize kıyısı olmayan bazı ülkelerde hâlâ nispeten pahalı bir enerji kaynağıdır."
+        },
+        {
+          "en": "Relatively few studies have examined the long-term effects of the treatment.",
+          "tr": "Tedavinin uzun vadeli etkilerini inceleyen çalışma görece azdır."
+        },
+        {
+          "en": "The disease is relatively rare, affecting about one in every fifty thousand people.",
+          "tr": "Hastalık nispeten nadirdir ve yaklaşık her elli bin kişiden birini etkiler."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u006-w10",
+      "word": "make up",
+      "pos": "phrasal verb",
+      "turkish": "oluşturmak, meydana getirmek; uydurmak; (make up for) telafi etmek",
+      "synonyms": [
+        "constitute",
+        "compose",
+        "comprise",
+        "form"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "make up the majority",
+        "be made up of",
+        "make up a story"
+      ],
+      "examples": [
+        {
+          "en": "Women make up nearly half of the country's workforce but hold few senior positions.",
+          "tr": "Kadınlar ülkenin iş gücünün neredeyse yarısını oluşturuyor ancak az sayıda üst düzey pozisyonda bulunuyor."
+        },
+        {
+          "en": "Water makes up about sixty percent of the adult human body.",
+          "tr": "Su, yetişkin insan vücudunun yaklaşık yüzde altmışını oluşturur."
+        },
+        {
+          "en": "The witness admitted that she had made up parts of her story.",
+          "tr": "Tanık, hikâyesinin bazı kısımlarını uydurduğunu itiraf etti."
+        }
+      ],
+      "sourceRegister": "Statistics / Demography"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u006-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "context_cloze",
+        "question": "Good scientific writing should ---- complex ideas in clear and accessible language.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deteriorate"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "curb"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "jeopardize"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "convey",
+        "explanationTr": "İyi bilimsel yazı karmaşık fikirleri açık bir dille 'aktarmalıdır' (convey).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "context_cloze",
+        "question": "The president's speech was intended to ---- a message of unity after months of political tension.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "hamper"
+          },
+          {
+            "key": "C",
+            "text": "substantiate"
+          },
+          {
+            "key": "D",
+            "text": "eliminate"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "convey",
+        "explanationTr": "\"Convey a message\" (mesaj iletmek) kalıbı: konuşma birlik mesajı 'iletmek' amacı taşıyordu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "context_cloze",
+        "question": "In many cultures, gestures can ---- meanings that cannot easily be expressed in words.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "curb"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "convey",
+        "explanationTr": "Jestler kelimelerle kolayca ifade edilemeyen anlamları 'iletebilir' (convey meaning).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "context_cloze",
+        "question": "Online platforms now ---- students in remote areas to attend lectures given by leading professors.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "hamper"
+          },
+          {
+            "key": "D",
+            "text": "deteriorate"
+          },
+          {
+            "key": "E",
+            "text": "enable"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "enable",
+        "explanationTr": "\"Enable someone to do something\" (birinin bir şey yapmasına olanak sağlamak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "context_cloze",
+        "question": "The new law will ---- citizens to access government records more easily.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eliminate"
+          },
+          {
+            "key": "B",
+            "text": "enable"
+          },
+          {
+            "key": "C",
+            "text": "undermine"
+          },
+          {
+            "key": "D",
+            "text": "jeopardize"
+          },
+          {
+            "key": "E",
+            "text": "curb"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "enable",
+        "explanationTr": "Yasa vatandaşların kayıtlara daha kolay erişmesini 'mümkün kılacaktır' (enable ... to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "context_cloze",
+        "question": "Advances in gene sequencing ---- doctors to identify rare diseases much earlier than before.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "enable"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "mitigate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "enable",
+        "explanationTr": "Gen dizilemedeki ilerlemeler doktorların nadir hastalıkları erken teşhis etmesine 'olanak sağlar' (enable).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "context_cloze",
+        "question": "The government hopes that lower taxes will ---- investment and create new jobs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "boost"
+          },
+          {
+            "key": "B",
+            "text": "curb"
+          },
+          {
+            "key": "C",
+            "text": "neglect"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "undermine"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "boost",
+        "explanationTr": "Düşük vergilerin yatırımı 'artırması' (boost) ve iş yaratması umulmaktadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "context_cloze",
+        "question": "Studies show that a good night's sleep can ---- memory and concentration.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eliminate"
+          },
+          {
+            "key": "B",
+            "text": "jeopardize"
+          },
+          {
+            "key": "C",
+            "text": "deteriorate"
+          },
+          {
+            "key": "D",
+            "text": "hamper"
+          },
+          {
+            "key": "E",
+            "text": "boost"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "boost",
+        "explanationTr": "İyi bir uykunun hafızayı ve dikkati 'güçlendirdiği' (boost) gösterilmiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "context_cloze",
+        "question": "Hosting the Olympic Games is often expected to ---- tourism, although the long-term benefits are debated.",
+        "options": [
+          {
+            "key": "A",
+            "text": "neglect"
+          },
+          {
+            "key": "B",
+            "text": "curb"
+          },
+          {
+            "key": "C",
+            "text": "eradicate"
+          },
+          {
+            "key": "D",
+            "text": "boost"
+          },
+          {
+            "key": "E",
+            "text": "mitigate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "boost",
+        "explanationTr": "Olimpiyatlara ev sahipliğinin turizmi 'canlandırması / artırması' (boost) beklenir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "context_cloze",
+        "question": "Governments that ---- public infrastructure may face much higher repair costs in the future.",
+        "options": [
+          {
+            "key": "A",
+            "text": "neglect"
+          },
+          {
+            "key": "B",
+            "text": "foster"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "evaluate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "neglect",
+        "explanationTr": "Altyapıyı 'ihmal eden' (neglect) hükümetler ileride çok daha yüksek onarım maliyetleriyle karşılaşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "context_cloze",
+        "question": "The report accused the hospital management of allowing staff to ---- basic hygiene standards.",
+        "options": [
+          {
+            "key": "A",
+            "text": "boost"
+          },
+          {
+            "key": "B",
+            "text": "neglect"
+          },
+          {
+            "key": "C",
+            "text": "devise"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "foster"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "neglect",
+        "explanationTr": "\"Suçlamak\" fiili olumsuz bir durumu gerektirir: personelin temel hijyen kurallarını 'ihmal etmesi' (neglect).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "context_cloze",
+        "question": "Students who ---- their studies during the first year often struggle to catch up later.",
+        "options": [
+          {
+            "key": "A",
+            "text": "neglect"
+          },
+          {
+            "key": "B",
+            "text": "evaluate"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "boost"
+          },
+          {
+            "key": "E",
+            "text": "devise"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "neglect",
+        "explanationTr": "İlk yıl derslerini 'ihmal eden' (neglect) öğrenciler sonradan arayı kapatmakta zorlanır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "context_cloze",
+        "question": "Scientists are still trying to understand the long-term ---- of microplastics on marine life.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "impact"
+          },
+          {
+            "key": "C",
+            "text": "deficiency"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "impact",
+        "explanationTr": "\"Impact of X on Y\" (X'in Y üzerindeki etkisi) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "context_cloze",
+        "question": "The closure of the factory had a devastating ---- on the local economy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "impact"
+          },
+          {
+            "key": "D",
+            "text": "expenditure"
+          },
+          {
+            "key": "E",
+            "text": "discrepancy"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "impact",
+        "explanationTr": "\"Have an impact on\" (üzerinde etkisi olmak) kalıbı: fabrikanın kapanması yerel ekonomiyi yıkıcı biçimde 'etkiledi'.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "context_cloze",
+        "question": "Few inventions have had as profound an ---- on daily life as the smartphone.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expenditure"
+          },
+          {
+            "key": "B",
+            "text": "implication"
+          },
+          {
+            "key": "C",
+            "text": "impact"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "intervention"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "impact",
+        "explanationTr": "\"Have a profound impact on\" (üzerinde derin etkisi olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [
+          "profound"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "context_cloze",
+        "question": "Obesity is often a ---- of poor diet combined with a lack of physical activity.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "constraint"
+          },
+          {
+            "key": "D",
+            "text": "consequence"
+          },
+          {
+            "key": "E",
+            "text": "innovation"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "consequence",
+        "explanationTr": "Obezite kötü beslenme ve hareketsizliğin bir 'sonucudur' (consequence of).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "context_cloze",
+        "question": "Leaders who ignore scientific warnings about climate change must accept responsibility for the ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "innovations"
+          },
+          {
+            "key": "B",
+            "text": "prevalence"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "incentives"
+          },
+          {
+            "key": "E",
+            "text": "consequences"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "consequences",
+        "explanationTr": "Uyarıları görmezden gelen liderler bunun 'sonuçlarının' (consequences) sorumluluğunu üstlenmelidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "context_cloze",
+        "question": "Many employees are ---- to report safety violations because they fear losing their jobs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "indispensable"
+          },
+          {
+            "key": "B",
+            "text": "excessive"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "feasible"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "reluctant",
+        "explanationTr": "İşini kaybetme korkusu çalışanları ihlalleri bildirmeye 'isteksiz' (reluctant to) kılar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "context_cloze",
+        "question": "Investors remained ---- to commit funds until the political situation became more stable.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "adverse"
+          },
+          {
+            "key": "C",
+            "text": "excessive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "plausible"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "reluctant",
+        "explanationTr": "Siyasi durum istikrara kavuşana kadar yatırımcılar fon ayırmaya 'gönülsüz' (reluctant) kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "context_cloze",
+        "question": "Patients should be informed about the possible ---- effects of the medication before treatment begins.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adverse"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "indispensable"
+          },
+          {
+            "key": "E",
+            "text": "feasible"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "adverse",
+        "explanationTr": "\"Adverse effects\" (olumsuz / yan etkiler) tıpta sık kullanılan bir kalıptır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "context_cloze",
+        "question": "The harvest was poor this year because of ---- weather conditions throughout the spring.",
+        "options": [
+          {
+            "key": "A",
+            "text": "indispensable"
+          },
+          {
+            "key": "B",
+            "text": "adverse"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "adverse",
+        "explanationTr": "Hasadın kötü olmasının nedeni 'elverişsiz' (adverse) hava koşullarıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "context_cloze",
+        "question": "Although the region is ---- poor, it has one of the highest literacy rates in the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguously"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "deliberately"
+          },
+          {
+            "key": "E",
+            "text": "relatively"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "relatively",
+        "explanationTr": "Bölge 'nispeten' (relatively) yoksul olsa da okuryazarlık oranı yüksektir; \"although\" karşıtlığı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "context_cloze",
+        "question": "The procedure is ---- simple and can be performed in a doctor's office.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "ambiguously"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "relatively"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "relatively",
+        "explanationTr": "İşlem 'görece' (relatively) basit olduğu için muayenehanede yapılabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "context_cloze",
+        "question": "Immigrants ---- about fifteen percent of the city's population.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rule out"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "make up"
+          },
+          {
+            "key": "D",
+            "text": "carry out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "make up",
+        "explanationTr": "Göçmenler şehir nüfusunun yüzde on beşini 'oluşturur' (make up).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "context_cloze",
+        "question": "Children under the age of five ---- the majority of malaria deaths worldwide.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carry out"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "make up"
+          },
+          {
+            "key": "E",
+            "text": "dispense with"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "make up",
+        "explanationTr": "\"Make up the majority\" (çoğunluğu oluşturmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u006-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "synonym_context",
+        "question": "In the sentence 'The documentary successfully **conveys** the hardships faced by refugees crossing the border,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ignores"
+          },
+          {
+            "key": "B",
+            "text": "reduces"
+          },
+          {
+            "key": "C",
+            "text": "conceals"
+          },
+          {
+            "key": "D",
+            "text": "communicates"
+          },
+          {
+            "key": "E",
+            "text": "exaggerates"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "communicates",
+        "explanationTr": "'Convey' (iletmek, aktarmak) ile 'communicate' eş anlamlıdır; 'conceal' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "context_cloze",
+        "question": "Translators must ---- not only the literal meaning of a text but also its tone and cultural nuances.",
+        "options": [
+          {
+            "key": "A",
+            "text": "jeopardize"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "curb"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "convey",
+        "explanationTr": "Çevirmenler metnin yalnızca anlamını değil tonunu da 'aktarmalıdır' (convey).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "synonym_context",
+        "question": "In the sentence 'The new funding will **enable** the laboratory to purchase advanced equipment,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevent"
+          },
+          {
+            "key": "B",
+            "text": "persuade"
+          },
+          {
+            "key": "C",
+            "text": "force"
+          },
+          {
+            "key": "D",
+            "text": "require"
+          },
+          {
+            "key": "E",
+            "text": "allow"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "allow",
+        "explanationTr": "'Enable' (olanak sağlamak) ile 'allow' eş anlamlıdır; 'prevent' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "context_cloze",
+        "question": "Improved road networks would ---- farmers to transport their goods to city markets more cheaply.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "enable"
+          },
+          {
+            "key": "C",
+            "text": "hamper"
+          },
+          {
+            "key": "D",
+            "text": "deteriorate"
+          },
+          {
+            "key": "E",
+            "text": "curb"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "enable",
+        "explanationTr": "Daha iyi yollar çiftçilerin ürünlerini daha ucuza taşımasına 'imkân verir' (enable ... to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "synonym_context",
+        "question": "In the sentence 'The campaign was designed to **boost** public awareness of the dangers of smoking,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "question"
+          },
+          {
+            "key": "B",
+            "text": "reduce"
+          },
+          {
+            "key": "C",
+            "text": "delay"
+          },
+          {
+            "key": "D",
+            "text": "measure"
+          },
+          {
+            "key": "E",
+            "text": "raise"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "raise",
+        "explanationTr": "'Boost' (artırmak) ile 'raise' eş anlamlıdır; 'reduce' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "context_cloze",
+        "question": "The company launched an aggressive advertising campaign to ---- sales during the holiday season.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hamper"
+          },
+          {
+            "key": "B",
+            "text": "boost"
+          },
+          {
+            "key": "C",
+            "text": "curb"
+          },
+          {
+            "key": "D",
+            "text": "neglect"
+          },
+          {
+            "key": "E",
+            "text": "mitigate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "boost",
+        "explanationTr": "Reklam kampanyası satışları 'artırmak' (boost) için başlatılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "synonym_context",
+        "question": "In the sentence 'For years, researchers **neglected** the role of gut bacteria in mental health,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlooked"
+          },
+          {
+            "key": "B",
+            "text": "exaggerated"
+          },
+          {
+            "key": "C",
+            "text": "emphasized"
+          },
+          {
+            "key": "D",
+            "text": "confirmed"
+          },
+          {
+            "key": "E",
+            "text": "investigated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "overlooked",
+        "explanationTr": "'Neglect' (ihmal etmek, göz ardı etmek) ile 'overlook' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "context_cloze",
+        "question": "Critics claim that the government has continued to ---- rural schools while investing heavily in urban areas.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evaluate"
+          },
+          {
+            "key": "B",
+            "text": "foster"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "neglect"
+          },
+          {
+            "key": "E",
+            "text": "boost"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "neglect",
+        "explanationTr": "\"While\" karşıtlığı: kentlere yatırım yapılırken kırsal okullar 'ihmal edilmiştir' (neglect).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "synonym_context",
+        "question": "In the sentence 'The new tax had a significant **impact** on small businesses,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "effect"
+          },
+          {
+            "key": "B",
+            "text": "advantage"
+          },
+          {
+            "key": "C",
+            "text": "origin"
+          },
+          {
+            "key": "D",
+            "text": "cause"
+          },
+          {
+            "key": "E",
+            "text": "demand"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "effect",
+        "explanationTr": "'Impact' (etki) ile 'effect' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "context_cloze",
+        "question": "The researchers measured the ---- of noise pollution on the sleep quality of residents living near the airport.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constraint"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "impact"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "deficiency"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "impact",
+        "explanationTr": "Gürültü kirliliğinin uyku kalitesi üzerindeki 'etkisi' (impact of ... on) ölçülmüştür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "synonym_context",
+        "question": "In the sentence 'Job losses were an inevitable **consequence** of the factory's closure,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "origin"
+          },
+          {
+            "key": "B",
+            "text": "purpose"
+          },
+          {
+            "key": "C",
+            "text": "cause"
+          },
+          {
+            "key": "D",
+            "text": "result"
+          },
+          {
+            "key": "E",
+            "text": "motive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "result",
+        "explanationTr": "'Consequence' (sonuç) ile 'result' eş anlamlıdır; 'cause' ve 'origin' zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "context_cloze",
+        "question": "Many people do not consider the environmental ---- of buying cheap, disposable clothing.",
+        "options": [
+          {
+            "key": "A",
+            "text": "innovations"
+          },
+          {
+            "key": "B",
+            "text": "consequences"
+          },
+          {
+            "key": "C",
+            "text": "incentives"
+          },
+          {
+            "key": "D",
+            "text": "deficiencies"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "consequences",
+        "explanationTr": "Ucuz, tek kullanımlık giysi almanın çevresel 'sonuçları' (consequences) düşünülmemektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "context_cloze",
+        "question": "As a ---- of the drought, food prices rose sharply across the region.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "deficiency"
+          },
+          {
+            "key": "C",
+            "text": "consequence"
+          },
+          {
+            "key": "D",
+            "text": "constraint"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "consequence",
+        "explanationTr": "\"As a consequence of\" (... sonucunda) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "synonym_context",
+        "question": "In the sentence 'Many farmers were **reluctant** to adopt the new irrigation techniques,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "encouraged"
+          },
+          {
+            "key": "B",
+            "text": "unwilling"
+          },
+          {
+            "key": "C",
+            "text": "able"
+          },
+          {
+            "key": "D",
+            "text": "eager"
+          },
+          {
+            "key": "E",
+            "text": "quick"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "unwilling",
+        "explanationTr": "'Reluctant' (isteksiz) ile 'unwilling' eş anlamlıdır; 'eager' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "context_cloze",
+        "question": "Despite the evidence, some doctors are still ---- to prescribe the new treatment.",
+        "options": [
+          {
+            "key": "A",
+            "text": "indispensable"
+          },
+          {
+            "key": "B",
+            "text": "adverse"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "excessive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "reluctant",
+        "explanationTr": "\"Despite the evidence\" bir direnç ima eder: bazı doktorlar yeni tedaviyi yazmaya hâlâ 'isteksizdir' (reluctant).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "context_cloze",
+        "question": "Shy children are often ---- to speak in front of their classmates.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "feasible"
+          },
+          {
+            "key": "C",
+            "text": "excessive"
+          },
+          {
+            "key": "D",
+            "text": "plausible"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "reluctant",
+        "explanationTr": "Utangaç çocuklar sınıf önünde konuşmaya çoğu zaman 'isteksizdir' (reluctant to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "synonym_context",
+        "question": "In the sentence 'The report warns of the **adverse** effects of air pollution on children's health,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unexpected"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "minor"
+          },
+          {
+            "key": "D",
+            "text": "temporary"
+          },
+          {
+            "key": "E",
+            "text": "harmful"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "harmful",
+        "explanationTr": "'Adverse' (olumsuz, zararlı) ile 'harmful' eş anlamlıdır; 'beneficial' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "context_cloze",
+        "question": "The construction of the dam has had ---- effects on fish populations downstream.",
+        "options": [
+          {
+            "key": "A",
+            "text": "indispensable"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "adverse"
+          },
+          {
+            "key": "E",
+            "text": "feasible"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adverse",
+        "explanationTr": "Barajın balık popülasyonları üzerinde 'olumsuz' (adverse) etkileri olmuştur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "context_cloze",
+        "question": "Elderly people are particularly vulnerable to ---- reactions to certain medicines.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adverse"
+          },
+          {
+            "key": "B",
+            "text": "plausible"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "feasible"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "adverse",
+        "explanationTr": "\"Adverse reaction\" (ilaca karşı olumsuz tepki) tıbbi bir kalıptır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "synonym_context",
+        "question": "In the sentence 'The cost of living in the town is **relatively** low compared with the capital,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "increasingly"
+          },
+          {
+            "key": "B",
+            "text": "surprisingly"
+          },
+          {
+            "key": "C",
+            "text": "comparatively"
+          },
+          {
+            "key": "D",
+            "text": "permanently"
+          },
+          {
+            "key": "E",
+            "text": "extremely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "comparatively",
+        "explanationTr": "'Relatively' (nispeten) ile 'comparatively' eş anlamlıdır; \"compared with\" ifadesi de bunu destekler.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "context_cloze",
+        "question": "Electric cars are still ---- expensive, but prices are expected to fall as battery technology improves.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "relatively"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "relatively",
+        "explanationTr": "Elektrikli arabalar hâlâ 'nispeten' (relatively) pahalıdır ama fiyatların düşmesi beklenmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "context_cloze",
+        "question": "The town has remained ---- unaffected by the economic crisis thanks to its diverse industries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relatively"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "ambiguously"
+          },
+          {
+            "key": "D",
+            "text": "deliberately"
+          },
+          {
+            "key": "E",
+            "text": "inevitably"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "relatively",
+        "explanationTr": "Kasaba çeşitli sanayileri sayesinde krizden 'görece' (relatively) etkilenmemiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "synonym_context",
+        "question": "In the sentence 'Young people **make up** a large proportion of the country's unemployed,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "support"
+          },
+          {
+            "key": "B",
+            "text": "affect"
+          },
+          {
+            "key": "C",
+            "text": "ignore"
+          },
+          {
+            "key": "D",
+            "text": "employ"
+          },
+          {
+            "key": "E",
+            "text": "constitute"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "constitute",
+        "explanationTr": "'Make up' (oluşturmak) ile 'constitute' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "context_cloze",
+        "question": "Small and medium-sized enterprises ---- over ninety percent of all businesses in the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "make up"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "stem from"
+          },
+          {
+            "key": "E",
+            "text": "carry out"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "make up",
+        "explanationTr": "KOBİ'ler tüm işletmelerin yüzde doksanından fazlasını 'oluşturur' (make up).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "context_cloze",
+        "question": "The committee is ---- of experts from five different universities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ruled out"
+          },
+          {
+            "key": "B",
+            "text": "stemmed"
+          },
+          {
+            "key": "C",
+            "text": "made up"
+          },
+          {
+            "key": "D",
+            "text": "carried out"
+          },
+          {
+            "key": "E",
+            "text": "dispensed with"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "made up",
+        "explanationTr": "\"Be made up of\" (... -den oluşmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u006-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u006-w01",
+        "targetWord": "convey",
+        "type": "exam_mini",
+        "question": "Since the original manuscript is written in an archaic dialect, it is difficult for modern translators to ---- the author's intentions without introducing ambiguous interpretations.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "jeopardize"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "curb"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "convey",
+        "explanationTr": "Eski bir lehçe nedeniyle yazarın niyetini belirsiz (ambiguous) yorumlara yol açmadan 'aktarmak' (convey) zordur.",
+        "recycledWords": [
+          "ambiguous"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u006-w02",
+        "targetWord": "enable",
+        "type": "exam_mini",
+        "question": "Although the new irrigation system was expensive to install, it has ---- farmers in the region to double their yields while using considerably less water.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hampered"
+          },
+          {
+            "key": "B",
+            "text": "enabled"
+          },
+          {
+            "key": "C",
+            "text": "deteriorated"
+          },
+          {
+            "key": "D",
+            "text": "curbed"
+          },
+          {
+            "key": "E",
+            "text": "undermined"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "enabled",
+        "explanationTr": "Pahalı da olsa sistem çiftçilerin verimi ikiye katlamasını 'mümkün kılmıştır' (enable ... to); considerably less water bunu destekler.",
+        "recycledWords": [
+          "considerably"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u006-w03",
+        "targetWord": "boost",
+        "type": "exam_mini",
+        "question": "In an attempt to ---- the country's sluggish economy, the government allocated substantial funds to infrastructure projects.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hamper"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "undermine"
+          },
+          {
+            "key": "D",
+            "text": "curb"
+          },
+          {
+            "key": "E",
+            "text": "boost"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "boost",
+        "explanationTr": "Durgun ekonomiyi 'canlandırmak' (boost) için altyapıya ciddi fon ayrılmıştır (allocate).",
+        "recycledWords": [
+          "allocate"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u006-w04",
+        "targetWord": "neglect",
+        "type": "exam_mini",
+        "question": "Experts warn that if authorities continue to ---- the maintenance of ageing dams, a catastrophic failure is not merely possible but almost inevitable.",
+        "options": [
+          {
+            "key": "A",
+            "text": "boost"
+          },
+          {
+            "key": "B",
+            "text": "neglect"
+          },
+          {
+            "key": "C",
+            "text": "devise"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "evaluate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "neglect",
+        "explanationTr": "Yaşlanan barajların bakımı 'ihmal edilirse' (neglect) felaket kaçınılmaz hale gelir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u006-w05",
+        "targetWord": "impact",
+        "type": "exam_mini",
+        "question": "Although tourism brings considerable revenue to the island, its ---- on fragile coral reefs has prompted calls for stringent regulation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficiency"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "impact"
+          },
+          {
+            "key": "E",
+            "text": "constraint"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "impact",
+        "explanationTr": "Turizmin hassas mercan resifleri üzerindeki 'etkisi' (impact on) sıkı (stringent) düzenleme taleplerine yol açmıştır.",
+        "recycledWords": [
+          "stringent"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u006-w06",
+        "targetWord": "consequence",
+        "type": "exam_mini",
+        "question": "Scientists have long warned that the destruction of tropical forests could have serious ---- for global climate patterns, since these forests absorb vast amounts of carbon.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expenditures"
+          },
+          {
+            "key": "B",
+            "text": "innovations"
+          },
+          {
+            "key": "C",
+            "text": "consequences"
+          },
+          {
+            "key": "D",
+            "text": "incentives"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "consequences",
+        "explanationTr": "\"Have serious consequences for\" (... için ciddi sonuçları olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u006-w07",
+        "targetWord": "reluctant",
+        "type": "exam_mini",
+        "question": "Because previous reforms had produced disappointing results, many teachers were ---- to embrace yet another change to the national curriculum.",
+        "options": [
+          {
+            "key": "A",
+            "text": "feasible"
+          },
+          {
+            "key": "B",
+            "text": "excessive"
+          },
+          {
+            "key": "C",
+            "text": "adverse"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "reluctant",
+        "explanationTr": "Önceki reformlar hayal kırıklığı yarattığı için öğretmenler yeni bir değişikliğe 'isteksizdir' (reluctant to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u006-w08",
+        "targetWord": "adverse",
+        "type": "exam_mini",
+        "question": "Clinical trials are designed to detect any ---- effects of a new drug before it is made available to the general public.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adverse"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "indispensable"
+          },
+          {
+            "key": "D",
+            "text": "plausible"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "adverse",
+        "explanationTr": "Klinik deneyler yeni bir ilacın 'olumsuz / yan' (adverse) etkilerini saptamak için yapılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u006-w09",
+        "targetWord": "relatively",
+        "type": "exam_mini",
+        "question": "Despite being a ---- new field of study, behavioural economics has already had a profound impact on public policy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "relatively"
+          },
+          {
+            "key": "D",
+            "text": "invariably"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "relatively",
+        "explanationTr": "\"Despite\" karşıtlığı: 'görece' (relatively) yeni bir alan olmasına rağmen derin (profound) bir etki yaratmıştır.",
+        "recycledWords": [
+          "profound"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u006-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u006-w10",
+        "targetWord": "make up",
+        "type": "exam_mini",
+        "question": "Although they ---- less than five percent of the world's population, the inhabitants of the country consume nearly a quarter of its energy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carry out"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "make up"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "make up",
+        "explanationTr": "Dünya nüfusunun yüzde beşinden azını 'oluşturmalarına' (make up) rağmen enerjinin dörtte birini tüketiyorlar.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

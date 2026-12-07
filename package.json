@@ -1,7 +1,7 @@
 {
   "name": "lexis-app",
   "productName": "Lexis App",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "YDS / YDT kelime ve sınav çalışma uygulaması",
   "main": "main.js",
   "author": "Lexis",
@@ -10,6 +10,8 @@
   "scripts": {
     "start": "electron .",
     "check-data": "node scripts/check-data.js",
+    "next-units": "node scripts/next-units.js",
+    "add-unit": "node scripts/add-unit.js",
     "server": "node activation-server/server.js",
     "reset:license": "node scripts/reset.js --license",
     "reset:all": "node scripts/reset.js --all",
@@ -37,7 +39,8 @@
       "target": [
         "portable"
       ],
-      "signAndEditExecutable": false
+      "signAndEditExecutable": false,
+      "icon": "build/icon.png"
     },
     "portable": {
       "artifactName": "LexisApp-Portable-${version}.exe"
