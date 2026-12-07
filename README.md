@@ -36,10 +36,10 @@ lexisappv1/
 │  ├─ study.js             Çalışma mantığı (puanlama, zayıf kelime, tekrar testi seçimi)
 │  └─ app.js               Ekranlar: aktivasyon, sınav seçimi, ana sayfa, kartlar, testler, analiz
 ├─ data/
-│  ├─ manifest.json        Hangi sınavın hangi gün paketleri olduğu + içerik sürümü
-│  └─ days/
-│     ├─ yds/day-01.json, day-02.json   YDS Gün 1-2 (her gün 10 kelime, 25 + 25 + 10 soru)
-│     └─ ydt/day-01.json, day-02.json   YDT Gün 1-2 (her gün 10 kelime, 25 + 25 + 10 soru)
+│  ├─ manifest.json        İçerik dizini (schemaVersion 2): YDS üniteleri + tekrar dosyaları, YDT günleri
+│  ├─ units/yds/           YDS 10 kelimelik atomik üniteler: yds_unit_001.json ... (25 + 25 + 10 soru)
+│  ├─ reviews/yds/         Küratörlü haftalık/aylık kontrol testleri (2 x 25 soru)
+│  └─ days/ydt/            YDT Gün 1-2 (gün paketi biçimi; YDT şimdilik bekletiliyor)
 ├─ activation-server/      İsteğe bağlı basit anahtar sunucusu (remote mod)
 └─ scripts/                check-data.js, convert-pack.js, reset.js
 ```
@@ -86,10 +86,23 @@ Güncelleme yalnızca paketlenmiş taşınabilir .exe'de çalışır (`npm start
 
 Gerçek dağıtımda bu sunucu internette barındırılmalı ve `serverUrl` güncellenmelidir. Mock mod yalnızca geliştirme ve test içindir: anahtar listesi uygulamanın içinde durur.
 
-## Yeni gün eklemek
+## YDS: üniteler, 10 / 20 kelime modu, genel tekrarlar
 
-1. Paketi `data/days/<yds|ydt>/day-XX.json` olarak ekle (biçim `data/days/yds/day-01.json` ile aynı: `words`, `tests.test1` 25, `tests.test2` 25, `tests.reviewTest` en az 10). İçerik üreticisinin biçimindeki paketler (`turkish`, `exampleEn`, `tests.test3`, `options: [{key,text}]`, `targetWordId`) `node scripts/convert-pack.js <dosya.json> ...` ile otomatik çevrilir. Her sorunun `targetWordId` alanı, yanlış/boş bırakıldığında Zor Kelimelerim'e eklenen kelimeyi belirler.
-2. `data/manifest.json` içinde ilgili sınavın `days` listesine `{ "day": X, "dailyTarget": 10, "file": "days/yds/day-XX.json" }` ekle ve `contentVersion` değerini artır.
-3. `npm run check-data` ile doğrula. Hatalar paketi kullanılamaz yapar; uyarılar (çift boşluk, "closest in meaning", tek tip cevap dağılımı) YDS standardı içindir.
+- **Atomik ünite:** Her ünite 10 kelime + 60 soru (25 + 25 + 10). Veri tek kopyadır; günlük mod üniteleri birleştirir:
+  - 10 kelime/gün: Gün N = Ünite N
+  - 20 kelime/gün: Gün N = Ünite 2N-1 + 2N (20 kart; 1. test 13 + 12, 2. test 12 + 13 soru, her kelime en az bir kez; tekrar testi iki ünitenin 20 soruluk havuzundan 10 soru)
+  - İlerleme tamamlanan ünite sayısıyla tutulur (`unitIndex`); mod değişince ünite atlanmaz. Hedef Ayarlar'dan değiştirilir; yarım kalan gün bitince geçerli olur.
+- **Tembel yükleme:** Açılışta yalnızca `manifest.json` okunur; ünite dosyaları gerektiğinde (sıradaki gün, Zor Kelimelerim, tekrar) yüklenir. 500 ünitede de açılış hızı aynı kalır.
+- **Kelime kartı:** `examples: [{ en, tr }]` dizisindeki tüm örnekler (yeni ünitelerde 3) numaralı liste olarak gösterilir; eski `example_en/example_tr` veya `exampleEn/exampleTr` alanlı kartlar tek örnekle çalışır.
+- **Haftalık Genel Tekrar:** Son haftalık tekrardan bu yana 7 çalışma günü tamamlanınca açılır (içerik bittiyse daha erken). **Aylık Genel Tekrar:** 30 çalışma gününde bir, haftalıktan önceliklidir. Akış: kelimelerin genel tekrar ekranı (zor kelimeler önce, tür/zor filtresi) → Kontrol Testi 1 (25) → analiz → Kontrol Testi 2 (25) → analiz. Kontrol testinde yanlış/boş bırakılan soruların kelimeleri otomatik olarak Zor Kelimelerim'e eklenir. Tekrar atlanabilir.
+- **Kontrol testi kaynağı:** `manifest.json -> reviews` içinde o tekrar için (`type` + `index`) dosya varsa o kullanılır (ör. `weekly` 1 = `yds_weekly_review_demo_u001_u004.json`). Yoksa kapsanan ünitelerin sorularından tekrar etmeyen 2 x 25 soru seçilir; Zor Kelimelerim ve o günlerde yanlış yapılan kelimeler önce ve daha sık seçilir.
 
-Kelime kimlikleri (`yds-d01-w01`) ve soru kimlikleri bir kez yayınlandıktan sonra değiştirilmemeli; Zor Kelimelerim ve yarım kalan testler bu kimliklere bağlıdır. Bir paket hatalıysa o gün ve sonrası yüklenmez, önceki günler çalışmaya devam eder.
+## Yeni YDS ünitesi eklemek
+
+1. Dosyayı `data/units/yds/yds_unit_XXX.json` olarak ekle. Üretici biçimi (`unitNumber`, `words[].turkish`, `examples`, `tests.test1/test2/test3`, `options: [{key,text}]`, `correctKey`, `targetWordId`) doğrudan okunur, dönüştürme gerekmez. Kelime kimlikleri `yds-uXXX-wYY` biçiminde olmalı (ünite numarası kimlikten okunur).
+2. `data/manifest.json -> exams.YDS.units` listesine `{ "unit": X, "file": "units/yds/yds_unit_XXX.json", "title": "..." }` ekle ve `contentVersion` değerini artır. Küratörlü tekrar dosyası için `reviews` listesine `{ "type": "weekly" | "monthly", "index": N, "file": "reviews/yds/..." }`.
+3. `npm run check-data` ile doğrula (ünite numaraları ardışık olmalı; aynı kelimenin başka ünitede tekrarı uyarı olarak gösterilir).
+
+YDT gün paketleri için: `data/days/ydt/day-XX.json` + manifest `days` listesi; üretici biçimi `node scripts/convert-pack.js <dosya.json>` ile çevrilebilir.
+
+Kelime kimlikleri (`yds-d1-w01`, `yds-u003-w01`) ve soru kimlikleri bir kez yayınlandıktan sonra değiştirilmemeli; Zor Kelimelerim, yarım kalan testler ve tekrar oturumları bu kimliklere bağlıdır. Ünite 1-2 eski `yds-d1-*` / `yds-d2-*` kimliklerini korur.

@@ -3,8 +3,8 @@ const path = require('path');
 const fs = require('fs');
 const { createStore } = require('./src/storage');
 const activation = require('./src/activation');
-const { buildContent } = require('./src/content');
-const { migrateProgress, sanitizeDailyGoal } = require('./src/progress');
+const { buildContent, createContentStore, unitOfWordId } = require('./src/content');
+const { migrateProgress, sanitizeDailyGoal, neededUnits } = require('./src/progress');
 const { getDeviceId } = require('./src/device');
 const { createUpdater } = require('./src/updater');
 
@@ -25,12 +25,33 @@ let mainWindow;
 // çevrimdışıyken veya Supabase'e ulaşılamadığında da uygulama açılır.
 const currentLicense = () => activation.getLicense(store, { deviceId, mode: config.activation.mode });
 
+// Gün paketli kanallar (YDT) açılışta okunur; ünite kanalları (YDS) için yalnızca manifest okunur,
+// ünite dosyaları gerektiğinde (contentStore.loadUnits) yüklenir.
 function loadContent() {
   const dataDir = path.join(__dirname, 'data');
   const manifest = JSON.parse(fs.readFileSync(path.join(dataDir, 'manifest.json'), 'utf8'));
-  const readPack = (entry) => JSON.parse(fs.readFileSync(path.join(dataDir, entry.file), 'utf8').replace(/^﻿/, ''));
-  const built = buildContent(manifest, readPack);
-  return { ...built, manifest };
+  const readFile = (rel) => JSON.parse(fs.readFileSync(path.join(dataDir, rel), 'utf8').replace(/^﻿/, ''));
+  const built = buildContent(manifest, (entry) => readFile(entry.file));
+  const units = createContentStore(manifest, readFile);
+  return { ...built, manifest, units };
+}
+
+// Arayüze gidecek veri: gün paketli kanallar + ünite dizini + bu ilerleme için gereken üniteler.
+function assembleData(progress) {
+  const base = content.data;
+  const data = {
+    words: { words: { ...base.words.words }, exams: { ...base.words.exams } },
+    questions: { sets: { ...base.questions.sets } }
+  };
+  const index = content.units.index();
+  Object.entries(index).forEach(([exam, idx]) => {
+    const maxUnit = idx.units.length ? idx.units[idx.units.length - 1].unit : 0;
+    const chunk = content.units.loadUnits(exam, neededUnits(progress, exam, unitOfWordId, maxUnit));
+    data.words.exams[exam] = { ...idx, unitData: chunk.units, failedUnits: chunk.failed };
+    Object.assign(data.words.words, chunk.words);
+    Object.assign(data.questions.sets, chunk.sets);
+  });
+  return data;
 }
 
 function createWindow() {
@@ -77,8 +98,9 @@ app.whenReady().then(() => {
   ipcMain.handle('app:init', () => {
     const license = currentLicense();
     let progress = store.read('progress.json', null);
+    const data = assembleData(progress);
     if (progress) {
-      const res = migrateProgress(progress, content.data, { dailyGoalOptions, defaultDailyGoal });
+      const res = migrateProgress(progress, data, { dailyGoalOptions, defaultDailyGoal });
       progress = res.progress;
       res.notes.forEach((n) => console.log('[ilerleme] ' + n));
       if (res.changed && license) store.write('progress.json', progress);
@@ -86,12 +108,23 @@ app.whenReady().then(() => {
     return {
       license,
       progress,
-      data: content.data,
+      data,
       dailyGoal: progress ? progress.dailyGoal : defaultDailyGoal,
       dailyGoalOptions,
       contentVersion: content.manifest.contentVersion,
       version: app.getVersion()
     };
+  });
+
+  // Tembel içerik yükleme (ünite kanalları).
+  ipcMain.handle('content:units', (_event, exam, nums) => {
+    if (typeof exam !== 'string' || !Array.isArray(nums)) return { words: {}, sets: {}, units: {}, failed: [], errors: [] };
+    return content.units.loadUnits(exam, nums.map(Number).filter(Number.isInteger).slice(0, 200));
+  });
+  ipcMain.handle('content:review', (_event, exam, type, index) => {
+    if (typeof exam !== 'string' || !['weekly', 'monthly'].includes(type)) return null;
+    const r = content.units.loadReview(exam, type, Number(index));
+    return r && r.ok ? r : null;
   });
 
   ipcMain.handle('license:activate', async (_event, rawKey) => {

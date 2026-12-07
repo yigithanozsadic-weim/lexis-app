@@ -11,14 +11,82 @@
 
   function examState(progress, exam) {
     if (!progress.exams[exam]) progress.exams[exam] = { dayIndex: 0, session: null, history: [] };
-    return progress.exams[exam];
+    const st = progress.exams[exam];
+    if (!Array.isArray(st.history)) st.history = [];
+    return st;
+  }
+
+  // ---------- Ünite kanalı (YDS) ----------
+  // Gün N: 10 kelime modunda 1 ünite, 20 kelime modunda ardışık 2 ünite. İlerleme tamamlanan ünite
+  // sayısıyla (unitIndex) tutulur; mod değişse de ünite atlanmaz veya tekrar edilmez.
+  const isUnitExam = (data, exam) => !!(data.words.exams[exam] && data.words.exams[exam].mode === 'units');
+
+  function unitIndexOf(st) {
+    if (!Number.isInteger(st.unitIndex)) st.unitIndex = Number(st.dayIndex) || 0;
+    return st.unitIndex;
+  }
+
+  function unitExists(data, exam, n) {
+    return data.words.exams[exam].units.some((u) => u.unit === n);
+  }
+
+  // Sıradaki günün üniteleri (yarım kalan gün varsa onunkiler). Boş dizi: içerik bitti.
+  function plannedUnits(data, progress, goal) {
+    const exam = progress.exam;
+    const st = examState(progress, exam);
+    if (st.session && Array.isArray(st.session.units)) return st.session.units;
+    const base = unitIndexOf(st);
+    const count = goal === 20 ? 2 : 1;
+    const out = [];
+    for (let n = base + 1; n <= base + count; n++) if (unitExists(data, exam, n)) out.push(n);
+    return out;
+  }
+
+  // Bir listeden n soru seçer: önce her kelimeyi en az bir kez kapsar, sonra sıradakilerle tamamlar; sıra korunur.
+  function pickCovering(list, n) {
+    const chosen = new Set();
+    const seen = new Set();
+    list.forEach((q, i) => {
+      if (chosen.size < n && q.target.some((t) => !seen.has(t))) { chosen.add(i); q.target.forEach((t) => seen.add(t)); }
+    });
+    for (let i = 0; i < list.length && chosen.size < n; i++) chosen.add(i);
+    return [...chosen].sort((a, b) => a - b).map((i) => list[i]);
+  }
+
+  // 20 kelime modu: iki ünitenin havuzundan dengeli seçim (25 = 13 + 12; 2. testte 12 + 13), tekrar havuzu birleşik.
+  function combinedSet(data, exam, units) {
+    const key = `${exam}-units-${units.join('-')}`;
+    if (data.questions.sets[key]) return key;
+    const parts = units.map((n) => data.questions.sets[data.words.exams[exam].unitData[n].questionSet]);
+    const [a, b] = parts;
+    data.questions.sets[key] = {
+      test1: [...pickCovering(a.test1, 13), ...pickCovering(b.test1, 12)],
+      test2: [...pickCovering(a.test2, 12), ...pickCovering(b.test2, 13)],
+      review: [...a.review, ...b.review]
+    };
+    return key;
   }
 
   // Günler takvime değil tamamlanan sete bağlıdır: araya gün girse de kaldığı yerden devam eder.
-  function currentDay(data, progress) {
+  // Ünite kanalında dönen gün: { day, dayNo, units, title, words, questionSet } ya da { loading: true, units }.
+  function currentDay(data, progress, goal) {
     const exam = data.words.exams[progress.exam];
     if (!exam) return null;
-    return exam.days[examState(progress, progress.exam).dayIndex] || null;
+    const st = examState(progress, progress.exam);
+    if (!isUnitExam(data, progress.exam)) return exam.days[st.dayIndex] || null;
+    const units = plannedUnits(data, progress, goal);
+    if (!units.length) return null;
+    if (units.some((n) => !exam.unitData[n])) return { loading: true, units };
+    const infos = units.map((n) => exam.unitData[n]);
+    const dayNo = st.session && st.session.dayNo ? st.session.dayNo : st.history.length + 1;
+    return {
+      day: dayNo,
+      dayNo,
+      units,
+      title: infos.map((u) => u.title).join(' · '),
+      words: infos.flatMap((u) => u.words),
+      questionSet: units.length === 1 ? infos[0].questionSet : combinedSet(data, progress.exam, units)
+    };
   }
 
   function dayWords(data, day, goal) {
@@ -29,8 +97,9 @@
     return data.questions.sets[day.questionSet];
   }
 
-  function newSession(dayIndex) {
-    return { dayIndex, stage: 'flashcards', cardIndex: 0, tests: {}, startedAt: new Date().toISOString() };
+  // extra (ünite kanalı): { units, dayNo }
+  function newSession(dayIndex, extra) {
+    return { dayIndex, stage: 'flashcards', cardIndex: 0, tests: {}, startedAt: new Date().toISOString(), ...(extra || {}) };
   }
 
   function startTest(session, key, ids) {
@@ -102,20 +171,135 @@
     return Object.keys(weights).sort((a, b) => weights[b] - weights[a]);
   }
 
-  function completeDay(progress, session, qmap) {
+  function completeDay(progress, session, qmap, wordCount) {
     const st = examState(progress, progress.exam);
     const summary = {};
+    const missed = new Set();
     ['test1', 'test2', 'review'].forEach((k) => {
-      if (session.tests[k]) summary[k] = score(session.tests[k], qmap);
+      if (!session.tests[k]) return;
+      summary[k] = score(session.tests[k], qmap);
+      missedIds(session.tests[k], qmap).forEach((id) => qmap[id].target.forEach((w) => missed.add(w)));
     });
-    st.history.push({ day: session.dayIndex + 1, completedAt: new Date().toISOString(), scores: summary });
-    st.dayIndex = session.dayIndex + 1;
+    const entry = { day: session.dayIndex + 1, completedAt: new Date().toISOString(), scores: summary };
+    if (Array.isArray(session.units)) {
+      // Ünite kanalı: dayIndex eski sürümlerle uyum için tamamlanan ünite sayısına eşit tutulur.
+      entry.day = session.dayNo || st.history.length + 1;
+      entry.units = session.units.slice();
+      entry.wordCount = wordCount;
+      entry.missed = [...missed];
+      st.unitIndex = unitIndexOf(st) + session.units.length;
+      st.dayIndex = st.unitIndex;
+    } else {
+      st.dayIndex = session.dayIndex + 1;
+    }
+    st.history.push(entry);
     st.session = null;
   }
 
+  // ---------- Haftalık / Aylık Genel Tekrar ----------
+  // Haftalık: son haftalık tekrardan bu yana 7 çalışma günü tamamlanınca açılır (içerik bittiyse
+  // tamamlanan günlerle daha erken açılır). Aylık: son aylık tekrardan bu yana 30 gün. Aylık öncelikli.
+  const REVIEW_RULES = { weekly: 7, monthly: 30 };
+  const CHECKPOINT_SIZE = 25;
+  const REVIEW_LABELS = { weekly: 'Haftalık', monthly: 'Aylık' };
+
+  function reviewState(st) {
+    if (!st.reviews) st.reviews = { weeklyDone: 0, monthlyDone: 0, lastWeeklyAt: 0, lastMonthlyAt: 0, log: [] };
+    return st.reviews;
+  }
+
+  // Bekleyen tekrar: { type, index, fromDay, toDay } ya da null.
+  function pendingReview(data, progress, goal) {
+    if (!isUnitExam(data, progress.exam)) return null;
+    const st = examState(progress, progress.exam);
+    if (st.reviewSession) return st.reviewSession;
+    if (st.session) return null; // yarım kalan gün önce bitirilir
+    const rv = reviewState(st);
+    const days = st.history.length;
+    const sinceMonth = days - rv.lastMonthlyAt;
+    if (sinceMonth >= REVIEW_RULES.monthly) return { type: 'monthly', index: rv.monthlyDone + 1, fromDay: rv.lastMonthlyAt + 1, toDay: days };
+    const sinceWeek = days - rv.lastWeeklyAt;
+    const contentFinished = plannedUnits(data, progress, goal).length === 0;
+    // İçerik bittiyse erken haftalık tekrar; ancak bu günler az önce aylık tekrarda kapsandıysa açılmaz.
+    const earlyWeekly = sinceWeek > 0 && contentFinished && days > rv.lastMonthlyAt;
+    if (sinceWeek >= REVIEW_RULES.weekly || earlyWeekly) {
+      return { type: 'weekly', index: rv.weeklyDone + 1, fromDay: rv.lastWeeklyAt + 1, toDay: days };
+    }
+    return null;
+  }
+
+  // Tekrarın kapsadığı üniteler ve o günlerde yanlış yapılan kelimeler (eski kayıtlarda gün = ünite).
+  function reviewScope(st, fromDay, toDay) {
+    const units = new Set();
+    const missed = new Set();
+    st.history.slice(fromDay - 1, toDay).forEach((h) => {
+      (Array.isArray(h.units) ? h.units : [h.day]).forEach((n) => units.add(n));
+      (h.missed || []).forEach((w) => missed.add(w));
+    });
+    return { units: [...units].sort((a, b) => a - b), missed: [...missed] };
+  }
+
+  // Küratörlü dosya yoksa: kapsanan ünitelerin tüm sorularından 2 x 25 tekrar etmeyen soru.
+  // Zor Kelimelerim ve o günlerde yanlış yapılan kelimeler önce ve iki kez seçilir; sonra diğer kelimeler sırayla.
+  function buildDynamicCheckpoints(data, exam, units, priorityWords) {
+    const byWord = {};
+    const order = [];
+    units.forEach((n) => {
+      const info = data.words.exams[exam].unitData[n];
+      const set = data.questions.sets[info.questionSet];
+      info.words.forEach((w) => { if (!byWord[w]) { byWord[w] = []; order.push(w); } });
+      ['review', 'test2', 'test1'].forEach((k) => set[k].forEach((q) => { const w = q.target[0]; if (byWord[w]) byWord[w].push(q.id); }));
+    });
+    const prio = order.filter((w) => priorityWords.includes(w));
+    const rest = order.filter((w) => !priorityWords.includes(w));
+    const used = new Set();
+    const picked = [];
+    const take = (w) => {
+      const id = (byWord[w] || []).find((q) => !used.has(q));
+      if (id && picked.length < CHECKPOINT_SIZE * 2) { used.add(id); picked.push(id); return true; }
+      return false;
+    };
+    // 1. tur: öncelikli kelimeler iki kez, diğerleri bir kez; sonra herkes sırayla, havuz bitene kadar.
+    prio.forEach((w) => { take(w); take(w); });
+    rest.forEach((w) => take(w));
+    let progressMade = true;
+    while (picked.length < CHECKPOINT_SIZE * 2 && progressMade) {
+      progressMade = false;
+      [...prio, ...rest].forEach((w) => { if (take(w)) progressMade = true; });
+    }
+    // Dengeli dağıtım: sırayla 1. ve 2. teste.
+    const cp1 = picked.filter((_, i) => i % 2 === 0);
+    const cp2 = picked.filter((_, i) => i % 2 === 1);
+    return { cp1, cp2 };
+  }
+
+  function newReviewSession(pending, scope, source, tests) {
+    return {
+      type: pending.type, index: pending.index, fromDay: pending.fromDay, toDay: pending.toDay,
+      units: scope.units, source, stage: 'overview', tests: {
+        cp1: { ids: tests.cp1, answers: {}, current: 0, finished: false },
+        cp2: { ids: tests.cp2, answers: {}, current: 0, finished: false }
+      }, startedAt: new Date().toISOString()
+    };
+  }
+
+  function completeReview(progress, qmap, skipped) {
+    const st = examState(progress, progress.exam);
+    const rs = st.reviewSession;
+    const rv = reviewState(st);
+    const scores = {};
+    if (!skipped) ['cp1', 'cp2'].forEach((k) => { if (rs.tests[k].finished) scores[k] = score(rs.tests[k], qmap); });
+    if (rs.type === 'monthly') { rv.monthlyDone = rs.index; rv.lastMonthlyAt = rs.toDay; }
+    else { rv.weeklyDone = rs.index; rv.lastWeeklyAt = rs.toDay; }
+    rv.log.push({ type: rs.type, index: rs.index, fromDay: rs.fromDay, toDay: rs.toDay, source: rs.source, skipped: !!skipped, completedAt: new Date().toISOString(), scores });
+    st.reviewSession = null;
+  }
+
   window.Study = {
-    STAGES, LETTERS, REVIEW_COUNT,
+    STAGES, LETTERS, REVIEW_COUNT, CHECKPOINT_SIZE, REVIEW_LABELS,
     defaultProgress, examState, currentDay, dayWords, questionSet, newSession, startTest,
-    questionMap, score, missedIds, mentionedWords, weakWeights, selectReview, weakWordList, completeDay
+    questionMap, score, missedIds, mentionedWords, weakWeights, selectReview, weakWordList, completeDay,
+    isUnitExam, plannedUnits, unitIndexOf, pickCovering,
+    reviewState, pendingReview, reviewScope, buildDynamicCheckpoints, newReviewSession, completeReview
   };
 })();

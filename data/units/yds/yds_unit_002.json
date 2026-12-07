@@ -1,9 +1,9 @@
 {
-  "day": 2,
+  "unitNumber": 2,
   "exam": "YDS",
-  "title": "YDS Gün 2 — Küresel Politika, Bilimsel Kanıt ve Akademik İlişkiler",
+  "title": "YDS Ünite 2 — Küresel Politika, Bilimsel Kanıt ve Akademik İlişkiler",
   "level": "C1-C2",
-  "dailyTarget": 10,
+  "wordCount": 10,
   "questionCounts": {
     "test1": 25,
     "test2": 25,

@@ -271,3 +271,29 @@ h1, h2, h3 { color: var(--navy); margin: 0; line-height: 1.25; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
 #toast-root { position: fixed; bottom: 24px; right: 24px; display: flex; flex-direction: column; gap: 8px; z-index: 60; }
 .toast { background: var(--navy); color: #fff; padding: 11px 16px; border-radius: 12px; box-shadow: var(--shadow); font-size: 14px; }
+
+/* Örnek cümleler (yeni ünitelerde 3 cümle) */
+.fc-examples { display: flex; flex-direction: column; gap: 10px; }
+.fc-examples .fc-example { position: relative; }
+.fc-examples .fc-example:has(.fc-ex-no) { padding-left: 46px; }
+.fc-ex-no {
+  position: absolute; left: 14px; top: 14px; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--petrol-soft); color: var(--petrol-dark); font-size: 12px; font-weight: 700;
+  display: grid; place-items: center;
+}
+
+/* Günlük hedef seçimi */
+.goal-card { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.seg button { cursor: pointer; white-space: nowrap; }
+
+/* Haftalık / Aylık genel tekrar */
+.rv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.rv-word { padding: 16px 18px; border-top: 3px solid transparent; }
+.rv-word.hard { border-top-color: #F2B66D; }
+.rv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.rv-term { font-size: 18px; font-weight: 700; color: var(--navy); }
+.rv-head .fc-pos { font-size: 13px; }
+.rv-star { border: none; background: transparent; font-size: 20px; line-height: 1; color: #E3A33B; cursor: pointer; padding: 2px 4px; }
+.rv-meaning { margin-top: 8px; font-weight: 600; color: var(--text); font-size: 14px; }
+.rv-syn { margin-top: 6px; color: var(--muted); font-size: 13px; }
+.tabs { flex-wrap: wrap; }

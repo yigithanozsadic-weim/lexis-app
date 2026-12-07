@@ -1,9 +1,9 @@
 {
-  "day": 1,
+  "unitNumber": 1,
   "exam": "YDS",
-  "title": "YDS Gün 1 — Akademik Analiz, Politika ve Bilimsel Metodoloji",
+  "title": "YDS Ünite 1 — Akademik Analiz, Politika ve Bilimsel Metodoloji",
   "level": "C1-C2",
-  "dailyTarget": 10,
+  "wordCount": 10,
   "questionCounts": {
     "test1": 25,
     "test2": 25,

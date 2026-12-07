@@ -1,11 +1,18 @@
 {
-  "schemaVersion": 1,
-  "contentVersion": "2026.12.06-2",
+  "schemaVersion": 2,
+  "contentVersion": "2026.12.07-1",
   "exams": {
     "YDS": {
-      "days": [
-        { "day": 1, "dailyTarget": 10, "file": "days/yds/day-01.json" },
-        { "day": 2, "dailyTarget": 10, "file": "days/yds/day-02.json" }
+      "mode": "units",
+      "unitSize": 10,
+      "units": [
+        { "unit": 1, "file": "units/yds/yds_unit_001.json", "title": "YDS Ünite 1 — Akademik Analiz, Politika ve Bilimsel Metodoloji" },
+        { "unit": 2, "file": "units/yds/yds_unit_002.json", "title": "YDS Ünite 2 — Küresel Politika, Bilimsel Kanıt ve Akademik İlişkiler" },
+        { "unit": 3, "file": "units/yds/yds_unit_003.json", "title": "YDS Ünite 3 — Politika Kısıtları, Bilimsel Denetim ve Akademik Dinamikler" },
+        { "unit": 4, "file": "units/yds/yds_unit_004.json", "title": "YDS Ünite 4 — Kurumsal Uzlaşı, Politika Müdahalesi ve Bilimsel Dönüşüm" }
+      ],
+      "reviews": [
+        { "type": "weekly", "index": 1, "file": "reviews/yds/yds_weekly_review_demo_u001_u004.json", "title": "YDS Haftalık Genel Tekrar & Kontrol Testleri (Ünite 1–4 Demo)" }
       ]
     },
     "YDT": {
