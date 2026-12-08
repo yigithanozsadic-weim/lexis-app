@@ -4,7 +4,8 @@
 //
 // Kaynak biçimi:
 //   words: [{ word, pos, turkish, synonyms, antonyms, collocations, register, examples: [[en, tr], ...] }]
-//   test1/test2/test3: [[hedefKelime, soruMetni, doğruŞık, [4 çeldirici], açıklamaTr], ...]
+//   test1/test2/test3: [[hedefKelime, soruMetni, doğruŞık, [4 çeldirici], açıklamaTr, (isteğe bağlı) ipucuTr], ...]
+// İpucu verilmezse uygulama kelimenin Türkçe anlamından ve zıt anlamlılarından otomatik ipucu üretir.
 // Soru metninde **kelime** varsa tip synonym_context, test3'te exam_mini, diğerlerinde context_cloze olur.
 // Doğru şıkkın harfi her testte A-E arasında dengeli ve sabit tohumla karıştırılarak atanır.
 // recycledWords: önceki ünitelerin kelimeleri soru metninde geçiyorsa otomatik doldurulur.
@@ -80,7 +81,7 @@ function build(spec) {
     const rows = spec[key] || [];
     const rand = rng(n * 1000 + stage);
     const slots = shuffle(Array.from({ length: Math.ceil(rows.length / 5) * 5 }, (_, i) => i % 5), rand).slice(0, rows.length);
-    tests[key] = rows.map(([target, question, correct, distractors, explanation], i) => {
+    tests[key] = rows.map(([target, question, correct, distractors, explanation, hint], i) => {
       const id = `${U}-s${stage}-q${pad2(i + 1)}`;
       const tid = idOf.get(String(target).toLowerCase());
       if (!tid) problems.push(`${id}: hedef kelime ünitede yok (${target})`);
@@ -107,6 +108,7 @@ function build(spec) {
         correctKey: LETTERS[ci],
         correctAnswer: correct,
         explanationTr: explanation,
+        ...(hint ? { hint } : {}),
         recycledWords: prior.filter((p) => p.re.test(plain)).map((p) => p.word),
         previewWords: [],
       };

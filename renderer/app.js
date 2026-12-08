@@ -32,7 +32,8 @@
     el.className = 'toast';
     el.textContent = msg;
     $toast.appendChild(el);
-    setTimeout(() => el.remove(), 2400);
+    setTimeout(() => el.classList.add('out'), 2150);
+    setTimeout(() => el.remove(), 2450);
   }
 
   function confirmModal(title, text, okLabel, onOk) {
@@ -315,7 +316,8 @@
     calendar: '<rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/>',
     flame: '<path d="M12 22c4 0 7-2.7 7-6.8 0-3.6-2.4-5.8-4.2-8.2-.5 2-1.6 3.2-2.8 3.6C12.6 7.2 11 4.3 8.6 2c.2 3.3-3.6 6.4-3.6 11.2C5 19.3 8 22 12 22z"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
-    play: '<path d="M7 4.5v15l12-7.5z"/>'
+    play: '<path d="M7 4.5v15l12-7.5z"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V16h5v-.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/>'
   };
   const icon = (name, cls) => `<svg class="ico ${cls || ''}" viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[name] || ''}</svg>`;
 
@@ -588,6 +590,47 @@
       </div>`;
   }
 
+  // ---------- İpucu ----------
+  // Sorunun kendi ipucu (hint) varsa o; yoksa hedef kelimenin Türkçe anlamından üretilir.
+  // Doğru şıkkı doğrudan söylemez: aranan anlamı ve varsa zıt anlamlı çeldiriciyi gösterir.
+  const POS_TR = { verb: 'fiil', noun: 'isim', adjective: 'sıfat', adverb: 'zarf' };
+  const posTr = (pos) => POS_TR[pos] || (/phrasal|phrase/i.test(pos || '') ? 'kalıp (phrasal verb)' : 'kelime');
+  function shortMeaning(m) {
+    const parts = [];
+    let cur = '';
+    let depth = 0;
+    for (const ch of String(m || '')) {
+      if (ch === '(') depth++;
+      if (ch === ')') depth = Math.max(0, depth - 1);
+      if ((ch === ',' || ch === ';') && depth === 0) { parts.push(cur); cur = ''; } else cur += ch;
+    }
+    parts.push(cur);
+    return parts.map((p) => p.trim()).filter(Boolean).slice(0, 2).join(', ');
+  }
+  const stem4 = (x) => String(x || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 4);
+  function hintFor(q) {
+    if (q.hint) return q.hint;
+    const ws = (q.target || []).map((id) => words()[id]).filter((w) => w && w.meaning);
+    const bold = /\*\*(.+?)\*\*/.exec(q.text || '');
+    const correct = q.options[q.answer];
+    const w = (bold && ws.find((x) => stem4(x.word) === stem4(bold[1]))) || ws.find((x) => stem4(x.word) === stem4(correct)) || ws[0];
+    const wrong = L.filter((l) => l !== q.answer);
+    if (!w) {
+      const h = [...String(q.id)].reduce((a, c) => a + c.charCodeAt(0), 0);
+      const a = wrong[h % 4];
+      const b = wrong[(h + 2) % 4];
+      return `“${q.options[a]}” ve “${q.options[b]}” şıklarını gönül rahatlığıyla eleyebilirsin.`;
+    }
+    const meaning = shortMeaning(w.meaning);
+    let text = bold
+      ? `Kalın yazılan kelime “${meaning}” anlamına geliyor. Şıklarda bu anlamı karşılayan kelimeyi ara.`
+      : `Boşluğa “${meaning}” anlamında bir ${posTr(w.pos)} gelmeli.`;
+    const ants = (w.antonyms || []).map((a) => String(a).toLowerCase());
+    const trap = wrong.find((l) => ants.includes(String(q.options[l]).toLowerCase()));
+    if (trap) text += ` “${q.options[trap]}” ise tam tersi anlama geliyor; onu eleyebilirsin.`;
+    return text;
+  }
+
   // ---------- Test ----------
   const TEST_TITLES = { test1: '1. Test', test2: '2. Test', review: 'Tekrar Testi', cp1: 'Kontrol Testi 1', cp2: 'Kontrol Testi 2' };
 
@@ -603,6 +646,7 @@
     const q = qmap[t.ids[t.current]];
     const chosen = t.answers[q.id];
     const answered = Object.keys(t.answers).length;
+    const hintOpen = !!(t.hints && t.hints[q.id]);
     return `
       <div class="page-head"><div><h1>${title}</h1><p>${subtitle}</p></div>
         <span class="badge badge-navy">${answered} / ${t.ids.length} cevaplandı</span></div>
@@ -610,13 +654,18 @@
       <div class="test-layout">
         <div>
           <div class="card question-card">
-            <div class="q-meta"><span class="badge">${esc(q.type)}</span><span class="muted">Soru ${t.current + 1} / ${t.ids.length}</span></div>
+            <div class="q-meta"><span class="badge">${esc(q.type)}</span>
+              <div class="q-meta-r"><span class="muted">Soru ${t.current + 1} / ${t.ids.length}</span>
+                <button class="btn btn-sm hint-btn ${hintOpen ? 'open' : ''}" data-action="hint" ${hintOpen ? 'disabled' : ''} title="İpucu (H)">${icon('bulb')}${hintOpen ? 'İpucu açık' : 'İpucu'}</button></div></div>
+            <div class="q-body">
             <div class="q-text">${qText(q.text)}</div>
+            ${hintOpen ? `<div class="hint-box">${icon('bulb')}<div><b>İpucu</b>${esc(hintFor(q))}</div></div>` : ''}
             <div class="options">
               ${L.map((letter) => `
                 <button class="option ${chosen === letter ? 'selected' : ''}" data-action="answer" data-letter="${letter}">
                   <span class="letter">${letter}</span><span class="otext">${esc(q.options[letter])}</span>
                 </button>`).join('')}
+            </div>
             </div>
             <div class="q-actions">
               <button class="btn btn-ghost" data-action="q-prev" ${t.current === 0 ? 'disabled' : ''}>← Önceki</button>
@@ -631,7 +680,7 @@
           <div class="nav-grid">
             ${t.ids.map((id, k) => `<button class="${t.answers[id] ? 'answered' : ''} ${k === t.current ? 'current' : ''}" data-action="q-go" data-index="${k}">${k + 1}</button>`).join('')}
           </div>
-          <div class="legend">Klavye: A–E ile şık seç, ← → ile gezin.</div>
+          <div class="legend">Klavye: A–E ile şık seç, ← → ile gezin, H ile ipucu al.</div>
           <button class="btn btn-primary" data-action="finish-test">Testi Bitir</button>
         </div>
       </div>`;
@@ -713,9 +762,11 @@
     const filter = S.ui.resultFilter;
     const shown = filter === 'wrong' ? missed : t.ids;
     const ctx = { qmap };
+    const hints = t.hints || {};
+    const hintCount = t.ids.filter((id) => hints[id]).length;
 
     return `
-      <div class="page-head"><div><h1>${title}</h1><p>Toplu sonuçlar ve hata analizi.</p></div></div>
+      <div class="page-head"><div><h1>${title}</h1><p>Toplu sonuçlar ve hata analizi.${hintCount ? ` ${hintCount} soruda ipucu kullandın.` : ''}</p></div></div>
       <div class="score-row">
         <div class="card score-box"><div class="stat-label">Başarı</div><div class="stat-value">%${sc.percent}</div></div>
         <div class="card score-box ok"><div class="stat-label">Doğru</div><div class="stat-value">${sc.correct}</div></div>
@@ -731,20 +782,20 @@
         ${missedWords.some((id) => !isHard(id)) ? `<button class="btn btn-soft btn-sm" data-action="add-hard-list" data-words="${missedWords.join(',')}">★ Tüm hatalı kelimeleri Zor Kelimelerim'e ekle (${missedWords.length})</button>` : ''}
       </div>
       <div class="review-list">
-        ${shown.length ? shown.map((id) => reviewItem(ctx.qmap[id], t.answers[id], t.ids.indexOf(id) + 1)).join('')
+        ${shown.length ? shown.map((id) => reviewItem(ctx.qmap[id], t.answers[id], t.ids.indexOf(id) + 1, hints[id])).join('')
           : '<div class="card empty-state"><div class="big">🎉</div><h3>Yanlışın yok</h3><p>Bu testteki tüm soruları doğru cevapladın.</p></div>'}
       </div>
       <div class="next-bar"><button class="btn btn-primary btn-lg" data-action="${next[0]}">${next[1]}</button></div>`;
   }
 
-  function reviewItem(q, chosen, no) {
+  function reviewItem(q, chosen, no, usedHint) {
     const status = !chosen ? 'empty' : chosen === q.answer ? 'ok' : 'bad';
     const statusText = { ok: 'Doğru', bad: 'Yanlış', empty: 'Boş' }[status];
     const cls = status === 'ok' ? '' : status === 'bad' ? 'wrong' : 'empty';
     const allHard = q.target.every(isHard);
     return `
       <div class="card review-item ${cls}">
-        <div class="ri-head"><span class="badge">${no}. soru · ${esc(q.type)}</span><span class="ri-status ${status}">${statusText}</span></div>
+        <div class="ri-head"><span class="badge">${no}. soru · ${esc(q.type)}</span>${usedHint ? `<span class="ri-hint">${icon('bulb')}İpucu kullanıldı</span>` : ''}<span class="ri-status ${status}">${statusText}</span></div>
         <div class="q-text q-text-sm">${qText(q.text)}</div>
         <div class="ri-options">
           ${L.map((l) => {
@@ -918,7 +969,17 @@
   }
 
   // ---------- Render ----------
+  // Tek seferlik geçiş animasyonu: render çağrısından önce anim('fwd') gibi ayarlanır.
+  // Sayfa değişimlerinde (scrollTop) varsayılan 'page'; yerinde güncellemelerde (şık seçimi vb.) animasyon yok.
+  let nextAnim = '';
+  const anim = (kind) => { nextAnim = kind; };
+  function applyAnim(scrollTop) {
+    $app.dataset.anim = nextAnim || (scrollTop ? 'page' : '');
+    nextAnim = '';
+  }
+
   function render(scrollTop) {
+    applyAnim(scrollTop);
     if (!S.license) { $app.innerHTML = viewActivation(); bindActivation(); return; }
     if (!S.progress.exam) { $app.innerHTML = viewExamSelect(); return; }
     const views = { home: viewHome, study: viewStudy, hard: viewHard, settings: viewSettings };
@@ -946,7 +1007,7 @@
     'switch-exam': (el) => {
       if (S.progress.exam === el.dataset.exam) return;
       S.progress.exam = el.dataset.exam; Study.examState(S.progress, S.progress.exam); save();
-      toast(`${el.dataset.exam} seçildi`); refresh();
+      toast(`${el.dataset.exam} seçildi`); anim('page'); refresh();
     },
     'set-goal': (el) => {
       const n = Number(el.dataset.goal);
@@ -969,7 +1030,7 @@
       st.session = Study.newSession(st.dayIndex, day.units ? { units: day.units, dayNo: day.dayNo } : undefined);
       save(); render(true);
     },
-    'rv-filter': (el) => { S.ui.reviewFilter = el.dataset.filter; render(); },
+    'rv-filter': (el) => { S.ui.reviewFilter = el.dataset.filter; anim('list'); render(); },
     'rv-go-cp1': () => { const rs = reviewSession(); rs.stage = 'cp1'; save(); render(true); },
     'rv-go-cp2': () => { const rs = reviewSession(); rs.stage = 'cp2'; S.ui.resultFilter = 'all'; save(); render(true); },
     'rv-complete': () => {
@@ -986,8 +1047,8 @@
     }),
     'toggle-hard': (el) => { toggleHard(el.dataset.word); render(); },
     'add-hard-list': (el) => { addHard(el.dataset.words.split(',')); render(); },
-    'card-prev': () => { const s = session(); if (s.cardIndex > 0) { s.cardIndex--; save(); render(); } },
-    'card-next': () => { const s = session(); s.cardIndex++; save(); render(); },
+    'card-prev': () => { const s = session(); if (s.cardIndex > 0) { s.cardIndex--; save(); anim('back'); render(); } },
+    'card-next': () => { const s = session(); s.cardIndex++; save(); anim('fwd'); render(); },
     'go-test1': () => {
       const ctx = dayContext(); const s = session();
       Study.startTest(s, 'test1', ctx.set.test1.map((q) => q.id)); s.stage = 'test1'; save(); render(true);
@@ -1011,14 +1072,30 @@
       const rv = unitMode() && Study.pendingReview(S.data, S.progress, S.dailyGoal);
       if (rv) toast(`${Study.REVIEW_LABELS[rv.type]} Genel Tekrar açıldı`);
     },
-    answer: (el) => { const a = activeTest(); if (!a) return; a.t.answers[a.t.ids[a.t.current]] = el.dataset.letter; save(); render(); },
-    'q-prev': () => { const a = activeTest(); if (a && a.t.current > 0) { a.t.current--; save(); render(); } },
-    'q-next': () => { const a = activeTest(); if (a && a.t.current < a.t.ids.length - 1) { a.t.current++; save(); render(); } },
-    'q-go': (el) => { const a = activeTest(); if (!a) return; a.t.current = Number(el.dataset.index); save(); render(); },
+    answer: (el) => {
+      const a = activeTest(); if (!a) return;
+      const id = a.t.ids[a.t.current];
+      if (a.t.answers[id] === el.dataset.letter) return;
+      a.t.answers[id] = el.dataset.letter; save(); anim('pick'); render();
+    },
+    hint: () => {
+      const a = activeTest(); if (!a) return;
+      const id = a.t.ids[a.t.current];
+      if (a.t.hints && a.t.hints[id]) return;
+      a.t.hints = { ...(a.t.hints || {}), [id]: true }; save(); anim('hint'); render();
+    },
+    'q-prev': () => { const a = activeTest(); if (a && a.t.current > 0) { a.t.current--; save(); anim('back'); render(); } },
+    'q-next': () => { const a = activeTest(); if (a && a.t.current < a.t.ids.length - 1) { a.t.current++; save(); anim('fwd'); render(); } },
+    'q-go': (el) => {
+      const a = activeTest(); if (!a) return;
+      const k = Number(el.dataset.index);
+      if (k === a.t.current) return;
+      anim(k > a.t.current ? 'fwd' : 'back'); a.t.current = k; save(); render();
+    },
     'finish-test': finishTest,
-    filter: (el) => { S.ui.resultFilter = el.dataset.filter; render(); },
-    'hard-prev': () => { S.ui.hardIndex = Math.max(0, S.ui.hardIndex - 1); render(); },
-    'hard-next': () => { S.ui.hardIndex++; render(); },
+    filter: (el) => { S.ui.resultFilter = el.dataset.filter; anim('list'); render(); },
+    'hard-prev': () => { if (S.ui.hardIndex > 0) { S.ui.hardIndex--; anim('back'); render(); } },
+    'hard-next': () => { S.ui.hardIndex++; anim('fwd'); render(); },
     'install-update': () => confirmModal(
       'Güncelleme Var',
       `Lexis App ${S.update.latest} indirilecek ve uygulama yeniden başlatılacak. Çalışmaların, Zor Kelimelerim listen ve lisansın korunur.`,
@@ -1040,6 +1117,7 @@
     if (activeTest()) {
       const k = e.key.toUpperCase();
       if (L.includes(k)) actions.answer({ dataset: { letter: k } });
+      else if (k === 'H') actions.hint();
       else if (e.key === 'ArrowRight') actions['q-next']();
       else if (e.key === 'ArrowLeft') actions['q-prev']();
     } else if (sess && sess.stage === 'flashcards') {
@@ -1059,9 +1137,10 @@
     S.progress = init.progress || Study.defaultProgress(init.dailyGoal);
     if (!S.progress.hardWords) S.progress.hardWords = [];
     S.progress.dailyGoal = S.dailyGoal;
-    render();
-    // Ünite kanalı: ana süreç gerekli üniteleri zaten gönderir; eksik kalan (ör. bekleyen tekrar) varsa yüklenir.
-    if (S.license) refresh();
+    // Ünite kanalı: ana süreç gerekli üniteleri zaten gönderir; eksik kalan (ör. bekleyen tekrar) varsa önce yüklenir.
+    // Tek çizim: açılış animasyonu ikinci bir render ile yarıda kesilmesin.
+    if (S.license && S.progress.exam) refresh(true).catch(() => render(true));
+    else render(true);
 
     window.lexis.onUpdate(applyUpdateState);
     window.lexis.getUpdate().then((u) => {

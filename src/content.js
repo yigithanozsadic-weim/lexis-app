@@ -86,7 +86,8 @@ function normalizeQuestion(q, problems) {
     options,
     answer: q.correctKey,
     explanation: q.explanationTr || q.explanation,
-    distractorNote: q.distractorNote
+    distractorNote: q.distractorNote,
+    hint: q.hint || q.hintTr
   };
   if (q.recycledWords) out.recycledWords = q.recycledWords;
   return out;
@@ -197,7 +198,8 @@ function adaptQuestion(q, idByWord, wordIds) {
     answer: q.answer,
     target: targetIds(q, idByWord, wordIds),
     explanation: q.explanation,
-    distractor: q.distractorNote || ''
+    distractor: q.distractorNote || '',
+    hint: q.hint || ''
   };
 }
 
@@ -208,6 +210,7 @@ function adaptWord(w, extra) {
     pos: w.pos,
     meaning: w.meaning_tr,
     synonyms: w.synonyms,
+    antonyms: w.antonyms || [],
     examples: w.examples,
     // Eski arayüz alanları (geriye dönük uyumluluk)
     example: w.examples[0] ? w.examples[0].en : '',
