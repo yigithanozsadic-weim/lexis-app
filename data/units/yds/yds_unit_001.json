@@ -22,8 +22,6 @@
         "lessen",
         "moderate"
       ],
-      "example_en": "Coastal wetland restoration projects are widely funded to mitigate the destructive impact of seasonal storm surges.",
-      "example_tr": "Kıyı sulak alan restorasyon projeleri, mevsimsel fırtına dalgalarının yıkıcı etkisini hafifletmek amacıyla yaygın olarak finanse edilmektedir.",
       "antonyms": [
         "exacerbate",
         "aggravate",
@@ -33,6 +31,20 @@
         "mitigate the risk",
         "mitigate the adverse effects",
         "mitigate climate change"
+      ],
+      "examples": [
+        {
+          "en": "Planting trees along the river can help mitigate the effects of floods.",
+          "tr": "Nehir boyunca ağaç dikmek, selin etkilerini hafifletmeye yardımcı olabilir."
+        },
+        {
+          "en": "The government introduced new measures to mitigate the impact of rising prices.",
+          "tr": "Hükümet, artan fiyatların etkisini azaltmak için yeni önlemler aldı."
+        },
+        {
+          "en": "Regular exercise may mitigate the negative effects of stress on health.",
+          "tr": "Düzenli egzersiz, stresin sağlık üzerindeki olumsuz etkilerini hafifletebilir."
+        }
       ]
     },
     {
@@ -46,8 +58,6 @@
         "degenerate",
         "degrade"
       ],
-      "example_en": "Diplomatic ties between the neighboring states began to deteriorate sharply following the dispute over maritime boundaries.",
-      "example_tr": "Komşu devletler arasındaki diplomatik bağlar, deniz sınırları konusundaki anlaşmazlığın ardından keskin bir şekilde kötüleşmeye başladı.",
       "antonyms": [
         "improve",
         "recover",
@@ -57,6 +67,20 @@
         "deteriorate rapidly",
         "deteriorating relations",
         "deteriorate in quality"
+      ],
+      "examples": [
+        {
+          "en": "The patient's condition began to deteriorate during the night.",
+          "tr": "Hastanın durumu gece boyunca kötüleşmeye başladı."
+        },
+        {
+          "en": "Relations between the two countries deteriorated after the border dispute.",
+          "tr": "İki ülke arasındaki ilişkiler, sınır anlaşmazlığından sonra bozuldu."
+        },
+        {
+          "en": "Old books deteriorate quickly if they are kept in damp rooms.",
+          "tr": "Eski kitaplar nemli odalarda tutulursa hızla bozulur."
+        }
       ]
     },
     {
@@ -70,8 +94,6 @@
         "validate",
         "corroborate"
       ],
-      "example_en": "Without longitudinal clinical trials, researchers cannot substantiate the claim that the supplement slows cognitive aging.",
-      "example_tr": "Uzunlamasına klinik deneyler olmadan araştırmacılar, takviyenin bilişsel yaşlanmayı yavaşlattığı iddiasını kanıtlayamaz.",
       "antonyms": [
         "disprove",
         "refute",
@@ -81,6 +103,20 @@
         "substantiate a claim",
         "substantiate with evidence",
         "substantiate a hypothesis"
+      ],
+      "examples": [
+        {
+          "en": "The scientist could not substantiate her claim with reliable data.",
+          "tr": "Bilim insanı iddiasını güvenilir verilerle kanıtlayamadı."
+        },
+        {
+          "en": "The police found no evidence to substantiate the rumours about the mayor.",
+          "tr": "Polis, belediye başkanı hakkındaki söylentileri doğrulayacak hiçbir kanıt bulamadı."
+        },
+        {
+          "en": "Further research is needed to substantiate these early findings.",
+          "tr": "Bu ilk bulguları doğrulamak için daha fazla araştırma gerekiyor."
+        }
       ]
     },
     {
@@ -94,8 +130,6 @@
         "pervasiveness",
         "dominance"
       ],
-      "example_en": "Epidemiological surveys published over the past decade highlight a steady increase in the prevalence of autoimmune disorders.",
-      "example_tr": "Son on yılda yayımlanan epidemiyolojik araştırmalar, otoimmün bozuklukların yaygınlığında istikrarlı bir artışa dikkat çekmektedir.",
       "antonyms": [
         "rarity",
         "scarcity",
@@ -105,6 +139,20 @@
         "high prevalence of",
         "rising prevalence",
         "prevalence rate"
+      ],
+      "examples": [
+        {
+          "en": "The prevalence of obesity among children has increased in recent years.",
+          "tr": "Çocuklar arasında obezitenin yaygınlığı son yıllarda arttı."
+        },
+        {
+          "en": "The study examined the prevalence of smoking in rural areas.",
+          "tr": "Çalışma, kırsal bölgelerde sigara kullanımının yaygınlığını inceledi."
+        },
+        {
+          "en": "The prevalence of online shopping has changed the way people spend money.",
+          "tr": "Çevrimiçi alışverişin yaygınlığı, insanların para harcama biçimini değiştirdi."
+        }
       ]
     },
     {
@@ -118,8 +166,6 @@
         "divergence",
         "conflict"
       ],
-      "example_en": "Auditors launched a formal review after detecting a notable discrepancy between reported exports and customs records.",
-      "example_tr": "Denetçiler, beyan edilen ihracat ile gümrük kayıtları arasında kayda değer bir tutarsızlık tespit ettikten sonra resmi bir inceleme başlattı.",
       "antonyms": [
         "consistency",
         "agreement",
@@ -129,6 +175,20 @@
         "a sharp discrepancy",
         "discrepancy between",
         "explain the discrepancy"
+      ],
+      "examples": [
+        {
+          "en": "There is a large discrepancy between the two reports.",
+          "tr": "İki rapor arasında büyük bir tutarsızlık var."
+        },
+        {
+          "en": "Auditors noticed a discrepancy between the sales figures and the bank records.",
+          "tr": "Denetçiler, satış rakamları ile banka kayıtları arasında bir uyuşmazlık fark etti."
+        },
+        {
+          "en": "The discrepancy between the wages of men and women is still a serious problem.",
+          "tr": "Kadın ve erkeklerin ücretleri arasındaki fark hâlâ ciddi bir sorundur."
+        }
       ]
     },
     {
@@ -142,8 +202,6 @@
         "adverse",
         "deleterious"
       ],
-      "example_en": "Prolonged exposure to fine particulate matter is known to be highly detrimental to both cardiovascular and respiratory health.",
-      "example_tr": "İnce partikül maddeye uzun süre maruz kalmanın hem kalp-damar hem de solunum sağlığına son derece zararlı olduğu bilinmektedir.",
       "antonyms": [
         "beneficial",
         "advantageous",
@@ -153,6 +211,20 @@
         "detrimental to health",
         "detrimental impact",
         "detrimental consequences"
+      ],
+      "examples": [
+        {
+          "en": "Smoking is detrimental to almost every organ in the body.",
+          "tr": "Sigara, vücuttaki neredeyse her organa zararlıdır."
+        },
+        {
+          "en": "Too much screen time can be detrimental to children's sleep.",
+          "tr": "Fazla ekran süresi, çocukların uykusu için zararlı olabilir."
+        },
+        {
+          "en": "The new tax may have a detrimental effect on small businesses.",
+          "tr": "Yeni vergi, küçük işletmeler üzerinde olumsuz bir etki yaratabilir."
+        }
       ]
     },
     {
@@ -166,8 +238,6 @@
         "equivocal",
         "obscure"
       ],
-      "example_en": "Because the wording of the bilateral treaty remained deliberately ambiguous, each government interpreted the security clause differently.",
-      "example_tr": "İkili antlaşmanın ifadesi kasıtlı olarak muğlak bırakıldığı için her hükümet güvenlik maddesini farklı yorumladı.",
       "antonyms": [
         "explicit",
         "lucid",
@@ -177,6 +247,20 @@
         "ambiguous wording",
         "remain ambiguous",
         "ambiguous results"
+      ],
+      "examples": [
+        {
+          "en": "The instructions were so ambiguous that nobody knew what to do.",
+          "tr": "Talimatlar o kadar belirsizdi ki kimse ne yapacağını bilmiyordu."
+        },
+        {
+          "en": "The minister gave an ambiguous answer to the journalist's question.",
+          "tr": "Bakan, gazetecinin sorusuna muğlak bir cevap verdi."
+        },
+        {
+          "en": "Some sentences are ambiguous because they can be understood in two ways.",
+          "tr": "Bazı cümleler iki şekilde anlaşılabildiği için belirsizdir."
+        }
       ]
     },
     {
@@ -190,8 +274,6 @@
         "markedly",
         "notably"
       ],
-      "example_en": "Switching from coal-fired boilers to geothermal district heating reduced municipal carbon emissions substantially within five years.",
-      "example_tr": "Kömür yakıtlı kazanlardan jeotermal bölgesel ısıtmaya geçilmesi, beş yıl içinde belediye karbon salınımını önemli ölçüde azalttı.",
       "antonyms": [
         "slightly",
         "marginally",
@@ -201,6 +283,20 @@
         "reduce substantially",
         "differ substantially",
         "increase substantially"
+      ],
+      "examples": [
+        {
+          "en": "The cost of living has risen substantially over the past year.",
+          "tr": "Geçen yıl boyunca hayat pahalılığı önemli ölçüde arttı."
+        },
+        {
+          "en": "The new design substantially reduces the car's fuel consumption.",
+          "tr": "Yeni tasarım, otomobilin yakıt tüketimini büyük oranda azaltıyor."
+        },
+        {
+          "en": "Her health improved substantially after the operation.",
+          "tr": "Ameliyattan sonra sağlığı önemli ölçüde düzeldi."
+        }
       ]
     },
     {
@@ -214,8 +310,6 @@
         "necessarily",
         "certainly"
       ],
-      "example_en": "Rapid demographic aging inevitably places mounting fiscal pressure on public pension and healthcare systems.",
-      "example_tr": "Hızlı demografik yaşlanma, kaçınılmaz olarak kamu emeklilik ve sağlık sistemleri üzerinde artan bir mali baskı oluşturmaktadır.",
       "antonyms": [
         "avoidably",
         "preventably"
@@ -224,6 +318,20 @@
         "inevitably lead to",
         "inevitably result in",
         "inevitably face"
+      ],
+      "examples": [
+        {
+          "en": "Rapid population growth inevitably puts pressure on water resources.",
+          "tr": "Hızlı nüfus artışı, kaçınılmaz olarak su kaynakları üzerinde baskı oluşturur."
+        },
+        {
+          "en": "Big changes inevitably cause some anxiety among employees.",
+          "tr": "Büyük değişiklikler, çalışanlar arasında ister istemez bir miktar kaygıya yol açar."
+        },
+        {
+          "en": "If you never check your work, mistakes will inevitably occur.",
+          "tr": "Yaptığın işi hiç kontrol etmezsen hatalar er geç ortaya çıkar."
+        }
       ]
     },
     {
@@ -237,8 +345,6 @@
         "explain",
         "clarify"
       ],
-      "example_en": "Small and medium-sized enterprises account for more than two-thirds of total private-sector employment across the region.",
-      "example_tr": "Küçük ve orta ölçekli işletmeler, bölge genelindeki toplam özel sektör istihdamının üçte ikisinden fazlasını oluşturmaktadır.",
       "antonyms": [
         "obscure",
         "confuse"
@@ -247,6 +353,20 @@
         "account for the majority",
         "account for the decline",
         "account for nearly half"
+      ],
+      "examples": [
+        {
+          "en": "Women account for nearly half of the country's workforce.",
+          "tr": "Kadınlar, ülkenin iş gücünün neredeyse yarısını oluşturuyor."
+        },
+        {
+          "en": "Scientists still cannot account for the sudden drop in bee numbers.",
+          "tr": "Bilim insanları arı sayısındaki ani düşüşü hâlâ açıklayamıyor."
+        },
+        {
+          "en": "Exports account for about thirty percent of the national income.",
+          "tr": "İhracat, millî gelirin yaklaşık yüzde otuzunu oluşturur."
+        }
       ]
     }
   ],

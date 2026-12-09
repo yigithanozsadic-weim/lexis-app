@@ -109,13 +109,13 @@ module.exports = {
 
   // [hedef, soru, doğru, [çeldiriciler], açıklama]
   test1: [
-    ['evaluate', 'Before approving the vaccine, regulators must carefully ---- the data gathered in all three phases of clinical trials.', 'evaluate', ['exacerbate', 'abolish', 'deteriorate', 'curb'],
+    ['evaluate', 'Before approving the vaccine, regulators must carefully ---- the data gathered in all three phases of clinical trials.', 'evaluate', ['exacerbate', 'disregard', 'fabricate', 'curb'],
       'Aşı onaylanmadan önce üç klinik deney aşamasındaki verilerin dikkatle \'değerlendirilmesi\' (evaluate) gerekir.'],
-    ['evaluate', 'Teachers were trained to ---- student performance through portfolios rather than relying exclusively on standardized tests.', 'evaluate', ['jeopardize', 'eradicate', 'hamper', 'entail'],
+    ['evaluate', 'Teachers were trained to ---- student performance through portfolios rather than relying exclusively on standardized tests.', 'evaluate', ['jeopardize', 'inflate', 'hamper', 'overlook'],
       'Öğretmenlerin öğrenci performansını yalnızca (exclusively) standart testlere dayanmadan portfolyolarla \'değerlendirmesi\' (evaluate) anlatılıyor.'],
     ['evaluate', 'A panel of independent experts was set up to ---- whether the intervention had substantially reduced childhood obesity.', 'evaluate', ['undermine', 'abolish', 'curb', 'deteriorate'],
       'Uzman kurulu, müdahalenin (intervention) çocukluk çağı obezitesini önemli ölçüde azaltıp azaltmadığını \'değerlendirmek\' (evaluate) için kurulmuştur; "whether" yapısı da bunu gerektirir.'],
-    ['devise', 'Faced with severe water shortages, local engineers managed to ---- an ingenious system for collecting and storing rainwater.', 'devise', ['deteriorate', 'undermine', 'jeopardize', 'abolish'],
+    ['devise', 'Faced with severe water shortages, local engineers managed to ---- an ingenious system for collecting and storing rainwater.', 'devise', ['dismantle', 'undermine', 'neglect', 'abolish'],
       'Su kıtlığı karşısında mühendislerin yağmur suyunu toplayan dâhiyane bir sistem \'tasarlaması\' (devise) anlamlıdır.'],
     ['devise', 'Economists have been asked to ---- a plan that would curb inflation without triggering a recession.', 'devise', ['exacerbate', 'eradicate', 'deteriorate', 'abolish'],
       'Enflasyonu dizginleyecek (curb) bir plan \'geliştirmek / hazırlamak\' (devise) istenmektedir; "devise a plan" kalıbı.'],

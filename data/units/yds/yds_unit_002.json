@@ -22,8 +22,6 @@
         "wipe out",
         "abolish"
       ],
-      "example_en": "Coordinated global immunization campaigns succeeded in helping health authorities eradicate smallpox by the late twentieth century.",
-      "example_tr": "Koordineli küresel aşılama kampanyaları, sağlık otoritelerinin yirminci yüzyılın sonlarına kadar çiçek hastalığının kökünü kazımasına yardımcı oldu.",
       "antonyms": [
         "preserve",
         "foster",
@@ -33,6 +31,20 @@
         "eradicate poverty",
         "eradicate a disease",
         "completely eradicate"
+      ],
+      "examples": [
+        {
+          "en": "Vaccination campaigns helped to eradicate smallpox around the world.",
+          "tr": "Aşılama kampanyaları, çiçek hastalığının dünya genelinde kökünün kazınmasına yardımcı oldu."
+        },
+        {
+          "en": "The government promised to eradicate poverty within ten years.",
+          "tr": "Hükümet, yoksulluğu on yıl içinde tamamen ortadan kaldırma sözü verdi."
+        },
+        {
+          "en": "It is very difficult to eradicate corruption in a short time.",
+          "tr": "Yolsuzluğun kökünü kısa sürede kazımak çok zordur."
+        }
       ]
     },
     {
@@ -46,8 +58,6 @@
         "risk",
         "compromise"
       ],
-      "example_en": "Unilateral tariff escalations could jeopardize decades of multilateral trade integration across the Pacific Rim.",
-      "example_tr": "Tek taraflı gümrük vergisi artışları, Pasifik Havzası boyunca onlarca yıllık çok taraflı ticaret entegrasyonunu tehlikeye atabilir.",
       "antonyms": [
         "safeguard",
         "protect",
@@ -57,6 +67,20 @@
         "jeopardize national security",
         "jeopardize the agreement",
         "jeopardize livelihoods"
+      ],
+      "examples": [
+        {
+          "en": "Missing too many classes could jeopardize your chances of passing the exam.",
+          "tr": "Çok fazla derse girmemek, sınavı geçme şansını tehlikeye atabilir."
+        },
+        {
+          "en": "A single mistake could jeopardize the safety of the whole team.",
+          "tr": "Tek bir hata, bütün ekibin güvenliğini riske sokabilir."
+        },
+        {
+          "en": "The strike may jeopardize the company's plans for next year.",
+          "tr": "Grev, şirketin gelecek yıla yönelik planlarını tehlikeye atabilir."
+        }
       ]
     },
     {
@@ -70,8 +94,6 @@
         "obstruct",
         "curb"
       ],
-      "example_en": "Fragmented railway standards and bureaucratic customs delays continue to hamper cross-border freight efficiency.",
-      "example_tr": "Parçalı demiryolu standartları ve bürokratik gümrük gecikmeleri, sınır ötesi yük taşımacılığı verimliliğini aksatmaya devam etmektedir.",
       "antonyms": [
         "facilitate",
         "expedite",
@@ -81,6 +103,20 @@
         "hamper recovery",
         "hamper economic growth",
         "severely hamper"
+      ],
+      "examples": [
+        {
+          "en": "Heavy snow hampered the rescue efforts in the mountains.",
+          "tr": "Yoğun kar, dağlardaki kurtarma çalışmalarını aksattı."
+        },
+        {
+          "en": "A lack of funding continues to hamper scientific research.",
+          "tr": "Fon eksikliği, bilimsel araştırmaları engellemeye devam ediyor."
+        },
+        {
+          "en": "Poor roads hamper trade between villages and cities.",
+          "tr": "Kötü yollar, köyler ile şehirler arasındaki ticareti güçleştirir."
+        }
       ]
     },
     {
@@ -94,8 +130,6 @@
         "shortage",
         "deficit"
       ],
-      "example_en": "Nutritional screenings revealed that chronic iodine deficiency remains a preventable cause of developmental delays in mountainous districts.",
-      "example_tr": "Beslenme taramaları, kronik iyot eksikliğinin dağlık bölgelerde gelişimsel gecikmelerin önlenebilir bir nedeni olmaya devam ettiğini ortaya koydu.",
       "antonyms": [
         "sufficiency",
         "abundance",
@@ -105,6 +139,20 @@
         "vitamin deficiency",
         "iron deficiency",
         "structural deficiency"
+      ],
+      "examples": [
+        {
+          "en": "Vitamin D deficiency is common in countries with little sunshine.",
+          "tr": "D vitamini eksikliği, az güneş alan ülkelerde yaygındır."
+        },
+        {
+          "en": "Iron deficiency can make people feel tired and weak.",
+          "tr": "Demir eksikliği, insanların kendilerini yorgun ve halsiz hissetmelerine yol açabilir."
+        },
+        {
+          "en": "The report pointed out several deficiencies in the safety system.",
+          "tr": "Rapor, güvenlik sistemindeki çeşitli eksikliklere dikkat çekti."
+        }
       ]
     },
     {
@@ -118,8 +166,6 @@
         "connotation",
         "inference"
       ],
-      "example_en": "Advances in autonomous weapon systems carry profound ethical and legal implications for international humanitarian law.",
-      "example_tr": "Otonom silah sistemlerindeki gelişmeler, uluslararası insancıl hukuk açısından derin etik ve hukuki sonuçlar taşımaktadır.",
       "antonyms": [
         "explicit statement",
         "irrelevance"
@@ -128,6 +174,20 @@
         "far-reaching implications",
         "policy implications",
         "ethical implications"
+      ],
+      "examples": [
+        {
+          "en": "The new law has serious implications for small businesses.",
+          "tr": "Yeni yasanın küçük işletmeler açısından ciddi sonuçları var."
+        },
+        {
+          "en": "Scientists are still discussing the implications of the discovery.",
+          "tr": "Bilim insanları keşfin olası sonuçlarını hâlâ tartışıyor."
+        },
+        {
+          "en": "The implication of his remark was that the plan would fail.",
+          "tr": "Sözlerindeki ima, planın başarısız olacağıydı."
+        }
       ]
     },
     {
@@ -141,8 +201,6 @@
         "believable",
         "conceivable"
       ],
-      "example_en": "Geophysicists proposed a plausible mechanism explaining how deep mantle plumes trigger sporadic volcanic eruptions far from plate boundaries.",
-      "example_tr": "Jeofizikçiler, derin manto sorguçlarının levha sınırlarından uzakta düzensiz volkanik patlamaları nasıl tetiklediğini açıklayan makul bir mekanizma önerdi.",
       "antonyms": [
         "implausible",
         "far-fetched",
@@ -152,6 +210,20 @@
         "a plausible explanation",
         "biologically plausible",
         "plausible scenario"
+      ],
+      "examples": [
+        {
+          "en": "Her explanation for being late sounded perfectly plausible.",
+          "tr": "Geç kalmasına dair açıklaması son derece makul görünüyordu."
+        },
+        {
+          "en": "Scientists have offered a plausible reason for the decline in fish numbers.",
+          "tr": "Bilim insanları, balık sayısındaki azalma için akla yatkın bir neden ileri sürdü."
+        },
+        {
+          "en": "The story was plausible, but the police still wanted evidence.",
+          "tr": "Hikâye inandırıcıydı ama polis yine de kanıt istedi."
+        }
       ]
     },
     {
@@ -165,8 +237,6 @@
         "crucial",
         "imperative"
       ],
-      "example_en": "Peer review remains an indispensable safeguard for maintaining methodological rigor in empirical scientific publishing.",
-      "example_tr": "Hakem değerlendirmesi, deneysel bilimsel yayıncılıkta metodolojik titizliği korumak için vazgeçilmez bir güvence olmaya devam etmektedir.",
       "antonyms": [
         "dispensable",
         "redundant",
@@ -176,6 +246,20 @@
         "indispensable tool",
         "indispensable component",
         "prove indispensable"
+      ],
+      "examples": [
+        {
+          "en": "A good dictionary is indispensable for language learners.",
+          "tr": "İyi bir sözlük, dil öğrenenler için vazgeçilmezdir."
+        },
+        {
+          "en": "Nurses play an indispensable role in every hospital.",
+          "tr": "Hemşireler her hastanede vazgeçilmez bir rol oynar."
+        },
+        {
+          "en": "For many people, the mobile phone has become indispensable.",
+          "tr": "Birçok insan için cep telefonu olmazsa olmaz hale geldi."
+        }
       ]
     },
     {
@@ -189,8 +273,6 @@
         "practically",
         "all but"
       ],
-      "example_en": "Before the invention of the printing press, hand-copied scholarly manuscripts were virtually inaccessible to ordinary citizens.",
-      "example_tr": "Matbaanın icadından önce, elle kopyalanan bilimsel el yazmaları sıradan vatandaşlar için neredeyse erişilemezdi.",
       "antonyms": [
         "hardly",
         "barely",
@@ -200,6 +282,20 @@
         "virtually impossible",
         "virtually identical",
         "virtually every"
+      ],
+      "examples": [
+        {
+          "en": "The old town was virtually destroyed by the earthquake.",
+          "tr": "Eski kasaba depremde neredeyse tamamen yıkıldı."
+        },
+        {
+          "en": "It is virtually impossible to learn a language without practice.",
+          "tr": "Pratik yapmadan bir dil öğrenmek neredeyse imkânsızdır."
+        },
+        {
+          "en": "Virtually all the students passed the final exam.",
+          "tr": "Öğrencilerin hemen hemen hepsi final sınavını geçti."
+        }
       ]
     },
     {
@@ -213,8 +309,6 @@
         "on the contrary",
         "oppositely"
       ],
-      "example_en": "Restrictive monetary policies tend to cool consumer inflation; conversely, prolonged interest rate cuts often stimulate household borrowing.",
-      "example_tr": "Sıkı para politikaları tüketici enflasyonunu soğutma eğilimindedir; aksine, uzun süreli faiz indirimleri genellikle hane halkı borçlanmasını teşvik eder.",
       "antonyms": [
         "similarly",
         "likewise",
@@ -223,6 +317,20 @@
       "collocations": [
         "conversely, when",
         "higher rates; conversely"
+      ],
+      "examples": [
+        {
+          "en": "Some people work better in the morning; conversely, others prefer to work at night.",
+          "tr": "Bazı insanlar sabahları daha iyi çalışır; öte yandan diğerleri gece çalışmayı tercih eder."
+        },
+        {
+          "en": "Higher prices reduce demand; conversely, lower prices usually increase it.",
+          "tr": "Yüksek fiyatlar talebi azaltır; tersine, düşük fiyatlar genellikle talebi artırır."
+        },
+        {
+          "en": "Exercise improves mood; conversely, a lack of activity can lead to depression.",
+          "tr": "Egzersiz ruh halini iyileştirir; aksine, hareketsizlik depresyona yol açabilir."
+        }
       ]
     },
     {
@@ -236,8 +344,6 @@
         "derive from",
         "result from"
       ],
-      "example_en": "Persistent teacher attrition in underserved districts appears to stem from heavy administrative workloads rather than salary levels alone.",
-      "example_tr": "Yetersiz hizmet alan bölgelerdeki kalıcı öğretmen kaybı, yalnızca maaş düzeylerinden ziyade ağır idari iş yükünden kaynaklanıyor görünmektedir.",
       "antonyms": [
         "lead to",
         "give rise to",
@@ -247,6 +353,20 @@
         "stem from a lack of",
         "primarily stem from",
         "stem directly from"
+      ],
+      "examples": [
+        {
+          "en": "Many health problems stem from an unhealthy diet.",
+          "tr": "Pek çok sağlık sorunu sağlıksız beslenmeden kaynaklanır."
+        },
+        {
+          "en": "Her interest in science stemmed from her childhood visits to museums.",
+          "tr": "Bilime olan ilgisi, çocukluğundaki müze ziyaretlerinden doğdu."
+        },
+        {
+          "en": "The conflict stems from a long dispute over land.",
+          "tr": "Çatışma, toprak konusundaki uzun bir anlaşmazlıktan kaynaklanıyor."
+        }
       ]
     }
   ],
@@ -889,7 +1009,7 @@
         "type": "context_cloze",
         "targetWordId": "yds-d2-w06",
         "targetWord": "plausible",
-        "stem": "Literary historians now view the newly discovered correspondence as ---- proof that the two poets exchanged drafts anonymously.",
+        "stem": "Given the newly discovered letters, literary historians now consider it ---- that the two poets exchanged drafts anonymously.",
         "options": {
           "A": "plausible",
           "B": "irrelevant",
@@ -898,7 +1018,7 @@
           "E": "barren"
         },
         "answer": "A",
-        "explanation": "Akla yatkın ve inandırıcı kanıt anlamında 'plausible' doğru sıfattır."
+        "explanation": "Yeni bulunan mektuplar ışığında iki şairin taslak alışverişi yapmış olması \"makul / akla yatkın\" (plausible) görülmektedir."
       },
       {
         "id": "yds-d2-s2-q14",

@@ -394,7 +394,7 @@
         "options": [
           {
             "key": "A",
-            "text": "deteriorate"
+            "text": "fabricate"
           },
           {
             "key": "B",
@@ -406,7 +406,7 @@
           },
           {
             "key": "D",
-            "text": "abolish"
+            "text": "disregard"
           },
           {
             "key": "E",
@@ -438,7 +438,7 @@
           },
           {
             "key": "C",
-            "text": "eradicate"
+            "text": "inflate"
           },
           {
             "key": "D",
@@ -446,7 +446,7 @@
           },
           {
             "key": "E",
-            "text": "entail"
+            "text": "overlook"
           }
         ],
         "correctIndex": 0,
@@ -507,7 +507,7 @@
         "options": [
           {
             "key": "A",
-            "text": "deteriorate"
+            "text": "dismantle"
           },
           {
             "key": "B",
@@ -515,7 +515,7 @@
           },
           {
             "key": "C",
-            "text": "jeopardize"
+            "text": "neglect"
           },
           {
             "key": "D",

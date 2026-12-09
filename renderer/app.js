@@ -14,7 +14,7 @@
     view: 'home',
     update: { phase: 'idle' },
     reviewQ: {}, // küratörlü tekrar soruları: 'weekly-1' -> { tests, qmap } | null (dosya yok -> dinamik)
-    ui: { activating: false, actMsg: null, actOk: false, keyDraft: '', examDraft: null, resultFilter: 'all', hardIndex: 0, reviewFilter: 'all' }
+    ui: { activating: false, actMsg: null, actOk: false, keyDraft: '', examDraft: null, resultFilter: 'all', hardIndex: 0, reviewFilter: 'all', wordsFilter: 'all' }
   };
 
   // ---------- Yardımcılar ----------
@@ -343,6 +343,7 @@
     const nav = [
       ['home', 'home', 'Ana Sayfa'],
       ['study', 'study', 'Günlük Çalışma'],
+      ['words', 'book', 'Kelime Listem'],
       ['hard', 'hard', 'Zor Kelimelerim', S.progress.hardWords.length],
       ['settings', 'settings', 'Ayarlar']
     ];
@@ -639,10 +640,10 @@
     const subtitle = key === 'review'
       ? 'Hâlâ zorlandığın kelimelere odaklanan 10 soru. Cevap anahtarı test sonunda gösterilir.'
       : `Günün ${ctx.words.length} kelimesini içeren ${t.ids.length} soru. Cevap anahtarı test sonunda gösterilir.`;
-    return testView(TEST_TITLES[key], subtitle, t, ctx.qmap);
+    return testView(TEST_TITLES[key], subtitle, t, ctx.qmap, true);
   }
 
-  function testView(title, subtitle, t, qmap) {
+  function testView(title, subtitle, t, qmap, canPeek) {
     const q = qmap[t.ids[t.current]];
     const chosen = t.answers[q.id];
     const answered = Object.keys(t.answers).length;
@@ -680,7 +681,8 @@
           <div class="nav-grid">
             ${t.ids.map((id, k) => `<button class="${t.answers[id] ? 'answered' : ''} ${k === t.current ? 'current' : ''}" data-action="q-go" data-index="${k}">${k + 1}</button>`).join('')}
           </div>
-          <div class="legend">Klavye: A–E ile şık seç, ← → ile gezin, H ile ipucu al.</div>
+          <div class="legend">Klavye: A–E ile şık seç, ← → ile gezin, H ile ipucu al${canPeek ? ', K ile kelimelere bak' : ''}.</div>
+          ${canPeek ? `<button class="btn btn-soft peek-btn" data-action="peek-words" title="Günün kelimeleri (K)">${icon('book')}Kelimelere Bak</button>` : ''}
           <button class="btn btn-primary" data-action="finish-test">Testi Bitir</button>
         </div>
       </div>`;
@@ -952,6 +954,121 @@
       </div>`;
   }
 
+  // ---------- Kelime Listem ----------
+  // Bir kelimenin liste kartı: anlam, eş anlamlılar ve açılır örnek cümleler.
+  function wordEntry(w, withStar) {
+    const ex = Array.isArray(w.examples) && w.examples.length ? w.examples : (w.example ? [{ en: w.example, tr: w.exampleTr }] : []);
+    const search = [w.word, w.meaning, ...(w.synonyms || [])].join(' ').toLocaleLowerCase('tr-TR');
+    return `
+      <div class="card rv-word wl-word ${isHard(w.id) ? 'hard' : ''}" data-search="${esc(search)}">
+        <div class="rv-head">
+          <div><div class="rv-term">${esc(w.word)}</div><div class="fc-pos">${esc(w.pos)}</div></div>
+          ${withStar ? `<button class="rv-star" data-action="toggle-hard" data-word="${w.id}" title="${isHard(w.id) ? 'Zor Kelimelerimden çıkar' : 'Zor Kelimelerime ekle'}">${isHard(w.id) ? '★' : '☆'}</button>` : ''}
+        </div>
+        <div class="rv-meaning">${esc(w.meaning)}</div>
+        <div class="rv-syn">${(w.synonyms || []).slice(0, 4).map(esc).join(' · ')}</div>
+        ${ex.length ? `<details class="wl-ex"><summary>Örnek cümleler (${ex.length})</summary>${ex.map((e) => `
+          <div class="wl-ex-item"><div class="en">${esc(e.en)}</div><div class="tr">${esc(e.tr)}</div></div>`).join('')}</details>` : ''}
+      </div>`;
+  }
+
+  // Testteyken günün kelimelerine göz atma penceresi (cevapları etkilemez).
+  function wordsModal(title, list) {
+    $modal.innerHTML = `
+      <div class="modal-backdrop">
+        <div class="card modal modal-wide">
+          <div class="modal-head"><h3>${esc(title)}</h3><button class="btn btn-ghost btn-sm" data-m="ok">Kapat</button></div>
+          <p>Kelimeleri hatırlamak için göz atabilirsin. Kapatınca teste kaldığın yerden devam edersin.</p>
+          <div class="modal-scroll"><div class="rv-grid">${list.map((w) => wordEntry(w, false)).join('')}</div></div>
+        </div>
+      </div>`;
+    const close = () => { $modal.innerHTML = ''; $modal.onclick = null; document.removeEventListener('keydown', onKey, true); };
+    const onKey = (e) => { if (e.key === 'Escape' || e.key.toUpperCase() === 'K') { e.stopPropagation(); close(); } };
+    document.addEventListener('keydown', onKey, true);
+    $modal.onclick = (e) => {
+      if (e.target.closest('[data-m]') || e.target.classList.contains('modal-backdrop')) close();
+    };
+  }
+
+  // Çalışılan (tamamlanan + yarım kalan) ünite ya da günler.
+  function studiedGroups() {
+    const st = examState();
+    if (unitMode()) {
+      // Üniteler sırayla çalışılır: tamamlanan ünite sayısı + yarım kalan günün üniteleri (eski kayıtlarda h.units olmayabilir).
+      const set = new Set();
+      const done = Study.unitIndexOf(st);
+      const known = (S.data.words.exams[S.progress.exam].units || []).map((u) => u.unit);
+      for (let n = 1; n <= done; n++) if (!known.length || known.includes(n)) set.add(n);
+      (st.history || []).forEach((h) => (h.units || []).forEach((u) => set.add(u)));
+      if (st.session) Study.plannedUnits(S.data, S.progress, S.dailyGoal).forEach((u) => set.add(u));
+      return [...set].sort((a, b) => a - b).map((u) => ({ key: 'u' + u, unit: u, label: `Ünite ${u}` }));
+    }
+    const exam = S.data.words.exams[S.progress.exam];
+    const last = st.dayIndex + (st.session ? 1 : 0);
+    return (exam.days || []).slice(0, last).map((d, i) => ({ key: 'd' + (i + 1), day: d, label: `Gün ${i + 1}` }));
+  }
+
+  function groupWords(g) {
+    if (g.unit != null) {
+      const ud = S.data.words.exams[S.progress.exam].unitData[g.unit];
+      return ud ? ud.words.map((id) => words()[id]).filter(Boolean) : [];
+    }
+    return Study.dayWords(S.data, g.day, S.dailyGoal);
+  }
+
+  function viewWords() {
+    const groups = studiedGroups().map((g) => ({ ...g, list: groupWords(g) })).filter((g) => g.list.length);
+    const head = `<div class="page-head"><div><h1>Kelime Listem</h1><p>Çalıştığın tüm kelimeler, anlamları ve örnek cümleleriyle.</p></div>${groups.length ? `<span class="badge">${groups.reduce((a, g) => a + g.list.length, 0)} kelime</span>` : ''}</div>`;
+    if (!groups.length) {
+      return `${head}<div class="card empty-state"><div class="big">${icon('book')}</div><h3>Listen şimdilik boş</h3>
+        <p>Günlük çalışmaya başladığında o günün kelimeleri burada birikmeye başlar.</p>
+        <button class="btn btn-primary" data-action="nav" data-view="study">Günlük Çalışmaya Git</button></div>`;
+    }
+    let f = S.ui.wordsFilter;
+    if (f !== 'all' && f !== 'hard' && !groups.some((g) => g.key === f)) f = S.ui.wordsFilter = 'all';
+    const shown = f === 'all' || f === 'hard' ? groups : groups.filter((g) => g.key === f);
+    const sections = shown.map((g) => {
+      const list = f === 'hard' ? g.list.filter((w) => isHard(w.id)) : g.list;
+      if (!list.length) return '';
+      const title = g.unit != null ? unitTitle(g.unit) : '';
+      return `<section class="wl-group"><div class="wl-group-head"><h3>${esc(g.label)}</h3>${title ? `<span class="card-meta">${esc(String(title).replace(/^.*?—\s*/, ''))}</span>` : ''}</div>
+        <div class="rv-grid">${list.map((w) => wordEntry(w, true)).join('')}</div></section>`;
+    }).join('');
+    return `${head}
+      <div class="toolbar">
+        <div class="tabs">
+          <button class="${f === 'all' ? 'active' : ''}" data-action="words-filter" data-filter="all">Tümü</button>
+          <button class="${f === 'hard' ? 'active' : ''}" data-action="words-filter" data-filter="hard">Zor</button>
+          ${groups.map((g) => `<button class="${f === g.key ? 'active' : ''}" data-action="words-filter" data-filter="${g.key}">${esc(g.label)}</button>`).join('')}
+        </div>
+        <input id="word-search" class="input wl-search" type="search" placeholder="Kelime, anlam ya da eş anlam ara…" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="wl-list">${sections || '<div class="card empty-state"><p>Bu filtrede kelime yok.</p></div>'}</div>
+      <div class="card empty-state is-hidden" id="word-none"><p>Aramana uyan kelime yok.</p></div>`;
+  }
+
+  // Arama: yeniden çizmeden kartları gizler (yazarken odak kaybolmasın).
+  function bindWordSearch() {
+    const input = document.getElementById('word-search');
+    if (!input) return;
+    input.value = S.ui.wordsQuery || '';
+    const apply = () => {
+      const q = input.value.trim().toLocaleLowerCase('tr-TR');
+      S.ui.wordsQuery = input.value;
+      let any = false;
+      document.querySelectorAll('.wl-group').forEach((sec) => {
+        let n = 0;
+        sec.querySelectorAll('.wl-word').forEach((c) => { const ok = !q || c.dataset.search.includes(q); c.classList.toggle('is-hidden', !ok); if (ok) n++; });
+        sec.classList.toggle('is-hidden', !n);
+        if (n) any = true;
+      });
+      const none = document.getElementById('word-none');
+      if (none) none.classList.toggle('is-hidden', any || !document.querySelector('.wl-group'));
+    };
+    input.addEventListener('input', apply);
+    apply();
+  }
+
   // ---------- Ayarlar ----------
   function viewSettings() {
     const lic = S.license;
@@ -982,12 +1099,13 @@
     applyAnim(scrollTop);
     if (!S.license) { $app.innerHTML = viewActivation(); bindActivation(); return; }
     if (!S.progress.exam) { $app.innerHTML = viewExamSelect(); return; }
-    const views = { home: viewHome, study: viewStudy, hard: viewHard, settings: viewSettings };
+    const views = { home: viewHome, study: viewStudy, words: viewWords, hard: viewHard, settings: viewSettings };
     const prev = document.getElementById('content');
     const keep = prev && !scrollTop ? prev.scrollTop : 0;
     $app.innerHTML = viewLayout(views[S.view]());
     const c = document.getElementById('content');
     if (c) c.scrollTop = keep;
+    if (S.view === 'words') bindWordSearch();
   }
 
   function bindActivation() {
@@ -1001,7 +1119,16 @@
 
   // ---------- Olaylar ----------
   const actions = {
-    nav: (el) => { S.view = el.dataset.view; render(true); },
+    nav: async (el) => {
+      S.view = el.dataset.view;
+      if (S.view === 'words' && unitMode()) await ensureUnits(studiedGroups().map((g) => g.unit)).catch(() => {});
+      render(true);
+    },
+    'words-filter': (el) => { S.ui.wordsFilter = el.dataset.filter; anim('list'); render(); },
+    'peek-words': () => {
+      const ctx = dayContext();
+      if (ctx) wordsModal(`Gün ${ctx.dayNo} kelimeleri`, ctx.words);
+    },
     'pick-exam': (el) => { S.ui.examDraft = el.dataset.exam; render(); },
     'confirm-exam': () => { S.progress.exam = S.ui.examDraft; Study.examState(S.progress, S.progress.exam); save(); S.view = 'home'; refresh(true); },
     'switch-exam': (el) => {
@@ -1118,6 +1245,7 @@
       const k = e.key.toUpperCase();
       if (L.includes(k)) actions.answer({ dataset: { letter: k } });
       else if (k === 'H') actions.hint();
+      else if (k === 'K' && session() && ['test1', 'test2', 'review'].includes(session().stage) && !(unitMode() && reviewSession())) actions['peek-words']();
       else if (e.key === 'ArrowRight') actions['q-next']();
       else if (e.key === 'ArrowLeft') actions['q-prev']();
     } else if (sess && sess.stage === 'flashcards') {
