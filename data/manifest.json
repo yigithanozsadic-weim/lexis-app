@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2026.12.08-1",
+  "contentVersion": "2026.12.09-2",
   "exams": {
     "YDS": {
       "mode": "units",
@@ -11,7 +11,11 @@
         { "unit": 3, "file": "units/yds/yds_unit_003.json", "title": "YDS Ünite 3 — Politika Kısıtları, Bilimsel Denetim ve Akademik Dinamikler" },
         { "unit": 4, "file": "units/yds/yds_unit_004.json", "title": "YDS Ünite 4 — Kurumsal Uzlaşı, Politika Müdahalesi ve Bilimsel Dönüşüm" },
         { "unit": 5, "file": "units/yds/yds_unit_005.json", "title": "YDS Ünite 5 — Araştırma Değerlendirmesi, Kamu Harcaması ve Yenilik" },
-        { "unit": 6, "file": "units/yds/yds_unit_006.json", "title": "YDS Ünite 6 — Etki, Sonuç ve Toplumsal Davranış" }
+        { "unit": 6, "file": "units/yds/yds_unit_006.json", "title": "YDS Ünite 6 — Etki, Sonuç ve Toplumsal Davranış" },
+        { "unit": 7, "file": "units/yds/yds_unit_007.json", "title": "YDS Ünite 7 — Sağlık, Risk ve Bilimsel Değerlendirme" },
+        { "unit": 8, "file": "units/yds/yds_unit_008.json", "title": "YDS Ünite 8 — Çevre Politikası, Düzenleme ve Ekosistemler" },
+        { "unit": 9, "file": "units/yds/yds_unit_009.json", "title": "YDS Ünite 9 — Toplum, Algı ve Araştırma Süreçleri" },
+        { "unit": 10, "file": "units/yds/yds_unit_010.json", "title": "YDS Ünite 10 — Ekonomi, Kriz ve Toparlanma" }
       ],
       "reviews": [
         { "type": "weekly", "index": 1, "file": "reviews/yds/yds_weekly_review_demo_u001_u004.json", "title": "YDS Haftalık Genel Tekrar & Kontrol Testleri (Ünite 1–4 Demo)" }

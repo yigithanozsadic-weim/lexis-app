@@ -1,0 +1,2562 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 7,
+  "dayMapping": {
+    "mode10": 7,
+    "mode20": 4,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 7 — Sağlık, Risk ve Bilimsel Değerlendirme",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u007-w01",
+      "word": "assess",
+      "pos": "verb",
+      "turkish": "değerlendirmek, ölçmek, tahmin etmek",
+      "synonyms": [
+        "evaluate",
+        "appraise",
+        "gauge",
+        "estimate"
+      ],
+      "antonyms": [
+        "ignore",
+        "overlook"
+      ],
+      "collocations": [
+        "assess the damage",
+        "assess the risk",
+        "assess the impact"
+      ],
+      "examples": [
+        {
+          "en": "Satellite images were used to assess the extent of the damage after the hurricane.",
+          "tr": "Kasırganın ardından hasarın boyutunu değerlendirmek için uydu görüntüleri kullanıldı."
+        },
+        {
+          "en": "The study assessed the impact of social media use on teenagers' self-esteem.",
+          "tr": "Çalışma, sosyal medya kullanımının gençlerin özsaygısı üzerindeki etkisini ölçtü."
+        },
+        {
+          "en": "Doctors need more information before they can assess whether surgery is necessary.",
+          "tr": "Doktorların ameliyatın gerekli olup olmadığını değerlendirebilmeleri için daha fazla bilgiye ihtiyaçları var."
+        }
+      ],
+      "sourceRegister": "Science / Education"
+    },
+    {
+      "id": "yds-u007-w02",
+      "word": "diagnose",
+      "pos": "verb",
+      "turkish": "teşhis etmek, tanı koymak; (sorunu) saptamak",
+      "synonyms": [
+        "identify",
+        "detect",
+        "determine",
+        "recognize"
+      ],
+      "antonyms": [
+        "misdiagnose",
+        "overlook"
+      ],
+      "collocations": [
+        "diagnose a disease",
+        "be diagnosed with",
+        "diagnose a problem"
+      ],
+      "examples": [
+        {
+          "en": "Her grandfather was diagnosed with diabetes at the age of sixty.",
+          "tr": "Büyükbabasına altmış yaşında diyabet teşhisi konuldu."
+        },
+        {
+          "en": "Artificial intelligence can help radiologists diagnose lung diseases more accurately.",
+          "tr": "Yapay zekâ, radyologların akciğer hastalıklarını daha doğru teşhis etmesine yardımcı olabilir."
+        },
+        {
+          "en": "The consultants were hired to diagnose the causes of the company's falling profits.",
+          "tr": "Danışmanlar, şirketin düşen kârlarının nedenlerini saptamak için işe alındı."
+        }
+      ],
+      "sourceRegister": "Medicine"
+    },
+    {
+      "id": "yds-u007-w03",
+      "word": "alter",
+      "pos": "verb",
+      "turkish": "değiştirmek, değişmek, (kısmen) farklılaştırmak",
+      "synonyms": [
+        "change",
+        "modify",
+        "adjust",
+        "transform"
+      ],
+      "antonyms": [
+        "preserve",
+        "maintain",
+        "retain"
+      ],
+      "collocations": [
+        "alter the course of",
+        "alter significantly",
+        "alter the balance"
+      ],
+      "examples": [
+        {
+          "en": "The invention of the printing press altered the course of European history.",
+          "tr": "Matbaanın icadı Avrupa tarihinin gidişatını değiştirdi."
+        },
+        {
+          "en": "Some medicines can alter the way the brain processes pain signals.",
+          "tr": "Bazı ilaçlar beynin ağrı sinyallerini işleme biçimini değiştirebilir."
+        },
+        {
+          "en": "The tailor altered the jacket so that it fitted him perfectly.",
+          "tr": "Terzi ceketi ona tam oturacak şekilde değiştirdi."
+        }
+      ],
+      "sourceRegister": "Science / History"
+    },
+    {
+      "id": "yds-u007-w04",
+      "word": "overcome",
+      "pos": "verb",
+      "turkish": "üstesinden gelmek, yenmek, aşmak",
+      "synonyms": [
+        "conquer",
+        "surmount",
+        "defeat",
+        "get over"
+      ],
+      "antonyms": [
+        "succumb to",
+        "surrender to",
+        "yield to"
+      ],
+      "collocations": [
+        "overcome obstacles",
+        "overcome a fear",
+        "overcome difficulties"
+      ],
+      "examples": [
+        {
+          "en": "Engineers had to overcome enormous technical challenges to build the tunnel under the sea.",
+          "tr": "Mühendisler denizin altındaki tüneli inşa etmek için büyük teknik zorlukların üstesinden gelmek zorunda kaldı."
+        },
+        {
+          "en": "With regular practice, most people can overcome their fear of public speaking.",
+          "tr": "Düzenli pratikle çoğu insan topluluk önünde konuşma korkusunu yenebilir."
+        },
+        {
+          "en": "The two countries overcame decades of hostility and signed a historic peace agreement.",
+          "tr": "İki ülke onlarca yıllık düşmanlığı aşarak tarihi bir barış anlaşması imzaladı."
+        }
+      ],
+      "sourceRegister": "Psychology / Society"
+    },
+    {
+      "id": "yds-u007-w05",
+      "word": "disorder",
+      "pos": "noun",
+      "turkish": "bozukluk, rahatsızlık; düzensizlik, karışıklık, kargaşa",
+      "synonyms": [
+        "illness",
+        "condition",
+        "disease",
+        "chaos"
+      ],
+      "antonyms": [
+        "order",
+        "health"
+      ],
+      "collocations": [
+        "mental disorder",
+        "sleep disorder",
+        "public disorder"
+      ],
+      "examples": [
+        {
+          "en": "Depression is one of the most widespread mental disorders in the modern world.",
+          "tr": "Depresyon, modern dünyadaki en yaygın ruhsal bozukluklardan biridir."
+        },
+        {
+          "en": "The disease is caused by a rare genetic disorder that affects the production of red blood cells.",
+          "tr": "Hastalık, kırmızı kan hücrelerinin üretimini etkileyen nadir bir genetik bozukluktan kaynaklanır."
+        },
+        {
+          "en": "The election results were followed by several days of public disorder in the capital.",
+          "tr": "Seçim sonuçlarını başkentte birkaç gün süren toplumsal kargaşa izledi."
+        }
+      ],
+      "sourceRegister": "Medicine / Society"
+    },
+    {
+      "id": "yds-u007-w06",
+      "word": "controversy",
+      "pos": "noun",
+      "turkish": "tartışma, anlaşmazlık, polemik",
+      "synonyms": [
+        "dispute",
+        "debate",
+        "argument",
+        "contention"
+      ],
+      "antonyms": [
+        "agreement",
+        "consensus",
+        "accord"
+      ],
+      "collocations": [
+        "cause controversy",
+        "spark controversy",
+        "a subject of controversy"
+      ],
+      "examples": [
+        {
+          "en": "The new tax on sugary drinks has caused controversy among food manufacturers.",
+          "tr": "Şekerli içeceklere getirilen yeni vergi, gıda üreticileri arasında tartışmaya neden oldu."
+        },
+        {
+          "en": "There is considerable controversy over the safety of the new pesticide.",
+          "tr": "Yeni tarım ilacının güvenliği konusunda ciddi bir tartışma var."
+        },
+        {
+          "en": "The referee's decision became a source of controversy that lasted for weeks.",
+          "tr": "Hakemin kararı haftalarca süren bir polemiğin kaynağı oldu."
+        }
+      ],
+      "sourceRegister": "Politics / Media"
+    },
+    {
+      "id": "yds-u007-w07",
+      "word": "beneficial",
+      "pos": "adjective",
+      "turkish": "yararlı, faydalı, olumlu etkisi olan",
+      "synonyms": [
+        "advantageous",
+        "helpful",
+        "favourable",
+        "useful"
+      ],
+      "antonyms": [
+        "harmful",
+        "detrimental",
+        "adverse"
+      ],
+      "collocations": [
+        "beneficial to/for",
+        "mutually beneficial",
+        "beneficial effect"
+      ],
+      "examples": [
+        {
+          "en": "Regular walking is beneficial to both physical and mental health.",
+          "tr": "Düzenli yürüyüş hem bedensel hem de ruhsal sağlık için yararlıdır."
+        },
+        {
+          "en": "Some bacteria are beneficial because they help us digest food.",
+          "tr": "Bazı bakteriler, besinleri sindirmemize yardımcı oldukları için faydalıdır."
+        },
+        {
+          "en": "The two companies signed a mutually beneficial agreement to share research facilities.",
+          "tr": "İki şirket, araştırma tesislerini ortak kullanmak için karşılıklı olarak yararlı bir anlaşma imzaladı."
+        }
+      ],
+      "sourceRegister": "Health / Economics"
+    },
+    {
+      "id": "yds-u007-w08",
+      "word": "hazardous",
+      "pos": "adjective",
+      "turkish": "tehlikeli, riskli, zararlı",
+      "synonyms": [
+        "dangerous",
+        "risky",
+        "perilous",
+        "unsafe"
+      ],
+      "antonyms": [
+        "safe",
+        "harmless"
+      ],
+      "collocations": [
+        "hazardous waste",
+        "hazardous materials",
+        "hazardous conditions"
+      ],
+      "examples": [
+        {
+          "en": "Hazardous waste from factories must be stored in specially designed containers.",
+          "tr": "Fabrikalardan çıkan tehlikeli atıklar özel olarak tasarlanmış kaplarda depolanmalıdır."
+        },
+        {
+          "en": "Fog made the journey across the mountains particularly hazardous.",
+          "tr": "Sis, dağların üzerinden geçen yolculuğu özellikle tehlikeli hale getirdi."
+        },
+        {
+          "en": "Long-term exposure to loud noise can be hazardous to your hearing.",
+          "tr": "Yüksek sese uzun süre maruz kalmak işitmeniz için zararlı olabilir."
+        }
+      ],
+      "sourceRegister": "Environment / Industry"
+    },
+    {
+      "id": "yds-u007-w09",
+      "word": "extensively",
+      "pos": "adverb",
+      "turkish": "kapsamlı biçimde, geniş ölçüde, yaygın olarak",
+      "synonyms": [
+        "widely",
+        "thoroughly",
+        "comprehensively",
+        "broadly"
+      ],
+      "antonyms": [
+        "narrowly",
+        "superficially",
+        "rarely"
+      ],
+      "collocations": [
+        "extensively studied",
+        "extensively used",
+        "travel extensively"
+      ],
+      "examples": [
+        {
+          "en": "The effects of caffeine on the human body have been extensively studied.",
+          "tr": "Kafeinin insan vücudu üzerindeki etkileri kapsamlı biçimde araştırılmıştır."
+        },
+        {
+          "en": "Plastic is used extensively in packaging because it is cheap and light.",
+          "tr": "Plastik, ucuz ve hafif olduğu için ambalajlamada yaygın olarak kullanılır."
+        },
+        {
+          "en": "The journalist has travelled extensively in Africa and the Middle East.",
+          "tr": "Gazeteci Afrika ve Orta Doğu'da geniş çaplı seyahatler yapmıştır."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u007-w10",
+      "word": "lead to",
+      "pos": "phrasal verb",
+      "turkish": "yol açmak, neden olmak, sonuçlanmak",
+      "synonyms": [
+        "cause",
+        "result in",
+        "bring about",
+        "give rise to"
+      ],
+      "antonyms": [
+        "prevent",
+        "avert"
+      ],
+      "collocations": [
+        "lead to an increase in",
+        "lead to the discovery of",
+        "inevitably lead to"
+      ],
+      "examples": [
+        {
+          "en": "A diet high in salt can lead to high blood pressure.",
+          "tr": "Tuzu yüksek bir beslenme yüksek tansiyona yol açabilir."
+        },
+        {
+          "en": "The accidental observation led to the discovery of penicillin.",
+          "tr": "Tesadüfi gözlem penisilinin keşfiyle sonuçlandı."
+        },
+        {
+          "en": "Rising unemployment often leads to an increase in crime.",
+          "tr": "Artan işsizlik çoğu zaman suç oranında bir artışa neden olur."
+        }
+      ],
+      "sourceRegister": "Academic"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u007-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "context_cloze",
+        "question": "Insurance companies use detailed questionnaires to ---- the health risks of each new customer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "neglect"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "eradicate"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "assess"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "assess",
+        "explanationTr": "Sigorta şirketleri her yeni müşterinin sağlık risklerini 'değerlendirmek' (assess the risk) için ayrıntılı anketler kullanır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "context_cloze",
+        "question": "Teachers ---- students' writing skills through a combination of essays, presentations and short tests.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assess"
+          },
+          {
+            "key": "B",
+            "text": "jeopardize"
+          },
+          {
+            "key": "C",
+            "text": "exacerbate"
+          },
+          {
+            "key": "D",
+            "text": "undermine"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "assess",
+        "explanationTr": "Öğretmenler öğrencilerin yazma becerilerini çeşitli yöntemlerle 'ölçer / değerlendirir' (assess).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "context_cloze",
+        "question": "It is still too early to ---- the full economic damage caused by last week's floods.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assess"
+          },
+          {
+            "key": "B",
+            "text": "boost"
+          },
+          {
+            "key": "C",
+            "text": "enable"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "devise"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "assess",
+        "explanationTr": "Sellerin yol açtığı ekonomik hasarı 'değerlendirmek / tahmin etmek' (assess the damage) için henüz çok erken.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "context_cloze",
+        "question": "Using a simple blood test, doctors can now ---- certain types of cancer at a very early stage.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "diagnose"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "diagnose",
+        "explanationTr": "Basit bir kan testiyle bazı kanser türleri çok erken evrede 'teşhis edilebilir' (diagnose).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "context_cloze",
+        "question": "Children who are ---- with dyslexia early tend to receive more effective support at school.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fostered"
+          },
+          {
+            "key": "B",
+            "text": "boosted"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "allocated"
+          },
+          {
+            "key": "E",
+            "text": "conveyed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "diagnosed",
+        "explanationTr": "\"Be diagnosed with\" (... teşhisi konmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "context_cloze",
+        "question": "Mechanics use computer software to ---- faults in the engines of modern cars.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "boost"
+          },
+          {
+            "key": "C",
+            "text": "foster"
+          },
+          {
+            "key": "D",
+            "text": "enable"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "diagnose",
+        "explanationTr": "Tamirciler motor arızalarını 'saptamak' (diagnose a problem) için yazılım kullanır; fiil tıp dışında da kullanılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "context_cloze",
+        "question": "The discovery of the fossil forced scientists to ---- their theory about when birds first appeared.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "hamper"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "alter"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "alter",
+        "explanationTr": "Fosil keşfi bilim insanlarını kuşların ortaya çıkışına dair kuramlarını 'değiştirmeye' (alter) zorladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "context_cloze",
+        "question": "Even small changes in ocean temperature can ---- the migration routes of whales.",
+        "options": [
+          {
+            "key": "A",
+            "text": "substantiate"
+          },
+          {
+            "key": "B",
+            "text": "allocate"
+          },
+          {
+            "key": "C",
+            "text": "alter"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "devise"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "alter",
+        "explanationTr": "Okyanus sıcaklığındaki küçük değişimler bile balinaların göç yollarını 'değiştirebilir' (alter).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "context_cloze",
+        "question": "The company refused to ---- the terms of the contract, even after months of negotiations.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicate"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "foster"
+          },
+          {
+            "key": "D",
+            "text": "alter"
+          },
+          {
+            "key": "E",
+            "text": "mitigate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "alter",
+        "explanationTr": "Şirket aylarca süren müzakerelere rağmen sözleşme şartlarını 'değiştirmeyi' (alter) reddetti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "context_cloze",
+        "question": "With the help of a therapist, she gradually managed to ---- her fear of flying.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "overcome"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "overcome",
+        "explanationTr": "\"Overcome a fear\" (bir korkuyu yenmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "context_cloze",
+        "question": "The team had to ---- several technical obstacles before the satellite could finally be launched.",
+        "options": [
+          {
+            "key": "A",
+            "text": "enable"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "overcome"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "overcome",
+        "explanationTr": "Uydu fırlatılmadan önce ekip birkaç teknik engelin 'üstesinden gelmek' (overcome obstacles) zorunda kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "context_cloze",
+        "question": "Many immigrants work hard to ---- language barriers and build a new life abroad.",
+        "options": [
+          {
+            "key": "A",
+            "text": "foster"
+          },
+          {
+            "key": "B",
+            "text": "allocate"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "overcome"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "overcome",
+        "explanationTr": "Göçmenler dil engellerini 'aşmak' (overcome barriers) için çok çalışır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "context_cloze",
+        "question": "Insomnia is a common sleep ---- that affects millions of adults worldwide.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "expenditure"
+          },
+          {
+            "key": "D",
+            "text": "innovation"
+          },
+          {
+            "key": "E",
+            "text": "disorder"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "disorder",
+        "explanationTr": "\"Sleep disorder\" (uyku bozukluğu) kalıbı: uykusuzluk yaygın bir uyku 'bozukluğudur'.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "context_cloze",
+        "question": "Researchers believe that genetic factors play a role in many eating ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disorders"
+          },
+          {
+            "key": "B",
+            "text": "expenditures"
+          },
+          {
+            "key": "C",
+            "text": "interventions"
+          },
+          {
+            "key": "D",
+            "text": "innovations"
+          },
+          {
+            "key": "E",
+            "text": "incentives"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "disorders",
+        "explanationTr": "\"Eating disorders\" (yeme bozuklukları) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "context_cloze",
+        "question": "The decision to build a new airport near the nature reserve caused considerable ---- among local residents.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "controversy"
+          },
+          {
+            "key": "D",
+            "text": "deficiency"
+          },
+          {
+            "key": "E",
+            "text": "innovation"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "controversy",
+        "explanationTr": "\"Cause controversy\" (tartışmaya yol açmak): doğal alan yakınına havalimanı kararı 'tartışma' yarattı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "context_cloze",
+        "question": "The use of animals in medical research remains a subject of intense ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "controversy"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "deficiency"
+          },
+          {
+            "key": "D",
+            "text": "expenditure"
+          },
+          {
+            "key": "E",
+            "text": "prevalence"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "controversy",
+        "explanationTr": "\"A subject of controversy\" (tartışma konusu) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "context_cloze",
+        "question": "The minister resigned after weeks of ---- over his handling of the budget crisis.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficiency"
+          },
+          {
+            "key": "B",
+            "text": "controversy"
+          },
+          {
+            "key": "C",
+            "text": "prevalence"
+          },
+          {
+            "key": "D",
+            "text": "innovation"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "controversy",
+        "explanationTr": "Bakan, bütçe krizini yönetimiyle ilgili haftalarca süren 'tartışmanın' (controversy over) ardından istifa etti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "context_cloze",
+        "question": "Moderate exercise is ---- for people of all ages, even those with chronic health conditions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "unprecedented"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "beneficial",
+        "explanationTr": "Ölçülü egzersiz her yaştan insan için 'yararlıdır' (beneficial for).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "context_cloze",
+        "question": "The trade agreement proved ---- to both countries, increasing exports by nearly a third.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stringent"
+          },
+          {
+            "key": "B",
+            "text": "ambiguous"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "beneficial"
+          },
+          {
+            "key": "E",
+            "text": "plausible"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "beneficial",
+        "explanationTr": "İhracatı neredeyse üçte bir artıran anlaşma iki ülke için de 'faydalı' (beneficial to) oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "context_cloze",
+        "question": "Workers handling ---- chemicals must wear protective clothing at all times.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "plausible"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "beneficial"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "hazardous",
+        "explanationTr": "Koruyucu giysi gerektiren kimyasallar 'tehlikeli' (hazardous) kimyasallardır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "context_cloze",
+        "question": "Heavy snow has made driving conditions extremely ---- on mountain roads.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "indispensable"
+          },
+          {
+            "key": "D",
+            "text": "feasible"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "hazardous",
+        "explanationTr": "Yoğun kar dağ yollarında sürüş koşullarını son derece 'tehlikeli' (hazardous) hale getirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "context_cloze",
+        "question": "The new drug has been ---- tested in clinical trials involving more than twenty thousand patients.",
+        "options": [
+          {
+            "key": "A",
+            "text": "extensively"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "scarcely"
+          },
+          {
+            "key": "D",
+            "text": "reluctantly"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "extensively",
+        "explanationTr": "Yirmi binden fazla hastayı kapsayan denemeler ilacın 'kapsamlı biçimde' (extensively) test edildiğini gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "context_cloze",
+        "question": "The author travelled ---- throughout Asia before writing her award-winning book on regional cuisine.",
+        "options": [
+          {
+            "key": "A",
+            "text": "invariably"
+          },
+          {
+            "key": "B",
+            "text": "relatively"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "extensively"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "extensively",
+        "explanationTr": "\"Travel extensively\" (geniş çaplı seyahat etmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "context_cloze",
+        "question": "A lack of sleep can ---- serious problems with concentration and memory.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "lead to"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "make up"
+          },
+          {
+            "key": "E",
+            "text": "rule out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "lead to",
+        "explanationTr": "Uykusuzluk dikkat ve hafıza sorunlarına 'yol açabilir' (lead to). 'Stem from' ters yönlüdür (... -den kaynaklanmak).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "context_cloze",
+        "question": "The investigation that began with a minor complaint eventually ---- the resignation of the entire board.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ruled out"
+          },
+          {
+            "key": "B",
+            "text": "made up"
+          },
+          {
+            "key": "C",
+            "text": "stemmed from"
+          },
+          {
+            "key": "D",
+            "text": "dispensed with"
+          },
+          {
+            "key": "E",
+            "text": "led to"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "led to",
+        "explanationTr": "Küçük bir şikâyetle başlayan soruşturma sonunda tüm yönetimin istifasıyla 'sonuçlandı' (led to).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u007-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "synonym_context",
+        "question": "In the sentence 'Experts were called in to **assess** the damage caused by the earthquake,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ignore"
+          },
+          {
+            "key": "B",
+            "text": "repair"
+          },
+          {
+            "key": "C",
+            "text": "cause"
+          },
+          {
+            "key": "D",
+            "text": "report"
+          },
+          {
+            "key": "E",
+            "text": "evaluate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "evaluate",
+        "explanationTr": "'Assess' (değerlendirmek) ile 'evaluate' eş anlamlıdır; 'ignore' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "context_cloze",
+        "question": "Before lending money, banks ---- the ability of applicants to repay their loans.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicate"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "assess"
+          },
+          {
+            "key": "D",
+            "text": "exacerbate"
+          },
+          {
+            "key": "E",
+            "text": "jeopardize"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "assess",
+        "explanationTr": "Bankalar kredi vermeden önce başvuranların geri ödeme gücünü 'değerlendirir' (assess).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "synonym_context",
+        "question": "In the sentence 'The disease is difficult to **diagnose** because its symptoms resemble those of the common flu,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "treat"
+          },
+          {
+            "key": "B",
+            "text": "identify"
+          },
+          {
+            "key": "C",
+            "text": "prevent"
+          },
+          {
+            "key": "D",
+            "text": "cure"
+          },
+          {
+            "key": "E",
+            "text": "spread"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "identify",
+        "explanationTr": "'Diagnose' (teşhis etmek) ile 'identify' (tanımlamak, saptamak) eş anlamlıdır; 'cure' ve 'treat' tedaviyle ilgilidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "context_cloze",
+        "question": "More than half of the patients had been ---- incorrectly before they were referred to a specialist.",
+        "options": [
+          {
+            "key": "A",
+            "text": "boosted"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "conveyed"
+          },
+          {
+            "key": "E",
+            "text": "fostered"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "diagnosed",
+        "explanationTr": "Hastaların yarısından fazlasına uzmana yönlendirilmeden önce yanlış 'teşhis konmuştu' (diagnosed incorrectly).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "synonym_context",
+        "question": "In the sentence 'The architect agreed to **alter** the design so that the building would receive more natural light,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abandon"
+          },
+          {
+            "key": "B",
+            "text": "present"
+          },
+          {
+            "key": "C",
+            "text": "copy"
+          },
+          {
+            "key": "D",
+            "text": "approve"
+          },
+          {
+            "key": "E",
+            "text": "modify"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "modify",
+        "explanationTr": "'Alter' (değiştirmek) ile 'modify' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "context_cloze",
+        "question": "Climate change is expected to ---- the distribution of many plant and animal species.",
+        "options": [
+          {
+            "key": "A",
+            "text": "alter"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "allocate"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "devise"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "alter",
+        "explanationTr": "İklim değişikliğinin birçok türün dağılımını 'değiştirmesi' (alter) beklenmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "synonym_context",
+        "question": "In the sentence 'The small company **overcame** enormous financial difficulties to become a market leader,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reported"
+          },
+          {
+            "key": "B",
+            "text": "ignored"
+          },
+          {
+            "key": "C",
+            "text": "conquered"
+          },
+          {
+            "key": "D",
+            "text": "exaggerated"
+          },
+          {
+            "key": "E",
+            "text": "caused"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "conquered",
+        "explanationTr": "'Overcome' (üstesinden gelmek) ile 'conquer' (yenmek) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "context_cloze",
+        "question": "International cooperation will be essential if we are to ---- the challenges posed by future pandemics.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overcome"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "foster"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "overcome",
+        "explanationTr": "Gelecekteki salgınların yarattığı zorlukların 'üstesinden gelmek' (overcome challenges) için uluslararası iş birliği şarttır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "synonym_context",
+        "question": "In the sentence 'Anxiety is one of the most common mental **disorders** among teenagers,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abilities"
+          },
+          {
+            "key": "B",
+            "text": "illnesses"
+          },
+          {
+            "key": "C",
+            "text": "habits"
+          },
+          {
+            "key": "D",
+            "text": "theories"
+          },
+          {
+            "key": "E",
+            "text": "benefits"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "illnesses",
+        "explanationTr": "'Disorder' (bozukluk, rahatsızlık) burada 'illness' (hastalık) anlamındadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "context_cloze",
+        "question": "Some researchers argue that excessive screen time may contribute to attention ---- in young children.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disorders"
+          },
+          {
+            "key": "B",
+            "text": "incentives"
+          },
+          {
+            "key": "C",
+            "text": "innovations"
+          },
+          {
+            "key": "D",
+            "text": "expenditures"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "disorders",
+        "explanationTr": "\"Attention disorders\" (dikkat bozuklukları): aşırı ekran süresinin bu bozukluklara katkıda bulunabileceği tartışılıyor.",
+        "recycledWords": [
+          "excessive"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "context_cloze",
+        "question": "After the riot, police were deployed to prevent further public ---- in the city centre.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "innovation"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "expenditure"
+          },
+          {
+            "key": "E",
+            "text": "disorder"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "disorder",
+        "explanationTr": "\"Public disorder\" (toplumsal kargaşa): kelimenin ikinci anlamı 'düzensizlik, kargaşa'dır.",
+        "hint": "Boşluğa “kargaşa, düzensizlik” anlamında bir isim gelmeli; isyan (riot) sonrası polisin önlemeye çalıştığı şeyi düşün.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "synonym_context",
+        "question": "In the sentence 'The film provoked **controversy** because of its violent scenes,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "profit"
+          },
+          {
+            "key": "B",
+            "text": "admiration"
+          },
+          {
+            "key": "C",
+            "text": "agreement"
+          },
+          {
+            "key": "D",
+            "text": "dispute"
+          },
+          {
+            "key": "E",
+            "text": "boredom"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "dispute",
+        "explanationTr": "'Controversy' (tartışma, anlaşmazlık) ile 'dispute' eş anlamlıdır; 'agreement' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "context_cloze",
+        "question": "There is still considerable ---- over whether genetically modified crops pose any risk to human health.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "controversy"
+          },
+          {
+            "key": "C",
+            "text": "deficiency"
+          },
+          {
+            "key": "D",
+            "text": "innovation"
+          },
+          {
+            "key": "E",
+            "text": "expenditure"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "controversy",
+        "explanationTr": "\"Controversy over whether\" (... olup olmadığı konusunda tartışma) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "synonym_context",
+        "question": "In the sentence 'A diet rich in fibre is **beneficial** to digestive health,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "advantageous"
+          },
+          {
+            "key": "B",
+            "text": "harmful"
+          },
+          {
+            "key": "C",
+            "text": "unknown"
+          },
+          {
+            "key": "D",
+            "text": "irrelevant"
+          },
+          {
+            "key": "E",
+            "text": "similar"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "advantageous",
+        "explanationTr": "'Beneficial' (yararlı) ile 'advantageous' eş anlamlıdır; 'harmful' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "context_cloze",
+        "question": "Spending time in green spaces has been shown to have a ---- effect on mental well-being.",
+        "options": [
+          {
+            "key": "A",
+            "text": "feasible"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "indispensable"
+          },
+          {
+            "key": "D",
+            "text": "stringent"
+          },
+          {
+            "key": "E",
+            "text": "beneficial"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "beneficial",
+        "explanationTr": "\"Beneficial effect on\" (üzerinde olumlu / yararlı etki) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "context_cloze",
+        "question": "The partnership between the university and local industries has been ---- for both sides.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "plausible"
+          },
+          {
+            "key": "E",
+            "text": "stringent"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "beneficial",
+        "explanationTr": "Üniversite ile yerel sanayi arasındaki ortaklık iki taraf için de 'yararlı' (beneficial for) olmuştur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "synonym_context",
+        "question": "In the sentence 'The old factory was closed because it stored **hazardous** materials near a primary school,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expensive"
+          },
+          {
+            "key": "B",
+            "text": "dangerous"
+          },
+          {
+            "key": "C",
+            "text": "useful"
+          },
+          {
+            "key": "D",
+            "text": "recycled"
+          },
+          {
+            "key": "E",
+            "text": "ordinary"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "dangerous",
+        "explanationTr": "'Hazardous' (tehlikeli) ile 'dangerous' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "context_cloze",
+        "question": "Climbing the mountain without proper equipment would be extremely ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hazardous"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "beneficial"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "indispensable"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "hazardous",
+        "explanationTr": "Uygun ekipman olmadan dağa tırmanmak son derece 'tehlikeli' (hazardous) olurdu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "context_cloze",
+        "question": "Strict rules govern the disposal of ---- waste produced by hospitals and laboratories.",
+        "options": [
+          {
+            "key": "A",
+            "text": "plausible"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "hazardous",
+        "explanationTr": "\"Hazardous waste\" (tehlikeli atık) sık kullanılan bir kalıptır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "synonym_context",
+        "question": "In the sentence 'This topic has been **extensively** studied by psychologists over the past fifty years,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "briefly"
+          },
+          {
+            "key": "B",
+            "text": "reluctantly"
+          },
+          {
+            "key": "C",
+            "text": "recently"
+          },
+          {
+            "key": "D",
+            "text": "thoroughly"
+          },
+          {
+            "key": "E",
+            "text": "rarely"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "thoroughly",
+        "explanationTr": "'Extensively' (kapsamlı biçimde) ile 'thoroughly' (etraflıca) eş anlamlıdır; 'rarely' ve 'briefly' zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "context_cloze",
+        "question": "The museum was ---- renovated and now features interactive exhibits for children.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctantly"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "extensively"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "scarcely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "extensively",
+        "explanationTr": "Müze 'kapsamlı biçimde' (extensively) yenilenmiş ve artık etkileşimli sergiler sunuyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "context_cloze",
+        "question": "English is ---- used in international business, science and aviation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hesitantly"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "reluctantly"
+          },
+          {
+            "key": "D",
+            "text": "extensively"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "extensively",
+        "explanationTr": "İngilizce uluslararası iş, bilim ve havacılıkta 'yaygın olarak' (extensively used) kullanılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "synonym_context",
+        "question": "In the sentence 'Rising sea levels could **lead to** the displacement of millions of people,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "recover from"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "protect against"
+          },
+          {
+            "key": "D",
+            "text": "result in"
+          },
+          {
+            "key": "E",
+            "text": "depend on"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "result in",
+        "explanationTr": "'Lead to' (yol açmak) ile 'result in' (sonuçlanmak) eş anlamlıdır; 'stem from' ters yönlüdür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "context_cloze",
+        "question": "Poor communication between departments often ---- costly mistakes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dispenses with"
+          },
+          {
+            "key": "B",
+            "text": "stems from"
+          },
+          {
+            "key": "C",
+            "text": "makes up"
+          },
+          {
+            "key": "D",
+            "text": "rules out"
+          },
+          {
+            "key": "E",
+            "text": "leads to"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "leads to",
+        "explanationTr": "Departmanlar arası kötü iletişim çoğu zaman pahalı hatalara 'yol açar' (leads to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "context_cloze",
+        "question": "Experts warn that cutting the education budget will inevitably ---- a decline in the quality of teaching.",
+        "options": [
+          {
+            "key": "A",
+            "text": "make up"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "lead to"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "lead to",
+        "explanationTr": "\"Inevitably lead to\" (kaçınılmaz olarak yol açmak): bütçe kesintisi öğretim kalitesinde düşüşe 'neden olacaktır'.",
+        "recycledWords": [
+          "inevitably"
+        ],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u007-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u007-w01",
+        "targetWord": "assess",
+        "type": "exam_mini",
+        "question": "Before any new pesticide is approved for agricultural use, independent laboratories must ---- its long-term effects on soil organisms, groundwater and pollinating insects.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicate"
+          },
+          {
+            "key": "B",
+            "text": "assess"
+          },
+          {
+            "key": "C",
+            "text": "jeopardize"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "accelerate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "assess",
+        "explanationTr": "Yeni bir tarım ilacı onaylanmadan önce uzun vadeli etkileri bağımsız laboratuvarlarca 'değerlendirilmelidir' (assess).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u007-w02",
+        "targetWord": "diagnose",
+        "type": "exam_mini",
+        "question": "Since the symptoms of the disease are often mistaken for ordinary fatigue, many patients are not ---- until the condition has reached an advanced stage.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conveyed"
+          },
+          {
+            "key": "B",
+            "text": "boosted"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "allocated"
+          },
+          {
+            "key": "E",
+            "text": "fostered"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "diagnosed",
+        "explanationTr": "Belirtiler sıradan yorgunlukla karıştırıldığı için birçok hastaya ileri evreye kadar 'teşhis konmaz' (not diagnosed).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u007-w03",
+        "targetWord": "alter",
+        "type": "exam_mini",
+        "question": "Although the novel was written more than a century ago, the director chose not to ---- its plot, believing that its themes remain remarkably relevant today.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "alter"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "alter",
+        "explanationTr": "\"Although\" karşıtlığı: roman eski olsa da yönetmen konusunu 'değiştirmemeyi' (not alter) seçti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u007-w04",
+        "targetWord": "overcome",
+        "type": "exam_mini",
+        "question": "Thanks to a series of innovative engineering solutions, the builders were able to ---- the difficulties posed by the unstable volcanic soil.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "foster"
+          },
+          {
+            "key": "C",
+            "text": "allocate"
+          },
+          {
+            "key": "D",
+            "text": "overcome"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "overcome",
+        "explanationTr": "Yenilikçi mühendislik çözümleri sayesinde inşaatçılar dengesiz zeminin yarattığı zorlukların 'üstesinden geldi' (overcome).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u007-w05",
+        "targetWord": "disorder",
+        "type": "exam_mini",
+        "question": "Recent studies suggest that people who work night shifts for many years are at a higher risk of developing sleep ---- and related metabolic problems.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disorders"
+          },
+          {
+            "key": "B",
+            "text": "innovations"
+          },
+          {
+            "key": "C",
+            "text": "expenditures"
+          },
+          {
+            "key": "D",
+            "text": "interventions"
+          },
+          {
+            "key": "E",
+            "text": "incentives"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "disorders",
+        "explanationTr": "Yıllarca gece vardiyasında çalışanlarda uyku 'bozuklukları' (sleep disorders) gelişme riski daha yüksektir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u007-w06",
+        "targetWord": "controversy",
+        "type": "exam_mini",
+        "question": "The proposal to introduce facial recognition cameras in public spaces has sparked considerable ----, with critics arguing that it poses a serious threat to privacy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expenditure"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "controversy"
+          },
+          {
+            "key": "D",
+            "text": "prevalence"
+          },
+          {
+            "key": "E",
+            "text": "deficiency"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "controversy",
+        "explanationTr": "\"Spark controversy\" (tartışma başlatmak); eleştirmenlerin itirazı da bir 'tartışma' olduğunu gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u007-w07",
+        "targetWord": "beneficial",
+        "type": "exam_mini",
+        "question": "While a moderate amount of sunlight is ---- because it helps the body produce vitamin D, excessive exposure significantly increases the risk of skin cancer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "stringent"
+          },
+          {
+            "key": "E",
+            "text": "beneficial"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "beneficial",
+        "explanationTr": "\"While\" karşıtlığı: ölçülü güneş D vitamini sayesinde 'yararlıdır' (beneficial), aşırısı ise risklidir.",
+        "recycledWords": [
+          "excessive"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u007-w08",
+        "targetWord": "hazardous",
+        "type": "exam_mini",
+        "question": "Because the abandoned mine contains ---- levels of toxic gases, visitors are strictly prohibited from entering it without specialist equipment.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "hazardous",
+        "explanationTr": "Zehirli gazların 'tehlikeli' (hazardous) düzeyde olması girişin yasaklanmasının nedenidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u007-w09",
+        "targetWord": "extensively",
+        "type": "exam_mini",
+        "question": "The coral reef has been so ---- damaged by rising water temperatures that scientists doubt whether it can fully recover within our lifetime.",
+        "options": [
+          {
+            "key": "A",
+            "text": "extensively"
+          },
+          {
+            "key": "B",
+            "text": "reluctantly"
+          },
+          {
+            "key": "C",
+            "text": "ambiguously"
+          },
+          {
+            "key": "D",
+            "text": "relatively"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "extensively",
+        "explanationTr": "\"So ... that\" yapısı: resif o kadar 'geniş ölçüde' (extensively) zarar görmüş ki tamamen iyileşmesinden şüphe ediliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u007-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u007-w10",
+        "targetWord": "lead to",
+        "type": "exam_mini",
+        "question": "Economists fear that a sudden rise in interest rates could ---- a wave of bankruptcies among small businesses that borrowed heavily during the boom years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rule out"
+          },
+          {
+            "key": "B",
+            "text": "make up"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "dispense with"
+          },
+          {
+            "key": "E",
+            "text": "lead to"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "lead to",
+        "explanationTr": "Faizlerdeki ani artış, yüksek borçlu küçük işletmelerde iflas dalgasına 'yol açabilir' (lead to).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,2549 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 9,
+  "dayMapping": {
+    "mode10": 9,
+    "mode20": 5,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 9 — Toplum, Algı ve Araştırma Süreçleri",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u009-w01",
+      "word": "constitute",
+      "pos": "verb",
+      "turkish": "oluşturmak, meydana getirmek; teşkil etmek, (bir şey) sayılmak",
+      "synonyms": [
+        "make up",
+        "form",
+        "comprise",
+        "represent"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "constitute a threat",
+        "constitute a majority",
+        "constitute a violation"
+      ],
+      "examples": [
+        {
+          "en": "Women now constitute more than half of all university students in the country.",
+          "tr": "Kadınlar artık ülkedeki tüm üniversite öğrencilerinin yarısından fazlasını oluşturuyor."
+        },
+        {
+          "en": "Sharing someone's private messages without permission may constitute a criminal offence.",
+          "tr": "Birinin özel mesajlarını izinsiz paylaşmak suç teşkil edebilir."
+        },
+        {
+          "en": "Fresh fruit and vegetables should constitute a large part of a healthy diet.",
+          "tr": "Taze meyve ve sebzeler sağlıklı bir beslenmenin büyük bölümünü oluşturmalıdır."
+        }
+      ],
+      "sourceRegister": "Academic / Law"
+    },
+    {
+      "id": "yds-u009-w02",
+      "word": "perceive",
+      "pos": "verb",
+      "turkish": "algılamak, fark etmek; (bir şekilde) görmek, değerlendirmek",
+      "synonyms": [
+        "notice",
+        "detect",
+        "regard",
+        "view"
+      ],
+      "antonyms": [
+        "overlook",
+        "ignore"
+      ],
+      "collocations": [
+        "perceive something as",
+        "widely perceived",
+        "perceive a threat"
+      ],
+      "examples": [
+        {
+          "en": "Dogs can perceive sounds that are far too high for humans to hear.",
+          "tr": "Köpekler, insanların duyamayacağı kadar yüksek frekanstaki sesleri algılayabilir."
+        },
+        {
+          "en": "The new tax was widely perceived as unfair to low-income families.",
+          "tr": "Yeni vergi, düşük gelirli ailelere karşı adaletsiz olarak yaygın biçimde değerlendirildi."
+        },
+        {
+          "en": "Children often perceive the world very differently from adults.",
+          "tr": "Çocuklar dünyayı çoğu zaman yetişkinlerden çok farklı algılar."
+        }
+      ],
+      "sourceRegister": "Psychology / Society"
+    },
+    {
+      "id": "yds-u009-w03",
+      "word": "conduct",
+      "pos": "verb",
+      "turkish": "yürütmek, yapmak, gerçekleştirmek; (elektrik, ısı) iletmek; yönetmek",
+      "synonyms": [
+        "carry out",
+        "perform",
+        "undertake",
+        "transmit"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "conduct research",
+        "conduct a survey",
+        "conduct electricity"
+      ],
+      "examples": [
+        {
+          "en": "The researchers conducted interviews with more than two thousand teenagers.",
+          "tr": "Araştırmacılar iki binden fazla gençle görüşme yaptı."
+        },
+        {
+          "en": "Copper is widely used in electrical wiring because it conducts electricity very well.",
+          "tr": "Bakır, elektriği çok iyi ilettiği için elektrik tesisatında yaygın olarak kullanılır."
+        },
+        {
+          "en": "The investigation was conducted by an independent committee.",
+          "tr": "Soruşturma bağımsız bir komite tarafından yürütüldü."
+        }
+      ],
+      "sourceRegister": "Science / Research"
+    },
+    {
+      "id": "yds-u009-w04",
+      "word": "endure",
+      "pos": "verb",
+      "turkish": "katlanmak, dayanmak, çekmek; (uzun süre) sürmek, kalıcı olmak",
+      "synonyms": [
+        "tolerate",
+        "bear",
+        "withstand",
+        "last"
+      ],
+      "antonyms": [
+        "succumb",
+        "fade"
+      ],
+      "collocations": [
+        "endure pain",
+        "endure hardship",
+        "endure for centuries"
+      ],
+      "examples": [
+        {
+          "en": "The refugees endured months of hunger and cold before reaching safety.",
+          "tr": "Mülteciler güvenli bir yere ulaşmadan önce aylarca açlığa ve soğuğa katlandı."
+        },
+        {
+          "en": "Patients with this condition often have to endure severe pain for years.",
+          "tr": "Bu hastalığa sahip kişiler çoğu zaman yıllarca şiddetli ağrıya dayanmak zorunda kalır."
+        },
+        {
+          "en": "Her influence on modern architecture has endured long after her death.",
+          "tr": "Modern mimari üzerindeki etkisi, ölümünden çok sonra da sürdü."
+        }
+      ],
+      "sourceRegister": "General / History"
+    },
+    {
+      "id": "yds-u009-w05",
+      "word": "counterpart",
+      "pos": "noun",
+      "turkish": "muadil, karşılık, eşdeğer; mevkidaş, meslektaş",
+      "synonyms": [
+        "equivalent",
+        "peer",
+        "opposite number",
+        "match"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "foreign counterpart",
+        "male / female counterparts",
+        "printed counterpart"
+      ],
+      "examples": [
+        {
+          "en": "The foreign minister met his German counterpart to discuss the energy crisis.",
+          "tr": "Dışişleri bakanı, enerji krizini görüşmek için Alman mevkidaşıyla bir araya geldi."
+        },
+        {
+          "en": "Women in many industries still earn less than their male counterparts.",
+          "tr": "Birçok sektörde kadınlar hâlâ erkek meslektaşlarından daha az kazanıyor."
+        },
+        {
+          "en": "Electronic books are often cheaper than their printed counterparts.",
+          "tr": "Elektronik kitaplar genellikle basılı muadillerinden daha ucuzdur."
+        }
+      ],
+      "sourceRegister": "Politics / Society"
+    },
+    {
+      "id": "yds-u009-w06",
+      "word": "collaboration",
+      "pos": "noun",
+      "turkish": "iş birliği, ortak çalışma",
+      "synonyms": [
+        "cooperation",
+        "partnership",
+        "teamwork",
+        "alliance"
+      ],
+      "antonyms": [
+        "competition",
+        "rivalry"
+      ],
+      "collocations": [
+        "in collaboration with",
+        "close collaboration",
+        "international collaboration"
+      ],
+      "examples": [
+        {
+          "en": "The vaccine was developed in collaboration with several European universities.",
+          "tr": "Aşı, birkaç Avrupa üniversitesiyle iş birliği içinde geliştirildi."
+        },
+        {
+          "en": "Close collaboration between doctors and nurses improves patient safety.",
+          "tr": "Doktorlar ve hemşireler arasındaki yakın iş birliği hasta güvenliğini artırır."
+        },
+        {
+          "en": "The album is a collaboration between a jazz pianist and a classical orchestra.",
+          "tr": "Albüm, bir caz piyanisti ile bir klasik orkestranın ortak çalışmasıdır."
+        }
+      ],
+      "sourceRegister": "Research / Business"
+    },
+    {
+      "id": "yds-u009-w07",
+      "word": "cognitive",
+      "pos": "adjective",
+      "turkish": "bilişsel, zihinsel (algı, düşünme ve öğrenmeyle ilgili)",
+      "synonyms": [
+        "mental",
+        "intellectual",
+        "cerebral",
+        "perceptual"
+      ],
+      "antonyms": [
+        "physical",
+        "emotional"
+      ],
+      "collocations": [
+        "cognitive development",
+        "cognitive decline",
+        "cognitive skills"
+      ],
+      "examples": [
+        {
+          "en": "Regular physical exercise may slow cognitive decline in older adults.",
+          "tr": "Düzenli fiziksel egzersiz, yaşlılarda bilişsel gerilemeyi yavaşlatabilir."
+        },
+        {
+          "en": "Puzzles and board games help develop children's cognitive skills.",
+          "tr": "Bulmacalar ve kutu oyunları çocukların zihinsel becerilerini geliştirmeye yardımcı olur."
+        },
+        {
+          "en": "Lack of sleep has a measurable effect on cognitive performance.",
+          "tr": "Uykusuzluğun bilişsel performans üzerinde ölçülebilir bir etkisi vardır."
+        }
+      ],
+      "sourceRegister": "Psychology / Medicine"
+    },
+    {
+      "id": "yds-u009-w08",
+      "word": "consistent",
+      "pos": "adjective",
+      "turkish": "tutarlı, istikrarlı, düzenli; (with) ... ile uyumlu",
+      "synonyms": [
+        "steady",
+        "constant",
+        "reliable",
+        "compatible"
+      ],
+      "antonyms": [
+        "inconsistent",
+        "erratic",
+        "contradictory"
+      ],
+      "collocations": [
+        "consistent with",
+        "consistent results",
+        "remain consistent"
+      ],
+      "examples": [
+        {
+          "en": "The results of the second experiment were consistent with those of the first.",
+          "tr": "İkinci deneyin sonuçları birincininkilerle tutarlıydı."
+        },
+        {
+          "en": "Learning a language requires consistent practice rather than occasional bursts of effort.",
+          "tr": "Dil öğrenmek, ara sıra gösterilen yoğun çabalardan çok düzenli pratik gerektirir."
+        },
+        {
+          "en": "The team has shown consistent improvement throughout the season.",
+          "tr": "Takım sezon boyunca istikrarlı bir gelişme gösterdi."
+        }
+      ],
+      "sourceRegister": "Academic / Science"
+    },
+    {
+      "id": "yds-u009-w09",
+      "word": "notably",
+      "pos": "adverb",
+      "turkish": "özellikle, bilhassa; dikkat çekici biçimde",
+      "synonyms": [
+        "particularly",
+        "especially",
+        "remarkably",
+        "markedly"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "most notably",
+        "notably absent",
+        "notably different"
+      ],
+      "examples": [
+        {
+          "en": "Several countries, most notably Japan and South Korea, have rapidly ageing populations.",
+          "tr": "Başta Japonya ve Güney Kore olmak üzere birçok ülkenin nüfusu hızla yaşlanıyor."
+        },
+        {
+          "en": "The new model is notably lighter than its predecessor.",
+          "tr": "Yeni model, bir önceki modelden dikkat çekici ölçüde daha hafif."
+        },
+        {
+          "en": "Some key figures were notably absent from the meeting.",
+          "tr": "Bazı önemli isimlerin toplantıda bulunmaması dikkat çekti."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u009-w10",
+      "word": "figure out",
+      "pos": "phrasal verb",
+      "turkish": "anlamak, çözmek, (düşünerek) bulmak",
+      "synonyms": [
+        "work out",
+        "solve",
+        "understand",
+        "determine"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "figure out how / why / what",
+        "try to figure out",
+        "figure someone out"
+      ],
+      "examples": [
+        {
+          "en": "Engineers are still trying to figure out what caused the bridge to collapse.",
+          "tr": "Mühendisler hâlâ köprünün çökmesine neyin yol açtığını anlamaya çalışıyor."
+        },
+        {
+          "en": "It took me an hour to figure out how to assemble the new bookshelf.",
+          "tr": "Yeni kitaplığı nasıl kuracağımı çözmem bir saatimi aldı."
+        },
+        {
+          "en": "Scientists have finally figured out how birds navigate over long distances.",
+          "tr": "Bilim insanları sonunda kuşların uzun mesafelerde yönlerini nasıl bulduğunu çözdü."
+        }
+      ],
+      "sourceRegister": "General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u009-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "context_cloze",
+        "question": "Immigrants ---- nearly a third of the city's population, which makes it one of the most diverse in Europe.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accelerate"
+          },
+          {
+            "key": "B",
+            "text": "diagnose"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "undermine"
+          },
+          {
+            "key": "E",
+            "text": "constitute"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "constitute",
+        "explanationTr": "Göçmenler şehir nüfusunun neredeyse üçte birini ‘oluşturuyor’ (constitute).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "context_cloze",
+        "question": "Using a company's logo without permission may ---- a violation of trademark law.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "constitute"
+          },
+          {
+            "key": "C",
+            "text": "alter"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "accelerate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "constitute",
+        "explanationTr": "“Constitute a violation” (ihlal teşkil etmek) kalıbı kullanılmıştır.",
+        "hint": "Boşluğa “teşkil etmek, (bir şey) sayılmak” anlamında bir fiil gelmeli.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "context_cloze",
+        "question": "Rising sea levels ---- a serious threat to many low-lying coastal cities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constitute"
+          },
+          {
+            "key": "B",
+            "text": "diagnose"
+          },
+          {
+            "key": "C",
+            "text": "devise"
+          },
+          {
+            "key": "D",
+            "text": "evaluate"
+          },
+          {
+            "key": "E",
+            "text": "neglect"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "constitute",
+        "explanationTr": "“Constitute a threat” (tehdit oluşturmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "context_cloze",
+        "question": "Many young people ---- social media as their main source of news.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "perceive"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "perceive",
+        "explanationTr": "“Perceive something as ...” (bir şeyi ... olarak görmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "context_cloze",
+        "question": "Bats use echoes to ---- obstacles in complete darkness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "allocate"
+          },
+          {
+            "key": "C",
+            "text": "foster"
+          },
+          {
+            "key": "D",
+            "text": "perceive"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "perceive",
+        "explanationTr": "Yarasalar zifiri karanlıkta engelleri yankılar sayesinde ‘algılar’ (perceive).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "context_cloze",
+        "question": "The reform was widely ---- as an attempt to weaken the independence of the courts.",
+        "options": [
+          {
+            "key": "A",
+            "text": "perceived"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "eradicated"
+          },
+          {
+            "key": "D",
+            "text": "accelerated"
+          },
+          {
+            "key": "E",
+            "text": "diagnosed"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "perceived",
+        "explanationTr": "“Be widely perceived as” (yaygın biçimde ... olarak görülmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "context_cloze",
+        "question": "The university ---- a survey of 5,000 graduates to find out how quickly they found jobs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicated"
+          },
+          {
+            "key": "B",
+            "text": "accelerated"
+          },
+          {
+            "key": "C",
+            "text": "conducted"
+          },
+          {
+            "key": "D",
+            "text": "undermined"
+          },
+          {
+            "key": "E",
+            "text": "diagnosed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "conducted",
+        "explanationTr": "“Conduct a survey” (anket yapmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "context_cloze",
+        "question": "Metals such as copper and silver ---- heat and electricity far better than wood or plastic.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conduct"
+          },
+          {
+            "key": "B",
+            "text": "undermine"
+          },
+          {
+            "key": "C",
+            "text": "allocate"
+          },
+          {
+            "key": "D",
+            "text": "diagnose"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "conduct",
+        "explanationTr": "‘Conduct’ fiilinin bir anlamı da ‘iletmek’tir: bakır ve gümüş ısıyı ve elektriği çok iyi ‘iletir’.",
+        "hint": "Burada fiil “yürütmek” değil, “(ısı, elektrik) iletmek” anlamında kullanılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "context_cloze",
+        "question": "All experiments involving human participants must be ---- according to strict ethical guidelines.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnosed"
+          },
+          {
+            "key": "B",
+            "text": "accelerated"
+          },
+          {
+            "key": "C",
+            "text": "conducted"
+          },
+          {
+            "key": "D",
+            "text": "eradicated"
+          },
+          {
+            "key": "E",
+            "text": "allocated"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "conducted",
+        "explanationTr": "İnsan katılımcılı deneyler katı etik kurallara göre ‘yürütülmelidir’ (conduct).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "context_cloze",
+        "question": "The soldiers had to ---- freezing temperatures for weeks without proper shelter.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accelerate"
+          },
+          {
+            "key": "B",
+            "text": "endure"
+          },
+          {
+            "key": "C",
+            "text": "diagnose"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "endure",
+        "explanationTr": "Askerler haftalarca dondurucu soğuğa ‘katlanmak’ (endure) zorunda kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "context_cloze",
+        "question": "Few marriages can ---- the stress of long periods of separation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicate"
+          },
+          {
+            "key": "B",
+            "text": "endure"
+          },
+          {
+            "key": "C",
+            "text": "diagnose"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "endure",
+        "explanationTr": "Uzun ayrılıkların yarattığı strese ‘dayanabilen’ (endure) evlilik azdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "context_cloze",
+        "question": "Although the empire collapsed centuries ago, its legal system has ---- and still shapes the laws of many countries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "endured"
+          },
+          {
+            "key": "B",
+            "text": "conveyed"
+          },
+          {
+            "key": "C",
+            "text": "eradicated"
+          },
+          {
+            "key": "D",
+            "text": "diagnosed"
+          },
+          {
+            "key": "E",
+            "text": "allocated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "endured",
+        "explanationTr": "‘Endure’ burada ‘sürmek, kalıcı olmak’ anlamındadır: hukuk sistemi varlığını ‘sürdürmüştür’.",
+        "hint": "Burada fiil “katlanmak” değil, “(uzun süre) sürmek, kalıcı olmak” anlamında; fiilin nesnesi olmadığına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "context_cloze",
+        "question": "The Turkish president will meet his French ---- in Paris next week.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "prevalence"
+          },
+          {
+            "key": "C",
+            "text": "expenditure"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "counterpart",
+        "explanationTr": "Cumhurbaşkanı Fransız ‘mevkidaşıyla’ (counterpart) görüşecek.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "context_cloze",
+        "question": "Female athletes have long received lower prize money than their male ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constraints"
+          },
+          {
+            "key": "B",
+            "text": "implications"
+          },
+          {
+            "key": "C",
+            "text": "incentives"
+          },
+          {
+            "key": "D",
+            "text": "counterparts"
+          },
+          {
+            "key": "E",
+            "text": "discrepancies"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "counterparts",
+        "explanationTr": "Kadın sporcular uzun süredir erkek ‘meslektaşlarından’ (counterparts) daha az ödül parası alıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "context_cloze",
+        "question": "Online courses are often cheaper than their classroom-based ----, but they require more self-discipline.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentives"
+          },
+          {
+            "key": "B",
+            "text": "interventions"
+          },
+          {
+            "key": "C",
+            "text": "emissions"
+          },
+          {
+            "key": "D",
+            "text": "consequences"
+          },
+          {
+            "key": "E",
+            "text": "counterparts"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "counterparts",
+        "explanationTr": "Çevrim içi kurslar sınıf içi ‘muadillerinden’ (counterparts) genellikle daha ucuzdur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "context_cloze",
+        "question": "The project was carried out in ---- with researchers from five different countries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "controversy"
+          },
+          {
+            "key": "B",
+            "text": "expenditure"
+          },
+          {
+            "key": "C",
+            "text": "prevalence"
+          },
+          {
+            "key": "D",
+            "text": "deficiency"
+          },
+          {
+            "key": "E",
+            "text": "collaboration"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "collaboration",
+        "explanationTr": "“In collaboration with” (... ile iş birliği içinde) kalıbı kullanılmıştır.",
+        "recycledWords": [
+          "carry out"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "context_cloze",
+        "question": "Solving global problems such as climate change requires close international ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancy"
+          },
+          {
+            "key": "B",
+            "text": "deficiency"
+          },
+          {
+            "key": "C",
+            "text": "controversy"
+          },
+          {
+            "key": "D",
+            "text": "prevalence"
+          },
+          {
+            "key": "E",
+            "text": "collaboration"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "collaboration",
+        "explanationTr": "İklim değişikliği gibi küresel sorunlar yakın ‘uluslararası iş birliği’ (international collaboration) gerektirir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "context_cloze",
+        "question": "Learning to play a musical instrument can enhance a child's ---- development.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "stringent"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "cognitive",
+        "explanationTr": "“Cognitive development” (bilişsel gelişim) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "context_cloze",
+        "question": "Alzheimer's disease gradually destroys memory and other important ---- functions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stringent"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "cognitive",
+        "explanationTr": "Alzheimer hastalığı hafızayı ve diğer önemli ‘bilişsel’ (cognitive) işlevleri yavaş yavaş yok eder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "context_cloze",
+        "question": "The witness's account of the accident was ---- with the footage from the security cameras.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "consistent"
+          },
+          {
+            "key": "D",
+            "text": "stringent"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "consistent",
+        "explanationTr": "“Be consistent with” (... ile tutarlı olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "context_cloze",
+        "question": "To lose weight safely, you need a ---- routine of healthy eating and regular exercise.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "consistent"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "consistent",
+        "explanationTr": "Güvenli kilo vermek için ‘istikrarlı, düzenli’ (consistent) bir rutin gerekir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "context_cloze",
+        "question": "Several European cities, most ---- Amsterdam and Copenhagen, are famous for their cycling infrastructure.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "invariably"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "notably"
+          },
+          {
+            "key": "E",
+            "text": "reluctantly"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "notably",
+        "explanationTr": "“Most notably” (başta ... olmak üzere, özellikle) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "context_cloze",
+        "question": "The new version of the software is ---- faster than the previous one, which users have welcomed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "notably"
+          },
+          {
+            "key": "D",
+            "text": "ambiguously"
+          },
+          {
+            "key": "E",
+            "text": "reluctantly"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "notably",
+        "explanationTr": "Yazılımın yeni sürümü öncekinden ‘dikkat çekici ölçüde’ (notably) daha hızlı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "context_cloze",
+        "question": "Detectives are still trying to ---- how the thieves got into the building.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figure out"
+          },
+          {
+            "key": "B",
+            "text": "make up"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "figure out",
+        "explanationTr": "“Figure out how” (nasıl olduğunu anlamak, çözmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "context_cloze",
+        "question": "It took the students a long time to ---- the answer to the final question.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rely on"
+          },
+          {
+            "key": "B",
+            "text": "figure out"
+          },
+          {
+            "key": "C",
+            "text": "lead to"
+          },
+          {
+            "key": "D",
+            "text": "dispense with"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "figure out",
+        "explanationTr": "Öğrencilerin son sorunun cevabını ‘bulması / çözmesi’ (figure out) uzun sürdü.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u009-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "synonym_context",
+        "question": "In the sentence 'Small businesses **constitute** the backbone of the national economy,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "form"
+          },
+          {
+            "key": "B",
+            "text": "weaken"
+          },
+          {
+            "key": "C",
+            "text": "threaten"
+          },
+          {
+            "key": "D",
+            "text": "finance"
+          },
+          {
+            "key": "E",
+            "text": "ignore"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "form",
+        "explanationTr": "‘Constitute’ (oluşturmak) ile ‘form’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "context_cloze",
+        "question": "Children under the age of fifteen ---- almost forty percent of the population in some African countries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constitute"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "diagnose"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "constitute",
+        "explanationTr": "Bazı Afrika ülkelerinde on beş yaş altındaki çocuklar nüfusun neredeyse yüzde kırkını ‘oluşturur’ (constitute).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "synonym_context",
+        "question": "In the sentence 'Many employees **perceive** the new policy as a threat to their job security,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "postpone"
+          },
+          {
+            "key": "B",
+            "text": "finance"
+          },
+          {
+            "key": "C",
+            "text": "ignore"
+          },
+          {
+            "key": "D",
+            "text": "regard"
+          },
+          {
+            "key": "E",
+            "text": "design"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "regard",
+        "explanationTr": "‘Perceive ... as’ (... olarak görmek) ile ‘regard ... as’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "context_cloze",
+        "question": "Elderly people often ---- colours less vividly because of changes in the eye's lens.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "undermine"
+          },
+          {
+            "key": "D",
+            "text": "perceive"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "perceive",
+        "explanationTr": "Yaşlılar göz merceğindeki değişiklikler nedeniyle renkleri daha soluk ‘algılar’ (perceive).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "synonym_context",
+        "question": "In the sentence 'The police are **conducting** an investigation into the cause of the fire,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "postponing"
+          },
+          {
+            "key": "B",
+            "text": "avoiding"
+          },
+          {
+            "key": "C",
+            "text": "ending"
+          },
+          {
+            "key": "D",
+            "text": "criticizing"
+          },
+          {
+            "key": "E",
+            "text": "carrying out"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "carrying out",
+        "explanationTr": "‘Conduct’ (yürütmek) ile ‘carry out’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "context_cloze",
+        "question": "Before launching the new product, the company ---- extensive market research.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermined"
+          },
+          {
+            "key": "B",
+            "text": "eradicated"
+          },
+          {
+            "key": "C",
+            "text": "allocated"
+          },
+          {
+            "key": "D",
+            "text": "conducted"
+          },
+          {
+            "key": "E",
+            "text": "diagnosed"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "conducted",
+        "explanationTr": "“Conduct research” (araştırma yapmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "synonym_context",
+        "question": "In the sentence 'She could no longer **endure** the noise from the construction site next door,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "report"
+          },
+          {
+            "key": "B",
+            "text": "tolerate"
+          },
+          {
+            "key": "C",
+            "text": "measure"
+          },
+          {
+            "key": "D",
+            "text": "record"
+          },
+          {
+            "key": "E",
+            "text": "describe"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "tolerate",
+        "explanationTr": "‘Endure’ (katlanmak, dayanmak) ile ‘tolerate’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "context_cloze",
+        "question": "The ancient temple has ---- earthquakes, wars and centuries of neglect.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocated"
+          },
+          {
+            "key": "B",
+            "text": "diagnosed"
+          },
+          {
+            "key": "C",
+            "text": "conveyed"
+          },
+          {
+            "key": "D",
+            "text": "endured"
+          },
+          {
+            "key": "E",
+            "text": "accelerated"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "endured",
+        "explanationTr": "Antik tapınak depremlere, savaşlara ve yüzyıllarca süren ihmale ‘dayanmıştır’ (endure).",
+        "recycledWords": [
+          "neglect"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "synonym_context",
+        "question": "In the sentence 'The Japanese finance minister held talks with his American **counterpart**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assistant"
+          },
+          {
+            "key": "B",
+            "text": "rival"
+          },
+          {
+            "key": "C",
+            "text": "critic"
+          },
+          {
+            "key": "D",
+            "text": "advisor"
+          },
+          {
+            "key": "E",
+            "text": "equivalent"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "equivalent",
+        "explanationTr": "‘Counterpart’ (muadil, mevkidaş) ile ‘equivalent’ (karşılığı olan kişi) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "context_cloze",
+        "question": "Rural hospitals often have fewer resources than their urban ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterparts"
+          },
+          {
+            "key": "B",
+            "text": "implications"
+          },
+          {
+            "key": "C",
+            "text": "consequences"
+          },
+          {
+            "key": "D",
+            "text": "incentives"
+          },
+          {
+            "key": "E",
+            "text": "constraints"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "counterparts",
+        "explanationTr": "Kırsal hastaneler kentteki ‘muadillerinden’ (counterparts) genellikle daha az kaynağa sahiptir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "synonym_context",
+        "question": "In the sentence 'The festival is organised in **collaboration** with local schools,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disagreement"
+          },
+          {
+            "key": "B",
+            "text": "cooperation"
+          },
+          {
+            "key": "C",
+            "text": "competition"
+          },
+          {
+            "key": "D",
+            "text": "conflict"
+          },
+          {
+            "key": "E",
+            "text": "silence"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "cooperation",
+        "explanationTr": "‘Collaboration’ (iş birliği) ile ‘cooperation’ eş anlamlıdır; ‘competition’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "context_cloze",
+        "question": "The success of the rescue operation was the result of effective ---- between the army and local volunteers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "deficiency"
+          },
+          {
+            "key": "C",
+            "text": "collaboration"
+          },
+          {
+            "key": "D",
+            "text": "discrepancy"
+          },
+          {
+            "key": "E",
+            "text": "controversy"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "collaboration",
+        "explanationTr": "Kurtarma operasyonunun başarısı ordu ile gönüllüler arasındaki etkili ‘iş birliğinin’ (collaboration) sonucudur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "context_cloze",
+        "question": "The two companies announced a ---- to develop batteries for electric cars.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficiency"
+          },
+          {
+            "key": "B",
+            "text": "collaboration"
+          },
+          {
+            "key": "C",
+            "text": "controversy"
+          },
+          {
+            "key": "D",
+            "text": "constraint"
+          },
+          {
+            "key": "E",
+            "text": "prevalence"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "collaboration",
+        "explanationTr": "İki şirket elektrikli araç bataryası geliştirmek için bir ‘ortak çalışma’ (collaboration) duyurdu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "synonym_context",
+        "question": "In the sentence 'The study examined the **cognitive** abilities of children who grew up bilingual,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "artistic"
+          },
+          {
+            "key": "B",
+            "text": "mental"
+          },
+          {
+            "key": "C",
+            "text": "social"
+          },
+          {
+            "key": "D",
+            "text": "financial"
+          },
+          {
+            "key": "E",
+            "text": "physical"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "mental",
+        "explanationTr": "‘Cognitive’ (bilişsel) ile ‘mental’ (zihinsel) eş anlamlıdır; ‘physical’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "context_cloze",
+        "question": "Chronic stress can impair ---- functions such as attention and memory.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "stringent"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "cognitive",
+        "explanationTr": "Kronik stres dikkat ve hafıza gibi ‘bilişsel’ (cognitive) işlevleri bozabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "context_cloze",
+        "question": "Researchers found that bilingual adults showed slower ---- decline in old age.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "plausible"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "cognitive",
+        "explanationTr": "“Cognitive decline” (bilişsel gerileme) kalıbı kullanılmıştır.",
+        "recycledWords": [
+          "decline"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "synonym_context",
+        "question": "In the sentence 'His performance at work has been remarkably **consistent** over the past five years,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "surprising"
+          },
+          {
+            "key": "B",
+            "text": "unpredictable"
+          },
+          {
+            "key": "C",
+            "text": "poor"
+          },
+          {
+            "key": "D",
+            "text": "brief"
+          },
+          {
+            "key": "E",
+            "text": "steady"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "steady",
+        "explanationTr": "‘Consistent’ (istikrarlı) ile ‘steady’ eş anlamlıdır; ‘unpredictable’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "context_cloze",
+        "question": "These findings are ---- with earlier studies showing a link between diet and mood.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "consistent"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "consistent",
+        "explanationTr": "“Be consistent with” (... ile uyumlu, tutarlı olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "context_cloze",
+        "question": "Parents need to be ---- when setting rules; otherwise, children become confused.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "consistent"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "consistent",
+        "explanationTr": "Ebeveynler kural koyarken ‘tutarlı’ (consistent) olmalı; aksi halde çocuklar kafası karışır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "synonym_context",
+        "question": "In the sentence 'The region produces many crops, **notably** wheat and cotton,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hardly"
+          },
+          {
+            "key": "B",
+            "text": "rarely"
+          },
+          {
+            "key": "C",
+            "text": "especially"
+          },
+          {
+            "key": "D",
+            "text": "formerly"
+          },
+          {
+            "key": "E",
+            "text": "recently"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "especially",
+        "explanationTr": "‘Notably’ (özellikle) ile ‘especially’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "context_cloze",
+        "question": "Several major cities, ---- London and Stockholm, have introduced congestion charges for private cars.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notably"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "reluctantly"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "notably",
+        "explanationTr": "Örnek verirken kullanılan ‘notably’ (özellikle, başta) zarfı gelmelidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "context_cloze",
+        "question": "The second edition of the book is ---- different from the first, with three entirely new chapters.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctantly"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "notably"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "hesitantly"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "notably",
+        "explanationTr": "Kitabın ikinci baskısı birincisinden ‘dikkat çekici biçimde’ (notably) farklıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "synonym_context",
+        "question": "In the sentence 'Nobody could **figure out** why the machine kept stopping,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accept"
+          },
+          {
+            "key": "B",
+            "text": "prevent"
+          },
+          {
+            "key": "C",
+            "text": "understand"
+          },
+          {
+            "key": "D",
+            "text": "report"
+          },
+          {
+            "key": "E",
+            "text": "remember"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "understand",
+        "explanationTr": "‘Figure out’ (anlamak, çözmek) ile ‘understand’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "context_cloze",
+        "question": "New employees often need a few weeks to ---- how the company's internal systems work.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dispense with"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "figure out"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "lead to"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "figure out",
+        "explanationTr": "Yeni çalışanların şirket sistemlerinin nasıl işlediğini ‘anlaması’ (figure out) birkaç hafta sürer.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "context_cloze",
+        "question": "Scientists have not yet ---- exactly how the ancient Egyptians moved such enormous blocks of stone.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relied on"
+          },
+          {
+            "key": "B",
+            "text": "stemmed from"
+          },
+          {
+            "key": "C",
+            "text": "dispensed with"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "ruled out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "figured out",
+        "explanationTr": "Bilim insanları eski Mısırlıların dev taş blokları nasıl taşıdığını henüz ‘çözememiştir’ (figure out).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u009-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u009-w01",
+        "targetWord": "constitute",
+        "type": "exam_mini",
+        "question": "Although they ---- only a small fraction of the world's population, the richest one percent are responsible for a disproportionately large share of global carbon emissions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "diagnose"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "constitute"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "constitute",
+        "explanationTr": "“Although” karşıtlığı: dünya nüfusunun küçük bir bölümünü ‘oluşturmalarına’ (constitute) rağmen en zenginler salımların büyük kısmından sorumludur.",
+        "recycledWords": [
+          "emission"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u009-w02",
+        "targetWord": "perceive",
+        "type": "exam_mini",
+        "question": "Because the risks of flying are often ---- as greater than those of driving, many people choose to travel by car even though statistics show it is far more dangerous.",
+        "options": [
+          {
+            "key": "A",
+            "text": "perceived"
+          },
+          {
+            "key": "B",
+            "text": "eradicated"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "undermined"
+          },
+          {
+            "key": "E",
+            "text": "allocated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "perceived",
+        "explanationTr": "Uçmanın riskleri araba kullanmaktan daha büyük ‘algılandığı’ (perceived as) için insanlar arabayı seçiyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u009-w03",
+        "targetWord": "conduct",
+        "type": "exam_mini",
+        "question": "Before the drug can be approved, the company must ---- clinical trials on thousands of volunteers to prove that it is both safe and effective.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conduct"
+          },
+          {
+            "key": "B",
+            "text": "undermine"
+          },
+          {
+            "key": "C",
+            "text": "allocate"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "conduct",
+        "explanationTr": "“Conduct clinical trials” (klinik deney yürütmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u009-w04",
+        "targetWord": "endure",
+        "type": "exam_mini",
+        "question": "Despite having ---- years of poverty and discrimination, the writer never lost her belief that education could change people's lives.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conveyed"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "accelerated"
+          },
+          {
+            "key": "D",
+            "text": "diagnosed"
+          },
+          {
+            "key": "E",
+            "text": "endured"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "endured",
+        "explanationTr": "“Despite” karşıtlığı: yıllarca yoksulluğa ve ayrımcılığa ‘katlanmasına’ (endure) rağmen yazar inancını kaybetmedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u009-w05",
+        "targetWord": "counterpart",
+        "type": "exam_mini",
+        "question": "Unlike their European ----, American students often have to take out large loans to pay for their university education.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentives"
+          },
+          {
+            "key": "B",
+            "text": "implications"
+          },
+          {
+            "key": "C",
+            "text": "counterparts"
+          },
+          {
+            "key": "D",
+            "text": "consequences"
+          },
+          {
+            "key": "E",
+            "text": "constraints"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "counterparts",
+        "explanationTr": "“Unlike” karşılaştırması: Avrupalı ‘muadillerinin’ (counterparts) aksine Amerikalı öğrenciler büyük krediler almak zorunda kalır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u009-w06",
+        "targetWord": "collaboration",
+        "type": "exam_mini",
+        "question": "The discovery would not have been possible without the ---- of hundreds of scientists working at laboratories across three continents.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficiency"
+          },
+          {
+            "key": "B",
+            "text": "prevalence"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "controversy"
+          },
+          {
+            "key": "E",
+            "text": "collaboration"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "collaboration",
+        "explanationTr": "Keşif, üç kıtadaki yüzlerce bilim insanının ‘iş birliği’ (collaboration) olmadan mümkün olmazdı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u009-w07",
+        "targetWord": "cognitive",
+        "type": "exam_mini",
+        "question": "As people age, ---- skills such as processing speed tend to decline, whereas vocabulary and general knowledge often continue to improve.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "stringent"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "cognitive",
+        "explanationTr": "“Whereas” karşıtlığı: yaşla birlikte işlem hızı gibi ‘bilişsel’ (cognitive) beceriler azalırken kelime bilgisi gelişebilir.",
+        "recycledWords": [
+          "decline"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u009-w08",
+        "targetWord": "consistent",
+        "type": "exam_mini",
+        "question": "The scientist's claims were rejected because her results were not ---- with the data collected by other laboratories using the same method.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "consistent"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "consistent",
+        "explanationTr": "Sonuçlar diğer laboratuvarların verileriyle ‘tutarlı’ (consistent with) olmadığı için iddialar reddedildi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u009-w09",
+        "targetWord": "notably",
+        "type": "exam_mini",
+        "question": "Many inventions that we now take for granted, most ---- the internet and GPS, were originally developed for military purposes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "notably"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "ambiguously"
+          },
+          {
+            "key": "E",
+            "text": "reluctantly"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "notably",
+        "explanationTr": "“Most notably” (başta ... olmak üzere) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u009-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u009-w10",
+        "targetWord": "figure out",
+        "type": "exam_mini",
+        "question": "Since the instructions were written in a language none of us could read, we had to ---- how to set up the equipment by looking at the diagrams.",
+        "options": [
+          {
+            "key": "A",
+            "text": "lead to"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "figure out"
+          },
+          {
+            "key": "E",
+            "text": "dispense with"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "figure out",
+        "explanationTr": "Talimatları okuyamadığımız için cihazın nasıl kurulacağını şemalara bakarak ‘çözmek’ (figure out) zorunda kaldık.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

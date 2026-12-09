@@ -1,0 +1,2557 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 10,
+  "dayMapping": {
+    "mode10": 10,
+    "mode20": 5,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 10 — Ekonomi, Kriz ve Toparlanma",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u010-w01",
+      "word": "devastate",
+      "pos": "verb",
+      "turkish": "harap etmek, yerle bir etmek; (duygusal olarak) yıkmak, perişan etmek",
+      "synonyms": [
+        "destroy",
+        "ruin",
+        "wreck",
+        "shatter"
+      ],
+      "antonyms": [
+        "restore",
+        "rebuild"
+      ],
+      "collocations": [
+        "devastate a region",
+        "be devastated by",
+        "a devastating effect"
+      ],
+      "examples": [
+        {
+          "en": "The earthquake devastated dozens of villages in the mountainous region.",
+          "tr": "Deprem dağlık bölgedeki onlarca köyü yerle bir etti."
+        },
+        {
+          "en": "The closure of the factory devastated the local economy.",
+          "tr": "Fabrikanın kapanması yerel ekonomiyi harap etti."
+        },
+        {
+          "en": "She was devastated by the news of her friend's sudden death.",
+          "tr": "Arkadaşının ani ölüm haberiyle yıkıldı."
+        }
+      ],
+      "sourceRegister": "Disasters / Economics"
+    },
+    {
+      "id": "yds-u010-w02",
+      "word": "relieve",
+      "pos": "verb",
+      "turkish": "hafifletmek, rahatlatmak, gidermek; (görevden) almak, (yükten) kurtarmak",
+      "synonyms": [
+        "ease",
+        "alleviate",
+        "soothe",
+        "lessen"
+      ],
+      "antonyms": [
+        "aggravate",
+        "worsen",
+        "intensify"
+      ],
+      "collocations": [
+        "relieve pain",
+        "relieve pressure",
+        "relieve someone of"
+      ],
+      "examples": [
+        {
+          "en": "This medicine should relieve the pain within half an hour.",
+          "tr": "Bu ilaç ağrıyı yarım saat içinde hafifletmeli."
+        },
+        {
+          "en": "The new bridge is expected to relieve traffic congestion in the city centre.",
+          "tr": "Yeni köprünün şehir merkezindeki trafik sıkışıklığını azaltması bekleniyor."
+        },
+        {
+          "en": "The manager was relieved of his duties after the scandal.",
+          "tr": "Müdür, skandalın ardından görevinden alındı."
+        }
+      ],
+      "sourceRegister": "Medicine / General"
+    },
+    {
+      "id": "yds-u010-w03",
+      "word": "exceed",
+      "pos": "verb",
+      "turkish": "aşmak, geçmek, -den fazla olmak",
+      "synonyms": [
+        "surpass",
+        "go beyond",
+        "outnumber",
+        "top"
+      ],
+      "antonyms": [
+        "fall short of"
+      ],
+      "collocations": [
+        "exceed expectations",
+        "exceed the limit",
+        "must not exceed"
+      ],
+      "examples": [
+        {
+          "en": "The cost of the project exceeded the original budget by thirty percent.",
+          "tr": "Projenin maliyeti ilk bütçeyi yüzde otuz aştı."
+        },
+        {
+          "en": "Drivers who exceed the speed limit will face heavy fines.",
+          "tr": "Hız sınırını aşan sürücüler ağır para cezalarıyla karşılaşacak."
+        },
+        {
+          "en": "The film's success far exceeded the director's expectations.",
+          "tr": "Filmin başarısı yönetmenin beklentilerini fazlasıyla aştı."
+        }
+      ],
+      "sourceRegister": "Economics / Law"
+    },
+    {
+      "id": "yds-u010-w04",
+      "word": "flourish",
+      "pos": "verb",
+      "turkish": "gelişmek, serpilmek, büyümek; refaha ermek, parlamak",
+      "synonyms": [
+        "thrive",
+        "prosper",
+        "bloom",
+        "boom"
+      ],
+      "antonyms": [
+        "decline",
+        "wither",
+        "decay"
+      ],
+      "collocations": [
+        "flourish in",
+        "begin to flourish",
+        "a flourishing business"
+      ],
+      "examples": [
+        {
+          "en": "Tourism has flourished in the region since the new airport opened.",
+          "tr": "Yeni havalimanı açıldığından beri bölgede turizm gelişti."
+        },
+        {
+          "en": "These plants flourish in warm, humid conditions.",
+          "tr": "Bu bitkiler sıcak ve nemli koşullarda serpilip gelişir."
+        },
+        {
+          "en": "Art and science flourished during the Renaissance.",
+          "tr": "Rönesans döneminde sanat ve bilim parladı."
+        }
+      ],
+      "sourceRegister": "Economics / Biology"
+    },
+    {
+      "id": "yds-u010-w05",
+      "word": "recession",
+      "pos": "noun",
+      "turkish": "ekonomik durgunluk, gerileme, resesyon",
+      "synonyms": [
+        "downturn",
+        "slump",
+        "depression",
+        "decline"
+      ],
+      "antonyms": [
+        "boom",
+        "expansion",
+        "recovery"
+      ],
+      "collocations": [
+        "economic recession",
+        "go / slip into recession",
+        "a deep recession"
+      ],
+      "examples": [
+        {
+          "en": "Millions of people lost their jobs during the global recession of 2008.",
+          "tr": "2008 küresel ekonomik durgunluğu sırasında milyonlarca insan işini kaybetti."
+        },
+        {
+          "en": "Economists warn that the country could slip into recession next year.",
+          "tr": "Ekonomistler ülkenin gelecek yıl resesyona girebileceği konusunda uyarıyor."
+        },
+        {
+          "en": "Small businesses are usually the first to suffer in a recession.",
+          "tr": "Ekonomik durgunlukta genellikle ilk zarar gören küçük işletmelerdir."
+        }
+      ],
+      "sourceRegister": "Economics"
+    },
+    {
+      "id": "yds-u010-w06",
+      "word": "deficit",
+      "pos": "noun",
+      "turkish": "(bütçe, ticaret) açık; eksiklik, noksanlık",
+      "synonyms": [
+        "shortfall",
+        "shortage",
+        "gap",
+        "deficiency"
+      ],
+      "antonyms": [
+        "surplus"
+      ],
+      "collocations": [
+        "budget deficit",
+        "trade deficit",
+        "attention deficit"
+      ],
+      "examples": [
+        {
+          "en": "The government plans to cut spending in order to reduce the budget deficit.",
+          "tr": "Hükümet bütçe açığını azaltmak için harcamaları kısmayı planlıyor."
+        },
+        {
+          "en": "The country has a large trade deficit because it imports far more than it exports.",
+          "tr": "Ülkenin ihraç ettiğinden çok daha fazlasını ithal ettiği için büyük bir dış ticaret açığı var."
+        },
+        {
+          "en": "Children with attention deficit disorder may find it difficult to concentrate in class.",
+          "tr": "Dikkat eksikliği bozukluğu olan çocuklar derste odaklanmakta zorlanabilir."
+        }
+      ],
+      "sourceRegister": "Economics / Medicine"
+    },
+    {
+      "id": "yds-u010-w07",
+      "word": "legitimate",
+      "pos": "adjective",
+      "turkish": "meşru, yasal; haklı, geçerli",
+      "synonyms": [
+        "lawful",
+        "legal",
+        "valid",
+        "justifiable"
+      ],
+      "antonyms": [
+        "illegitimate",
+        "illegal",
+        "unjustified"
+      ],
+      "collocations": [
+        "legitimate concern",
+        "legitimate government",
+        "legitimate reason"
+      ],
+      "examples": [
+        {
+          "en": "Parents have a legitimate concern about the safety of their children online.",
+          "tr": "Ebeveynlerin, çocuklarının internetteki güvenliği konusunda haklı bir endişesi var."
+        },
+        {
+          "en": "The election was declared free and fair, so the new government is fully legitimate.",
+          "tr": "Seçim özgür ve adil ilan edildi; bu yüzden yeni hükümet tamamen meşrudur."
+        },
+        {
+          "en": "Illness is a legitimate reason for missing an exam.",
+          "tr": "Hastalık, bir sınavı kaçırmak için geçerli bir sebeptir."
+        }
+      ],
+      "sourceRegister": "Law / Politics"
+    },
+    {
+      "id": "yds-u010-w08",
+      "word": "notorious",
+      "pos": "adjective",
+      "turkish": "kötü şöhretli, adı çıkmış, (kötü bir özelliğiyle) bilinen",
+      "synonyms": [
+        "infamous",
+        "disreputable",
+        "scandalous",
+        "ill-famed"
+      ],
+      "antonyms": [
+        "reputable",
+        "respected"
+      ],
+      "collocations": [
+        "notorious for",
+        "a notorious criminal",
+        "notoriously difficult"
+      ],
+      "examples": [
+        {
+          "en": "The city was once notorious for its high crime rate and heavy pollution.",
+          "tr": "Şehir bir zamanlar yüksek suç oranı ve yoğun kirliliğiyle kötü bir ün salmıştı."
+        },
+        {
+          "en": "The police finally arrested one of the country's most notorious drug dealers.",
+          "tr": "Polis sonunda ülkenin en kötü şöhretli uyuşturucu satıcılarından birini tutukladı."
+        },
+        {
+          "en": "This stretch of road is notorious for serious accidents in winter.",
+          "tr": "Yolun bu bölümü kışın yaşanan ağır kazalarla adı çıkmış bir yerdir."
+        }
+      ],
+      "sourceRegister": "Society / Media"
+    },
+    {
+      "id": "yds-u010-w09",
+      "word": "eventually",
+      "pos": "adverb",
+      "turkish": "sonunda, en sonunda, nihayetinde; er geç",
+      "synonyms": [
+        "finally",
+        "ultimately",
+        "in the end",
+        "sooner or later"
+      ],
+      "antonyms": [
+        "immediately",
+        "initially"
+      ],
+      "collocations": [
+        "eventually lead to",
+        "will eventually",
+        "eventually agree"
+      ],
+      "examples": [
+        {
+          "en": "After months of negotiations, the two sides eventually reached an agreement.",
+          "tr": "Aylarca süren müzakerelerin ardından iki taraf sonunda bir anlaşmaya vardı."
+        },
+        {
+          "en": "Without proper treatment, the infection could eventually spread to other organs.",
+          "tr": "Uygun tedavi edilmezse enfeksiyon er geç başka organlara yayılabilir."
+        },
+        {
+          "en": "He started as a junior clerk and eventually became the director of the bank.",
+          "tr": "Küçük bir memur olarak başladı ve sonunda bankanın müdürü oldu."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u010-w10",
+      "word": "break out",
+      "pos": "phrasal verb",
+      "turkish": "(savaş, yangın, salgın vb.) patlak vermek, aniden başlamak; (bir yerden) kaçmak",
+      "synonyms": [
+        "erupt",
+        "start",
+        "begin",
+        "escape"
+      ],
+      "antonyms": [
+        "subside",
+        "die down"
+      ],
+      "collocations": [
+        "war breaks out",
+        "a fire breaks out",
+        "break out of prison"
+      ],
+      "examples": [
+        {
+          "en": "The First World War broke out in 1914.",
+          "tr": "Birinci Dünya Savaşı 1914'te patlak verdi."
+        },
+        {
+          "en": "A fire broke out in the kitchen of the restaurant late last night.",
+          "tr": "Dün gece geç saatlerde restoranın mutfağında yangın çıktı."
+        },
+        {
+          "en": "Three prisoners broke out of the jail by digging a tunnel.",
+          "tr": "Üç mahkûm tünel kazarak cezaevinden kaçtı."
+        }
+      ],
+      "sourceRegister": "History / News"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u010-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "context_cloze",
+        "question": "The hurricane ---- large parts of the island, leaving thousands of people homeless.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocated"
+          },
+          {
+            "key": "B",
+            "text": "conveyed"
+          },
+          {
+            "key": "C",
+            "text": "regulated"
+          },
+          {
+            "key": "D",
+            "text": "devastated"
+          },
+          {
+            "key": "E",
+            "text": "substantiated"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "devastated",
+        "explanationTr": "Kasırga adanın büyük kısmını ‘harap etti’ (devastate) ve binlerce kişi evsiz kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "context_cloze",
+        "question": "A severe drought could ---- the harvest and push food prices even higher.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "regulate"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "devastate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "devastate",
+        "explanationTr": "Şiddetli bir kuraklık hasadı ‘mahvedebilir’ (devastate) ve gıda fiyatlarını daha da artırabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "context_cloze",
+        "question": "The family was ---- when they learned that their house had been destroyed in the flood.",
+        "options": [
+          {
+            "key": "A",
+            "text": "regulated"
+          },
+          {
+            "key": "B",
+            "text": "devastated"
+          },
+          {
+            "key": "C",
+            "text": "substantiated"
+          },
+          {
+            "key": "D",
+            "text": "allocated"
+          },
+          {
+            "key": "E",
+            "text": "diagnosed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "devastated",
+        "explanationTr": "‘Devastated’ burada duygusal anlamdadır: aile evlerinin selde yıkıldığını öğrenince ‘perişan oldu’.",
+        "hint": "Burada fiil bir yeri “harap etmek” değil, bir insanı duygusal olarak “yıkmak, perişan etmek” anlamında; edilgen yapıya (was ----) dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "context_cloze",
+        "question": "Gentle stretching exercises can help ---- back pain caused by sitting for long hours.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibit"
+          },
+          {
+            "key": "B",
+            "text": "relieve"
+          },
+          {
+            "key": "C",
+            "text": "substantiate"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "relieve",
+        "explanationTr": "“Relieve pain” (ağrıyı hafifletmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "context_cloze",
+        "question": "The government built a second runway to ---- pressure on the overcrowded airport.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibit"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "relieve"
+          },
+          {
+            "key": "D",
+            "text": "diagnose"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "relieve",
+        "explanationTr": "“Relieve pressure” (baskıyı azaltmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "context_cloze",
+        "question": "After the scandal, the general was ---- of his command and replaced by his deputy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relieved"
+          },
+          {
+            "key": "B",
+            "text": "diagnosed"
+          },
+          {
+            "key": "C",
+            "text": "conveyed"
+          },
+          {
+            "key": "D",
+            "text": "substantiated"
+          },
+          {
+            "key": "E",
+            "text": "regulated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "relieved",
+        "explanationTr": "“Be relieved of one's command / duties” (görevden alınmak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil “hafifletmek” değil, “(birini görevden) almak” anlamında; “---- of his command” kalıbına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "context_cloze",
+        "question": "The number of applicants this year ---- the number of available places by more than two to one.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibited"
+          },
+          {
+            "key": "B",
+            "text": "regulated"
+          },
+          {
+            "key": "C",
+            "text": "conveyed"
+          },
+          {
+            "key": "D",
+            "text": "diagnosed"
+          },
+          {
+            "key": "E",
+            "text": "exceeded"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "exceeded",
+        "explanationTr": "Başvuru sayısı mevcut kontenjanı ikiye bir oranında ‘aştı’ (exceed).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "context_cloze",
+        "question": "Passengers whose luggage ---- twenty kilograms must pay an extra fee.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conveys"
+          },
+          {
+            "key": "B",
+            "text": "exceeds"
+          },
+          {
+            "key": "C",
+            "text": "substantiates"
+          },
+          {
+            "key": "D",
+            "text": "diagnoses"
+          },
+          {
+            "key": "E",
+            "text": "regulates"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "exceeds",
+        "explanationTr": "Bagajı yirmi kilogramı ‘aşan’ (exceed) yolcular ek ücret öder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "context_cloze",
+        "question": "The company's profits ---- all expectations, rising by fifty percent in a single year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "substantiated"
+          },
+          {
+            "key": "B",
+            "text": "prohibited"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "exceeded"
+          },
+          {
+            "key": "E",
+            "text": "conveyed"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "exceeded",
+        "explanationTr": "“Exceed expectations” (beklentileri aşmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "context_cloze",
+        "question": "Small independent bookshops have ---- in the town since the council reduced their rents.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibited"
+          },
+          {
+            "key": "B",
+            "text": "substantiated"
+          },
+          {
+            "key": "C",
+            "text": "diagnosed"
+          },
+          {
+            "key": "D",
+            "text": "flourished"
+          },
+          {
+            "key": "E",
+            "text": "conveyed"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "flourished",
+        "explanationTr": "Belediye kiraları düşürdüğünden beri bağımsız kitapçılar ‘gelişti / canlandı’ (flourish).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "context_cloze",
+        "question": "Most tropical plants will not ---- in cold, dry climates.",
+        "options": [
+          {
+            "key": "A",
+            "text": "flourish"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "allocate"
+          },
+          {
+            "key": "D",
+            "text": "prohibit"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "flourish",
+        "explanationTr": "Tropik bitkilerin çoğu soğuk ve kuru iklimlerde ‘yetişip gelişemez’ (flourish).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "context_cloze",
+        "question": "Trade between the two countries began to ---- after they signed a free-trade agreement.",
+        "options": [
+          {
+            "key": "A",
+            "text": "flourish"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "diagnose"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "flourish",
+        "explanationTr": "Serbest ticaret anlaşmasından sonra iki ülke arasındaki ticaret ‘gelişmeye’ (flourish) başladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "context_cloze",
+        "question": "Many companies cut jobs during the ---- because demand for their products fell sharply.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "recession"
+          },
+          {
+            "key": "D",
+            "text": "collaboration"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "recession",
+        "explanationTr": "Ürünlere olan talep sert düştüğü için şirketler ‘ekonomik durgunluk’ (recession) sırasında işten çıkarma yaptı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "context_cloze",
+        "question": "Rising interest rates have raised fears that the economy could slide into ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "recession"
+          },
+          {
+            "key": "D",
+            "text": "collaboration"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "recession",
+        "explanationTr": "“Slide / slip into recession” (resesyona girmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "context_cloze",
+        "question": "The country took almost a decade to recover fully from the deep ---- of the early 1990s.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "recession"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "recession",
+        "explanationTr": "“Recover from a deep recession” (derin bir durgunluktan toparlanmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "context_cloze",
+        "question": "The government raised taxes in an attempt to reduce the budget ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "deficit",
+        "explanationTr": "“Budget deficit” (bütçe açığı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "context_cloze",
+        "question": "Because it imports most of its energy, the country has run a trade ---- for many years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "collaboration"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "deficit",
+        "explanationTr": "“Trade deficit” (dış ticaret açığı): enerjisinin çoğunu ithal eden ülke yıllardır ticaret açığı veriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "context_cloze",
+        "question": "Workers have a ---- right to demand safe working conditions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "legitimate",
+        "explanationTr": "İşçilerin güvenli çalışma koşulları talep etmek için ‘meşru’ (legitimate) bir hakkı vardır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "context_cloze",
+        "question": "The opposition refused to recognise the new government as ----, claiming that the election had been rigged.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "consistent"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "legitimate",
+        "explanationTr": "Muhalefet, seçimde hile yapıldığını öne sürerek yeni hükümeti ‘meşru’ (legitimate) olarak tanımadı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "context_cloze",
+        "question": "The prison was ---- for its harsh conditions and the brutal treatment of inmates.",
+        "options": [
+          {
+            "key": "A",
+            "text": "beneficial"
+          },
+          {
+            "key": "B",
+            "text": "adequate"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "consistent"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "notorious",
+        "explanationTr": "“Be notorious for” (... ile kötü şöhret salmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "context_cloze",
+        "question": "The area is ---- for pickpockets, so tourists are advised to keep an eye on their bags.",
+        "options": [
+          {
+            "key": "A",
+            "text": "beneficial"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "adequate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "notorious",
+        "explanationTr": "Bölge yankesicileriyle ‘adı çıkmış’ (notorious) bir yer olduğu için turistler uyarılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "context_cloze",
+        "question": "After years of rejection, her novel was ---- published and became an international bestseller.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "eventually"
+          },
+          {
+            "key": "C",
+            "text": "notably"
+          },
+          {
+            "key": "D",
+            "text": "predominantly"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "eventually",
+        "explanationTr": "Yıllarca reddedildikten sonra romanı ‘sonunda’ (eventually) yayımlandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "context_cloze",
+        "question": "If the leak is not repaired, the water will ---- damage the foundations of the building.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notably"
+          },
+          {
+            "key": "B",
+            "text": "eventually"
+          },
+          {
+            "key": "C",
+            "text": "relatively"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "eventually",
+        "explanationTr": "Sızıntı onarılmazsa su ‘er geç’ (eventually) binanın temellerine zarar verecektir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "context_cloze",
+        "question": "Panic spread through the city when war ---- between the two neighbouring states.",
+        "options": [
+          {
+            "key": "A",
+            "text": "broke out"
+          },
+          {
+            "key": "B",
+            "text": "relied on"
+          },
+          {
+            "key": "C",
+            "text": "figured out"
+          },
+          {
+            "key": "D",
+            "text": "ruled out"
+          },
+          {
+            "key": "E",
+            "text": "dispensed with"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "broke out",
+        "explanationTr": "“War breaks out” (savaş patlak vermek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "context_cloze",
+        "question": "Firefighters arrived within minutes after the fire ---- on the third floor.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relied on"
+          },
+          {
+            "key": "B",
+            "text": "ruled out"
+          },
+          {
+            "key": "C",
+            "text": "stemmed from"
+          },
+          {
+            "key": "D",
+            "text": "broke out"
+          },
+          {
+            "key": "E",
+            "text": "figured out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "broke out",
+        "explanationTr": "“A fire breaks out” (yangın çıkmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u010-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The floods **devastated** thousands of hectares of farmland,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "irrigated"
+          },
+          {
+            "key": "B",
+            "text": "protected"
+          },
+          {
+            "key": "C",
+            "text": "purchased"
+          },
+          {
+            "key": "D",
+            "text": "surveyed"
+          },
+          {
+            "key": "E",
+            "text": "destroyed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "destroyed",
+        "explanationTr": "‘Devastate’ (harap etmek) ile ‘destroy’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "context_cloze",
+        "question": "The collapse of the fishing industry ---- the coastal communities that had depended on it for generations.",
+        "options": [
+          {
+            "key": "A",
+            "text": "regulated"
+          },
+          {
+            "key": "B",
+            "text": "diagnosed"
+          },
+          {
+            "key": "C",
+            "text": "substantiated"
+          },
+          {
+            "key": "D",
+            "text": "conveyed"
+          },
+          {
+            "key": "E",
+            "text": "devastated"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "devastated",
+        "explanationTr": "Balıkçılık sektörünün çöküşü ona bağımlı kıyı topluluklarını ‘yıktı / harap etti’ (devastate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "synonym_context",
+        "question": "In the sentence 'The new medicine **relieves** symptoms such as coughing and fever,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "records"
+          },
+          {
+            "key": "B",
+            "text": "causes"
+          },
+          {
+            "key": "C",
+            "text": "hides"
+          },
+          {
+            "key": "D",
+            "text": "eases"
+          },
+          {
+            "key": "E",
+            "text": "worsens"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "eases",
+        "explanationTr": "‘Relieve’ (hafifletmek) ile ‘ease’ eş anlamlıdır; ‘worsen’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "context_cloze",
+        "question": "Volunteers handed out food and blankets to ---- the suffering of the earthquake victims.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "prohibit"
+          },
+          {
+            "key": "C",
+            "text": "relieve"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "relieve",
+        "explanationTr": "Gönüllüler depremzedelerin acısını ‘hafifletmek’ (relieve) için yiyecek ve battaniye dağıttı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "synonym_context",
+        "question": "In the sentence 'Demand for the vaccine has **exceeded** supply in many countries,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "matched"
+          },
+          {
+            "key": "B",
+            "text": "delayed"
+          },
+          {
+            "key": "C",
+            "text": "surpassed"
+          },
+          {
+            "key": "D",
+            "text": "reduced"
+          },
+          {
+            "key": "E",
+            "text": "followed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "surpassed",
+        "explanationTr": "‘Exceed’ (aşmak) ile ‘surpass’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "context_cloze",
+        "question": "Under the new law, working hours must not ---- forty-five hours a week.",
+        "options": [
+          {
+            "key": "A",
+            "text": "regulate"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "exceed"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exceed",
+        "explanationTr": "Yeni yasaya göre çalışma süresi haftada kırk beş saati ‘aşmamalıdır’ (must not exceed).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "synonym_context",
+        "question": "In the sentence 'The arts **flourished** under the rule of the enlightened king,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "suffered"
+          },
+          {
+            "key": "B",
+            "text": "thrived"
+          },
+          {
+            "key": "C",
+            "text": "stagnated"
+          },
+          {
+            "key": "D",
+            "text": "declined"
+          },
+          {
+            "key": "E",
+            "text": "disappeared"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "thrived",
+        "explanationTr": "‘Flourish’ (gelişmek, parlamak) ile ‘thrive’ eş anlamlıdır; ‘decline’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "context_cloze",
+        "question": "With enough sunlight and water, the young trees will ---- within a few years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "substantiate"
+          },
+          {
+            "key": "B",
+            "text": "prohibit"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "diagnose"
+          },
+          {
+            "key": "E",
+            "text": "flourish"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "flourish",
+        "explanationTr": "Yeterli güneş ve suyla genç ağaçlar birkaç yıl içinde ‘serpilip gelişecektir’ (flourish).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "synonym_context",
+        "question": "In the sentence 'Unemployment rose sharply during the **recession**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "military conflict"
+          },
+          {
+            "key": "B",
+            "text": "economic boom"
+          },
+          {
+            "key": "C",
+            "text": "election campaign"
+          },
+          {
+            "key": "D",
+            "text": "holiday season"
+          },
+          {
+            "key": "E",
+            "text": "economic downturn"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "economic downturn",
+        "explanationTr": "‘Recession’ (durgunluk) ile ‘economic downturn’ eş anlamlıdır; ‘economic boom’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "context_cloze",
+        "question": "Consumers tend to spend less on luxury goods during a ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "collaboration"
+          },
+          {
+            "key": "D",
+            "text": "recession"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "recession",
+        "explanationTr": "Tüketiciler ‘ekonomik durgunluk’ (recession) dönemlerinde lüks ürünlere daha az harcar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "synonym_context",
+        "question": "In the sentence 'The hospital is facing a **deficit** of nearly two million dollars,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "investment"
+          },
+          {
+            "key": "B",
+            "text": "surplus"
+          },
+          {
+            "key": "C",
+            "text": "profit"
+          },
+          {
+            "key": "D",
+            "text": "donation"
+          },
+          {
+            "key": "E",
+            "text": "shortfall"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "shortfall",
+        "explanationTr": "‘Deficit’ (açık) ile ‘shortfall’ eş anlamlıdır; ‘surplus’ (fazla) zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "context_cloze",
+        "question": "Exporting more goods would help the country reduce its huge trade ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "collaboration"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "deficit",
+        "explanationTr": "Daha fazla ihracat, ülkenin büyük ‘dış ticaret açığını’ (trade deficit) azaltmasına yardımcı olur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "context_cloze",
+        "question": "Children with attention ---- disorder often struggle to stay focused for long periods.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "deficit",
+        "explanationTr": "“Attention deficit disorder” (dikkat eksikliği bozukluğu): burada ‘deficit’ eksiklik anlamındadır.",
+        "recycledWords": [
+          "disorder"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Customers have a **legitimate** reason to complain about the delays,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "secret"
+          },
+          {
+            "key": "B",
+            "text": "valid"
+          },
+          {
+            "key": "C",
+            "text": "personal"
+          },
+          {
+            "key": "D",
+            "text": "minor"
+          },
+          {
+            "key": "E",
+            "text": "strange"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "valid",
+        "explanationTr": "‘Legitimate’ (haklı, geçerli) ile ‘valid’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "context_cloze",
+        "question": "Journalists argued that publishing the documents was ---- because they revealed serious corruption.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "legitimate",
+        "explanationTr": "Gazeteciler, belgeler ciddi yolsuzluğu ortaya çıkardığı için yayımlamanın ‘meşru, haklı’ (legitimate) olduğunu savundu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "context_cloze",
+        "question": "The company insists that all of its business activities are completely ---- and comply with international law.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "legitimate",
+        "explanationTr": "Şirket tüm faaliyetlerinin tamamen ‘yasal’ (legitimate) olduğunu ve uluslararası hukuka uyduğunu söylüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "synonym_context",
+        "question": "In the sentence 'The singer was **notorious** for arriving late to her own concerts,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unknown"
+          },
+          {
+            "key": "B",
+            "text": "infamous"
+          },
+          {
+            "key": "C",
+            "text": "admired"
+          },
+          {
+            "key": "D",
+            "text": "punished"
+          },
+          {
+            "key": "E",
+            "text": "praised"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "infamous",
+        "explanationTr": "‘Notorious’ (kötü şöhretli) ile ‘infamous’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "context_cloze",
+        "question": "The bridge is ---- for traffic jams during the morning rush hour.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adequate"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "legitimate"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "beneficial"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "notorious",
+        "explanationTr": "“Be notorious for” (... ile adı çıkmış olmak): köprü sabah trafiğiyle ‘kötü bir ün’ salmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "context_cloze",
+        "question": "The dictator was one of the most ---- figures of the twentieth century, responsible for the deaths of millions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notorious"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "adequate"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "consistent"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "notorious",
+        "explanationTr": "Milyonların ölümünden sorumlu diktatör yüzyılın en ‘kötü şöhretli’ (notorious) isimlerinden biriydi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "synonym_context",
+        "question": "In the sentence 'The lost hikers were **eventually** found by a rescue team,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "finally"
+          },
+          {
+            "key": "B",
+            "text": "never"
+          },
+          {
+            "key": "C",
+            "text": "immediately"
+          },
+          {
+            "key": "D",
+            "text": "rarely"
+          },
+          {
+            "key": "E",
+            "text": "partly"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "finally",
+        "explanationTr": "‘Eventually’ (sonunda) ile ‘finally’ eş anlamlıdır; ‘immediately’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "context_cloze",
+        "question": "Although the patient's condition was critical at first, she ---- made a full recovery.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguously"
+          },
+          {
+            "key": "B",
+            "text": "notably"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "eventually"
+          },
+          {
+            "key": "E",
+            "text": "predominantly"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "eventually",
+        "explanationTr": "“Although ... at first” karşıtlığı: hastanın durumu başta kritikti ama ‘sonunda’ (eventually) tamamen iyileşti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "context_cloze",
+        "question": "Prices may rise slowly at first, but high inflation will ---- reduce people's purchasing power.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguously"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "eventually"
+          },
+          {
+            "key": "D",
+            "text": "relatively"
+          },
+          {
+            "key": "E",
+            "text": "notably"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "eventually",
+        "explanationTr": "“At first ... but” yapısı: yüksek enflasyon ‘er geç’ (eventually) alım gücünü düşürür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "synonym_context",
+        "question": "In the sentence 'Violence **broke out** after the results of the election were announced,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "erupted"
+          },
+          {
+            "key": "B",
+            "text": "decreased"
+          },
+          {
+            "key": "C",
+            "text": "was ignored"
+          },
+          {
+            "key": "D",
+            "text": "was prevented"
+          },
+          {
+            "key": "E",
+            "text": "ended"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "erupted",
+        "explanationTr": "‘Break out’ (patlak vermek) ile ‘erupt’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "context_cloze",
+        "question": "Doctors fear that a new epidemic could ---- if vaccination rates continue to fall.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figure out"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "rely on"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "break out",
+        "explanationTr": "Aşılama oranları düşerse yeni bir salgının ‘patlak vermesinden’ (break out) korkuluyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "context_cloze",
+        "question": "Two dangerous prisoners managed to ---- of the high-security jail last weekend.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rule out"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "rely on"
+          },
+          {
+            "key": "D",
+            "text": "break out"
+          },
+          {
+            "key": "E",
+            "text": "figure out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "break out",
+        "explanationTr": "“Break out of prison / jail” (cezaevinden kaçmak) kalıbı kullanılmıştır.",
+        "hint": "Bu soruda kalıp savaş ya da yangın için değil, “(bir yerden) kaçmak” anlamında; boşluktan sonra gelen “of the jail” yapısına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u010-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u010-w01",
+        "targetWord": "devastate",
+        "type": "exam_mini",
+        "question": "The tsunami ---- coastal towns across the region, and many of them have still not been fully rebuilt more than a decade later.",
+        "options": [
+          {
+            "key": "A",
+            "text": "devastated"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "regulated"
+          },
+          {
+            "key": "D",
+            "text": "conveyed"
+          },
+          {
+            "key": "E",
+            "text": "substantiated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "devastated",
+        "explanationTr": "Tsunami kıyı kasabalarını ‘harap etti’ (devastate); birçoğu on yıl sonra bile tam olarak yeniden inşa edilemedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u010-w02",
+        "targetWord": "relieve",
+        "type": "exam_mini",
+        "question": "To ---- congestion in the city centre, the council has introduced a charge for private cars and expanded the public transport network.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relieve"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "diagnose"
+          },
+          {
+            "key": "D",
+            "text": "convey"
+          },
+          {
+            "key": "E",
+            "text": "perceive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "relieve",
+        "explanationTr": "Belediye şehir merkezindeki sıkışıklığı ‘azaltmak’ (relieve) için özel araçlara ücret getirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u010-w03",
+        "targetWord": "exceed",
+        "type": "exam_mini",
+        "question": "Scientists warn that if global temperatures ---- 1.5 degrees above pre-industrial levels, the effects on ecosystems could be irreversible.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "exceed"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "perceive"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "exceed",
+        "explanationTr": "Küresel sıcaklıklar sanayi öncesi seviyenin 1,5 derece üzerini ‘aşarsa’ (exceed) etkiler geri döndürülemez olabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u010-w04",
+        "targetWord": "flourish",
+        "type": "exam_mini",
+        "question": "Whereas many traditional crafts disappeared during industrialisation, pottery continued to ---- in the region thanks to strong local demand.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diagnose"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "flourish"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "flourish",
+        "explanationTr": "“Whereas” karşıtlığı: birçok zanaat kaybolurken çömlekçilik ‘gelişmeye’ (flourish) devam etti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u010-w05",
+        "targetWord": "recession",
+        "type": "exam_mini",
+        "question": "Although the government introduced several measures to stimulate the economy, it could not prevent the country from falling into ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "collaboration"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "recession"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "recession",
+        "explanationTr": "“Although” karşıtlığı: önlemlere rağmen ülkenin ‘resesyona’ (recession) girmesi engellenemedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u010-w06",
+        "targetWord": "deficit",
+        "type": "exam_mini",
+        "question": "In order to finance its growing budget ----, the government has been forced to borrow heavily from international lenders.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "collaboration"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "deficit",
+        "explanationTr": "Hükümet büyüyen ‘bütçe açığını’ (budget deficit) finanse etmek için yüklü borç almak zorunda kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u010-w07",
+        "targetWord": "legitimate",
+        "type": "exam_mini",
+        "question": "While the protesters' concerns about rising rents are perfectly ----, the violence that took place during the demonstration cannot be justified.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "legitimate",
+        "explanationTr": "“While” karşıtlığı: protestocuların endişeleri tamamen ‘haklı’ (legitimate) olsa da şiddet mazur gösterilemez.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u010-w08",
+        "targetWord": "notorious",
+        "type": "exam_mini",
+        "question": "The website became ---- for spreading false information, and several advertisers withdrew their support as a result.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "consistent"
+          },
+          {
+            "key": "C",
+            "text": "adequate"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "beneficial"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "notorious",
+        "explanationTr": "Site yanlış bilgi yaymasıyla ‘kötü şöhret’ (notorious for) kazandı ve reklamverenler desteğini çekti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u010-w09",
+        "targetWord": "eventually",
+        "type": "exam_mini",
+        "question": "The two scientists disagreed for years about the cause of the disease, but they ---- published a joint paper that settled the debate.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "eventually"
+          },
+          {
+            "key": "D",
+            "text": "ambiguously"
+          },
+          {
+            "key": "E",
+            "text": "notably"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "eventually",
+        "explanationTr": "“For years ... but” yapısı: iki bilim insanı yıllarca anlaşamadı ama ‘sonunda’ (eventually) ortak bir makale yayımladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u010-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u010-w10",
+        "targetWord": "break out",
+        "type": "exam_mini",
+        "question": "Historians still debate exactly why the war ----, but most agree that economic rivalry between the major powers played a central role.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relied on"
+          },
+          {
+            "key": "B",
+            "text": "dispensed with"
+          },
+          {
+            "key": "C",
+            "text": "ruled out"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "broke out"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "broke out",
+        "explanationTr": "Tarihçiler savaşın neden ‘patlak verdiğini’ (break out) hâlâ tartışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,2561 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 8,
+  "dayMapping": {
+    "mode10": 8,
+    "mode20": 4,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 8 — Çevre Politikası, Düzenleme ve Ekosistemler",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u008-w01",
+      "word": "regulate",
+      "pos": "verb",
+      "turkish": "düzenlemek, denetlemek, kontrol altında tutmak",
+      "synonyms": [
+        "control",
+        "govern",
+        "oversee",
+        "adjust"
+      ],
+      "antonyms": [
+        "deregulate",
+        "neglect"
+      ],
+      "collocations": [
+        "regulate the market",
+        "regulate temperature",
+        "strictly regulated"
+      ],
+      "examples": [
+        {
+          "en": "The agency was set up to regulate the use of personal data by technology companies.",
+          "tr": "Kurum, teknoloji şirketlerinin kişisel verileri kullanmasını denetlemek için kuruldu."
+        },
+        {
+          "en": "Trees help regulate the local climate by providing shade and releasing moisture.",
+          "tr": "Ağaçlar gölge sağlayarak ve nem salarak yerel iklimi düzenlemeye yardımcı olur."
+        },
+        {
+          "en": "The sale of medicines is strictly regulated in most countries.",
+          "tr": "İlaç satışı çoğu ülkede sıkı biçimde denetlenir."
+        }
+      ],
+      "sourceRegister": "Law / Biology"
+    },
+    {
+      "id": "yds-u008-w02",
+      "word": "prohibit",
+      "pos": "verb",
+      "turkish": "yasaklamak, men etmek; engellemek",
+      "synonyms": [
+        "ban",
+        "forbid",
+        "outlaw",
+        "bar"
+      ],
+      "antonyms": [
+        "permit",
+        "allow",
+        "authorize"
+      ],
+      "collocations": [
+        "prohibit someone from doing",
+        "strictly prohibited",
+        "prohibit the use of"
+      ],
+      "examples": [
+        {
+          "en": "The city has prohibited the use of single-use plastic bags in supermarkets.",
+          "tr": "Şehir, süpermarketlerde tek kullanımlık plastik poşet kullanımını yasakladı."
+        },
+        {
+          "en": "Pilots are prohibited from drinking alcohol for at least eight hours before a flight.",
+          "tr": "Pilotların uçuştan en az sekiz saat önce alkol almaları yasaktır."
+        },
+        {
+          "en": "High costs prohibit many families from sending their children to private schools.",
+          "tr": "Yüksek maliyetler birçok ailenin çocuklarını özel okula göndermesini engeller."
+        }
+      ],
+      "sourceRegister": "Law / Politics"
+    },
+    {
+      "id": "yds-u008-w03",
+      "word": "decline",
+      "pos": "verb",
+      "turkish": "azalmak, düşmek, gerilemek; (kibarca) reddetmek",
+      "synonyms": [
+        "decrease",
+        "diminish",
+        "drop",
+        "refuse"
+      ],
+      "antonyms": [
+        "increase",
+        "rise",
+        "accept"
+      ],
+      "collocations": [
+        "decline sharply",
+        "decline steadily",
+        "decline an offer",
+        "decline to comment"
+      ],
+      "examples": [
+        {
+          "en": "The population of honeybees has declined dramatically in many parts of Europe.",
+          "tr": "Bal arısı popülasyonu Avrupa'nın birçok bölgesinde çarpıcı biçimde azaldı."
+        },
+        {
+          "en": "Her physical strength declined gradually as she grew older.",
+          "tr": "Yaşlandıkça bedensel gücü yavaş yavaş geriledi."
+        },
+        {
+          "en": "The actor declined an offer to appear in the television series.",
+          "tr": "Oyuncu, televizyon dizisinde rol alma teklifini reddetti."
+        }
+      ],
+      "sourceRegister": "Economics / Society"
+    },
+    {
+      "id": "yds-u008-w04",
+      "word": "evolve",
+      "pos": "verb",
+      "turkish": "evrimleşmek; (zamanla) gelişmek, değişip dönüşmek",
+      "synonyms": [
+        "develop",
+        "progress",
+        "advance",
+        "adapt"
+      ],
+      "antonyms": [
+        "stagnate",
+        "regress"
+      ],
+      "collocations": [
+        "evolve from",
+        "evolve into",
+        "evolve over time"
+      ],
+      "examples": [
+        {
+          "en": "Humans and chimpanzees evolved from a common ancestor millions of years ago.",
+          "tr": "İnsanlar ve şempanzeler milyonlarca yıl önce ortak bir atadan evrimleşti."
+        },
+        {
+          "en": "The small online shop evolved into one of the largest retailers in the country.",
+          "tr": "Küçük internet mağazası zamanla ülkenin en büyük perakendecilerinden birine dönüştü."
+        },
+        {
+          "en": "Our understanding of the universe continues to evolve as new telescopes are built.",
+          "tr": "Yeni teleskoplar yapıldıkça evrene dair anlayışımız gelişmeye devam ediyor."
+        }
+      ],
+      "sourceRegister": "Biology / Society"
+    },
+    {
+      "id": "yds-u008-w05",
+      "word": "habitat",
+      "pos": "noun",
+      "turkish": "yaşam alanı, doğal ortam",
+      "synonyms": [
+        "environment",
+        "home",
+        "territory",
+        "surroundings"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "natural habitat",
+        "habitat loss",
+        "habitat destruction"
+      ],
+      "examples": [
+        {
+          "en": "Habitat loss is the greatest threat to wildlife in many tropical countries.",
+          "tr": "Yaşam alanı kaybı, birçok tropik ülkede yaban hayatı için en büyük tehdittir."
+        },
+        {
+          "en": "Zoos try to recreate the natural habitat of the animals they keep.",
+          "tr": "Hayvanat bahçeleri, barındırdıkları hayvanların doğal ortamını yeniden oluşturmaya çalışır."
+        },
+        {
+          "en": "Coral reefs provide a habitat for about a quarter of all marine species.",
+          "tr": "Mercan resifleri, tüm deniz türlerinin yaklaşık dörtte birine yaşam alanı sağlar."
+        }
+      ],
+      "sourceRegister": "Ecology"
+    },
+    {
+      "id": "yds-u008-w06",
+      "word": "emission",
+      "pos": "noun",
+      "turkish": "salım, salınım, emisyon (gaz, ısı, ışık vb.)",
+      "synonyms": [
+        "discharge",
+        "release",
+        "output",
+        "exhaust"
+      ],
+      "antonyms": [
+        "absorption"
+      ],
+      "collocations": [
+        "carbon emissions",
+        "reduce emissions",
+        "emission targets"
+      ],
+      "examples": [
+        {
+          "en": "Transport accounts for nearly a quarter of the country's greenhouse gas emissions.",
+          "tr": "Ulaşım, ülkenin sera gazı salımlarının neredeyse dörtte birini oluşturur."
+        },
+        {
+          "en": "The factory was fined for exceeding its legal limits on sulphur emissions.",
+          "tr": "Fabrika, kükürt salımındaki yasal sınırları aştığı için para cezasına çarptırıldı."
+        },
+        {
+          "en": "Many countries have set ambitious targets to cut their emissions by 2050.",
+          "tr": "Birçok ülke 2050'ye kadar salımlarını azaltmak için iddialı hedefler belirledi."
+        }
+      ],
+      "sourceRegister": "Environment / Industry"
+    },
+    {
+      "id": "yds-u008-w07",
+      "word": "adequate",
+      "pos": "adjective",
+      "turkish": "yeterli, uygun, karşılayacak düzeyde",
+      "synonyms": [
+        "sufficient",
+        "enough",
+        "satisfactory",
+        "acceptable"
+      ],
+      "antonyms": [
+        "inadequate",
+        "insufficient",
+        "deficient"
+      ],
+      "collocations": [
+        "adequate funding",
+        "adequate supply",
+        "adequate protection"
+      ],
+      "examples": [
+        {
+          "en": "Every child has the right to adequate food, shelter and education.",
+          "tr": "Her çocuğun yeterli beslenme, barınma ve eğitim hakkı vardır."
+        },
+        {
+          "en": "The report found that the hospital lacked adequate fire safety measures.",
+          "tr": "Rapor, hastanede yeterli yangın güvenliği önlemlerinin bulunmadığını ortaya koydu."
+        },
+        {
+          "en": "Plants need an adequate supply of water and light in order to grow.",
+          "tr": "Bitkilerin büyümek için yeterli miktarda suya ve ışığa ihtiyacı vardır."
+        }
+      ],
+      "sourceRegister": "Policy / Health"
+    },
+    {
+      "id": "yds-u008-w08",
+      "word": "fragile",
+      "pos": "adjective",
+      "turkish": "kırılgan, narin, hassas; (durum) istikrarsız",
+      "synonyms": [
+        "delicate",
+        "vulnerable",
+        "frail",
+        "brittle"
+      ],
+      "antonyms": [
+        "robust",
+        "sturdy",
+        "resilient"
+      ],
+      "collocations": [
+        "fragile ecosystem",
+        "fragile economy",
+        "fragile peace"
+      ],
+      "examples": [
+        {
+          "en": "Arctic ecosystems are especially fragile because plants grow very slowly in the cold.",
+          "tr": "Kutup ekosistemleri, bitkiler soğukta çok yavaş büyüdüğü için özellikle kırılgandır."
+        },
+        {
+          "en": "The ceasefire is fragile and could collapse at any moment.",
+          "tr": "Ateşkes kırılgandır ve her an bozulabilir."
+        },
+        {
+          "en": "Museum staff wear gloves when handling fragile historical documents.",
+          "tr": "Müze çalışanları narin tarihi belgeleri tutarken eldiven giyer."
+        }
+      ],
+      "sourceRegister": "Ecology / Politics"
+    },
+    {
+      "id": "yds-u008-w09",
+      "word": "primarily",
+      "pos": "adverb",
+      "turkish": "esas olarak, başlıca, öncelikle",
+      "synonyms": [
+        "mainly",
+        "chiefly",
+        "principally",
+        "largely"
+      ],
+      "antonyms": [
+        "secondarily",
+        "partly"
+      ],
+      "collocations": [
+        "primarily responsible for",
+        "primarily due to",
+        "primarily used for"
+      ],
+      "examples": [
+        {
+          "en": "The rise in prices was primarily due to a poor harvest.",
+          "tr": "Fiyatlardaki artış esas olarak kötü hasattan kaynaklandı."
+        },
+        {
+          "en": "The course is designed primarily for students with no previous knowledge of economics.",
+          "tr": "Kurs öncelikle daha önce ekonomi bilgisi olmayan öğrenciler için tasarlanmıştır."
+        },
+        {
+          "en": "These birds feed primarily on insects and small seeds.",
+          "tr": "Bu kuşlar başlıca böcekler ve küçük tohumlarla beslenir."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u008-w10",
+      "word": "rely on",
+      "pos": "phrasal verb",
+      "turkish": "güvenmek, bel bağlamak; -e bağımlı olmak, dayanmak",
+      "synonyms": [
+        "depend on",
+        "count on",
+        "trust",
+        "lean on"
+      ],
+      "antonyms": [
+        "distrust",
+        "do without"
+      ],
+      "collocations": [
+        "rely heavily on",
+        "rely on imports",
+        "can rely on someone"
+      ],
+      "examples": [
+        {
+          "en": "The country relies heavily on imported oil and gas for its energy needs.",
+          "tr": "Ülke, enerji ihtiyacı için büyük ölçüde ithal petrol ve gaza bağımlıdır."
+        },
+        {
+          "en": "Many elderly people rely on public transport to visit their doctors.",
+          "tr": "Birçok yaşlı insan doktoruna gitmek için toplu taşımaya bel bağlar."
+        },
+        {
+          "en": "You can rely on him to finish the project on time.",
+          "tr": "Projeyi zamanında bitireceği konusunda ona güvenebilirsin."
+        }
+      ],
+      "sourceRegister": "Economics / Daily life"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u008-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "context_cloze",
+        "question": "Hormones such as insulin help to ---- the level of sugar in the blood.",
+        "options": [
+          {
+            "key": "A",
+            "text": "devise"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "jeopardize"
+          },
+          {
+            "key": "D",
+            "text": "regulate"
+          },
+          {
+            "key": "E",
+            "text": "convey"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "regulate",
+        "explanationTr": "İnsülin gibi hormonlar kandaki şeker düzeyini 'düzenlemeye' (regulate) yardımcı olur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "context_cloze",
+        "question": "A new independent agency has been created to ---- the activities of private security companies.",
+        "options": [
+          {
+            "key": "A",
+            "text": "substantiate"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "regulate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "regulate",
+        "explanationTr": "Yeni bağımsız kurum, özel güvenlik şirketlerinin faaliyetlerini 'denetlemek' (regulate) için kuruldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "context_cloze",
+        "question": "Sweating is one of the main ways in which the human body ---- its temperature.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocates"
+          },
+          {
+            "key": "B",
+            "text": "conveys"
+          },
+          {
+            "key": "C",
+            "text": "substantiates"
+          },
+          {
+            "key": "D",
+            "text": "regulates"
+          },
+          {
+            "key": "E",
+            "text": "jeopardizes"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "regulates",
+        "explanationTr": "\"Regulate temperature\" (ısıyı düzenlemek): terleme vücudun sıcaklığını 'düzenleme' yollarından biridir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "context_cloze",
+        "question": "The new law ---- smoking in all enclosed public places, including bars and restaurants.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accelerates"
+          },
+          {
+            "key": "B",
+            "text": "boosts"
+          },
+          {
+            "key": "C",
+            "text": "enables"
+          },
+          {
+            "key": "D",
+            "text": "prohibits"
+          },
+          {
+            "key": "E",
+            "text": "fosters"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "prohibits",
+        "explanationTr": "Yeni yasa kapalı kamusal alanlarda sigara içmeyi 'yasaklar' (prohibit).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "context_cloze",
+        "question": "Visitors are strictly ---- from feeding the animals in the national park.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fostered"
+          },
+          {
+            "key": "B",
+            "text": "enabled"
+          },
+          {
+            "key": "C",
+            "text": "allocated"
+          },
+          {
+            "key": "D",
+            "text": "boosted"
+          },
+          {
+            "key": "E",
+            "text": "prohibited"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "prohibited",
+        "explanationTr": "\"Be prohibited from doing\" (... yapmak yasaklanmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "context_cloze",
+        "question": "Many countries ---- the sale of alcohol to people under the age of eighteen.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "prohibit"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "prohibit",
+        "explanationTr": "Birçok ülke on sekiz yaş altındakilere alkol satışını 'yasaklar' (prohibit).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "context_cloze",
+        "question": "The number of people reading printed newspapers has ---- steadily over the past two decades.",
+        "options": [
+          {
+            "key": "A",
+            "text": "declined"
+          },
+          {
+            "key": "B",
+            "text": "conveyed"
+          },
+          {
+            "key": "C",
+            "text": "fostered"
+          },
+          {
+            "key": "D",
+            "text": "allocated"
+          },
+          {
+            "key": "E",
+            "text": "eradicated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "declined",
+        "explanationTr": "\"Decline steadily\" (istikrarlı biçimde azalmak): basılı gazete okuyanların sayısı 'azalmıştır'.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "context_cloze",
+        "question": "She politely ---- the invitation because she had another commitment that evening.",
+        "options": [
+          {
+            "key": "A",
+            "text": "declined"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "eradicated"
+          },
+          {
+            "key": "D",
+            "text": "substantiated"
+          },
+          {
+            "key": "E",
+            "text": "fostered"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "declined",
+        "explanationTr": "'Decline' fiilinin ikinci anlamı 'kibarca reddetmek'tir: başka bir işi olduğu için daveti 'geri çevirdi'.",
+        "hint": "Burada fiil “azalmak” değil, “kibarca reddetmek, geri çevirmek” anlamında kullanılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "context_cloze",
+        "question": "Industrial production is expected to ---- further as energy prices continue to rise.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "convey"
+          },
+          {
+            "key": "C",
+            "text": "decline"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "foster"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "decline",
+        "explanationTr": "Enerji fiyatları yükseldikçe sanayi üretiminin daha da 'düşmesi' (decline) beklenmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "context_cloze",
+        "question": "Scientists believe that whales ---- from land-dwelling mammals around fifty million years ago.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicated"
+          },
+          {
+            "key": "B",
+            "text": "evolved"
+          },
+          {
+            "key": "C",
+            "text": "allocated"
+          },
+          {
+            "key": "D",
+            "text": "conveyed"
+          },
+          {
+            "key": "E",
+            "text": "fostered"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "evolved",
+        "explanationTr": "\"Evolve from\" (... -den evrimleşmek): balinalar karada yaşayan memelilerden 'evrimleşmiştir'.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "context_cloze",
+        "question": "Over the centuries, the small fishing village has ---- into one of the busiest ports in the Mediterranean.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocated"
+          },
+          {
+            "key": "B",
+            "text": "jeopardized"
+          },
+          {
+            "key": "C",
+            "text": "eradicated"
+          },
+          {
+            "key": "D",
+            "text": "substantiated"
+          },
+          {
+            "key": "E",
+            "text": "evolved"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "evolved",
+        "explanationTr": "\"Evolve into\" (zamanla ... -e dönüşmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "context_cloze",
+        "question": "Bacteria can ---- rapidly, which is why many antibiotics gradually lose their effectiveness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "evolve"
+          },
+          {
+            "key": "C",
+            "text": "substantiate"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "devise"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "evolve",
+        "explanationTr": "Bakteriler hızla 'evrimleşebildiği' (evolve) için antibiyotikler zamanla etkisini yitirir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "context_cloze",
+        "question": "The destruction of rainforests has deprived countless species of their natural ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "expenditure"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "habitat",
+        "explanationTr": "\"Natural habitat\" (doğal yaşam alanı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "context_cloze",
+        "question": "Wetlands serve as a vital ---- for many species of migrating birds.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "discrepancy"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "implication"
+          },
+          {
+            "key": "E",
+            "text": "expenditure"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "habitat",
+        "explanationTr": "Sulak alanlar göçmen kuşlar için hayati bir 'yaşam alanıdır' (habitat).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "context_cloze",
+        "question": "Conservationists are trying to restore the ---- of the endangered mountain gorilla.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancy"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "expenditure"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "habitat",
+        "explanationTr": "Doğa korumacılar nesli tükenmekte olan dağ gorilinin 'yaşam alanını' (habitat) eski haline getirmeye çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "context_cloze",
+        "question": "The government has pledged to reduce carbon ---- by forty percent before 2035.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentives"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "emissions"
+          },
+          {
+            "key": "D",
+            "text": "discrepancies"
+          },
+          {
+            "key": "E",
+            "text": "implications"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "emissions",
+        "explanationTr": "\"Carbon emissions\" (karbon salımı) ve \"reduce emissions\" kalıpları kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "context_cloze",
+        "question": "Electric buses produce no exhaust ----, which makes them ideal for crowded city centres.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emissions"
+          },
+          {
+            "key": "B",
+            "text": "incentives"
+          },
+          {
+            "key": "C",
+            "text": "constraints"
+          },
+          {
+            "key": "D",
+            "text": "innovations"
+          },
+          {
+            "key": "E",
+            "text": "implications"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "emissions",
+        "explanationTr": "Elektrikli otobüsler egzoz 'salımı' (exhaust emissions) üretmez.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "context_cloze",
+        "question": "Many rural schools still lack ---- funding for basic equipment such as computers and textbooks.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "adequate"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "adequate",
+        "explanationTr": "\"Lack adequate funding\" (yeterli fondan yoksun olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "context_cloze",
+        "question": "Without ---- sleep, the brain struggles to store new information effectively.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "adequate"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "adequate",
+        "explanationTr": "'Yeterli' (adequate) uyku olmadan beyin yeni bilgiyi depolamakta zorlanır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "context_cloze",
+        "question": "Glass and porcelain items are ---- and must be packed very carefully.",
+        "options": [
+          {
+            "key": "A",
+            "text": "plausible"
+          },
+          {
+            "key": "B",
+            "text": "adequate"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "fragile",
+        "explanationTr": "Cam ve porselen eşyalar 'kırılgan' (fragile) olduğu için dikkatle paketlenmelidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "context_cloze",
+        "question": "After years of civil war, the country's economy remains extremely ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "beneficial"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "fragile",
+        "explanationTr": "\"Fragile economy\" (kırılgan ekonomi): iç savaş sonrası ekonomi 'istikrarsız' kalmaktadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "context_cloze",
+        "question": "The disease affects ---- elderly people, although younger adults can also be infected.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctantly"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "primarily"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "primarily",
+        "explanationTr": "Hastalık 'esas olarak' (primarily) yaşlıları etkiler; \"although\" daha az görülen durumu belirtir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "context_cloze",
+        "question": "The festival is aimed ---- at families with young children.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguously"
+          },
+          {
+            "key": "B",
+            "text": "primarily"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "reluctantly"
+          },
+          {
+            "key": "E",
+            "text": "relatively"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "primarily",
+        "explanationTr": "Festival 'öncelikle' (primarily) küçük çocuklu ailelere yöneliktir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "context_cloze",
+        "question": "Many small island nations ---- tourism as their main source of income.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carry out"
+          },
+          {
+            "key": "B",
+            "text": "rely on"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "rely on",
+        "explanationTr": "Küçük ada ülkeleri ana gelir kaynağı olarak turizme 'bağımlıdır' (rely on).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "context_cloze",
+        "question": "Modern farmers increasingly ---- satellite data to decide when to plant and harvest their crops.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dispense with"
+          },
+          {
+            "key": "B",
+            "text": "make up"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "rely on"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "rely on",
+        "explanationTr": "Modern çiftçiler ekim ve hasat zamanına karar verirken giderek daha çok uydu verilerine 'güveniyor' (rely on).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u008-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Strict laws **regulate** the use of pesticides in organic farming,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "control"
+          },
+          {
+            "key": "B",
+            "text": "advertise"
+          },
+          {
+            "key": "C",
+            "text": "encourage"
+          },
+          {
+            "key": "D",
+            "text": "ignore"
+          },
+          {
+            "key": "E",
+            "text": "increase"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "control",
+        "explanationTr": "'Regulate' (düzenlemek, denetlemek) ile 'control' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "context_cloze",
+        "question": "Central banks raise and lower interest rates in order to ---- the money supply.",
+        "options": [
+          {
+            "key": "A",
+            "text": "jeopardize"
+          },
+          {
+            "key": "B",
+            "text": "regulate"
+          },
+          {
+            "key": "C",
+            "text": "convey"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "regulate",
+        "explanationTr": "Merkez bankaları para arzını 'düzenlemek' (regulate) için faiz oranlarını değiştirir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "synonym_context",
+        "question": "In the sentence 'The treaty **prohibits** the testing of nuclear weapons in the atmosphere,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "encourages"
+          },
+          {
+            "key": "B",
+            "text": "requires"
+          },
+          {
+            "key": "C",
+            "text": "monitors"
+          },
+          {
+            "key": "D",
+            "text": "bans"
+          },
+          {
+            "key": "E",
+            "text": "funds"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "bans",
+        "explanationTr": "'Prohibit' (yasaklamak) ile 'ban' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "context_cloze",
+        "question": "Company rules ---- employees from accepting expensive gifts from clients.",
+        "options": [
+          {
+            "key": "A",
+            "text": "enable"
+          },
+          {
+            "key": "B",
+            "text": "prohibit"
+          },
+          {
+            "key": "C",
+            "text": "boost"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "foster"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "prohibit",
+        "explanationTr": "\"Prohibit someone from doing\" (birinin bir şeyi yapmasını yasaklamak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "synonym_context",
+        "question": "In the sentence 'Sales of the product **declined** sharply after the scandal,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "increased"
+          },
+          {
+            "key": "B",
+            "text": "doubled"
+          },
+          {
+            "key": "C",
+            "text": "recovered"
+          },
+          {
+            "key": "D",
+            "text": "stabilized"
+          },
+          {
+            "key": "E",
+            "text": "decreased"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "decreased",
+        "explanationTr": "'Decline' (azalmak, düşmek) ile 'decrease' eş anlamlıdır; 'increase' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "context_cloze",
+        "question": "The minister ---- to comment on the rumours about his possible resignation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "jeopardized"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "fostered"
+          },
+          {
+            "key": "D",
+            "text": "eradicated"
+          },
+          {
+            "key": "E",
+            "text": "declined"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "declined",
+        "explanationTr": "\"Decline to comment\" (yorum yapmayı reddetmek) kalıbı kullanılmıştır.",
+        "hint": "Boşluğa “(bir şeyi yapmayı) kibarca reddetmek” anlamında bir fiil gelmeli; ardından gelen \"to comment\" kalıbına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "synonym_context",
+        "question": "In the sentence 'The company's business strategy has **evolved** considerably since it was founded,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "developed"
+          },
+          {
+            "key": "B",
+            "text": "disappeared"
+          },
+          {
+            "key": "C",
+            "text": "collapsed"
+          },
+          {
+            "key": "D",
+            "text": "failed"
+          },
+          {
+            "key": "E",
+            "text": "remained"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "developed",
+        "explanationTr": "'Evolve' (gelişmek, değişip dönüşmek) ile 'develop' eş anlamlıdır.",
+        "recycledWords": [
+          "considerably"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "context_cloze",
+        "question": "Languages constantly ---- as new words are borrowed and old ones fall out of use.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "jeopardize"
+          },
+          {
+            "key": "C",
+            "text": "evolve"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "evolve",
+        "explanationTr": "Diller yeni kelimeler alındıkça ve eskileri unutuldukça sürekli 'gelişir / değişir' (evolve).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "synonym_context",
+        "question": "In the sentence 'Pollution is threatening the **habitat** of many freshwater fish,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diet"
+          },
+          {
+            "key": "B",
+            "text": "population"
+          },
+          {
+            "key": "C",
+            "text": "behaviour"
+          },
+          {
+            "key": "D",
+            "text": "appearance"
+          },
+          {
+            "key": "E",
+            "text": "environment"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "environment",
+        "explanationTr": "'Habitat' (yaşam alanı) ile 'environment' (ortam) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "context_cloze",
+        "question": "Urban expansion is one of the main causes of ---- loss for wild animals.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "expenditure"
+          },
+          {
+            "key": "D",
+            "text": "discrepancy"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "habitat",
+        "explanationTr": "\"Habitat loss\" (yaşam alanı kaybı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "synonym_context",
+        "question": "In the sentence 'Factories must report their annual **emissions** of harmful gases,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "purchases"
+          },
+          {
+            "key": "B",
+            "text": "absorptions"
+          },
+          {
+            "key": "C",
+            "text": "releases"
+          },
+          {
+            "key": "D",
+            "text": "analyses"
+          },
+          {
+            "key": "E",
+            "text": "shortages"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "releases",
+        "explanationTr": "'Emission' (salım) ile 'release' (salıverme) eş anlamlıdır; 'absorption' (emilim) zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "context_cloze",
+        "question": "Planting trees is one way to offset the ---- produced by air travel.",
+        "options": [
+          {
+            "key": "A",
+            "text": "implications"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "discrepancies"
+          },
+          {
+            "key": "D",
+            "text": "emissions"
+          },
+          {
+            "key": "E",
+            "text": "incentives"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "emissions",
+        "explanationTr": "Ağaç dikmek, hava yolculuğunun ürettiği 'salımları' (emissions) dengelemenin bir yoludur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "context_cloze",
+        "question": "Strict limits on vehicle ---- have greatly improved air quality in European cities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "emissions"
+          },
+          {
+            "key": "C",
+            "text": "discrepancies"
+          },
+          {
+            "key": "D",
+            "text": "deficiencies"
+          },
+          {
+            "key": "E",
+            "text": "incentives"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "emissions",
+        "explanationTr": "Araç 'emisyonlarına' (vehicle emissions) getirilen sıkı sınırlar hava kalitesini iyileştirmiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The hospital does not have **adequate** staff to cope with the winter flu season,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "temporary"
+          },
+          {
+            "key": "B",
+            "text": "foreign"
+          },
+          {
+            "key": "C",
+            "text": "experienced"
+          },
+          {
+            "key": "D",
+            "text": "sufficient"
+          },
+          {
+            "key": "E",
+            "text": "friendly"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "sufficient",
+        "explanationTr": "'Adequate' (yeterli) ile 'sufficient' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "context_cloze",
+        "question": "Refugees in the camp do not have access to ---- food, clean water or medical care.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "adequate"
+          },
+          {
+            "key": "E",
+            "text": "ambiguous"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adequate",
+        "explanationTr": "Kamptaki mülteciler 'yeterli' (adequate) gıdaya, temiz suya ve sağlık hizmetine erişemiyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "context_cloze",
+        "question": "The current safety measures are not ---- to protect workers from serious injury.",
+        "options": [
+          {
+            "key": "A",
+            "text": "plausible"
+          },
+          {
+            "key": "B",
+            "text": "adequate"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "adequate",
+        "explanationTr": "Mevcut güvenlik önlemleri işçileri korumak için 'yeterli' (adequate) değildir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "synonym_context",
+        "question": "In the sentence 'The peace agreement between the two groups remains **fragile**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "permanent"
+          },
+          {
+            "key": "B",
+            "text": "official"
+          },
+          {
+            "key": "C",
+            "text": "delicate"
+          },
+          {
+            "key": "D",
+            "text": "secret"
+          },
+          {
+            "key": "E",
+            "text": "popular"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "delicate",
+        "explanationTr": "'Fragile' (kırılgan, hassas) ile 'delicate' eş anlamlıdır; 'permanent' zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "context_cloze",
+        "question": "Desert ecosystems are extremely ---- and can take decades to recover from damage.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "adequate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "fragile",
+        "explanationTr": "Çöl ekosistemleri son derece 'kırılgandır' (fragile); hasardan kurtulmaları onlarca yıl sürebilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "context_cloze",
+        "question": "As people age, their bones often become thinner and more ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "plausible"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "fragile",
+        "explanationTr": "Yaşlandıkça kemikler incelir ve daha 'kırılgan' (fragile) hale gelir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "synonym_context",
+        "question": "In the sentence 'The charity works **primarily** with homeless young people,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "secretly"
+          },
+          {
+            "key": "B",
+            "text": "rarely"
+          },
+          {
+            "key": "C",
+            "text": "mainly"
+          },
+          {
+            "key": "D",
+            "text": "reluctantly"
+          },
+          {
+            "key": "E",
+            "text": "occasionally"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "mainly",
+        "explanationTr": "'Primarily' (esas olarak) ile 'mainly' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "context_cloze",
+        "question": "Coffee is grown ---- in tropical regions near the equator.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctantly"
+          },
+          {
+            "key": "B",
+            "text": "primarily"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "ambiguously"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "primarily",
+        "explanationTr": "Kahve 'başlıca' (primarily) ekvator yakınındaki tropik bölgelerde yetiştirilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "context_cloze",
+        "question": "The drop in profits was ---- the result of rising transport costs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctantly"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "primarily"
+          },
+          {
+            "key": "D",
+            "text": "hesitantly"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "primarily",
+        "explanationTr": "Kârlardaki düşüş 'esas olarak' (primarily) artan taşıma maliyetlerinin sonucudur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "synonym_context",
+        "question": "In the sentence 'Elderly people living alone often **rely on** their neighbours for help,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "avoid"
+          },
+          {
+            "key": "B",
+            "text": "complain about"
+          },
+          {
+            "key": "C",
+            "text": "look after"
+          },
+          {
+            "key": "D",
+            "text": "argue with"
+          },
+          {
+            "key": "E",
+            "text": "depend on"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "depend on",
+        "explanationTr": "'Rely on' (güvenmek, bel bağlamak) ile 'depend on' eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "context_cloze",
+        "question": "Instead of developing their own technology, many developing countries still ---- imports of expensive equipment from abroad.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rely on"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "make up"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "rely on",
+        "explanationTr": "\"Instead of\" karşıtlığı: kendi teknolojilerini geliştirmek yerine ithalata 'bağımlı kalıyorlar' (rely on).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "context_cloze",
+        "question": "You can always ---- Sarah to keep a secret; she has never betrayed anyone's trust.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rely on"
+          },
+          {
+            "key": "B",
+            "text": "dispense with"
+          },
+          {
+            "key": "C",
+            "text": "make up"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "rely on",
+        "explanationTr": "\"Rely on someone to do something\" (birinin bir şeyi yapacağına güvenmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u008-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u008-w01",
+        "targetWord": "regulate",
+        "type": "exam_mini",
+        "question": "Since the financial crisis revealed how risky some lending practices had become, governments have introduced new laws to ---- the banking sector more stringently.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "regulate"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "eradicate"
+          },
+          {
+            "key": "E",
+            "text": "jeopardize"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "regulate",
+        "explanationTr": "Kriz riskli kredi uygulamalarını ortaya çıkardığı için bankacılık sektörü daha sıkı (stringently) 'denetlenmektedir' (regulate).",
+        "recycledWords": [
+          "stringent"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u008-w02",
+        "targetWord": "prohibit",
+        "type": "exam_mini",
+        "question": "Although the international convention ---- the hunting of endangered whales, several countries continue the practice under the pretext of scientific research.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibits"
+          },
+          {
+            "key": "B",
+            "text": "enables"
+          },
+          {
+            "key": "C",
+            "text": "fosters"
+          },
+          {
+            "key": "D",
+            "text": "boosts"
+          },
+          {
+            "key": "E",
+            "text": "accelerates"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "prohibits",
+        "explanationTr": "\"Although\" karşıtlığı: sözleşme avlanmayı 'yasaklasa' (prohibit) da bazı ülkeler avlanmayı sürdürüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u008-w03",
+        "targetWord": "decline",
+        "type": "exam_mini",
+        "question": "As birth rates continue to ---- in many industrialised nations, governments are concerned about how they will finance pensions for an ageing population.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convey"
+          },
+          {
+            "key": "B",
+            "text": "allocate"
+          },
+          {
+            "key": "C",
+            "text": "foster"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "decline"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "decline",
+        "explanationTr": "Doğum oranları 'düştükçe' (decline) yaşlanan nüfusun emekli maaşlarının finansmanı sorun olur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u008-w04",
+        "targetWord": "evolve",
+        "type": "exam_mini",
+        "question": "Over millions of years, the finches on the island have ---- distinctive beak shapes that allow each species to feed on a different type of seed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicated"
+          },
+          {
+            "key": "B",
+            "text": "allocated"
+          },
+          {
+            "key": "C",
+            "text": "evolved"
+          },
+          {
+            "key": "D",
+            "text": "conveyed"
+          },
+          {
+            "key": "E",
+            "text": "jeopardized"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "evolved",
+        "explanationTr": "Milyonlarca yıl içinde ispinozlar farklı gaga biçimleri 'geliştirmiştir / evrimleşmiştir' (evolve).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u008-w05",
+        "targetWord": "habitat",
+        "type": "exam_mini",
+        "question": "Unless urgent action is taken to protect what remains of its ----, the orangutan could become extinct in the wild within a few decades.",
+        "options": [
+          {
+            "key": "A",
+            "text": "incentive"
+          },
+          {
+            "key": "B",
+            "text": "discrepancy"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "expenditure"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "habitat",
+        "explanationTr": "\"Unless\" koşulu: geriye kalan 'yaşam alanı' (habitat) korunmazsa orangutanın nesli tükenebilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u008-w06",
+        "targetWord": "emission",
+        "type": "exam_mini",
+        "question": "Although renewable energy has expanded considerably, global carbon ---- are still rising because demand for electricity is growing faster than clean supply.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancies"
+          },
+          {
+            "key": "B",
+            "text": "emissions"
+          },
+          {
+            "key": "C",
+            "text": "implications"
+          },
+          {
+            "key": "D",
+            "text": "incentives"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "emissions",
+        "explanationTr": "\"Although\" karşıtlığı: yenilenebilir enerji artsa da küresel karbon 'salımı' (emissions) yükselmeye devam ediyor.",
+        "recycledWords": [
+          "considerably"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u008-w07",
+        "targetWord": "adequate",
+        "type": "exam_mini",
+        "question": "The investigation concluded that the dam collapsed because engineers had failed to carry out ---- inspections despite repeated warnings about cracks in the concrete.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "adequate"
+          },
+          {
+            "key": "E",
+            "text": "ambiguous"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adequate",
+        "explanationTr": "Mühendisler uyarılara rağmen 'yeterli' (adequate) denetimleri yapmadığı için baraj çöktü.",
+        "recycledWords": [
+          "carry out"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u008-w08",
+        "targetWord": "fragile",
+        "type": "exam_mini",
+        "question": "Because the ancient manuscripts are so ----, researchers are only allowed to examine digital copies rather than the original pages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "beneficial"
+          },
+          {
+            "key": "C",
+            "text": "adequate"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "fragile",
+        "explanationTr": "Eski el yazmaları çok 'narin / kırılgan' (fragile) olduğu için yalnızca dijital kopyaları incelenebilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u008-w09",
+        "targetWord": "primarily",
+        "type": "exam_mini",
+        "question": "Although the drug was ---- developed to treat high blood pressure, doctors later discovered that it was also effective against hair loss.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "hesitantly"
+          },
+          {
+            "key": "C",
+            "text": "ambiguously"
+          },
+          {
+            "key": "D",
+            "text": "reluctantly"
+          },
+          {
+            "key": "E",
+            "text": "primarily"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "primarily",
+        "explanationTr": "İlaç 'esas olarak' (primarily) tansiyon için geliştirilmiş, sonradan başka bir etkisi keşfedilmiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u008-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u008-w10",
+        "targetWord": "rely on",
+        "type": "exam_mini",
+        "question": "Since the region receives very little rainfall, farmers have to ---- underground water sources, which are being depleted at an alarming rate.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rely on"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "make up"
+          },
+          {
+            "key": "E",
+            "text": "dispense with"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "rely on",
+        "explanationTr": "Bölge çok az yağış aldığı için çiftçiler yeraltı su kaynaklarına 'bağımlıdır' (rely on).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}
