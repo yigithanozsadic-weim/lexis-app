@@ -1,0 +1,2572 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 14,
+  "dayMapping": {
+    "mode10": 14,
+    "mode20": 7,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 14 — Uygulama, Öngörü ve Kriz",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u014-w01",
+      "word": "implement",
+      "pos": "verb",
+      "turkish": "uygulamak, yürürlüğe koymak, hayata geçirmek",
+      "synonyms": [
+        "carry out",
+        "execute",
+        "apply",
+        "put into practice"
+      ],
+      "antonyms": [
+        "abandon",
+        "cancel",
+        "suspend"
+      ],
+      "collocations": [
+        "implement a policy",
+        "implement changes",
+        "fully implemented"
+      ],
+      "examples": [
+        {
+          "en": "The school implemented a new timetable this year.",
+          "tr": "Okul bu yıl yeni bir ders programı uygulamaya koydu."
+        },
+        {
+          "en": "The reforms will be implemented in three stages.",
+          "tr": "Reformlar üç aşamada hayata geçirilecek."
+        },
+        {
+          "en": "It took the company two years to implement the new system.",
+          "tr": "Şirketin yeni sistemi uygulamaya koyması iki yıl sürdü."
+        }
+      ],
+      "sourceRegister": "Politics / Business"
+    },
+    {
+      "id": "yds-u014-w02",
+      "word": "acknowledge",
+      "pos": "verb",
+      "turkish": "kabul etmek, itiraf etmek; (aldığını) bildirmek; tanımak, takdir etmek",
+      "synonyms": [
+        "admit",
+        "accept",
+        "recognize",
+        "confirm"
+      ],
+      "antonyms": [
+        "deny",
+        "ignore",
+        "reject"
+      ],
+      "collocations": [
+        "acknowledge a mistake",
+        "acknowledge receipt",
+        "widely acknowledged"
+      ],
+      "examples": [
+        {
+          "en": "He acknowledged that he had made a mistake.",
+          "tr": "Bir hata yaptığını kabul etti."
+        },
+        {
+          "en": "Please acknowledge receipt of this email.",
+          "tr": "Lütfen bu e-postayı aldığınızı bildirin."
+        },
+        {
+          "en": "She is acknowledged as an expert in her field.",
+          "tr": "Alanında bir uzman olarak tanınıyor."
+        }
+      ],
+      "sourceRegister": "General / Formal"
+    },
+    {
+      "id": "yds-u014-w03",
+      "word": "abandon",
+      "pos": "verb",
+      "turkish": "terk etmek, bırakmak; (plan, fikir) vazgeçmek, rafa kaldırmak",
+      "synonyms": [
+        "leave",
+        "desert",
+        "give up",
+        "quit"
+      ],
+      "antonyms": [
+        "keep",
+        "continue",
+        "maintain"
+      ],
+      "collocations": [
+        "abandon a plan",
+        "abandon hope",
+        "an abandoned building"
+      ],
+      "examples": [
+        {
+          "en": "The house was abandoned many years ago.",
+          "tr": "Ev yıllar önce terk edildi."
+        },
+        {
+          "en": "The match was abandoned because of heavy rain.",
+          "tr": "Maç şiddetli yağmur nedeniyle yarıda bırakıldı."
+        },
+        {
+          "en": "They abandoned the plan when they realised it was too expensive.",
+          "tr": "Planın çok pahalı olduğunu anlayınca ondan vazgeçtiler."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u014-w04",
+      "word": "anticipate",
+      "pos": "verb",
+      "turkish": "beklemek, öngörmek, tahmin etmek; önceden sezip hazırlıklı olmak",
+      "synonyms": [
+        "expect",
+        "foresee",
+        "predict",
+        "forecast"
+      ],
+      "antonyms": [
+        "be surprised by"
+      ],
+      "collocations": [
+        "anticipate problems",
+        "than anticipated",
+        "anticipate demand"
+      ],
+      "examples": [
+        {
+          "en": "We anticipate a large increase in sales next year.",
+          "tr": "Gelecek yıl satışlarda büyük bir artış bekliyoruz."
+        },
+        {
+          "en": "The journey took longer than we had anticipated.",
+          "tr": "Yolculuk öngördüğümüzden uzun sürdü."
+        },
+        {
+          "en": "A good driver anticipates the actions of other drivers.",
+          "tr": "İyi bir sürücü diğer sürücülerin hareketlerini önceden sezer."
+        }
+      ],
+      "sourceRegister": "Business / General"
+    },
+    {
+      "id": "yds-u014-w05",
+      "word": "catastrophe",
+      "pos": "noun",
+      "turkish": "felaket, afet, facia",
+      "synonyms": [
+        "disaster",
+        "calamity",
+        "tragedy",
+        "crisis"
+      ],
+      "antonyms": [
+        "success",
+        "blessing"
+      ],
+      "collocations": [
+        "environmental catastrophe",
+        "avoid a catastrophe",
+        "natural catastrophe"
+      ],
+      "examples": [
+        {
+          "en": "The flood was the worst catastrophe the town had ever seen.",
+          "tr": "Sel, kasabanın gördüğü en büyük felaketti."
+        },
+        {
+          "en": "Experts say that a nuclear war would be a catastrophe for humanity.",
+          "tr": "Uzmanlar nükleer savaşın insanlık için bir felaket olacağını söylüyor."
+        },
+        {
+          "en": "Quick action by the crew prevented a catastrophe.",
+          "tr": "Mürettebatın hızlı müdahalesi bir faciayı önledi."
+        }
+      ],
+      "sourceRegister": "News / Environment"
+    },
+    {
+      "id": "yds-u014-w06",
+      "word": "assumption",
+      "pos": "noun",
+      "turkish": "varsayım, kabul; (görev, yetki) üstlenme",
+      "synonyms": [
+        "supposition",
+        "belief",
+        "presumption",
+        "premise"
+      ],
+      "antonyms": [
+        "fact",
+        "proof",
+        "certainty"
+      ],
+      "collocations": [
+        "on the assumption that",
+        "a common assumption",
+        "challenge an assumption"
+      ],
+      "examples": [
+        {
+          "en": "The theory is based on several assumptions that may be wrong.",
+          "tr": "Teori yanlış olabilecek birkaç varsayıma dayanıyor."
+        },
+        {
+          "en": "It is a mistake to make assumptions about people from their appearance.",
+          "tr": "İnsanlar hakkında görünüşlerine bakarak varsayımlarda bulunmak bir hatadır."
+        },
+        {
+          "en": "The general's assumption of power led to protests.",
+          "tr": "Generalin iktidarı üstlenmesi protestolara yol açtı."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u014-w07",
+      "word": "chronic",
+      "pos": "adjective",
+      "turkish": "kronik, süregelen; müzmin, alışkanlık haline gelmiş",
+      "synonyms": [
+        "persistent",
+        "long-term",
+        "constant",
+        "habitual"
+      ],
+      "antonyms": [
+        "acute",
+        "temporary",
+        "occasional"
+      ],
+      "collocations": [
+        "chronic disease",
+        "chronic pain",
+        "chronic shortage"
+      ],
+      "examples": [
+        {
+          "en": "Asthma is a chronic disease that affects the lungs.",
+          "tr": "Astım akciğerleri etkileyen kronik bir hastalıktır."
+        },
+        {
+          "en": "The region suffers from a chronic shortage of doctors.",
+          "tr": "Bölge süregelen bir doktor açığı çekiyor."
+        },
+        {
+          "en": "He is a chronic complainer who is never satisfied.",
+          "tr": "Hiçbir şeyden memnun olmayan müzmin bir şikâyetçidir."
+        }
+      ],
+      "sourceRegister": "Medicine / Society"
+    },
+    {
+      "id": "yds-u014-w08",
+      "word": "compelling",
+      "pos": "adjective",
+      "turkish": "ikna edici, inandırıcı, güçlü; ilgi çekici, sürükleyici",
+      "synonyms": [
+        "convincing",
+        "persuasive",
+        "powerful",
+        "gripping"
+      ],
+      "antonyms": [
+        "unconvincing",
+        "weak",
+        "boring"
+      ],
+      "collocations": [
+        "compelling evidence",
+        "a compelling reason",
+        "a compelling story"
+      ],
+      "examples": [
+        {
+          "en": "There is compelling evidence that exercise improves mental health.",
+          "tr": "Egzersizin ruh sağlığını iyileştirdiğine dair güçlü kanıtlar var."
+        },
+        {
+          "en": "She gave a compelling reason for changing the plan.",
+          "tr": "Planı değiştirmek için ikna edici bir neden sundu."
+        },
+        {
+          "en": "The documentary tells a compelling story about life in the Arctic.",
+          "tr": "Belgesel, Kuzey Kutbu’ndaki yaşama dair sürükleyici bir hikâye anlatıyor."
+        }
+      ],
+      "sourceRegister": "Law / Academic"
+    },
+    {
+      "id": "yds-u014-w09",
+      "word": "potentially",
+      "pos": "adverb",
+      "turkish": "potansiyel olarak, olası şekilde, muhtemelen",
+      "synonyms": [
+        "possibly",
+        "conceivably",
+        "perhaps",
+        "theoretically"
+      ],
+      "antonyms": [
+        "actually",
+        "definitely"
+      ],
+      "collocations": [
+        "potentially dangerous",
+        "potentially serious",
+        "could potentially"
+      ],
+      "examples": [
+        {
+          "en": "This is a potentially dangerous situation.",
+          "tr": "Bu, tehlikeli olabilecek bir durum."
+        },
+        {
+          "en": "The new treatment could potentially help millions of patients.",
+          "tr": "Yeni tedavi potansiyel olarak milyonlarca hastaya yardımcı olabilir."
+        },
+        {
+          "en": "Some of the mushrooms in the forest are potentially poisonous.",
+          "tr": "Ormandaki mantarların bazıları zehirli olabilir."
+        }
+      ],
+      "sourceRegister": "Science / News"
+    },
+    {
+      "id": "yds-u014-w10",
+      "word": "point out",
+      "pos": "phrasal verb",
+      "turkish": "belirtmek, dikkat çekmek, işaret etmek; (eliyle) göstermek",
+      "synonyms": [
+        "indicate",
+        "mention",
+        "note",
+        "highlight"
+      ],
+      "antonyms": [
+        "ignore",
+        "overlook"
+      ],
+      "collocations": [
+        "point out that",
+        "point out a mistake",
+        "as pointed out"
+      ],
+      "examples": [
+        {
+          "en": "The author points out that the data are incomplete.",
+          "tr": "Yazar verilerin eksik olduğuna dikkat çekiyor."
+        },
+        {
+          "en": "My friend pointed out a spelling mistake in my CV.",
+          "tr": "Arkadaşım özgeçmişimdeki bir yazım hatasını gösterdi."
+        },
+        {
+          "en": "The guide pointed out the oldest building in the square.",
+          "tr": "Rehber meydandaki en eski binayı gösterdi."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u014-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "context_cloze",
+        "question": "The new rules will be ---- from the beginning of next year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "implemented"
+          },
+          {
+            "key": "D",
+            "text": "emerged"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "implemented",
+        "explanationTr": "Yeni kurallar gelecek yılın başından itibaren ‘uygulanacak’ (implement).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "context_cloze",
+        "question": "The company plans to ---- a new computer system in all its offices.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "implement"
+          },
+          {
+            "key": "D",
+            "text": "diminish"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "implement",
+        "explanationTr": "Şirket tüm ofislerinde yeni bir bilgisayar sistemini ‘uygulamaya koymayı’ (implement) planlıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "context_cloze",
+        "question": "It is one thing to design a good policy, but it is another to ---- it successfully.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "implement"
+          },
+          {
+            "key": "D",
+            "text": "diminish"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "implement",
+        "explanationTr": "İyi bir politika tasarlamak başka, onu başarıyla ‘uygulamak’ (implement) başkadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "context_cloze",
+        "question": "The minister finally ---- that mistakes had been made.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "encompassed"
+          },
+          {
+            "key": "D",
+            "text": "diminished"
+          },
+          {
+            "key": "E",
+            "text": "acknowledged"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "acknowledged",
+        "explanationTr": "Bakan sonunda hatalar yapıldığını ‘kabul etti’ (acknowledge).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "context_cloze",
+        "question": "Please ---- receipt of this letter by sending us an email.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerge"
+          },
+          {
+            "key": "B",
+            "text": "diminish"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "acknowledge"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "acknowledge",
+        "explanationTr": "“Acknowledge receipt” (aldığını bildirmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir hatayı “kabul etmek” değil, bir şeyi aldığını “bildirmek” anlamında; “---- receipt of” kalıbına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "context_cloze",
+        "question": "She is widely ---- as one of the best writers of her generation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "acknowledged"
+          },
+          {
+            "key": "C",
+            "text": "persisted"
+          },
+          {
+            "key": "D",
+            "text": "diminished"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "acknowledged",
+        "explanationTr": "“Be widely acknowledged as” (… olarak geniş çevrelerce tanınmak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir hatayı “itiraf etmek” değil, birini bir özelliğiyle “tanımak, kabul etmek” anlamında; “widely ---- as” yapısına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "context_cloze",
+        "question": "The crew had to ---- the ship when it started to sink.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abandon"
+          },
+          {
+            "key": "B",
+            "text": "diminish"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "emerge"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "abandon",
+        "explanationTr": "Gemi batmaya başlayınca mürettebat gemiyi ‘terk etmek’ (abandon) zorunda kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "context_cloze",
+        "question": "Many villages were ---- when people moved to the cities to find work.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "emerged"
+          },
+          {
+            "key": "D",
+            "text": "abandoned"
+          },
+          {
+            "key": "E",
+            "text": "persisted"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "abandoned",
+        "explanationTr": "İnsanlar iş bulmak için şehirlere taşınınca pek çok köy ‘terk edildi’ (abandon).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "context_cloze",
+        "question": "Because of bad weather, the climbers had to ---- their attempt to reach the summit.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "emerge"
+          },
+          {
+            "key": "C",
+            "text": "prevail"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "abandon"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "abandon",
+        "explanationTr": "‘Abandon’ burada bir girişimden ‘vazgeçmek’ anlamındadır.",
+        "hint": "Burada fiil bir yeri “terk etmek” değil, bir girişimden “vazgeçmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "context_cloze",
+        "question": "We do not ---- any problems with the new system.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminish"
+          },
+          {
+            "key": "B",
+            "text": "anticipate"
+          },
+          {
+            "key": "C",
+            "text": "emerge"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "anticipate",
+        "explanationTr": "“Anticipate problems” (sorun beklemek, öngörmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "context_cloze",
+        "question": "The number of visitors to the festival was much higher than ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "anticipated"
+          },
+          {
+            "key": "C",
+            "text": "emerged"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "anticipated",
+        "explanationTr": "“Than anticipated” (beklenenden) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "context_cloze",
+        "question": "Good teachers ---- the questions their students are likely to ask and prepare answers in advance.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persist"
+          },
+          {
+            "key": "B",
+            "text": "anticipate"
+          },
+          {
+            "key": "C",
+            "text": "emerge"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "diminish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "anticipate",
+        "explanationTr": "İyi öğretmenler öğrencilerin soracağı soruları ‘önceden tahmin eder’ (anticipate) ve hazırlık yapar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "context_cloze",
+        "question": "The oil spill was an environmental ---- that killed thousands of sea birds.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assumption"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "interval"
+          },
+          {
+            "key": "D",
+            "text": "catastrophe"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "catastrophe",
+        "explanationTr": "“Environmental catastrophe” (çevre felaketi) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "context_cloze",
+        "question": "Scientists warn that rising sea levels could lead to ---- for many coastal cities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "interval"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "catastrophe"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "catastrophe",
+        "explanationTr": "Bilim insanları yükselen deniz seviyesinin kıyı şehirleri için ‘felakete’ (catastrophe) yol açabileceğini söylüyor.",
+        "recycledWords": [
+          "lead to"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "context_cloze",
+        "question": "The earthquake was the worst natural ---- in the country's history.",
+        "options": [
+          {
+            "key": "A",
+            "text": "catastrophe"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "catastrophe",
+        "explanationTr": "“Natural catastrophe” (doğal afet) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "context_cloze",
+        "question": "The plan is based on the ---- that prices will remain stable.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "assumption"
+          },
+          {
+            "key": "C",
+            "text": "outbreak"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "interval"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "assumption",
+        "explanationTr": "“On the assumption that” (… varsayımına dayanarak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "context_cloze",
+        "question": "It is a common ---- that older people cannot learn new technology.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "interval"
+          },
+          {
+            "key": "D",
+            "text": "outbreak"
+          },
+          {
+            "key": "E",
+            "text": "assumption"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "assumption",
+        "explanationTr": "“A common assumption” (yaygın bir varsayım) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "context_cloze",
+        "question": "She has suffered from ---- back pain for many years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diverse"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "notable"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "chronic",
+        "explanationTr": "“Chronic pain” (kronik ağrı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "context_cloze",
+        "question": "The city has a ---- shortage of affordable housing.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "chronic"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "diverse"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "chronic",
+        "explanationTr": "“Chronic shortage” (süregelen kıtlık) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "context_cloze",
+        "question": "The lawyer presented ---- evidence that her client was innocent.",
+        "options": [
+          {
+            "key": "A",
+            "text": "harmful"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "compelling"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "delicate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "compelling",
+        "explanationTr": "“Compelling evidence” (güçlü, ikna edici kanıt) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "context_cloze",
+        "question": "There is no ---- reason to change the current system.",
+        "options": [
+          {
+            "key": "A",
+            "text": "compelling"
+          },
+          {
+            "key": "B",
+            "text": "harmful"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "delicate"
+          },
+          {
+            "key": "E",
+            "text": "chronic"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "compelling",
+        "explanationTr": "“A compelling reason” (ikna edici bir neden) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "context_cloze",
+        "question": "Some of the chemicals used in the factory are ---- dangerous.",
+        "options": [
+          {
+            "key": "A",
+            "text": "potentially"
+          },
+          {
+            "key": "B",
+            "text": "precisely"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "extensively"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "potentially",
+        "explanationTr": "“Potentially dangerous” (tehlikeli olabilecek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "context_cloze",
+        "question": "This new drug could ---- save thousands of lives.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "precisely"
+          },
+          {
+            "key": "C",
+            "text": "extensively"
+          },
+          {
+            "key": "D",
+            "text": "potentially"
+          },
+          {
+            "key": "E",
+            "text": "relatively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "potentially",
+        "explanationTr": "Yeni ilaç ‘potansiyel olarak’ (potentially) binlerce hayat kurtarabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "context_cloze",
+        "question": "The teacher ---- several mistakes in my essay.",
+        "options": [
+          {
+            "key": "A",
+            "text": "pointed out"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "relied on"
+          },
+          {
+            "key": "D",
+            "text": "stemmed from"
+          },
+          {
+            "key": "E",
+            "text": "gave up"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "pointed out",
+        "explanationTr": "“Point out a mistake” (bir hatayı göstermek, belirtmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "context_cloze",
+        "question": "Experts ---- that the new law could have serious consequences.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "rely on"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "point out"
+          },
+          {
+            "key": "E",
+            "text": "give up"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "point out",
+        "explanationTr": "“Point out that” (… olduğuna dikkat çekmek) kalıbı kullanılmıştır.",
+        "recycledWords": [
+          "consequence"
+        ],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u014-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "synonym_context",
+        "question": "In the sentence 'The school **implemented** a new anti-bullying programme,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "put into practice"
+          },
+          {
+            "key": "B",
+            "text": "postponed"
+          },
+          {
+            "key": "C",
+            "text": "rejected"
+          },
+          {
+            "key": "D",
+            "text": "cancelled"
+          },
+          {
+            "key": "E",
+            "text": "criticised"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "put into practice",
+        "explanationTr": "‘Implement’ (uygulamak) ile ‘put into practice’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "context_cloze",
+        "question": "The government failed to ---- the reforms it had promised before the election.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminish"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "implement"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "implement",
+        "explanationTr": "Hükümet seçimden önce vaat ettiği reformları ‘uygulayamadı’ (implement).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "synonym_context",
+        "question": "In the sentence 'He refused to **acknowledge** his mistake,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "forget"
+          },
+          {
+            "key": "B",
+            "text": "admit"
+          },
+          {
+            "key": "C",
+            "text": "explain"
+          },
+          {
+            "key": "D",
+            "text": "hide"
+          },
+          {
+            "key": "E",
+            "text": "repeat"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "admit",
+        "explanationTr": "‘Acknowledge’ (kabul etmek, itiraf etmek) ile ‘admit’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "context_cloze",
+        "question": "The company ---- that its products had caused health problems.",
+        "options": [
+          {
+            "key": "A",
+            "text": "acknowledged"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "encompassed"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "acknowledged",
+        "explanationTr": "Şirket ürünlerinin sağlık sorunlarına yol açtığını ‘kabul etti’ (acknowledge).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "synonym_context",
+        "question": "In the sentence 'The project was **abandoned** due to a lack of money,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "started"
+          },
+          {
+            "key": "B",
+            "text": "praised"
+          },
+          {
+            "key": "C",
+            "text": "given up"
+          },
+          {
+            "key": "D",
+            "text": "completed"
+          },
+          {
+            "key": "E",
+            "text": "funded"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "given up",
+        "explanationTr": "‘Abandon’ (vazgeçmek, bırakmak) ile ‘give up’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "context_cloze",
+        "question": "Animal welfare groups find hundreds of ---- dogs on the streets every year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "ensured"
+          },
+          {
+            "key": "C",
+            "text": "abandoned"
+          },
+          {
+            "key": "D",
+            "text": "emerged"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "abandoned",
+        "explanationTr": "“Abandoned dogs” (terk edilmiş köpekler) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Economists **anticipate** a rise in interest rates next year,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cause"
+          },
+          {
+            "key": "B",
+            "text": "ignore"
+          },
+          {
+            "key": "C",
+            "text": "expect"
+          },
+          {
+            "key": "D",
+            "text": "oppose"
+          },
+          {
+            "key": "E",
+            "text": "prevent"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "expect",
+        "explanationTr": "‘Anticipate’ (beklemek, öngörmek) ile ‘expect’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "context_cloze",
+        "question": "The organisers ---- that more than fifty thousand people will attend the festival.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminish"
+          },
+          {
+            "key": "B",
+            "text": "anticipate"
+          },
+          {
+            "key": "C",
+            "text": "persist"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "anticipate",
+        "explanationTr": "Organizatörler festivale elli binden fazla kişinin katılacağını ‘öngörüyor’ (anticipate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "synonym_context",
+        "question": "In the sentence 'The war was a **catastrophe** for the whole region,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "celebration"
+          },
+          {
+            "key": "B",
+            "text": "change"
+          },
+          {
+            "key": "C",
+            "text": "victory"
+          },
+          {
+            "key": "D",
+            "text": "benefit"
+          },
+          {
+            "key": "E",
+            "text": "disaster"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "disaster",
+        "explanationTr": "‘Catastrophe’ (felaket) ile ‘disaster’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "context_cloze",
+        "question": "Quick action by the pilots prevented a ---- when one of the engines failed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "catastrophe"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "catastrophe",
+        "explanationTr": "Motorlardan biri arızalanınca pilotların hızlı müdahalesi bir ‘faciayı’ (catastrophe) önledi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "synonym_context",
+        "question": "In the sentence 'Your **assumption** that he was lying turned out to be wrong,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "promise"
+          },
+          {
+            "key": "B",
+            "text": "warning"
+          },
+          {
+            "key": "C",
+            "text": "proof"
+          },
+          {
+            "key": "D",
+            "text": "belief"
+          },
+          {
+            "key": "E",
+            "text": "question"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "belief",
+        "explanationTr": "‘Assumption’ (varsayım) burada ‘belief’ ile eş anlamlıdır; ‘proof’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "context_cloze",
+        "question": "Scientists should test every ---- before they draw conclusions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "assumption"
+          },
+          {
+            "key": "E",
+            "text": "interval"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "assumption",
+        "explanationTr": "Bilim insanları sonuca varmadan önce her ‘varsayımı’ (assumption) test etmelidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "context_cloze",
+        "question": "The new king's ---- of power was celebrated across the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "outbreak"
+          },
+          {
+            "key": "B",
+            "text": "assumption"
+          },
+          {
+            "key": "C",
+            "text": "interval"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "assumption",
+        "explanationTr": "‘Assumption of power’ burada iktidarı ‘üstlenme’ anlamındadır.",
+        "hint": "Burada isim bir “varsayım” değil, gücün ya da görevin “üstlenilmesi” anlamında; “---- of power” yapısına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "synonym_context",
+        "question": "In the sentence 'Diabetes is a **chronic** disease that needs lifelong treatment,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infectious"
+          },
+          {
+            "key": "B",
+            "text": "rare"
+          },
+          {
+            "key": "C",
+            "text": "long-term"
+          },
+          {
+            "key": "D",
+            "text": "sudden"
+          },
+          {
+            "key": "E",
+            "text": "mild"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "long-term",
+        "explanationTr": "‘Chronic’ (kronik) ile ‘long-term’ eş anlamlıdır; ‘sudden’ (ani) zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "context_cloze",
+        "question": "Many rural hospitals suffer from a ---- lack of nurses.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "legitimate"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "diverse"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "chronic",
+        "explanationTr": "Pek çok kırsal hastane ‘süregelen’ (chronic) bir hemşire eksikliği çekiyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "context_cloze",
+        "question": "He is a ---- liar, so nobody believes what he says anymore.",
+        "options": [
+          {
+            "key": "A",
+            "text": "chronic"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "diverse"
+          },
+          {
+            "key": "E",
+            "text": "delicate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "chronic",
+        "explanationTr": "‘Chronic’ burada bir kötü alışkanlığın ‘müzmin, sürekli’ olması anlamındadır.",
+        "hint": "Burada sıfat bir hastalığı değil, bir kişinin kötü bir alışkanlığının “müzmin, sürekli” olmasını anlatıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "synonym_context",
+        "question": "In the sentence 'She made a **compelling** argument for lower taxes,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convincing"
+          },
+          {
+            "key": "B",
+            "text": "rude"
+          },
+          {
+            "key": "C",
+            "text": "confusing"
+          },
+          {
+            "key": "D",
+            "text": "short"
+          },
+          {
+            "key": "E",
+            "text": "weak"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "convincing",
+        "explanationTr": "‘Compelling’ (ikna edici) ile ‘convincing’ eş anlamlıdır; ‘weak’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "context_cloze",
+        "question": "The novel tells a ---- story that keeps readers interested until the last page.",
+        "options": [
+          {
+            "key": "A",
+            "text": "compelling"
+          },
+          {
+            "key": "B",
+            "text": "harmful"
+          },
+          {
+            "key": "C",
+            "text": "delicate"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "compelling",
+        "explanationTr": "‘Compelling’ burada ‘sürükleyici, ilgi çekici’ anlamındadır.",
+        "hint": "Burada sıfat “ikna edici” değil, bir hikâyenin okuru bırakmayan, “sürükleyici” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "context_cloze",
+        "question": "Scientists now have ---- proof that the climate is changing because of human activity.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "delicate"
+          },
+          {
+            "key": "C",
+            "text": "compelling"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "harmful"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "compelling",
+        "explanationTr": "Bilim insanlarının iklimin insan etkisiyle değiştiğine dair ‘güçlü’ (compelling) kanıtları var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "synonym_context",
+        "question": "In the sentence 'The storm is **potentially** very dangerous,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rarely"
+          },
+          {
+            "key": "B",
+            "text": "hardly"
+          },
+          {
+            "key": "C",
+            "text": "never"
+          },
+          {
+            "key": "D",
+            "text": "certainly"
+          },
+          {
+            "key": "E",
+            "text": "possibly"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "possibly",
+        "explanationTr": "‘Potentially’ (potansiyel olarak) ile ‘possibly’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "context_cloze",
+        "question": "Leaving cooked food outside the fridge is ---- harmful because bacteria grow quickly.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "potentially"
+          },
+          {
+            "key": "C",
+            "text": "precisely"
+          },
+          {
+            "key": "D",
+            "text": "extensively"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "potentially",
+        "explanationTr": "Pişmiş yemeği dışarıda bırakmak bakteriler hızla çoğaldığı için ‘zararlı olabilir’ (potentially harmful).",
+        "recycledWords": [
+          "harmful"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "context_cloze",
+        "question": "Doctors say the discovery is ---- one of the most important in the history of medicine.",
+        "options": [
+          {
+            "key": "A",
+            "text": "extensively"
+          },
+          {
+            "key": "B",
+            "text": "relatively"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "potentially"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "potentially",
+        "explanationTr": "Doktorlara göre keşif ‘potansiyel olarak’ (potentially) tıp tarihinin en önemlilerinden biri.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "synonym_context",
+        "question": "In the sentence 'She **pointed out** that the meeting had been cancelled,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "forgot"
+          },
+          {
+            "key": "B",
+            "text": "hoped"
+          },
+          {
+            "key": "C",
+            "text": "decided"
+          },
+          {
+            "key": "D",
+            "text": "denied"
+          },
+          {
+            "key": "E",
+            "text": "mentioned"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "mentioned",
+        "explanationTr": "‘Point out’ (belirtmek) ile ‘mention’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "context_cloze",
+        "question": "The tour guide ---- the house where the famous poet was born.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stemmed from"
+          },
+          {
+            "key": "B",
+            "text": "pointed out"
+          },
+          {
+            "key": "C",
+            "text": "relied on"
+          },
+          {
+            "key": "D",
+            "text": "broke out"
+          },
+          {
+            "key": "E",
+            "text": "dispensed with"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "pointed out",
+        "explanationTr": "‘Point out’ burada bir yeri eliyle ‘göstermek’ anlamındadır.",
+        "hint": "Burada kalıp bir konuya “dikkat çekmek” değil, bir yeri eliyle “göstermek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "context_cloze",
+        "question": "Critics were quick to ---- the weaknesses in the government's plan.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "break out"
+          },
+          {
+            "key": "C",
+            "text": "give up"
+          },
+          {
+            "key": "D",
+            "text": "point out"
+          },
+          {
+            "key": "E",
+            "text": "rely on"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "point out",
+        "explanationTr": "Eleştirmenler hükümet planının zayıf yanlarını hemen ‘belirtti’ (point out).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u014-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u014-w01",
+        "targetWord": "implement",
+        "type": "exam_mini",
+        "question": "Although the plan to reduce traffic was approved two years ago, the city has still not ---- it because of a lack of funding.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "prevailed"
+          },
+          {
+            "key": "D",
+            "text": "implemented"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "implemented",
+        "explanationTr": "“Although … still not” karşıtlığı: plan onaylansa da fon yetersizliği yüzünden ‘uygulanmadı’ (implement).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u014-w02",
+        "targetWord": "acknowledge",
+        "type": "exam_mini",
+        "question": "Although the president ---- that the economy was facing serious problems, he insisted that his policies would eventually succeed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "encompassed"
+          },
+          {
+            "key": "B",
+            "text": "diminished"
+          },
+          {
+            "key": "C",
+            "text": "emerged"
+          },
+          {
+            "key": "D",
+            "text": "acknowledged"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "acknowledged",
+        "explanationTr": "“Although” karşıtlığı: başkan ekonominin ciddi sorunları olduğunu ‘kabul etse de’ (acknowledge) politikalarının başarılı olacağında ısrar etti.",
+        "recycledWords": [
+          "eventually"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u014-w03",
+        "targetWord": "abandon",
+        "type": "exam_mini",
+        "question": "Although the scientists had worked on the theory for years, they eventually ---- it when new evidence proved it wrong.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "ensured"
+          },
+          {
+            "key": "C",
+            "text": "abandoned"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "abandoned",
+        "explanationTr": "“Although … eventually” karşıtlığı: bilim insanları yeni kanıtlar teoriyi çürütünce ondan ‘vazgeçti’ (abandon).",
+        "recycledWords": [
+          "eventually"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u014-w04",
+        "targetWord": "anticipate",
+        "type": "exam_mini",
+        "question": "Nobody ---- the economic crisis, so most companies were completely unprepared when it began.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "anticipated"
+          },
+          {
+            "key": "C",
+            "text": "emerged"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "persisted"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "anticipated",
+        "explanationTr": "Kimse krizi ‘öngörmediği’ (anticipate) için şirketler hazırlıksız yakalandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u014-w05",
+        "targetWord": "catastrophe",
+        "type": "exam_mini",
+        "question": "Although experts had warned for years that the old dam was unsafe, nothing was done until it collapsed and caused a ---- in the valley below.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "catastrophe"
+          },
+          {
+            "key": "C",
+            "text": "interval"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "conservation"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "catastrophe",
+        "explanationTr": "“Although … until it collapsed” yapısı: baraj çökünce vadide bir ‘felakete’ (catastrophe) yol açtı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u014-w06",
+        "targetWord": "assumption",
+        "type": "exam_mini",
+        "question": "Many economic models rest on the ---- that people always make rational decisions, although research in psychology shows that this is often not true.",
+        "options": [
+          {
+            "key": "A",
+            "text": "outbreak"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "assumption"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "assumption",
+        "explanationTr": "“Rest on the assumption that” (… varsayımına dayanmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u014-w07",
+        "targetWord": "chronic",
+        "type": "exam_mini",
+        "question": "Although the disease can be controlled with medication, it is ---- and patients usually need treatment for the rest of their lives.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "notable"
+          },
+          {
+            "key": "C",
+            "text": "chronic"
+          },
+          {
+            "key": "D",
+            "text": "diverse"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "chronic",
+        "explanationTr": "“For the rest of their lives” ifadesi hastalığın ‘kronik’ (chronic) olduğunu gösteriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u014-w08",
+        "targetWord": "compelling",
+        "type": "exam_mini",
+        "question": "Although the theory sounds attractive, its supporters have not yet provided any ---- evidence to show that it is correct.",
+        "options": [
+          {
+            "key": "A",
+            "text": "compelling"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "harmful"
+          },
+          {
+            "key": "D",
+            "text": "chronic"
+          },
+          {
+            "key": "E",
+            "text": "delicate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "compelling",
+        "explanationTr": "“Although … not yet” karşıtlığı: teori cazip görünse de doğru olduğunu gösteren ‘güçlü’ (compelling) bir kanıt yok.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u014-w09",
+        "targetWord": "potentially",
+        "type": "exam_mini",
+        "question": "Although the new technology is still expensive, experts believe it could ---- reduce energy costs by half within ten years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "extensively"
+          },
+          {
+            "key": "B",
+            "text": "precisely"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "potentially"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "potentially",
+        "explanationTr": "Uzmanlar yeni teknolojinin enerji maliyetlerini ‘potansiyel olarak’ (potentially) yarıya indirebileceğini düşünüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u014-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u014-w10",
+        "targetWord": "point out",
+        "type": "exam_mini",
+        "question": "Although the report praises the new hospital, it also ---- that waiting times have increased since it opened.",
+        "options": [
+          {
+            "key": "A",
+            "text": "points out"
+          },
+          {
+            "key": "B",
+            "text": "relies on"
+          },
+          {
+            "key": "C",
+            "text": "breaks out"
+          },
+          {
+            "key": "D",
+            "text": "gives up"
+          },
+          {
+            "key": "E",
+            "text": "stems from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "points out",
+        "explanationTr": "“Although … also” yapısı: rapor hastaneyi övse de bekleme sürelerinin arttığına ‘dikkat çekiyor’ (point out).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

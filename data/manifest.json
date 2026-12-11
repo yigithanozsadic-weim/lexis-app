@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2026.12.09-3",
+  "contentVersion": "2026.12.11-4",
   "exams": {
     "YDS": {
       "mode": "units",
@@ -15,7 +15,11 @@
         { "unit": 7, "file": "units/yds/yds_unit_007.json", "title": "YDS Ünite 7 — Sağlık, Risk ve Bilimsel Değerlendirme" },
         { "unit": 8, "file": "units/yds/yds_unit_008.json", "title": "YDS Ünite 8 — Çevre Politikası, Düzenleme ve Ekosistemler" },
         { "unit": 9, "file": "units/yds/yds_unit_009.json", "title": "YDS Ünite 9 — Toplum, Algı ve Araştırma Süreçleri" },
-        { "unit": 10, "file": "units/yds/yds_unit_010.json", "title": "YDS Ünite 10 — Ekonomi, Kriz ve Toparlanma" }
+        { "unit": 10, "file": "units/yds/yds_unit_010.json", "title": "YDS Ünite 10 — Ekonomi, Kriz ve Toparlanma" },
+        { "unit": 11, "file": "units/yds/yds_unit_011.json", "title": "YDS Ünite 11 — Miras, Çeşitlilik ve Sınıflandırma" },
+        { "unit": 12, "file": "units/yds/yds_unit_012.json", "title": "YDS Ünite 12 — Salgın, Piyasa ve Kararlılık" },
+        { "unit": 13, "file": "units/yds/yds_unit_013.json", "title": "YDS Ünite 13 — Koruma, Tüketim ve Değişim" },
+        { "unit": 14, "file": "units/yds/yds_unit_014.json", "title": "YDS Ünite 14 — Uygulama, Öngörü ve Kriz" }
       ],
       "reviews": [
         { "type": "weekly", "index": 1, "file": "reviews/yds/yds_weekly_review_demo_u001_u004.json", "title": "YDS Haftalık Genel Tekrar & Kontrol Testleri (Ünite 1–4 Demo)" }
