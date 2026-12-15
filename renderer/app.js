@@ -54,9 +54,13 @@
     return !has(e.def || '') && !has(e.ex || '') && !has(list.join(' | '));
   }
   // Aktif test sorusunun metni: sözlükte olan kelimeler üzerine gelinince pencere açan <span> içine alınır.
-  function qTextGloss(s, q) {
+  // Cevabı ele verebilecek kelimeler soru cevaplanana kadar soluk ve kilitli gösterilir; cevaptan sonra kart açılır.
+  function qTextGloss(s, q, unlocked) {
     if (!GL) return qText(s);
     const terms = answerTerms(q);
+    const wrap = (l, text, safe) => (safe || unlocked
+      ? `<span class="gw" data-gw="${esc(l)}">${esc(text)}</span>`
+      : `<span class="gw gw-locked" data-gw="${esc(l)}">${esc(text)}</span>`);
     const plain = (part) => {
       let out = '';
       let last = 0;
@@ -65,13 +69,14 @@
       while ((m = re.exec(part))) {
         out += esc(part.slice(last, m.index));
         const l = glossLemma(m[0]);
-        out += l && glossSafe(l, terms) ? `<span class="gw" data-gw="${esc(l)}">${esc(m[0])}</span>` : esc(m[0]);
+        out += l ? wrap(l, m[0], glossSafe(l, terms)) : esc(m[0]);
         last = m.index + m[0].length;
       }
       return out + esc(part.slice(last));
     };
-    // **vurgulu** kelime eş anlam sorusunun hedefidir: işaretlenmez.
-    return s.split(/(\*\*.+?\*\*)/).map((part) => (/^\*\*.+\*\*$/.test(part) ? `<strong>${esc(part.slice(2, -2))}</strong>` : plain(part))).join('');
+    // **vurgulu** kelime eş anlam sorusunun hedefidir: her zaman korumalıdır.
+    const bold = (w) => { const l = glossLemma(w); return l ? wrap(l, w, false) : esc(w); };
+    return s.split(/(\*\*.+?\*\*)/).map((part) => (/^\*\*.+\*\*$/.test(part) ? `<strong>${bold(part.slice(2, -2))}</strong>` : plain(part))).join('');
   }
   let $pop = null;
   function glossHide() { if ($pop) $pop.classList.remove('open'); }
@@ -79,8 +84,10 @@
     const e = GL && GL.entries[el.dataset.gw];
     if (!e) return;
     if (!$pop) { $pop = document.createElement('div'); $pop.className = 'gloss-pop'; $pop.setAttribute('role', 'tooltip'); document.body.appendChild($pop); }
+    const locked = el.classList.contains('gw-locked');
+    $pop.classList.toggle('locked', locked);
     const chips = (list, cls) => list.map((x) => `<span class="gp-chip ${cls}">${esc(x)}</span>`).join('');
-    $pop.innerHTML = `
+    $pop.innerHTML = locked ? `<div class="gp-lock"><span class="gp-lock-icon">🔒</span><b>Cevaptan sonra açılır</b><p>Bu kelime cevabı ele verebilir. Soruyu cevaplayınca kartı görebilirsin.</p></div>` : `
       <div class="gp-head"><b>${esc(el.dataset.gw)}</b>${e.pos ? `<span class="gp-pos">${esc(e.pos)}</span>` : ''}</div>
       ${e.tr ? `<div class="gp-tr">${esc(e.tr)}</div>` : ''}
       <div class="gp-sec"><span class="gp-label">İngilizce anlam</span><p>${esc(e.def)}</p></div>
@@ -733,7 +740,7 @@
               <div class="q-meta-r"><span class="muted">Soru ${t.current + 1} / ${t.ids.length}</span>
                 <button class="btn btn-sm hint-btn ${hintOpen ? 'open' : ''}" data-action="hint" ${hintOpen ? 'disabled' : ''} title="İpucu (H)">${icon('bulb')}${hintOpen ? 'İpucu açık' : 'İpucu'}</button></div></div>
             <div class="q-body">
-            <div class="q-text">${qTextGloss(q.text, q)}</div>
+            <div class="q-text">${qTextGloss(q.text, q, !!chosen)}</div>
             ${hintOpen ? `<div class="hint-box">${icon('bulb')}<div><b>İpucu</b>${esc(hintFor(q))}</div></div>` : ''}
             <div class="options">
               ${L.map((letter) => `

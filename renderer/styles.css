@@ -594,3 +594,12 @@ h1, h2, h3 { color: var(--ink); margin: 0; line-height: 1.25; font-family: "Sego
 .settings-col { flex-direction: column; align-items: stretch; }
 .license summary { cursor: pointer; color: var(--violet); font-size: 13.5px; font-weight: 600; }
 .license pre { white-space: pre-wrap; font-size: 11.5px; color: var(--muted); background: var(--surface-soft); border-radius: var(--radius-sm); padding: 12px; max-height: 220px; overflow: auto; margin: 8px 0 0; }
+/* Cevabı ele verebilecek kelimeler: cevaplanana kadar soluk, kart kilitli */
+.q-text .gw-locked { color: var(--muted); opacity: .6; border-bottom-style: dashed; border-bottom-color: rgba(106, 114, 144, .45); cursor: not-allowed; }
+.q-text .gw-locked:hover { background: var(--surface-soft); border-bottom-color: var(--muted); }
+.q-text strong .gw-locked { color: inherit; }
+.gloss-pop.locked { height: auto; }
+.gp-lock { text-align: center; padding: 6px 4px 2px; }
+.gp-lock-icon { display: block; font-size: 22px; margin-bottom: 6px; }
+.gp-lock b { font-size: 15px; color: var(--ink); }
+.gp-lock p { margin: 6px 0 0; color: var(--muted); font-size: 12.5px; }
