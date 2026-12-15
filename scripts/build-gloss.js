@@ -2,17 +2,17 @@
 //   node scripts/build-gloss.js <WordNet dict klasörü>            → sözlüğü yazar
 //   node scripts/build-gloss.js <WordNet dict klasörü> --todo     → Türkçesi eksik kelimeleri listeler
 //
-// Kapsam (boyutu küçük tutmak için): yalnızca soru metinlerinde (şıklar değil) geçen ve
-//   - Lexis'in kendi kelimesi olan (YDS üniteleri + YDT günleri) ya da
-//   - content/yds-word-plan.json kuyruğunda A-C seviyesinde olan kelimeler (D: kaynak sinyali zayıf, dahil edilmez).
-// Temel kelimeler (E seviyesi ve listede olmayanlar) sözlüğe girmez, üzerlerinde pencere açılmaz.
+// Kapsam: soru metinlerinde (şıklar değil) geçen ve WordNet'te bulunan her anlamlı kelime.
+// Yalnızca işlev kelimeleri (FUNCTION listesi: the, a, of, and, may, very…) sözlüğe girmez.
+// Uygulama ayrıca cevabı ele verebilecek kelimeleri her soru için ayrıca işaretlemez (renderer/app.js).
 //
 // Alanlar:
 //   def  İngilizce anlam: Princeton WordNet 3.1 tanımı (lisans: data/gloss/WORDNET-LICENSE.txt).
 //   syn, ant  Lexis kelimesiyse Lexis'teki eş/zıt anlamlılar, değilse WordNet'ten.
 //   tr, ex  Lexis kelimesiyse Lexis'ten; değilse content/gloss-tr.json'daki özgün yazılmış karşılık ve örnek.
 // content/gloss-tr.json: { kelime: { tr, ex, sense? } } — sense (ör. "v2") WordNet'in hangi anlamının
-//   gösterileceğini seçer (n/v/a/r + sıra); değer null ise kelime sözlüğe alınmaz (temel/işlev kelimeleri).
+//   gösterileceğini seçer (n/v/a/r + sıra); def (ve gerekirse pos: noun/verb/adj/adv) verilirse WordNet tanımı yerine özgün İngilizce tanım kullanılır;
+//   değer null ise kelime sözlüğe alınmaz; değer bir kelimeyse (ör. "developing": "develop") o kelimeye yönlendirilir.
 //   WordNet'in kendi örnek cümleleri kullanılmaz.
 // WordNet veri dosyaları depoya konmaz; yalnızca derleme sırasında okunur.
 const fs = require('fs');
@@ -35,7 +35,8 @@ const IRREGULAR = {
   stood: 'stand', understood: 'understand', won: 'win', fought: 'fight', hid: 'hide', hidden: 'hide', shook: 'shake',
   struck: 'strike', sought: 'seek', dug: 'dig', flew: 'fly', flown: 'fly', froze: 'freeze', frozen: 'freeze',
   forgot: 'forget', forgotten: 'forget', analyses: 'analysis', crises: 'crisis', withdrew: 'withdraw', withdrawn: 'withdraw',
-  arose: 'arise', arisen: 'arise', undertook: 'undertake', undertaken: 'undertake', overcame: 'overcome', bore: 'bear', borne: 'bear',
+  arose: 'arise', arisen: 'arise', got: 'get', gotten: 'get', shown: 'show', rebuilt: 'rebuild', thieves: 'thief', mimicked: 'mimic',
+  millennia: 'millennium', corpora: 'corpus', amphorae: 'amphora', quizzes: 'quiz', owns: 'own', passed: 'pass', undertook: 'undertake', undertaken: 'undertake', overcame: 'overcome', bore: 'bear', borne: 'bear',
 };
 const RULES = [['ies', 'y'], ['ied', 'y'], ['ses', 's'], ['xes', 'x'], ['ches', 'ch'], ['shes', 'sh'], ['s', ''], ['es', 'e'], ['es', ''],
   ['ed', 'e'], ['ed', ''], ['ing', 'e'], ['ing', ''], ['ier', 'y'], ['iest', 'y'], ['er', ''], ['er', 'e'], ['est', ''], ['est', 'e']];
@@ -84,15 +85,36 @@ function loadWordNet(dir) {
   return { index, synset, posName };
 }
 
+// Kendi başına kelime olan biçimler: köke indirgenmez.
+const KEEP_FORM = new Set('morning evening species sometimes mars engineering funding housing farming fishing clothing goggles indoors findings hostilities banking savings outskirts ceiling surroundings belongings earnings proceedings'.split(' '));
+
 function makeLemmatizer(index) {
   return (token) => {
     const t = token.toLowerCase();
     if (IRREGULAR[t]) return IRREGULAR[t];
-    if (index[t]) return t;
-    for (const [a, b] of RULES) {
-      if (t.endsWith(a) && t.length > a.length + 2) { const c = t.slice(0, -a.length) + b; if (index[c]) return c; }
+    const tags = (w) => Object.values(index[w]).reduce((n, x) => n + x.tagCnt, 0);
+    // Köke indirgeme adayları arasından en sık kullanılanı (ör. "cooking" → "cook", "cooke" değil).
+    const base = () => {
+      const c = [];
+      for (const [a, b] of RULES) {
+        if (t.endsWith(a) && t.length > a.length + 1) { const x = t.slice(0, -a.length) + b; if (index[x]) c.push(x); }
+      }
+      const m = /^(.*)([bdgklmnprt])\2(ed|ing)$/.exec(t);
+      if (m && index[m[1] + m[2]]) c.push(m[1] + m[2]);
+      return c.sort((x, y) => tags(y) - tags(x))[0] || null;
+    };
+    if (index[t]) {
+      // WordNet çekimli biçimlerin bazılarını ayrı madde olarak tutar ("banks" → bir botanikçi, "bats" → deli).
+      // -s/-ed/-ing ile biten ve kökü de bulunan biçim, kendi başına az kullanılıyorsa (etiket sayısı < 3) köke bağlanır.
+      if (/(s|ed|ing)$/.test(t) && !/(ss|ics)$/.test(t) && !KEEP_FORM.has(t)) {
+        const c = base();
+        if (c && c !== t && tags(t) < 3 && tags(c) > 0) return c;
+      }
+      return t;
     }
-    const m = /^(.*)([bdgklmnprt])\2(ed|ing|er|est)$/.exec(t);
+    const c = base();
+    if (c) return c;
+    const m = /^(.*)([bdgklmnprt])\2(er|est)$/.exec(t);
     if (m && index[m[1] + m[2]]) return m[1] + m[2];
     return null;
   };
@@ -109,14 +131,24 @@ function readPacks() {
 }
 
 const TOKEN = /[A-Za-z]+(?:-[A-Za-z]+)*/g;
+// İşlev kelimeleri: belirteçler, zamirler, edatlar, bağlaçlar, yardımcı fiiller ve anlamca boş zarflar.
+const FUNCTION = new Set(`a an the this that these those some any each every either neither no none all both half
+i me my mine you your yours he him his she her hers it its we us our ours they them their theirs one ones oneself
+myself yourself himself herself itself ourselves themselves who whom whose which what whatever whoever whichever
+of in on at by for with from to into onto upon about above below over under between among through throughout during
+before after since until till than as like unlike via per toward towards against within without across along alongside
+around beneath beside besides beyond despite near off out up down past amid amongst behind inside outside underneath
+and or but nor so yet if unless because although though whereas while whether once whenever wherever when where why how
+be am is are was were been being have has had having do does did done doing will would shall should can could may might must
+not no yes very too also just only even still then there here now ever never again already quite rather almost
+more most less least much many few fewer other another such same own than else instead otherwise thus hence therefore
+anyone anything anybody everyone everything everybody someone something somebody others cannot
+however moreover furthermore nevertheless nonetheless meanwhile indeed perhaps enough so-called etc vs ie eg`.split(/\s+/));
 
 function build(dictDir) {
   const wn = loadWordNet(dictDir);
   const lemmaOf = makeLemmatizer(wn.index);
   const packs = readPacks();
-  const plan = JSON.parse(fs.readFileSync(path.join(root, 'content/yds-word-plan.json'), 'utf8'));
-  const tier = Object.create(null);
-  plan.queue.forEach((q) => { tier[q.word] = q.tier; });
   const lexis = Object.create(null);
   packs.forEach((p) => p.words.forEach((w) => { if (!/\s/.test(w.word) && !lexis[w.word.toLowerCase()]) lexis[w.word.toLowerCase()] = w; }));
   const trFile = path.join(root, 'content/gloss-tr.json');
@@ -127,9 +159,12 @@ function build(dictDir) {
   packs.forEach((p) => Object.values(p.tests).flat().forEach((q) => {
     (q.stem.replace(/\*\*/g, '').match(TOKEN) || []).forEach((tok) => {
       const t = tok.toLowerCase();
-      const l = lexis[t] ? t : lemmaOf(t);
-      if (!l || !(lexis[l] || /^[ABC]$/.test(tier[l] || ''))) return;
-      if (!wn.index[l] || own[l] === null) return;
+      if (FUNCTION.has(t) || t.length < 2) return;
+      let l = lexis[t] ? t : own[t] && own[t].def ? t : lemmaOf(t);
+      // WordNet'te olmayan tireli bileşik ("low-income"): son parçanın maddesi gösterilir.
+      if (!l && t.includes('-')) { const h = t.split('-').pop(); l = own[h] && own[h].def ? h : lemmaOf(h); }
+      if (l && typeof own[l] === 'string') l = own[l];
+      if (!l || FUNCTION.has(l) || own[l] === null || (!wn.index[l] && !(own[l] && own[l].def))) return;
       forms[t] = l;
       wanted.add(l);
     });
@@ -180,10 +215,12 @@ function build(dictDir) {
   [...wanted].sort().forEach((l) => {
     const lw = lexis[l];
     const mine = !lw && own[l] ? own[l] : null;
-    const g = pick(l, lw ? posMap(lw.pos) : null, lw ? lw.synonyms : null, mine && mine.sense);
-    const e = { pos: POS_TR[g.pos], def: g.def };
-    const syn = (lw && lw.synonyms && lw.synonyms.length ? lw.synonyms : g.syn).filter((s) => s.toLowerCase() !== l).slice(0, 4);
-    const ant = (lw && lw.antonyms && lw.antonyms.length ? lw.antonyms : g.ant).slice(0, 3);
+    const g = wn.index[l] ? pick(l, lw ? posMap(lw.pos) : null, lw ? lw.synonyms : null, mine && mine.sense) : { pos: mine.pos, def: mine.def, syn: [], ant: [] };
+    // Özgün tanım verilen kelimede WordNet'in (yanlış) anlamının eş/zıt anlamlıları gösterilmez.
+    const custom = mine && mine.def;
+    const e = { pos: POS_TR[(mine && mine.pos) || g.pos], def: custom || g.def };
+    const syn = (lw && lw.synonyms && lw.synonyms.length ? lw.synonyms : custom ? [] : g.syn).filter((s) => s.toLowerCase() !== l).slice(0, 4);
+    const ant = (lw && lw.antonyms && lw.antonyms.length ? lw.antonyms : custom ? [] : g.ant).slice(0, 3);
     if (syn.length) e.syn = syn;
     if (ant.length) e.ant = ant;
     const ex0 = lw && lw.examples && lw.examples[0];
