@@ -386,6 +386,43 @@
   "tests": {
     "test1": [
       {
+        "id": "yds-u011-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u011-w03",
+        "targetWord": "inherit",
+        "type": "context_cloze",
+        "question": "When the new president took office, he ---- a country with high unemployment and huge debts.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exceeded"
+          },
+          {
+            "key": "B",
+            "text": "diagnosed"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "relieved"
+          },
+          {
+            "key": "E",
+            "text": "flourished"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "inherited",
+        "explanationTr": "‘Inherit’ burada bir durumu öncekinden ‘devralmak’ anlamındadır.",
+        "hint": "Burada fiil mal mülk değil, bir durumu ya da sorunları önceki yönetimden “devralmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u011-s1-q01",
         "stage": 1,
         "targetWordId": "yds-u011-w01",
@@ -418,114 +455,6 @@
         "correctKey": "D",
         "correctAnswer": "classify",
         "explanationTr": "Biyologlar canlıları ortak özelliklerine göre gruplara ‘ayırır, sınıflandırır’ (classify).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q02",
-        "stage": 1,
-        "targetWordId": "yds-u011-w01",
-        "targetWord": "classify",
-        "type": "context_cloze",
-        "question": "The library ---- its books by subject so that readers can find them easily.",
-        "options": [
-          {
-            "key": "A",
-            "text": "classifies"
-          },
-          {
-            "key": "B",
-            "text": "exceeds"
-          },
-          {
-            "key": "C",
-            "text": "relieves"
-          },
-          {
-            "key": "D",
-            "text": "devastates"
-          },
-          {
-            "key": "E",
-            "text": "endures"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "classifies",
-        "explanationTr": "Kütüphane kitaplarını konuya göre ‘sınıflandırır’ (classify).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q03",
-        "stage": 1,
-        "targetWordId": "yds-u011-w01",
-        "targetWord": "classify",
-        "type": "context_cloze",
-        "question": "The storm was ---- as a category five hurricane, the most dangerous level.",
-        "options": [
-          {
-            "key": "A",
-            "text": "exceeded"
-          },
-          {
-            "key": "B",
-            "text": "relieved"
-          },
-          {
-            "key": "C",
-            "text": "endured"
-          },
-          {
-            "key": "D",
-            "text": "prohibited"
-          },
-          {
-            "key": "E",
-            "text": "classified"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "classified",
-        "explanationTr": "“Be classified as” (… olarak sınıflandırılmak) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q04",
-        "stage": 1,
-        "targetWordId": "yds-u011-w02",
-        "targetWord": "establish",
-        "type": "context_cloze",
-        "question": "The university was ---- in 1453 and is one of the oldest in the country.",
-        "options": [
-          {
-            "key": "A",
-            "text": "relieved"
-          },
-          {
-            "key": "B",
-            "text": "established"
-          },
-          {
-            "key": "C",
-            "text": "exceeded"
-          },
-          {
-            "key": "D",
-            "text": "diagnosed"
-          },
-          {
-            "key": "E",
-            "text": "prohibited"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "established",
-        "explanationTr": "Üniversite 1453 yılında ‘kuruldu’ (establish) ve ülkenin en eskilerinden biridir.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -566,224 +495,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s1-q06",
-        "stage": 1,
-        "targetWordId": "yds-u011-w02",
-        "targetWord": "establish",
-        "type": "context_cloze",
-        "question": "Police are still trying to ---- the exact cause of the fire.",
-        "options": [
-          {
-            "key": "A",
-            "text": "relieve"
-          },
-          {
-            "key": "B",
-            "text": "exceed"
-          },
-          {
-            "key": "C",
-            "text": "devastate"
-          },
-          {
-            "key": "D",
-            "text": "establish"
-          },
-          {
-            "key": "E",
-            "text": "flourish"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "establish",
-        "explanationTr": "‘Establish’ burada ‘saptamak, ortaya çıkarmak’ anlamındadır: polis yangının kesin nedenini belirlemeye çalışıyor.",
-        "hint": "Burada fiil bir şey “kurmak” değil, bir gerçeği “saptamak, ortaya çıkarmak” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q07",
-        "stage": 1,
-        "targetWordId": "yds-u011-w03",
-        "targetWord": "inherit",
-        "type": "context_cloze",
-        "question": "She ---- a large house from her grandmother, who died last year.",
-        "options": [
-          {
-            "key": "A",
-            "text": "endured"
-          },
-          {
-            "key": "B",
-            "text": "inherited"
-          },
-          {
-            "key": "C",
-            "text": "exceeded"
-          },
-          {
-            "key": "D",
-            "text": "diagnosed"
-          },
-          {
-            "key": "E",
-            "text": "prohibited"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "inherited",
-        "explanationTr": "“Inherit something from someone” (birinden miras almak) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q08",
-        "stage": 1,
-        "targetWordId": "yds-u011-w03",
-        "targetWord": "inherit",
-        "type": "context_cloze",
-        "question": "Children ---- their eye colour from their parents.",
-        "options": [
-          {
-            "key": "A",
-            "text": "relieve"
-          },
-          {
-            "key": "B",
-            "text": "exceed"
-          },
-          {
-            "key": "C",
-            "text": "inherit"
-          },
-          {
-            "key": "D",
-            "text": "prohibit"
-          },
-          {
-            "key": "E",
-            "text": "diagnose"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "inherit",
-        "explanationTr": "Çocuklar göz rengini anne babalarından ‘kalıtımla alır’ (inherit).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q09",
-        "stage": 1,
-        "targetWordId": "yds-u011-w03",
-        "targetWord": "inherit",
-        "type": "context_cloze",
-        "question": "When the new president took office, he ---- a country with high unemployment and huge debts.",
-        "options": [
-          {
-            "key": "A",
-            "text": "exceeded"
-          },
-          {
-            "key": "B",
-            "text": "diagnosed"
-          },
-          {
-            "key": "C",
-            "text": "inherited"
-          },
-          {
-            "key": "D",
-            "text": "relieved"
-          },
-          {
-            "key": "E",
-            "text": "flourished"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "inherited",
-        "explanationTr": "‘Inherit’ burada bir durumu öncekinden ‘devralmak’ anlamındadır.",
-        "hint": "Burada fiil mal mülk değil, bir durumu ya da sorunları önceki yönetimden “devralmak” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q10",
-        "stage": 1,
-        "targetWordId": "yds-u011-w04",
-        "targetWord": "overlook",
-        "type": "context_cloze",
-        "question": "The report ---- several important facts, so its conclusions were misleading.",
-        "options": [
-          {
-            "key": "A",
-            "text": "overlooked"
-          },
-          {
-            "key": "B",
-            "text": "relieved"
-          },
-          {
-            "key": "C",
-            "text": "endured"
-          },
-          {
-            "key": "D",
-            "text": "exceeded"
-          },
-          {
-            "key": "E",
-            "text": "flourished"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "overlooked",
-        "explanationTr": "Rapor bazı önemli gerçekleri ‘gözden kaçırdığı’ (overlook) için sonuçları yanıltıcıydı.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q11",
-        "stage": 1,
-        "targetWordId": "yds-u011-w04",
-        "targetWord": "overlook",
-        "type": "context_cloze",
-        "question": "It is easy to ---- small mistakes when you are tired.",
-        "options": [
-          {
-            "key": "A",
-            "text": "exceed"
-          },
-          {
-            "key": "B",
-            "text": "overlook"
-          },
-          {
-            "key": "C",
-            "text": "flourish"
-          },
-          {
-            "key": "D",
-            "text": "relieve"
-          },
-          {
-            "key": "E",
-            "text": "devastate"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "overlook",
-        "explanationTr": "Yorgunken küçük hataları ‘gözden kaçırmak’ (overlook) kolaydır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u011-s1-q12",
         "stage": 1,
         "targetWordId": "yds-u011-w04",
@@ -817,78 +528,6 @@
         "correctAnswer": "overlooked",
         "explanationTr": "‘Overlook’ burada bir yere ‘bakmak, nazır olmak’ anlamındadır: balkon denize bakıyordu.",
         "hint": "Burada fiil bir şeyi “gözden kaçırmak” değil, bir yere “bakmak, nazır olmak” anlamında; öznenin bir balkon olduğuna dikkat et.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q13",
-        "stage": 1,
-        "targetWordId": "yds-u011-w05",
-        "targetWord": "interval",
-        "type": "context_cloze",
-        "question": "Buses run at ten-minute ---- during the morning rush hour.",
-        "options": [
-          {
-            "key": "A",
-            "text": "habitats"
-          },
-          {
-            "key": "B",
-            "text": "emissions"
-          },
-          {
-            "key": "C",
-            "text": "counterparts"
-          },
-          {
-            "key": "D",
-            "text": "recessions"
-          },
-          {
-            "key": "E",
-            "text": "intervals"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "intervals",
-        "explanationTr": "Otobüsler sabah saatlerinde on dakika ‘arayla’ (intervals) çalışır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q14",
-        "stage": 1,
-        "targetWordId": "yds-u011-w05",
-        "targetWord": "interval",
-        "type": "context_cloze",
-        "question": "There was a short ---- between the two parts of the concert.",
-        "options": [
-          {
-            "key": "A",
-            "text": "controversy"
-          },
-          {
-            "key": "B",
-            "text": "counterpart"
-          },
-          {
-            "key": "C",
-            "text": "interval"
-          },
-          {
-            "key": "D",
-            "text": "habitat"
-          },
-          {
-            "key": "E",
-            "text": "recession"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "interval",
-        "explanationTr": "Konserin iki bölümü arasında kısa bir ‘ara’ (interval) vardı.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -965,183 +604,39 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s1-q17",
+        "id": "yds-u011-s1-q24",
         "stage": 1,
-        "targetWordId": "yds-u011-w06",
-        "targetWord": "exploitation",
+        "targetWordId": "yds-u011-w10",
+        "targetWord": "pick up",
         "type": "context_cloze",
-        "question": "The ---- of natural resources such as oil and gas has made the country rich.",
+        "question": "Children ---- new languages much faster than adults do.",
         "options": [
           {
             "key": "A",
-            "text": "deficit"
+            "text": "account for"
           },
           {
             "key": "B",
-            "text": "exploitation"
+            "text": "rely on"
           },
           {
             "key": "C",
-            "text": "habitat"
+            "text": "break out"
           },
           {
             "key": "D",
-            "text": "consensus"
+            "text": "rule out"
           },
           {
             "key": "E",
-            "text": "counterpart"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "exploitation",
-        "explanationTr": "‘Exploitation’ burada doğal kaynakları ‘işletme, kullanma’ anlamındadır.",
-        "hint": "Burada isim olumsuz “sömürü” anlamında değil, petrol ve gaz gibi kaynakları “işletme, kullanma” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q18",
-        "stage": 1,
-        "targetWordId": "yds-u011-w07",
-        "targetWord": "diverse",
-        "type": "context_cloze",
-        "question": "The city has a ---- population, with people from more than a hundred countries.",
-        "options": [
-          {
-            "key": "A",
-            "text": "legitimate"
-          },
-          {
-            "key": "B",
-            "text": "hazardous"
-          },
-          {
-            "key": "C",
-            "text": "diverse"
-          },
-          {
-            "key": "D",
-            "text": "reluctant"
-          },
-          {
-            "key": "E",
-            "text": "cognitive"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "diverse",
-        "explanationTr": "Yüzden fazla ülkeden insanın yaşadığı şehrin nüfusu ‘çeşitlidir’ (diverse).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q19",
-        "stage": 1,
-        "targetWordId": "yds-u011-w07",
-        "targetWord": "diverse",
-        "type": "context_cloze",
-        "question": "Students at the school come from very ---- backgrounds.",
-        "options": [
-          {
-            "key": "A",
-            "text": "adequate"
-          },
-          {
-            "key": "B",
-            "text": "hazardous"
-          },
-          {
-            "key": "C",
-            "text": "reluctant"
-          },
-          {
-            "key": "D",
-            "text": "diverse"
-          },
-          {
-            "key": "E",
-            "text": "cognitive"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "diverse",
-        "explanationTr": "“Diverse backgrounds” (farklı geçmişler) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q20",
-        "stage": 1,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
-        "type": "context_cloze",
-        "question": "The most ---- feature of the building is its huge glass roof.",
-        "options": [
-          {
-            "key": "A",
-            "text": "cognitive"
-          },
-          {
-            "key": "B",
-            "text": "reluctant"
-          },
-          {
-            "key": "C",
-            "text": "hazardous"
-          },
-          {
-            "key": "D",
-            "text": "adequate"
-          },
-          {
-            "key": "E",
-            "text": "notable"
+            "text": "pick up"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "notable",
-        "explanationTr": "Binanın en ‘dikkat çekici’ (notable) özelliği devasa cam çatısıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s1-q21",
-        "stage": 1,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
-        "type": "context_cloze",
-        "question": "With a few ---- exceptions, most of the students passed the exam.",
-        "options": [
-          {
-            "key": "A",
-            "text": "hazardous"
-          },
-          {
-            "key": "B",
-            "text": "notable"
-          },
-          {
-            "key": "C",
-            "text": "cognitive"
-          },
-          {
-            "key": "D",
-            "text": "reluctant"
-          },
-          {
-            "key": "E",
-            "text": "fragile"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "notable",
-        "explanationTr": "“A notable exception” (kayda değer bir istisna) kalıbı kullanılmıştır.",
+        "correctAnswer": "pick up",
+        "explanationTr": "“Pick up a language” (bir dili kendiliğinden öğrenmek) kalıbı kullanılmıştır.",
+        "hint": "Burada kalıp bir şeyi yerden “kaldırmak” değil, bir dili kendiliğinden “kapmak, öğrenmek” anlamında.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1182,6 +677,330 @@
         "previewWords": []
       },
       {
+        "id": "yds-u011-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u011-w05",
+        "targetWord": "interval",
+        "type": "context_cloze",
+        "question": "Buses run at ten-minute ---- during the morning rush hour.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitats"
+          },
+          {
+            "key": "B",
+            "text": "emissions"
+          },
+          {
+            "key": "C",
+            "text": "counterparts"
+          },
+          {
+            "key": "D",
+            "text": "recessions"
+          },
+          {
+            "key": "E",
+            "text": "intervals"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "intervals",
+        "explanationTr": "Otobüsler sabah saatlerinde on dakika ‘arayla’ (intervals) çalışır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u011-w03",
+        "targetWord": "inherit",
+        "type": "context_cloze",
+        "question": "Children ---- their eye colour from their parents.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relieve"
+          },
+          {
+            "key": "B",
+            "text": "exceed"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "prohibit"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "inherit",
+        "explanationTr": "Çocuklar göz rengini anne babalarından ‘kalıtımla alır’ (inherit).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u011-w07",
+        "targetWord": "diverse",
+        "type": "context_cloze",
+        "question": "The city has a ---- population, with people from more than a hundred countries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "diverse"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "diverse",
+        "explanationTr": "Yüzden fazla ülkeden insanın yaşadığı şehrin nüfusu ‘çeşitlidir’ (diverse).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u011-w04",
+        "targetWord": "overlook",
+        "type": "context_cloze",
+        "question": "The report ---- several important facts, so its conclusions were misleading.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlooked"
+          },
+          {
+            "key": "B",
+            "text": "relieved"
+          },
+          {
+            "key": "C",
+            "text": "endured"
+          },
+          {
+            "key": "D",
+            "text": "exceeded"
+          },
+          {
+            "key": "E",
+            "text": "flourished"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "overlooked",
+        "explanationTr": "Rapor bazı önemli gerçekleri ‘gözden kaçırdığı’ (overlook) için sonuçları yanıltıcıydı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u011-w02",
+        "targetWord": "establish",
+        "type": "context_cloze",
+        "question": "The university was ---- in 1453 and is one of the oldest in the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relieved"
+          },
+          {
+            "key": "B",
+            "text": "established"
+          },
+          {
+            "key": "C",
+            "text": "exceeded"
+          },
+          {
+            "key": "D",
+            "text": "diagnosed"
+          },
+          {
+            "key": "E",
+            "text": "prohibited"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "established",
+        "explanationTr": "Üniversite 1453 yılında ‘kuruldu’ (establish) ve ülkenin en eskilerinden biridir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u011-w01",
+        "targetWord": "classify",
+        "type": "context_cloze",
+        "question": "The library ---- its books by subject so that readers can find them easily.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classifies"
+          },
+          {
+            "key": "B",
+            "text": "exceeds"
+          },
+          {
+            "key": "C",
+            "text": "relieves"
+          },
+          {
+            "key": "D",
+            "text": "devastates"
+          },
+          {
+            "key": "E",
+            "text": "endures"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "classifies",
+        "explanationTr": "Kütüphane kitaplarını konuya göre ‘sınıflandırır’ (classify).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "context_cloze",
+        "question": "With a few ---- exceptions, most of the students passed the exam.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hazardous"
+          },
+          {
+            "key": "B",
+            "text": "notable"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "notable",
+        "explanationTr": "“A notable exception” (kayda değer bir istisna) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u011-w07",
+        "targetWord": "diverse",
+        "type": "context_cloze",
+        "question": "Students at the school come from very ---- backgrounds.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adequate"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "diverse"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "diverse",
+        "explanationTr": "“Diverse backgrounds” (farklı geçmişler) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u011-w04",
+        "targetWord": "overlook",
+        "type": "context_cloze",
+        "question": "It is easy to ---- small mistakes when you are tired.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exceed"
+          },
+          {
+            "key": "B",
+            "text": "overlook"
+          },
+          {
+            "key": "C",
+            "text": "flourish"
+          },
+          {
+            "key": "D",
+            "text": "relieve"
+          },
+          {
+            "key": "E",
+            "text": "devastate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "overlook",
+        "explanationTr": "Yorgunken küçük hataları ‘gözden kaçırmak’ (overlook) kolaydır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u011-s1-q23",
         "stage": 1,
         "targetWordId": "yds-u011-w09",
@@ -1218,39 +1037,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s1-q24",
+        "id": "yds-u011-s1-q03",
         "stage": 1,
-        "targetWordId": "yds-u011-w10",
-        "targetWord": "pick up",
+        "targetWordId": "yds-u011-w01",
+        "targetWord": "classify",
         "type": "context_cloze",
-        "question": "Children ---- new languages much faster than adults do.",
+        "question": "The storm was ---- as a category five hurricane, the most dangerous level.",
         "options": [
           {
             "key": "A",
-            "text": "account for"
+            "text": "exceeded"
           },
           {
             "key": "B",
-            "text": "rely on"
+            "text": "relieved"
           },
           {
             "key": "C",
-            "text": "break out"
+            "text": "endured"
           },
           {
             "key": "D",
-            "text": "rule out"
+            "text": "prohibited"
           },
           {
             "key": "E",
-            "text": "pick up"
+            "text": "classified"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "pick up",
-        "explanationTr": "“Pick up a language” (bir dili kendiliğinden öğrenmek) kalıbı kullanılmıştır.",
-        "hint": "Burada kalıp bir şeyi yerden “kaldırmak” değil, bir dili kendiliğinden “kapmak, öğrenmek” anlamında.",
+        "correctAnswer": "classified",
+        "explanationTr": "“Be classified as” (… olarak sınıflandırılmak) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1290,133 +1108,168 @@
         "hint": "Burada kalıp çocukları okuldan “almak” (arabayla gidip getirmek) anlamında.",
         "recycledWords": [],
         "previewWords": []
-      }
-    ],
-    "test2": [
+      },
       {
-        "id": "yds-u011-s2-q01",
-        "stage": 2,
-        "targetWordId": "yds-u011-w01",
-        "targetWord": "classify",
-        "type": "synonym_context",
-        "question": "In the sentence 'Doctors **classify** the disease into three main types,' the bold word can best be replaced by ----.",
+        "id": "yds-u011-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u011-w05",
+        "targetWord": "interval",
+        "type": "context_cloze",
+        "question": "There was a short ---- between the two parts of the concert.",
         "options": [
           {
             "key": "A",
-            "text": "spread"
+            "text": "controversy"
           },
           {
             "key": "B",
-            "text": "categorize"
+            "text": "counterpart"
           },
           {
             "key": "C",
-            "text": "cure"
+            "text": "interval"
           },
           {
             "key": "D",
-            "text": "prevent"
+            "text": "habitat"
           },
           {
             "key": "E",
-            "text": "ignore"
+            "text": "recession"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "interval",
+        "explanationTr": "Konserin iki bölümü arasında kısa bir ‘ara’ (interval) vardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u011-w06",
+        "targetWord": "exploitation",
+        "type": "context_cloze",
+        "question": "The ---- of natural resources such as oil and gas has made the country rich.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficit"
+          },
+          {
+            "key": "B",
+            "text": "exploitation"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "categorize",
-        "explanationTr": "‘Classify’ (sınıflandırmak) ile ‘categorize’ eş anlamlıdır.",
+        "correctAnswer": "exploitation",
+        "explanationTr": "‘Exploitation’ burada doğal kaynakları ‘işletme, kullanma’ anlamındadır.",
+        "hint": "Burada isim olumsuz “sömürü” anlamında değil, petrol ve gaz gibi kaynakları “işletme, kullanma” anlamında.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q02",
-        "stage": 2,
-        "targetWordId": "yds-u011-w01",
-        "targetWord": "classify",
+        "id": "yds-u011-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u011-w02",
+        "targetWord": "establish",
         "type": "context_cloze",
-        "question": "Documents that are ---- as top secret cannot be shown to the public.",
+        "question": "Police are still trying to ---- the exact cause of the fire.",
         "options": [
           {
             "key": "A",
-            "text": "devastated"
+            "text": "relieve"
           },
           {
             "key": "B",
-            "text": "relieved"
+            "text": "exceed"
           },
           {
             "key": "C",
-            "text": "flourished"
+            "text": "devastate"
           },
           {
             "key": "D",
-            "text": "classified"
+            "text": "establish"
           },
           {
             "key": "E",
-            "text": "exceeded"
+            "text": "flourish"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "classified",
-        "explanationTr": "‘Classified’ burada belgelerin resmî olarak ‘gizli’ sınıfına konması anlamındadır.",
-        "hint": "Burada fiil belgeleri resmî olarak “gizli” diye nitelendirmek anlamında; “---- as top secret” yapısına dikkat et.",
+        "correctAnswer": "establish",
+        "explanationTr": "‘Establish’ burada ‘saptamak, ortaya çıkarmak’ anlamındadır: polis yangının kesin nedenini belirlemeye çalışıyor.",
+        "hint": "Burada fiil bir şey “kurmak” değil, bir gerçeği “saptamak, ortaya çıkarmak” anlamında.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q03",
-        "stage": 2,
-        "targetWordId": "yds-u011-w02",
-        "targetWord": "establish",
-        "type": "synonym_context",
-        "question": "In the sentence 'The company was **established** by two brothers in 1998,' the bold word can best be replaced by ----.",
+        "id": "yds-u011-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "context_cloze",
+        "question": "The most ---- feature of the building is its huge glass roof.",
         "options": [
           {
             "key": "A",
-            "text": "managed"
+            "text": "cognitive"
           },
           {
             "key": "B",
-            "text": "renamed"
+            "text": "reluctant"
           },
           {
             "key": "C",
-            "text": "closed"
+            "text": "hazardous"
           },
           {
             "key": "D",
-            "text": "sold"
+            "text": "adequate"
           },
           {
             "key": "E",
-            "text": "founded"
+            "text": "notable"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "founded",
-        "explanationTr": "‘Establish’ (kurmak) ile ‘found’ eş anlamlıdır.",
+        "correctAnswer": "notable",
+        "explanationTr": "Binanın en ‘dikkat çekici’ (notable) özelliği devasa cam çatısıdır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q04",
-        "stage": 2,
-        "targetWordId": "yds-u011-w02",
-        "targetWord": "establish",
+        "id": "yds-u011-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u011-w03",
+        "targetWord": "inherit",
         "type": "context_cloze",
-        "question": "Scientists have ---- a clear link between smoking and lung cancer.",
+        "question": "She ---- a large house from her grandmother, who died last year.",
         "options": [
           {
             "key": "A",
-            "text": "established"
+            "text": "endured"
           },
           {
             "key": "B",
-            "text": "relieved"
+            "text": "inherited"
           },
           {
             "key": "C",
@@ -1424,54 +1277,199 @@
           },
           {
             "key": "D",
-            "text": "flourished"
+            "text": "diagnosed"
           },
           {
             "key": "E",
-            "text": "devastated"
+            "text": "prohibited"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "established",
-        "explanationTr": "‘Establish a link’ (bir bağlantıyı kanıtlamak, ortaya koymak) kalıbı kullanılmıştır.",
-        "hint": "Burada fiil bir kurum “kurmak” değil, bir bağlantıyı “kanıtlamak, ortaya koymak” anlamında.",
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "inherited",
+        "explanationTr": "“Inherit something from someone” (birinden miras almak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u011-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u011-w10",
+        "targetWord": "pick up",
+        "type": "context_cloze",
+        "question": "She bent down to ---- the keys she had dropped on the floor.",
+        "options": [
+          {
+            "key": "A",
+            "text": "break out"
+          },
+          {
+            "key": "B",
+            "text": "carry out"
+          },
+          {
+            "key": "C",
+            "text": "pick up"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "figure out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "pick up",
+        "explanationTr": "Yere düşürdüğü anahtarları ‘yerden almak’ (pick up) için eğildi.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q05",
+        "id": "yds-u011-s2-q18",
         "stage": 2,
-        "targetWordId": "yds-u011-w03",
-        "targetWord": "inherit",
-        "type": "synonym_context",
-        "question": "In the sentence 'He **inherited** his musical talent from his father,' the bold word can best be replaced by ----.",
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "context_cloze",
+        "question": "The town is ---- for its beautiful old bridges and quiet canals.",
         "options": [
           {
             "key": "A",
-            "text": "lost"
+            "text": "cognitive"
           },
           {
             "key": "B",
-            "text": "sold"
+            "text": "hazardous"
           },
           {
             "key": "C",
-            "text": "hid"
+            "text": "adequate"
           },
           {
             "key": "D",
-            "text": "received"
+            "text": "notable"
           },
           {
             "key": "E",
-            "text": "wasted"
+            "text": "reluctant"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "received",
-        "explanationTr": "‘Inherit’ (miras / kalıtımla almak) burada ‘receive’ ile eş anlamlıdır.",
+        "correctAnswer": "notable",
+        "explanationTr": "“Be notable for” (… ile dikkat çekmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u011-w09",
+        "targetWord": "initially",
+        "type": "context_cloze",
+        "question": "Although she was ---- nervous about moving abroad, she soon felt at home in her new city.",
+        "options": [
+          {
+            "key": "A",
+            "text": "initially"
+          },
+          {
+            "key": "B",
+            "text": "extensively"
+          },
+          {
+            "key": "C",
+            "text": "notably"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "initially",
+        "explanationTr": "“Although … soon” yapısı: başlangıçta (initially) gergindi ama kısa sürede yeni şehrine alıştı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u011-w07",
+        "targetWord": "diverse",
+        "type": "synonym_context",
+        "question": "In the sentence 'The museum offers a **diverse** range of activities for children,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "boring"
+          },
+          {
+            "key": "B",
+            "text": "varied"
+          },
+          {
+            "key": "C",
+            "text": "limited"
+          },
+          {
+            "key": "D",
+            "text": "expensive"
+          },
+          {
+            "key": "E",
+            "text": "similar"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "varied",
+        "explanationTr": "‘Diverse’ (çeşitli) ile ‘varied’ eş anlamlıdır; ‘similar’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u011-w06",
+        "targetWord": "exploitation",
+        "type": "synonym_context",
+        "question": "In the sentence 'The workers protested against their **exploitation** by the factory owners,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abuse"
+          },
+          {
+            "key": "B",
+            "text": "protection"
+          },
+          {
+            "key": "C",
+            "text": "payment"
+          },
+          {
+            "key": "D",
+            "text": "promotion"
+          },
+          {
+            "key": "E",
+            "text": "training"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "abuse",
+        "explanationTr": "‘Exploitation’ (sömürü, istismar) ile ‘abuse’ eş anlamlıdır; ‘protection’ zıt anlam taşır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1548,38 +1546,148 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q08",
+        "id": "yds-u011-s2-q24",
         "stage": 2,
-        "targetWordId": "yds-u011-w04",
-        "targetWord": "overlook",
+        "targetWordId": "yds-u011-w10",
+        "targetWord": "pick up",
         "type": "context_cloze",
-        "question": "Teachers should not ---- the needs of quiet students who rarely ask for help.",
+        "question": "Sales usually ---- in December, when people buy presents.",
         "options": [
           {
             "key": "A",
-            "text": "exceed"
+            "text": "rely on"
           },
           {
             "key": "B",
-            "text": "devastate"
+            "text": "pick up"
           },
           {
             "key": "C",
-            "text": "flourish"
+            "text": "figure out"
           },
           {
             "key": "D",
-            "text": "overlook"
+            "text": "rule out"
           },
           {
             "key": "E",
-            "text": "diagnose"
+            "text": "account for"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "pick up",
+        "explanationTr": "‘Pick up’ burada satışların ‘canlanması, artması’ anlamındadır.",
+        "hint": "Burada kalıp satışların “canlanması, artması” anlamında; nesne almadığına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u011-w09",
+        "targetWord": "initially",
+        "type": "synonym_context",
+        "question": "In the sentence '**Initially**, only ten students joined the club,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "Suddenly"
+          },
+          {
+            "key": "B",
+            "text": "Finally"
+          },
+          {
+            "key": "C",
+            "text": "Usually"
+          },
+          {
+            "key": "D",
+            "text": "In the end"
+          },
+          {
+            "key": "E",
+            "text": "At first"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "At first",
+        "explanationTr": "‘Initially’ (başlangıçta) ile ‘at first’ eş anlamlıdır; ‘in the end / finally’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u011-w06",
+        "targetWord": "exploitation",
+        "type": "context_cloze",
+        "question": "Campaigners accused the company of the ---- of cheap foreign workers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "recession"
+          },
+          {
+            "key": "C",
+            "text": "exploitation"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exploitation",
+        "explanationTr": "Kampanyacılar şirketi ucuz yabancı işçileri ‘sömürmekle’ (exploitation) suçladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u011-w01",
+        "targetWord": "classify",
+        "type": "context_cloze",
+        "question": "Documents that are ---- as top secret cannot be shown to the public.",
+        "options": [
+          {
+            "key": "A",
+            "text": "devastated"
+          },
+          {
+            "key": "B",
+            "text": "relieved"
+          },
+          {
+            "key": "C",
+            "text": "flourished"
+          },
+          {
+            "key": "D",
+            "text": "classified"
+          },
+          {
+            "key": "E",
+            "text": "exceeded"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "overlook",
-        "explanationTr": "Öğretmenler sessiz öğrencilerin ihtiyaçlarını ‘göz ardı etmemelidir’ (overlook).",
+        "correctAnswer": "classified",
+        "explanationTr": "‘Classified’ burada belgelerin resmî olarak ‘gizli’ sınıfına konması anlamındadır.",
+        "hint": "Burada fiil belgeleri resmî olarak “gizli” diye nitelendirmek anlamında; “---- as top secret” yapısına dikkat et.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1620,6 +1728,114 @@
         "previewWords": []
       },
       {
+        "id": "yds-u011-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u011-w02",
+        "targetWord": "establish",
+        "type": "synonym_context",
+        "question": "In the sentence 'The company was **established** by two brothers in 1998,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "managed"
+          },
+          {
+            "key": "B",
+            "text": "renamed"
+          },
+          {
+            "key": "C",
+            "text": "closed"
+          },
+          {
+            "key": "D",
+            "text": "sold"
+          },
+          {
+            "key": "E",
+            "text": "founded"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "founded",
+        "explanationTr": "‘Establish’ (kurmak) ile ‘found’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u011-w07",
+        "targetWord": "diverse",
+        "type": "context_cloze",
+        "question": "The team's members have ---- skills, which helps them solve problems creatively.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notorious"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "diverse"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "diverse",
+        "explanationTr": "Ekip üyelerinin ‘farklı’ (diverse) becerileri problemleri yaratıcı biçimde çözmelerine yardım ediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "context_cloze",
+        "question": "The conference was attended by many ---- scientists, including two Nobel Prize winners.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hazardous"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "notable"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "notable",
+        "explanationTr": "Konferansa iki Nobel ödüllü dahil pek çok ‘tanınmış’ (notable) bilim insanı katıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u011-s2-q10",
         "stage": 2,
         "targetWordId": "yds-u011-w05",
@@ -1656,74 +1872,220 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q11",
+        "id": "yds-u011-s2-q23",
         "stage": 2,
-        "targetWordId": "yds-u011-w06",
-        "targetWord": "exploitation",
+        "targetWordId": "yds-u011-w10",
+        "targetWord": "pick up",
         "type": "synonym_context",
-        "question": "In the sentence 'The workers protested against their **exploitation** by the factory owners,' the bold word can best be replaced by ----.",
+        "question": "In the sentence 'He **picked up** some Italian while working in Rome,' the bold phrase can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "abuse"
+            "text": "translated"
           },
           {
             "key": "B",
-            "text": "protection"
+            "text": "taught"
           },
           {
             "key": "C",
-            "text": "payment"
+            "text": "learned"
           },
           {
             "key": "D",
-            "text": "promotion"
+            "text": "avoided"
           },
           {
             "key": "E",
-            "text": "training"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "abuse",
-        "explanationTr": "‘Exploitation’ (sömürü, istismar) ile ‘abuse’ eş anlamlıdır; ‘protection’ zıt anlam taşır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q12",
-        "stage": 2,
-        "targetWordId": "yds-u011-w06",
-        "targetWord": "exploitation",
-        "type": "context_cloze",
-        "question": "Campaigners accused the company of the ---- of cheap foreign workers.",
-        "options": [
-          {
-            "key": "A",
-            "text": "habitat"
-          },
-          {
-            "key": "B",
-            "text": "recession"
-          },
-          {
-            "key": "C",
-            "text": "exploitation"
-          },
-          {
-            "key": "D",
-            "text": "deficit"
-          },
-          {
-            "key": "E",
-            "text": "consensus"
+            "text": "forgot"
           }
         ],
         "correctIndex": 2,
         "correctKey": "C",
-        "correctAnswer": "exploitation",
-        "explanationTr": "Kampanyacılar şirketi ucuz yabancı işçileri ‘sömürmekle’ (exploitation) suçladı.",
+        "correctAnswer": "learned",
+        "explanationTr": "‘Pick up’ burada ‘kendiliğinden öğrenmek’ anlamındadır; ‘learn’ ile eş anlamlıdır.",
+        "hint": "Burada kalıp bir şeyi yerden “kaldırmak” değil, bir dili kendiliğinden “kapmak, öğrenmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u011-w02",
+        "targetWord": "establish",
+        "type": "context_cloze",
+        "question": "Scientists have ---- a clear link between smoking and lung cancer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "established"
+          },
+          {
+            "key": "B",
+            "text": "relieved"
+          },
+          {
+            "key": "C",
+            "text": "exceeded"
+          },
+          {
+            "key": "D",
+            "text": "flourished"
+          },
+          {
+            "key": "E",
+            "text": "devastated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "established",
+        "explanationTr": "‘Establish a link’ (bir bağlantıyı kanıtlamak, ortaya koymak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir kurum “kurmak” değil, bir bağlantıyı “kanıtlamak, ortaya koymak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "synonym_context",
+        "question": "In the sentence 'The study made a **notable** contribution to cancer research,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "secret"
+          },
+          {
+            "key": "B",
+            "text": "minor"
+          },
+          {
+            "key": "C",
+            "text": "significant"
+          },
+          {
+            "key": "D",
+            "text": "recent"
+          },
+          {
+            "key": "E",
+            "text": "failed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "significant",
+        "explanationTr": "‘Notable’ (kayda değer) ile ‘significant’ eş anlamlıdır; ‘minor’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u011-w01",
+        "targetWord": "classify",
+        "type": "synonym_context",
+        "question": "In the sentence 'Doctors **classify** the disease into three main types,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "spread"
+          },
+          {
+            "key": "B",
+            "text": "categorize"
+          },
+          {
+            "key": "C",
+            "text": "cure"
+          },
+          {
+            "key": "D",
+            "text": "prevent"
+          },
+          {
+            "key": "E",
+            "text": "ignore"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "categorize",
+        "explanationTr": "‘Classify’ (sınıflandırmak) ile ‘categorize’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u011-w07",
+        "targetWord": "diverse",
+        "type": "context_cloze",
+        "question": "Rainforests contain some of the most ---- ecosystems on Earth, home to millions of species.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "diverse"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "diverse",
+        "explanationTr": "Milyonlarca türe ev sahipliği yapan yağmur ormanları dünyanın en ‘çeşitli’ (diverse) ekosistemlerindendir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u011-w04",
+        "targetWord": "overlook",
+        "type": "context_cloze",
+        "question": "Teachers should not ---- the needs of quiet students who rarely ask for help.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exceed"
+          },
+          {
+            "key": "B",
+            "text": "devastate"
+          },
+          {
+            "key": "C",
+            "text": "flourish"
+          },
+          {
+            "key": "D",
+            "text": "overlook"
+          },
+          {
+            "key": "E",
+            "text": "diagnose"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "overlook",
+        "explanationTr": "Öğretmenler sessiz öğrencilerin ihtiyaçlarını ‘göz ardı etmemelidir’ (overlook).",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1766,254 +2128,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s2-q14",
+        "id": "yds-u011-s2-q05",
         "stage": 2,
-        "targetWordId": "yds-u011-w07",
-        "targetWord": "diverse",
+        "targetWordId": "yds-u011-w03",
+        "targetWord": "inherit",
         "type": "synonym_context",
-        "question": "In the sentence 'The museum offers a **diverse** range of activities for children,' the bold word can best be replaced by ----.",
+        "question": "In the sentence 'He **inherited** his musical talent from his father,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "boring"
+            "text": "lost"
           },
           {
             "key": "B",
-            "text": "varied"
+            "text": "sold"
           },
           {
             "key": "C",
-            "text": "limited"
+            "text": "hid"
           },
           {
             "key": "D",
-            "text": "expensive"
+            "text": "received"
           },
           {
             "key": "E",
-            "text": "similar"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "varied",
-        "explanationTr": "‘Diverse’ (çeşitli) ile ‘varied’ eş anlamlıdır; ‘similar’ zıt anlam taşır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q15",
-        "stage": 2,
-        "targetWordId": "yds-u011-w07",
-        "targetWord": "diverse",
-        "type": "context_cloze",
-        "question": "Rainforests contain some of the most ---- ecosystems on Earth, home to millions of species.",
-        "options": [
-          {
-            "key": "A",
-            "text": "reluctant"
-          },
-          {
-            "key": "B",
-            "text": "legitimate"
-          },
-          {
-            "key": "C",
-            "text": "cognitive"
-          },
-          {
-            "key": "D",
-            "text": "notorious"
-          },
-          {
-            "key": "E",
-            "text": "diverse"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "diverse",
-        "explanationTr": "Milyonlarca türe ev sahipliği yapan yağmur ormanları dünyanın en ‘çeşitli’ (diverse) ekosistemlerindendir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q16",
-        "stage": 2,
-        "targetWordId": "yds-u011-w07",
-        "targetWord": "diverse",
-        "type": "context_cloze",
-        "question": "The team's members have ---- skills, which helps them solve problems creatively.",
-        "options": [
-          {
-            "key": "A",
-            "text": "notorious"
-          },
-          {
-            "key": "B",
-            "text": "reluctant"
-          },
-          {
-            "key": "C",
-            "text": "fragile"
-          },
-          {
-            "key": "D",
-            "text": "hazardous"
-          },
-          {
-            "key": "E",
-            "text": "diverse"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "diverse",
-        "explanationTr": "Ekip üyelerinin ‘farklı’ (diverse) becerileri problemleri yaratıcı biçimde çözmelerine yardım ediyor.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q17",
-        "stage": 2,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
-        "type": "synonym_context",
-        "question": "In the sentence 'The study made a **notable** contribution to cancer research,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "secret"
-          },
-          {
-            "key": "B",
-            "text": "minor"
-          },
-          {
-            "key": "C",
-            "text": "significant"
-          },
-          {
-            "key": "D",
-            "text": "recent"
-          },
-          {
-            "key": "E",
-            "text": "failed"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "significant",
-        "explanationTr": "‘Notable’ (kayda değer) ile ‘significant’ eş anlamlıdır; ‘minor’ zıt anlam taşır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q18",
-        "stage": 2,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
-        "type": "context_cloze",
-        "question": "The town is ---- for its beautiful old bridges and quiet canals.",
-        "options": [
-          {
-            "key": "A",
-            "text": "cognitive"
-          },
-          {
-            "key": "B",
-            "text": "hazardous"
-          },
-          {
-            "key": "C",
-            "text": "adequate"
-          },
-          {
-            "key": "D",
-            "text": "notable"
-          },
-          {
-            "key": "E",
-            "text": "reluctant"
+            "text": "wasted"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "notable",
-        "explanationTr": "“Be notable for” (… ile dikkat çekmek) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q19",
-        "stage": 2,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
-        "type": "context_cloze",
-        "question": "The conference was attended by many ---- scientists, including two Nobel Prize winners.",
-        "options": [
-          {
-            "key": "A",
-            "text": "hazardous"
-          },
-          {
-            "key": "B",
-            "text": "reluctant"
-          },
-          {
-            "key": "C",
-            "text": "notable"
-          },
-          {
-            "key": "D",
-            "text": "fragile"
-          },
-          {
-            "key": "E",
-            "text": "cognitive"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "notable",
-        "explanationTr": "Konferansa iki Nobel ödüllü dahil pek çok ‘tanınmış’ (notable) bilim insanı katıldı.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q20",
-        "stage": 2,
-        "targetWordId": "yds-u011-w09",
-        "targetWord": "initially",
-        "type": "synonym_context",
-        "question": "In the sentence '**Initially**, only ten students joined the club,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "Suddenly"
-          },
-          {
-            "key": "B",
-            "text": "Finally"
-          },
-          {
-            "key": "C",
-            "text": "Usually"
-          },
-          {
-            "key": "D",
-            "text": "In the end"
-          },
-          {
-            "key": "E",
-            "text": "At first"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "At first",
-        "explanationTr": "‘Initially’ (başlangıçta) ile ‘at first’ eş anlamlıdır; ‘in the end / finally’ zıt anlam taşır.",
+        "correctAnswer": "received",
+        "explanationTr": "‘Inherit’ (miras / kalıtımla almak) burada ‘receive’ ile eş anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2052,188 +2198,42 @@
         "explanationTr": "“… but … later” karşıtlığı: hastalık ‘başlangıçta’ (initially) hafif belirtiler verir.",
         "recycledWords": [],
         "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q22",
-        "stage": 2,
-        "targetWordId": "yds-u011-w09",
-        "targetWord": "initially",
-        "type": "context_cloze",
-        "question": "Although she was ---- nervous about moving abroad, she soon felt at home in her new city.",
-        "options": [
-          {
-            "key": "A",
-            "text": "initially"
-          },
-          {
-            "key": "B",
-            "text": "extensively"
-          },
-          {
-            "key": "C",
-            "text": "notably"
-          },
-          {
-            "key": "D",
-            "text": "conversely"
-          },
-          {
-            "key": "E",
-            "text": "deliberately"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "initially",
-        "explanationTr": "“Although … soon” yapısı: başlangıçta (initially) gergindi ama kısa sürede yeni şehrine alıştı.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q23",
-        "stage": 2,
-        "targetWordId": "yds-u011-w10",
-        "targetWord": "pick up",
-        "type": "synonym_context",
-        "question": "In the sentence 'He **picked up** some Italian while working in Rome,' the bold phrase can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "translated"
-          },
-          {
-            "key": "B",
-            "text": "taught"
-          },
-          {
-            "key": "C",
-            "text": "learned"
-          },
-          {
-            "key": "D",
-            "text": "avoided"
-          },
-          {
-            "key": "E",
-            "text": "forgot"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "learned",
-        "explanationTr": "‘Pick up’ burada ‘kendiliğinden öğrenmek’ anlamındadır; ‘learn’ ile eş anlamlıdır.",
-        "hint": "Burada kalıp bir şeyi yerden “kaldırmak” değil, bir dili kendiliğinden “kapmak, öğrenmek” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q24",
-        "stage": 2,
-        "targetWordId": "yds-u011-w10",
-        "targetWord": "pick up",
-        "type": "context_cloze",
-        "question": "Sales usually ---- in December, when people buy presents.",
-        "options": [
-          {
-            "key": "A",
-            "text": "rely on"
-          },
-          {
-            "key": "B",
-            "text": "pick up"
-          },
-          {
-            "key": "C",
-            "text": "figure out"
-          },
-          {
-            "key": "D",
-            "text": "rule out"
-          },
-          {
-            "key": "E",
-            "text": "account for"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "pick up",
-        "explanationTr": "‘Pick up’ burada satışların ‘canlanması, artması’ anlamındadır.",
-        "hint": "Burada kalıp satışların “canlanması, artması” anlamında; nesne almadığına dikkat et.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s2-q25",
-        "stage": 2,
-        "targetWordId": "yds-u011-w10",
-        "targetWord": "pick up",
-        "type": "context_cloze",
-        "question": "She bent down to ---- the keys she had dropped on the floor.",
-        "options": [
-          {
-            "key": "A",
-            "text": "break out"
-          },
-          {
-            "key": "B",
-            "text": "carry out"
-          },
-          {
-            "key": "C",
-            "text": "pick up"
-          },
-          {
-            "key": "D",
-            "text": "rule out"
-          },
-          {
-            "key": "E",
-            "text": "figure out"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "pick up",
-        "explanationTr": "Yere düşürdüğü anahtarları ‘yerden almak’ (pick up) için eğildi.",
-        "recycledWords": [],
-        "previewWords": []
       }
     ],
     "test3": [
       {
-        "id": "yds-u011-s3-q01",
+        "id": "yds-u011-s3-q05",
         "stage": 3,
-        "targetWordId": "yds-u011-w01",
-        "targetWord": "classify",
+        "targetWordId": "yds-u011-w05",
+        "targetWord": "interval",
         "type": "exam_mini",
-        "question": "Although whales live in the ocean and look like fish, scientists ---- them as mammals because they breathe air and feed their young on milk.",
+        "question": "To reduce eye strain, office workers are advised to look away from their screens at regular ---- throughout the day.",
         "options": [
           {
             "key": "A",
-            "text": "classify"
+            "text": "controversies"
           },
           {
             "key": "B",
-            "text": "prohibit"
+            "text": "counterparts"
           },
           {
             "key": "C",
-            "text": "relieve"
+            "text": "intervals"
           },
           {
             "key": "D",
-            "text": "exceed"
+            "text": "recessions"
           },
           {
             "key": "E",
-            "text": "devastate"
+            "text": "habitats"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "classify",
-        "explanationTr": "“Although” karşıtlığı: balinalar balığa benzese de bilim insanları onları memeli olarak ‘sınıflandırır’ (classify as).",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "intervals",
+        "explanationTr": "“At regular intervals” (düzenli aralıklarla) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2274,147 +2274,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s3-q03",
+        "id": "yds-u011-s3-q01",
         "stage": 3,
-        "targetWordId": "yds-u011-w03",
-        "targetWord": "inherit",
+        "targetWordId": "yds-u011-w01",
+        "targetWord": "classify",
         "type": "exam_mini",
-        "question": "Although the new manager ---- a team that had lost most of its matches, she managed to turn it into a winning side within a year.",
+        "question": "Although whales live in the ocean and look like fish, scientists ---- them as mammals because they breathe air and feed their young on milk.",
         "options": [
           {
             "key": "A",
-            "text": "prohibited"
+            "text": "classify"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "prohibit"
           },
           {
             "key": "C",
-            "text": "exceeded"
+            "text": "relieve"
           },
           {
             "key": "D",
-            "text": "relieved"
+            "text": "exceed"
           },
           {
             "key": "E",
-            "text": "diagnosed"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "inherited",
-        "explanationTr": "‘Inherit’ burada kötü durumdaki bir takımı ‘devralmak’ anlamındadır.",
-        "hint": "Burada fiil mal mülk değil, bir takımı önceki yöneticiden “devralmak” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s3-q04",
-        "stage": 3,
-        "targetWordId": "yds-u011-w04",
-        "targetWord": "overlook",
-        "type": "exam_mini",
-        "question": "While the plan has many strengths, it ---- the fact that most residents cannot afford the new houses.",
-        "options": [
-          {
-            "key": "A",
-            "text": "relieves"
-          },
-          {
-            "key": "B",
-            "text": "overlooks"
-          },
-          {
-            "key": "C",
-            "text": "flourishes"
-          },
-          {
-            "key": "D",
-            "text": "endures"
-          },
-          {
-            "key": "E",
-            "text": "exceeds"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "overlooks",
-        "explanationTr": "“While” karşıtlığı: planın güçlü yanları olsa da sakinlerin evleri alamayacağı gerçeğini ‘göz ardı ediyor’ (overlook).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s3-q05",
-        "stage": 3,
-        "targetWordId": "yds-u011-w05",
-        "targetWord": "interval",
-        "type": "exam_mini",
-        "question": "To reduce eye strain, office workers are advised to look away from their screens at regular ---- throughout the day.",
-        "options": [
-          {
-            "key": "A",
-            "text": "controversies"
-          },
-          {
-            "key": "B",
-            "text": "counterparts"
-          },
-          {
-            "key": "C",
-            "text": "intervals"
-          },
-          {
-            "key": "D",
-            "text": "recessions"
-          },
-          {
-            "key": "E",
-            "text": "habitats"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "intervals",
-        "explanationTr": "“At regular intervals” (düzenli aralıklarla) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u011-s3-q06",
-        "stage": 3,
-        "targetWordId": "yds-u011-w06",
-        "targetWord": "exploitation",
-        "type": "exam_mini",
-        "question": "Although tourism brings money to the island, critics warn that the uncontrolled ---- of its beaches and forests could cause lasting damage.",
-        "options": [
-          {
-            "key": "A",
-            "text": "exploitation"
-          },
-          {
-            "key": "B",
-            "text": "counterpart"
-          },
-          {
-            "key": "C",
-            "text": "collaboration"
-          },
-          {
-            "key": "D",
-            "text": "deficit"
-          },
-          {
-            "key": "E",
-            "text": "consensus"
+            "text": "devastate"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "exploitation",
-        "explanationTr": "“Although” karşıtlığı: turizm para getirse de plaj ve ormanların kontrolsüz ‘kullanımı / sömürülmesi’ (exploitation) kalıcı zarar verebilir.",
+        "correctAnswer": "classify",
+        "explanationTr": "“Although” karşıtlığı: balinalar balığa benzese de bilim insanları onları memeli olarak ‘sınıflandırır’ (classify as).",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2455,38 +2346,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u011-s3-q08",
+        "id": "yds-u011-s3-q06",
         "stage": 3,
-        "targetWordId": "yds-u011-w08",
-        "targetWord": "notable",
+        "targetWordId": "yds-u011-w06",
+        "targetWord": "exploitation",
         "type": "exam_mini",
-        "question": "The new drug produced a ---- improvement in patients' memory, although scientists say larger studies are still needed.",
+        "question": "Although tourism brings money to the island, critics warn that the uncontrolled ---- of its beaches and forests could cause lasting damage.",
         "options": [
           {
             "key": "A",
-            "text": "hazardous"
+            "text": "exploitation"
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "counterpart"
           },
           {
             "key": "C",
-            "text": "reluctant"
+            "text": "collaboration"
           },
           {
             "key": "D",
-            "text": "legitimate"
+            "text": "deficit"
           },
           {
             "key": "E",
-            "text": "notable"
+            "text": "consensus"
           }
         ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "notable",
-        "explanationTr": "Yeni ilaç hastaların hafızasında ‘kayda değer’ (notable) bir iyileşme sağladı.",
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "exploitation",
+        "explanationTr": "“Although” karşıtlığı: turizm para getirse de plaj ve ormanların kontrolsüz ‘kullanımı / sömürülmesi’ (exploitation) kalıcı zarar verebilir.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2560,6 +2451,115 @@
         "correctAnswer": "pick up",
         "explanationTr": "‘Pick up’ burada ekonominin ‘canlanması, toparlanması’ anlamındadır.",
         "hint": "Burada kalıp ekonominin “canlanması, toparlanması” anlamında; ihracatın arttığı bilgisine dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u011-w04",
+        "targetWord": "overlook",
+        "type": "exam_mini",
+        "question": "While the plan has many strengths, it ---- the fact that most residents cannot afford the new houses.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relieves"
+          },
+          {
+            "key": "B",
+            "text": "overlooks"
+          },
+          {
+            "key": "C",
+            "text": "flourishes"
+          },
+          {
+            "key": "D",
+            "text": "endures"
+          },
+          {
+            "key": "E",
+            "text": "exceeds"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "overlooks",
+        "explanationTr": "“While” karşıtlığı: planın güçlü yanları olsa da sakinlerin evleri alamayacağı gerçeğini ‘göz ardı ediyor’ (overlook).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u011-w03",
+        "targetWord": "inherit",
+        "type": "exam_mini",
+        "question": "Although the new manager ---- a team that had lost most of its matches, she managed to turn it into a winning side within a year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prohibited"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "exceeded"
+          },
+          {
+            "key": "D",
+            "text": "relieved"
+          },
+          {
+            "key": "E",
+            "text": "diagnosed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "inherited",
+        "explanationTr": "‘Inherit’ burada kötü durumdaki bir takımı ‘devralmak’ anlamındadır.",
+        "hint": "Burada fiil mal mülk değil, bir takımı önceki yöneticiden “devralmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u011-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u011-w08",
+        "targetWord": "notable",
+        "type": "exam_mini",
+        "question": "The new drug produced a ---- improvement in patients' memory, although scientists say larger studies are still needed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hazardous"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "notable"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "notable",
+        "explanationTr": "Yeni ilaç hastaların hafızasında ‘kayda değer’ (notable) bir iyileşme sağladı.",
         "recycledWords": [],
         "previewWords": []
       }

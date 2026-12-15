@@ -373,140 +373,38 @@
   "tests": {
     "test1": [
       {
-        "id": "yds-d1-s1-q01",
+        "id": "yds-d1-s1-q12",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "Urban planners increasingly incorporate permeable pavements and green roofs to ---- the severity of flash floods during heavy rainfall.",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "Linguistic corpora reveal the growing ---- of English loanwords in contemporary scientific publications worldwide.",
         "options": {
-          "A": "provoke",
-          "B": "instigate",
-          "C": "accelerate",
-          "D": "aggravate",
-          "E": "mitigate"
-        },
-        "answer": "E",
-        "explanation": "Geçirgen kaldırımlar ve yeşil çatılar ani sellerin şiddetini 'hafifletmek' (mitigate) için kullanılır. Aggravate (kötüleştirmek) ve accelerate (hızlandırmak) zıt anlamlı çeldiricilerdir."
-      },
-      {
-        "id": "yds-d1-s1-q02",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "Diversifying agricultural crops helps smallholder farmers ---- the financial losses caused by unpredictable drought cycles.",
-        "options": {
-          "A": "amplify",
-          "B": "exaggerate",
-          "C": "mitigate",
-          "D": "trigger",
-          "E": "compile"
+          "A": "confinement",
+          "B": "omission",
+          "C": "prevalence",
+          "D": "withdrawal",
+          "E": "fragility"
         },
         "answer": "C",
-        "explanation": "Ürün çeşitlendirmesi, kuraklığın yol açtığı mali kayıpları 'azaltmaya / hafifletmeye' (mitigate) yardımcı olur."
+        "explanation": "Bilimsel yayınlarda İngilizce alıntı kelimelerin artan 'yaygınlığı' (prevalence) vurgulanmaktadır."
       },
       {
-        "id": "yds-d1-s1-q03",
+        "id": "yds-d1-s1-q14",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "Targeted subsidies for low-income households were enacted to ---- the short-term shock of rising energy tariffs.",
+        "targetWordId": "yds-d1-w05",
+        "targetWord": "discrepancy",
+        "stem": "A glaring ---- between statutory wage laws and actual factory payrolls prompted an immediate labor inspection.",
         "options": {
-          "A": "impose",
-          "B": "escalate",
-          "C": "mitigate",
-          "D": "inflict",
-          "E": "compel"
-        },
-        "answer": "C",
-        "explanation": "Enerji tarifelerindeki artışın şokunu 'yumuşatmak / hafifletmek' anlamında mitigate doğru seçimdir."
-      },
-      {
-        "id": "yds-d1-s1-q04",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "If archival manuscripts are stored in humid basements without climate control, the paper fibers will ---- within a few decades.",
-        "options": {
-          "A": "flourish",
-          "B": "cultivate",
-          "C": "prosper",
-          "D": "deteriorate",
-          "E": "stabilize"
+          "A": "consensus",
+          "B": "resemblance",
+          "C": "equilibrium",
+          "D": "discrepancy",
+          "E": "attachment"
         },
         "answer": "D",
-        "explanation": "Nemli bodrumlarda tutulan el yazmalarının kağıt lifleri zamanla 'bozulur / kötüleşir' (deteriorate)."
-      },
-      {
-        "id": "yds-d1-s1-q05",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "Neurologists observed that patients' motor coordination tended to ---- whenever the prescribed medication schedule was interrupted.",
-        "options": {
-          "A": "deteriorate",
-          "B": "prevail",
-          "C": "coincide",
-          "D": "emerge",
-          "E": "reconcile"
-        },
-        "answer": "A",
-        "explanation": "İlaç düzeni aksadığında motor koordinasyonun 'kötüleşme' (deteriorate) eğilimi gösterdiği ifade edilmektedir."
-      },
-      {
-        "id": "yds-d1-s1-q06",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "Trade negotiations were suspended after regional security conditions began to ---- along the northern corridor.",
-        "options": {
-          "A": "mediate",
-          "B": "enhance",
-          "C": "assemble",
-          "D": "deteriorate",
-          "E": "fortify"
-        },
-        "answer": "D",
-        "explanation": "Bölgesel güvenlik koşullarının 'kötüleşmeye' (deteriorate) başlamasıyla ticaret görüşmeleri askıya alınmıştır."
-      },
-      {
-        "id": "yds-d1-s1-q07",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w03",
-        "targetWord": "substantiate",
-        "stem": "In peer-reviewed journals, authors are required to provide raw datasets so that independent reviewers can ---- their statistical claims.",
-        "options": {
-          "A": "conceal",
-          "B": "relinquish",
-          "C": "postpone",
-          "D": "fabricate",
-          "E": "substantiate"
-        },
-        "answer": "E",
-        "explanation": "Hakemli dergilerde bağımsız hakemlerin istatistiksel iddiaları 'doğrulayabilmesi / kanıtlayabilmesi' için substantiate kullanılır."
-      },
-      {
-        "id": "yds-d1-s1-q08",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w03",
-        "targetWord": "substantiate",
-        "stem": "Archaeological excavations at the Bronze Age harbor finally yielded ceramic inscriptions that ---- earlier textual accounts of long-distance trade.",
-        "options": {
-          "A": "undermine",
-          "B": "substantiate",
-          "C": "contradict",
-          "D": "neglect",
-          "E": "suspend"
-        },
-        "answer": "B",
-        "explanation": "Kazılarda bulunan yazıtlar önceki yazılı kayıtları 'kanıtlamış / doğrulamıştır' (substantiate)."
+        "explanation": "Yasal ücret kanunları ile fiili fabrika bordroları arasındaki 'çelişki / fark' için discrepancy kullanılır."
       },
       {
         "id": "yds-d1-s1-q09",
@@ -526,55 +424,123 @@
         "explanation": "Adli kanıtla bir iddiayı 'temellendirmek / kanıtlamak' anlamında substantiate kullanılır."
       },
       {
-        "id": "yds-d1-s1-q10",
+        "id": "yds-d1-s1-q03",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "Educational psychologists have documented a marked rise in the ---- of sleep deprivation among high school adolescents.",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "Targeted subsidies for low-income households were enacted to ---- the short-term shock of rising energy tariffs.",
         "options": {
-          "A": "scarcity",
-          "B": "prevalence",
-          "C": "departure",
-          "D": "abolition",
-          "E": "recession"
+          "A": "impose",
+          "B": "escalate",
+          "C": "mitigate",
+          "D": "inflict",
+          "E": "compel"
+        },
+        "answer": "C",
+        "explanation": "Enerji tarifelerindeki artışın şokunu 'yumuşatmak / hafifletmek' anlamında mitigate doğru seçimdir."
+      },
+      {
+        "id": "yds-d1-s1-q06",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "Trade negotiations were suspended after regional security conditions began to ---- along the northern corridor.",
+        "options": {
+          "A": "mediate",
+          "B": "enhance",
+          "C": "assemble",
+          "D": "deteriorate",
+          "E": "fortify"
+        },
+        "answer": "D",
+        "explanation": "Bölgesel güvenlik koşullarının 'kötüleşmeye' (deteriorate) başlamasıyla ticaret görüşmeleri askıya alınmıştır."
+      },
+      {
+        "id": "yds-d1-s1-q17",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w06",
+        "targetWord": "detrimental",
+        "stem": "Policy analysts warn that abrupt cuts to early childhood literacy funding could have ---- consequences for long-term educational equity.",
+        "options": {
+          "A": "benign",
+          "B": "rewarding",
+          "C": "detrimental",
+          "D": "amiable",
+          "E": "feasible"
+        },
+        "answer": "C",
+        "explanation": "Erken çocukluk fonlarının ani kesilmesinin eğitim eşitliği üzerinde 'zararlı / olumsuz' (detrimental) sonuçları olur."
+      },
+      {
+        "id": "yds-d1-s1-q01",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "Urban planners increasingly incorporate permeable pavements and green roofs to ---- the severity of flash floods during heavy rainfall.",
+        "options": {
+          "A": "provoke",
+          "B": "instigate",
+          "C": "accelerate",
+          "D": "aggravate",
+          "E": "mitigate"
+        },
+        "answer": "E",
+        "explanation": "Geçirgen kaldırımlar ve yeşil çatılar ani sellerin şiddetini 'hafifletmek' (mitigate) için kullanılır. Aggravate (kötüleştirmek) ve accelerate (hızlandırmak) zıt anlamlı çeldiricilerdir."
+      },
+      {
+        "id": "yds-d1-s1-q20",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w08",
+        "targetWord": "substantially",
+        "stem": "Advances in battery chemistry have lowered the manufacturing cost of electric vehicles ---- over the last ten years.",
+        "options": {
+          "A": "reluctantly",
+          "B": "vaguely",
+          "C": "marginally",
+          "D": "narrowly",
+          "E": "substantially"
+        },
+        "answer": "E",
+        "explanation": "Elektrikli araç üretim maliyetlerinin 'önemli ölçüde' (substantially) düşürüldüğü anlatılmaktadır."
+      },
+      {
+        "id": "yds-d1-s1-q23",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w09",
+        "targetWord": "inevitably",
+        "stem": "Removing trade barriers across a continent ---- exposes domestic industries to heightened competition from abroad.",
+        "options": {
+          "A": "accidentally",
+          "B": "inevitably",
+          "C": "negligibly",
+          "D": "mildly",
+          "E": "secretly"
         },
         "answer": "B",
-        "explanation": "Uyku yoksunluğunun ergenler arasındaki 'yaygınlığında / görülme sıklığında' (prevalence) belirgin bir artış kaydedilmiştir."
+        "explanation": "Ticaret engellerinin kaldırılması yerli sanayiyi 'kaçınılmaz olarak' (inevitably) dış rekabete açar."
       },
       {
-        "id": "yds-d1-s1-q11",
+        "id": "yds-d1-s1-q19",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "Public health campaigns emphasizing salt reduction aim to curb the ---- of hypertension in aging urban populations.",
+        "targetWordId": "yds-d1-w07",
+        "targetWord": "ambiguous",
+        "stem": "The central bank's statement on future interest rate hikes was intentionally ----, leaving financial markets uncertain about the timeline.",
         "options": {
-          "A": "proximity",
-          "B": "hesitation",
-          "C": "prevalence",
-          "D": "exemption",
-          "E": "conformity"
+          "A": "decisive",
+          "B": "precise",
+          "C": "tangible",
+          "D": "rigid",
+          "E": "ambiguous"
         },
-        "answer": "C",
-        "explanation": "Hipertansiyonun 'yaygınlığını' (prevalence) dizginlemek anlamında doğru isimdir."
-      },
-      {
-        "id": "yds-d1-s1-q12",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "Linguistic corpora reveal the growing ---- of English loanwords in contemporary scientific publications worldwide.",
-        "options": {
-          "A": "confinement",
-          "B": "omission",
-          "C": "prevalence",
-          "D": "withdrawal",
-          "E": "fragility"
-        },
-        "answer": "C",
-        "explanation": "Bilimsel yayınlarda İngilizce alıntı kelimelerin artan 'yaygınlığı' (prevalence) vurgulanmaktadır."
+        "answer": "E",
+        "explanation": "Piyasaları belirsiz bırakacak şekilde kasıtlı olarak 'muğlak' (ambiguous) bir açıklama yapıldığı belirtilmektedir."
       },
       {
         "id": "yds-d1-s1-q13",
@@ -594,21 +560,89 @@
         "explanation": "Uydu ölçümleri ile yer istasyonu verileri arasındaki 'tutarsızlık / uyuşmazlık' discrepancy ile ifade edilir."
       },
       {
-        "id": "yds-d1-s1-q14",
+        "id": "yds-d1-s1-q25",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w05",
-        "targetWord": "discrepancy",
-        "stem": "A glaring ---- between statutory wage laws and actual factory payrolls prompted an immediate labor inspection.",
+        "targetWordId": "yds-d1-w10",
+        "targetWord": "account for",
+        "stem": "Astronomers proposed the presence of dark matter to ---- the unexpectedly high rotational velocities of distant galaxies.",
         "options": {
-          "A": "consensus",
-          "B": "resemblance",
-          "C": "equilibrium",
-          "D": "discrepancy",
-          "E": "attachment"
+          "A": "break away from",
+          "B": "ward off",
+          "C": "give in to",
+          "D": "account for",
+          "E": "call off"
         },
         "answer": "D",
-        "explanation": "Yasal ücret kanunları ile fiili fabrika bordroları arasındaki 'çelişki / fark' için discrepancy kullanılır."
+        "explanation": "Gözlemlenen bir olgunun nedenini 'açıklamak / izah etmek' anlamında 'account for' kullanılır."
+      },
+      {
+        "id": "yds-d1-s1-q05",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "Neurologists observed that patients' motor coordination tended to ---- whenever the prescribed medication schedule was interrupted.",
+        "options": {
+          "A": "deteriorate",
+          "B": "prevail",
+          "C": "coincide",
+          "D": "emerge",
+          "E": "reconcile"
+        },
+        "answer": "A",
+        "explanation": "İlaç düzeni aksadığında motor koordinasyonun 'kötüleşme' (deteriorate) eğilimi gösterdiği ifade edilmektedir."
+      },
+      {
+        "id": "yds-d1-s1-q10",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "Educational psychologists have documented a marked rise in the ---- of sleep deprivation among high school adolescents.",
+        "options": {
+          "A": "scarcity",
+          "B": "prevalence",
+          "C": "departure",
+          "D": "abolition",
+          "E": "recession"
+        },
+        "answer": "B",
+        "explanation": "Uyku yoksunluğunun ergenler arasındaki 'yaygınlığında / görülme sıklığında' (prevalence) belirgin bir artış kaydedilmiştir."
+      },
+      {
+        "id": "yds-d1-s1-q07",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w03",
+        "targetWord": "substantiate",
+        "stem": "In peer-reviewed journals, authors are required to provide raw datasets so that independent reviewers can ---- their statistical claims.",
+        "options": {
+          "A": "conceal",
+          "B": "relinquish",
+          "C": "postpone",
+          "D": "fabricate",
+          "E": "substantiate"
+        },
+        "answer": "E",
+        "explanation": "Hakemli dergilerde bağımsız hakemlerin istatistiksel iddiaları 'doğrulayabilmesi / kanıtlayabilmesi' için substantiate kullanılır."
+      },
+      {
+        "id": "yds-d1-s1-q04",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "If archival manuscripts are stored in humid basements without climate control, the paper fibers will ---- within a few decades.",
+        "options": {
+          "A": "flourish",
+          "B": "cultivate",
+          "C": "prosper",
+          "D": "deteriorate",
+          "E": "stabilize"
+        },
+        "answer": "D",
+        "explanation": "Nemli bodrumlarda tutulan el yazmalarının kağıt lifleri zamanla 'bozulur / kötüleşir' (deteriorate)."
       },
       {
         "id": "yds-d1-s1-q15",
@@ -645,21 +679,21 @@
         "explanation": "Kimyasal gübrelere aşırı bağımlılık toprak biyoçeşitliliği açısından 'zararlı' (detrimental) olabilir. 'Detrimental to' kalıbı YDS'de çok sık gelir."
       },
       {
-        "id": "yds-d1-s1-q17",
+        "id": "yds-d1-s1-q08",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w06",
-        "targetWord": "detrimental",
-        "stem": "Policy analysts warn that abrupt cuts to early childhood literacy funding could have ---- consequences for long-term educational equity.",
+        "targetWordId": "yds-d1-w03",
+        "targetWord": "substantiate",
+        "stem": "Archaeological excavations at the Bronze Age harbor finally yielded ceramic inscriptions that ---- earlier textual accounts of long-distance trade.",
         "options": {
-          "A": "benign",
-          "B": "rewarding",
-          "C": "detrimental",
-          "D": "amiable",
-          "E": "feasible"
+          "A": "undermine",
+          "B": "substantiate",
+          "C": "contradict",
+          "D": "neglect",
+          "E": "suspend"
         },
-        "answer": "C",
-        "explanation": "Erken çocukluk fonlarının ani kesilmesinin eğitim eşitliği üzerinde 'zararlı / olumsuz' (detrimental) sonuçları olur."
+        "answer": "B",
+        "explanation": "Kazılarda bulunan yazıtlar önceki yazılı kayıtları 'kanıtlamış / doğrulamıştır' (substantiate)."
       },
       {
         "id": "yds-d1-s1-q18",
@@ -679,38 +713,21 @@
         "explanation": "Anketlerde katılımcıların farklı yorumlamasını önlemek için 'muğlak / belirsiz' (ambiguous) ifadelerden kaçınılır."
       },
       {
-        "id": "yds-d1-s1-q19",
+        "id": "yds-d1-s1-q24",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w07",
-        "targetWord": "ambiguous",
-        "stem": "The central bank's statement on future interest rate hikes was intentionally ----, leaving financial markets uncertain about the timeline.",
+        "targetWordId": "yds-d1-w10",
+        "targetWord": "account for",
+        "stem": "Hydroelectric plants currently ---- nearly sixty percent of the nation's total renewable electricity generation.",
         "options": {
-          "A": "decisive",
-          "B": "precise",
-          "C": "tangible",
-          "D": "rigid",
-          "E": "ambiguous"
+          "A": "drop out of",
+          "B": "dispense with",
+          "C": "abstain from",
+          "D": "refrain from",
+          "E": "account for"
         },
         "answer": "E",
-        "explanation": "Piyasaları belirsiz bırakacak şekilde kasıtlı olarak 'muğlak' (ambiguous) bir açıklama yapıldığı belirtilmektedir."
-      },
-      {
-        "id": "yds-d1-s1-q20",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w08",
-        "targetWord": "substantially",
-        "stem": "Advances in battery chemistry have lowered the manufacturing cost of electric vehicles ---- over the last ten years.",
-        "options": {
-          "A": "reluctantly",
-          "B": "vaguely",
-          "C": "marginally",
-          "D": "narrowly",
-          "E": "substantially"
-        },
-        "answer": "E",
-        "explanation": "Elektrikli araç üretim maliyetlerinin 'önemli ölçüde' (substantially) düşürüldüğü anlatılmaktadır."
+        "explanation": "Oran veya yüzde belirtirken 'oluşturmak / payına sahip olmak' anlamında 'account for' kullanılır."
       },
       {
         "id": "yds-d1-s1-q21",
@@ -730,6 +747,23 @@
         "explanation": "Aralıklı hatırlama çalışan öğrencilerin kontrol grubundan 'önemli ölçüde' (substantially) daha iyi performans gösterdiği vurgulanmaktadır."
       },
       {
+        "id": "yds-d1-s1-q11",
+        "section": "test1",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "Public health campaigns emphasizing salt reduction aim to curb the ---- of hypertension in aging urban populations.",
+        "options": {
+          "A": "proximity",
+          "B": "hesitation",
+          "C": "prevalence",
+          "D": "exemption",
+          "E": "conformity"
+        },
+        "answer": "C",
+        "explanation": "Hipertansiyonun 'yaygınlığını' (prevalence) dizginlemek anlamında doğru isimdir."
+      },
+      {
         "id": "yds-d1-s1-q22",
         "section": "test1",
         "type": "context_cloze",
@@ -747,227 +781,40 @@
         "explanation": "Yeraltı suları yenilenme hızından daha hızlı çekildiğinde su seviyesinin düşmesi 'kaçınılmaz olarak' (inevitably) gerçekleşir."
       },
       {
-        "id": "yds-d1-s1-q23",
+        "id": "yds-d1-s1-q02",
         "section": "test1",
         "type": "context_cloze",
-        "targetWordId": "yds-d1-w09",
-        "targetWord": "inevitably",
-        "stem": "Removing trade barriers across a continent ---- exposes domestic industries to heightened competition from abroad.",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "Diversifying agricultural crops helps smallholder farmers ---- the financial losses caused by unpredictable drought cycles.",
         "options": {
-          "A": "accidentally",
-          "B": "inevitably",
-          "C": "negligibly",
-          "D": "mildly",
-          "E": "secretly"
+          "A": "amplify",
+          "B": "exaggerate",
+          "C": "mitigate",
+          "D": "trigger",
+          "E": "compile"
         },
-        "answer": "B",
-        "explanation": "Ticaret engellerinin kaldırılması yerli sanayiyi 'kaçınılmaz olarak' (inevitably) dış rekabete açar."
-      },
-      {
-        "id": "yds-d1-s1-q24",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w10",
-        "targetWord": "account for",
-        "stem": "Hydroelectric plants currently ---- nearly sixty percent of the nation's total renewable electricity generation.",
-        "options": {
-          "A": "drop out of",
-          "B": "dispense with",
-          "C": "abstain from",
-          "D": "refrain from",
-          "E": "account for"
-        },
-        "answer": "E",
-        "explanation": "Oran veya yüzde belirtirken 'oluşturmak / payına sahip olmak' anlamında 'account for' kullanılır."
-      },
-      {
-        "id": "yds-d1-s1-q25",
-        "section": "test1",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w10",
-        "targetWord": "account for",
-        "stem": "Astronomers proposed the presence of dark matter to ---- the unexpectedly high rotational velocities of distant galaxies.",
-        "options": {
-          "A": "break away from",
-          "B": "ward off",
-          "C": "give in to",
-          "D": "account for",
-          "E": "call off"
-        },
-        "answer": "D",
-        "explanation": "Gözlemlenen bir olgunun nedenini 'açıklamak / izah etmek' anlamında 'account for' kullanılır."
+        "answer": "C",
+        "explanation": "Ürün çeşitlendirmesi, kuraklığın yol açtığı mali kayıpları 'azaltmaya / hafifletmeye' (mitigate) yardımcı olur."
       }
     ],
     "test2": [
       {
-        "id": "yds-d1-s2-q01",
+        "id": "yds-d1-s2-q14",
         "section": "test2",
         "type": "synonym_context",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "In the sentence 'International aid agencies deployed mobile clinics to **mitigate** the humanitarian crisis after the earthquake,' the bold word is closest in meaning to ----.",
+        "targetWordId": "yds-d1-w07",
+        "targetWord": "ambiguous",
+        "stem": "In the sentence 'Critics noted that the novel's closing chapter leaves the protagonist's moral stance deliberately **ambiguous**,' the bold word is closest in meaning to ----.",
         "options": {
-          "A": "instigate",
-          "B": "prolong",
-          "C": "exacerbate",
-          "D": "alleviate",
-          "E": "dispute"
-        },
-        "answer": "D",
-        "explanation": "'Mitigate' (hafifletmek, azaltmak) fiilinin YDS'deki en temel eş anlamlısı 'alleviate' (dindirmek, hafifletmek) fiilidir."
-      },
-      {
-        "id": "yds-d1-s2-q02",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "Ergonomic workstation redesigns and mandatory micro-breaks can significantly ---- the incidence of repetitive strain injuries among office staff.",
-        "options": {
-          "A": "aggravate",
-          "B": "sustain",
-          "C": "provoke",
-          "D": "induce",
-          "E": "mitigate"
-        },
-        "answer": "E",
-        "explanation": "Tekrarlayan zorlanma yaralanmalarının görülme sıklığını 'azaltmak / hafifletmek' için mitigate gerekir."
-      },
-      {
-        "id": "yds-d1-s2-q03",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "In the sentence 'Without regular dredging, the navigability of the river delta will **deteriorate** over time,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "prevail",
-          "B": "flourish",
-          "C": "expand",
-          "D": "recover",
-          "E": "worsen"
-        },
-        "answer": "E",
-        "explanation": "'Deteriorate' (kötüleşmek, bozulmak) fiilinin doğrudan eş anlamlısı 'worsen' fiilidir."
-      },
-      {
-        "id": "yds-d1-s2-q04",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "Prolonged economic sanctions caused public infrastructure and municipal power grids to ---- at an alarming pace.",
-        "options": {
-          "A": "innovate",
-          "B": "bolster",
-          "C": "integrate",
-          "D": "deteriorate",
-          "E": "rectify"
-        },
-        "answer": "D",
-        "explanation": "Altyapı ve elektrik şebekelerinin endişe verici bir hızla 'bozulması / kötüleşmesi' deteriorate ile anlatılır."
-      },
-      {
-        "id": "yds-d1-s2-q05",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w03",
-        "targetWord": "substantiate",
-        "stem": "In the sentence 'Biographers uncovered unpublished letters that **substantiate** the novelist's account of her exile,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "conceal",
-          "B": "refute",
-          "C": "postpone",
-          "D": "corroborate",
-          "E": "distort"
-        },
-        "answer": "D",
-        "explanation": "'Substantiate' (kanıtlamak, doğrulamak) fiilinin ileri akademik eş anlamlısı 'corroborate' (teyit etmek, desteklemek) fiilidir."
-      },
-      {
-        "id": "yds-d1-s2-q06",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w03",
-        "targetWord": "substantiate",
-        "stem": "Before granting regulatory approval, the agency demanded multi-center lab reports to ---- the manufacturer's durability figures.",
-        "options": {
-          "A": "undermine",
-          "B": "abandon",
-          "C": "substantiate",
-          "D": "suppress",
-          "E": "impede"
+          "A": "tangible",
+          "B": "explicit",
+          "C": "equivocal",
+          "D": "stringent",
+          "E": "accurate"
         },
         "answer": "C",
-        "explanation": "Üreticinin dayanıklılık verilerini 'doğrulamak / kanıtlamak' için substantiate kullanılır."
-      },
-      {
-        "id": "yds-d1-s2-q07",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "In the sentence 'Sociologists examined the **prevalence** of gig-economy employment among recent university graduates,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "strict prohibition",
-          "B": "complete absence",
-          "C": "gradual decline",
-          "D": "widespread occurrence",
-          "E": "abrupt cancellation"
-        },
-        "answer": "D",
-        "explanation": "'Prevalence' bir olgunun belirli bir gruptaki 'yaygınlığı / yaygın görülme durumu' (widespread occurrence) demektir."
-      },
-      {
-        "id": "yds-d1-s2-q08",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "Improved sanitation and mass vaccination programs dramatically lowered the ---- of waterborne infections in rural provinces.",
-        "options": {
-          "A": "aspiration",
-          "B": "discretion",
-          "C": "prevalence",
-          "D": "legitimacy",
-          "E": "coherence"
-        },
-        "answer": "C",
-        "explanation": "Su kaynaklı enfeksiyonların 'yaygınlığını / görülme sıklığını' düşürmek anlamında prevalence seçilir."
-      },
-      {
-        "id": "yds-d1-s2-q09",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w05",
-        "targetWord": "discrepancy",
-        "stem": "In the sentence 'The forensic accountant flagged a **discrepancy** between quarterly revenue projections and bank deposits,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "consensus",
-          "B": "inconsistency",
-          "C": "compliance",
-          "D": "confirmation",
-          "E": "resemblance"
-        },
-        "answer": "B",
-        "explanation": "'Discrepancy' (tutarsızlık, uyuşmazlık) isminin en yakın eş anlamlısı 'inconsistency' sözcüğüdür."
-      },
-      {
-        "id": "yds-d1-s2-q10",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w05",
-        "targetWord": "discrepancy",
-        "stem": "Educational researchers sought to determine why such a persistent ---- exists between urban and rural secondary school graduation rates.",
-        "options": {
-          "A": "loyalty",
-          "B": "discrepancy",
-          "C": "maturity",
-          "D": "gratitude",
-          "E": "harmony"
-        },
-        "answer": "B",
-        "explanation": "Kentsel ve kırsal mezuniyet oranları arasındaki kalıcı 'farklılık / tutarsızlık' için discrepancy uygundur."
+        "explanation": "'Ambiguous' (muğlak, iki anlama çekilebilir) sıfatının akademik eş anlamlısı 'equivocal' sözcüğüdür."
       },
       {
         "id": "yds-d1-s2-q11",
@@ -987,159 +834,6 @@
         "explanation": "'Detrimental' (zararlı, olumsuz) sıfatının YDS'de sık çıkan C1-C2 eş anlamlısı 'deleterious' (zararlı) sözcüğüdür."
       },
       {
-        "id": "yds-d1-s2-q12",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w06",
-        "targetWord": "detrimental",
-        "stem": "Marine biologists confirmed that rising ocean acidity is profoundly ---- to calcifying organisms such as corals and shellfish.",
-        "options": {
-          "A": "indifferent",
-          "B": "hospitable",
-          "C": "advantageous",
-          "D": "redundant",
-          "E": "detrimental"
-        },
-        "answer": "E",
-        "explanation": "Okyanus asitlenmesinin mercanlar için son derece 'zararlı' (detrimental) olduğu vurgulanmaktadır."
-      },
-      {
-        "id": "yds-d1-s2-q13",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w06",
-        "targetWord": "detrimental",
-        "stem": "Excessive micromanagement in research laboratories often proves ---- to team morale and creative problem-solving.",
-        "options": {
-          "A": "coherent",
-          "B": "lucrative",
-          "C": "constructive",
-          "D": "detrimental",
-          "E": "attainable"
-        },
-        "answer": "D",
-        "explanation": "Aşırı mikro yönetimin ekip morali üzerinde 'yıpratıcı / zararlı' (detrimental) etki yarattığı anlatılmaktadır."
-      },
-      {
-        "id": "yds-d1-s2-q14",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w07",
-        "targetWord": "ambiguous",
-        "stem": "In the sentence 'Critics noted that the novel's closing chapter leaves the protagonist's moral stance deliberately **ambiguous**,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "tangible",
-          "B": "explicit",
-          "C": "equivocal",
-          "D": "stringent",
-          "E": "accurate"
-        },
-        "answer": "C",
-        "explanation": "'Ambiguous' (muğlak, iki anlama çekilebilir) sıfatının akademik eş anlamlısı 'equivocal' sözcüğüdür."
-      },
-      {
-        "id": "yds-d1-s2-q15",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w07",
-        "targetWord": "ambiguous",
-        "stem": "When diagnostic imaging yields ---- results, clinicians typically order a follow-up biopsy to reach a definitive verdict.",
-        "options": {
-          "A": "conclusive",
-          "B": "unanimous",
-          "C": "explicit",
-          "D": "identical",
-          "E": "ambiguous"
-        },
-        "answer": "E",
-        "explanation": "Görüntüleme sonuçları 'belirsiz / muğlak' (ambiguous) olduğunda kesin tanı için biyopsi istenir."
-      },
-      {
-        "id": "yds-d1-s2-q16",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w07",
-        "targetWord": "ambiguous",
-        "stem": "Legal scholars criticized the draft statute for relying on ---- definitions that could invite arbitrary enforcement.",
-        "options": {
-          "A": "lucid",
-          "B": "ambiguous",
-          "C": "unmistakable",
-          "D": "rigorous",
-          "E": "concrete"
-        },
-        "answer": "B",
-        "explanation": "Keyfi uygulamalara yol açabilecek 'muğlak / net olmayan' (ambiguous) tanımlar eleştirilmektedir."
-      },
-      {
-        "id": "yds-d1-s2-q17",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w08",
-        "targetWord": "substantially",
-        "stem": "In the sentence 'Public transit ridership rose **substantially** after the city introduced integrated smart-card fares,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "considerably",
-          "B": "barely",
-          "C": "reluctantly",
-          "D": "vaguely",
-          "E": "marginally"
-        },
-        "answer": "A",
-        "explanation": "'Substantially' (önemli ölçüde, büyük oranda) zarfının en yaygın YDS eş anlamlısı 'considerably' zarfıdır."
-      },
-      {
-        "id": "yds-d1-s2-q18",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w08",
-        "targetWord": "substantially",
-        "stem": "Although the two historical empires shared similar tax structures, their provincial governance models differed ---- in practice.",
-        "options": {
-          "A": "scarcely",
-          "B": "narrowly",
-          "C": "substantially",
-          "D": "slightly",
-          "E": "superficially"
-        },
-        "answer": "C",
-        "explanation": "'Although' zıtlığıyla benzerliklere rağmen pratikte 'önemli ölçüde' (substantially) farklılaştıkları belirtilmektedir."
-      },
-      {
-        "id": "yds-d1-s2-q19",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w08",
-        "targetWord": "substantially",
-        "stem": "Integrating AI-assisted triage tools cut emergency room waiting times ---- without compromising diagnostic accuracy.",
-        "options": {
-          "A": "hesitantly",
-          "B": "substantially",
-          "C": "ambiguously",
-          "D": "rarely",
-          "E": "negligibly"
-        },
-        "answer": "B",
-        "explanation": "Bekleme sürelerini 'büyük oranda / önemli ölçüde' (substantially) azalttığı ifade edilmektedir."
-      },
-      {
-        "id": "yds-d1-s2-q20",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w09",
-        "targetWord": "inevitably",
-        "stem": "In the sentence 'Large-scale dam construction **inevitably** alters sediment flow and downstream freshwater ecosystems,' the bold word is closest in meaning to ----.",
-        "options": {
-          "A": "unavoidably",
-          "B": "temporarily",
-          "C": "optionally",
-          "D": "deliberately",
-          "E": "scarcely"
-        },
-        "answer": "A",
-        "explanation": "'Inevitably' (kaçınılmaz olarak) zarfının doğrudan eş anlamlısı 'unavoidably' zarfıdır."
-      },
-      {
         "id": "yds-d1-s2-q21",
         "section": "test2",
         "type": "context_cloze",
@@ -1155,40 +849,6 @@
         },
         "answer": "C",
         "explanation": "Büyük teknolojik dönüşümlerin eski meslekleri 'kaçınılmaz olarak' (inevitably) dönüştürdüğü anlatılır."
-      },
-      {
-        "id": "yds-d1-s2-q22",
-        "section": "test2",
-        "type": "context_cloze",
-        "targetWordId": "yds-d1-w09",
-        "targetWord": "inevitably",
-        "stem": "Chronic underinvestment in preventative maintenance ---- leads to far higher emergency repair expenditures in the long run.",
-        "options": {
-          "A": "inevitably",
-          "B": "optionally",
-          "C": "incidentally",
-          "D": "barely",
-          "E": "cautiously"
-        },
-        "answer": "A",
-        "explanation": "Önleyici bakıma yetersiz yatırım uzun vadede 'kaçınılmaz olarak' (inevitably) daha yüksek onarım giderine yol açar."
-      },
-      {
-        "id": "yds-d1-s2-q23",
-        "section": "test2",
-        "type": "synonym_context",
-        "targetWordId": "yds-d1-w10",
-        "targetWord": "account for",
-        "stem": "In the sentence 'Genetic factors alone cannot **account for** the rapid rise in childhood myopia observed across East Asia,' the bold phrase is closest in meaning to ----.",
-        "options": {
-          "A": "explain",
-          "B": "postpone",
-          "C": "prohibit",
-          "D": "eliminate",
-          "E": "exaggerate"
-        },
-        "answer": "A",
-        "explanation": "Bu bağlamda 'account for', bir olgunun nedenini 'açıklamak' (explain) anlamında kullanılmıştır."
       },
       {
         "id": "yds-d1-s2-q24",
@@ -1208,6 +868,57 @@
         "explanation": "Toplam tüketimin üçte birini 'oluşturmak' (constitute / make up) anlamında 'account for' doğru phrasal verb'dür."
       },
       {
+        "id": "yds-d1-s2-q18",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w08",
+        "targetWord": "substantially",
+        "stem": "Although the two historical empires shared similar tax structures, their provincial governance models differed ---- in practice.",
+        "options": {
+          "A": "scarcely",
+          "B": "narrowly",
+          "C": "substantially",
+          "D": "slightly",
+          "E": "superficially"
+        },
+        "answer": "C",
+        "explanation": "'Although' zıtlığıyla benzerliklere rağmen pratikte 'önemli ölçüde' (substantially) farklılaştıkları belirtilmektedir."
+      },
+      {
+        "id": "yds-d1-s2-q07",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "In the sentence 'Sociologists examined the **prevalence** of gig-economy employment among recent university graduates,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "strict prohibition",
+          "B": "complete absence",
+          "C": "gradual decline",
+          "D": "widespread occurrence",
+          "E": "abrupt cancellation"
+        },
+        "answer": "D",
+        "explanation": "'Prevalence' bir olgunun belirli bir gruptaki 'yaygınlığı / yaygın görülme durumu' (widespread occurrence) demektir."
+      },
+      {
+        "id": "yds-d1-s2-q10",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w05",
+        "targetWord": "discrepancy",
+        "stem": "Educational researchers sought to determine why such a persistent ---- exists between urban and rural secondary school graduation rates.",
+        "options": {
+          "A": "loyalty",
+          "B": "discrepancy",
+          "C": "maturity",
+          "D": "gratitude",
+          "E": "harmony"
+        },
+        "answer": "B",
+        "explanation": "Kentsel ve kırsal mezuniyet oranları arasındaki kalıcı 'farklılık / tutarsızlık' için discrepancy uygundur."
+      },
+      {
         "id": "yds-d1-s2-q25",
         "section": "test2",
         "type": "context_cloze",
@@ -1223,93 +934,314 @@
         },
         "answer": "D",
         "explanation": "Beklenmedik artışın sebebini 'açıklamakta' (account for) zorlandıkları belirtilmektedir."
+      },
+      {
+        "id": "yds-d1-s2-q20",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w09",
+        "targetWord": "inevitably",
+        "stem": "In the sentence 'Large-scale dam construction **inevitably** alters sediment flow and downstream freshwater ecosystems,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "unavoidably",
+          "B": "temporarily",
+          "C": "optionally",
+          "D": "deliberately",
+          "E": "scarcely"
+        },
+        "answer": "A",
+        "explanation": "'Inevitably' (kaçınılmaz olarak) zarfının doğrudan eş anlamlısı 'unavoidably' zarfıdır."
+      },
+      {
+        "id": "yds-d1-s2-q17",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w08",
+        "targetWord": "substantially",
+        "stem": "In the sentence 'Public transit ridership rose **substantially** after the city introduced integrated smart-card fares,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "considerably",
+          "B": "barely",
+          "C": "reluctantly",
+          "D": "vaguely",
+          "E": "marginally"
+        },
+        "answer": "A",
+        "explanation": "'Substantially' (önemli ölçüde, büyük oranda) zarfının en yaygın YDS eş anlamlısı 'considerably' zarfıdır."
+      },
+      {
+        "id": "yds-d1-s2-q03",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "In the sentence 'Without regular dredging, the navigability of the river delta will **deteriorate** over time,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "prevail",
+          "B": "flourish",
+          "C": "expand",
+          "D": "recover",
+          "E": "worsen"
+        },
+        "answer": "E",
+        "explanation": "'Deteriorate' (kötüleşmek, bozulmak) fiilinin doğrudan eş anlamlısı 'worsen' fiilidir."
+      },
+      {
+        "id": "yds-d1-s2-q02",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "Ergonomic workstation redesigns and mandatory micro-breaks can significantly ---- the incidence of repetitive strain injuries among office staff.",
+        "options": {
+          "A": "aggravate",
+          "B": "sustain",
+          "C": "provoke",
+          "D": "induce",
+          "E": "mitigate"
+        },
+        "answer": "E",
+        "explanation": "Tekrarlayan zorlanma yaralanmalarının görülme sıklığını 'azaltmak / hafifletmek' için mitigate gerekir."
+      },
+      {
+        "id": "yds-d1-s2-q16",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w07",
+        "targetWord": "ambiguous",
+        "stem": "Legal scholars criticized the draft statute for relying on ---- definitions that could invite arbitrary enforcement.",
+        "options": {
+          "A": "lucid",
+          "B": "ambiguous",
+          "C": "unmistakable",
+          "D": "rigorous",
+          "E": "concrete"
+        },
+        "answer": "B",
+        "explanation": "Keyfi uygulamalara yol açabilecek 'muğlak / net olmayan' (ambiguous) tanımlar eleştirilmektedir."
+      },
+      {
+        "id": "yds-d1-s2-q05",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w03",
+        "targetWord": "substantiate",
+        "stem": "In the sentence 'Biographers uncovered unpublished letters that **substantiate** the novelist's account of her exile,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "conceal",
+          "B": "refute",
+          "C": "postpone",
+          "D": "corroborate",
+          "E": "distort"
+        },
+        "answer": "D",
+        "explanation": "'Substantiate' (kanıtlamak, doğrulamak) fiilinin ileri akademik eş anlamlısı 'corroborate' (teyit etmek, desteklemek) fiilidir."
+      },
+      {
+        "id": "yds-d1-s2-q12",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w06",
+        "targetWord": "detrimental",
+        "stem": "Marine biologists confirmed that rising ocean acidity is profoundly ---- to calcifying organisms such as corals and shellfish.",
+        "options": {
+          "A": "indifferent",
+          "B": "hospitable",
+          "C": "advantageous",
+          "D": "redundant",
+          "E": "detrimental"
+        },
+        "answer": "E",
+        "explanation": "Okyanus asitlenmesinin mercanlar için son derece 'zararlı' (detrimental) olduğu vurgulanmaktadır."
+      },
+      {
+        "id": "yds-d1-s2-q01",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "In the sentence 'International aid agencies deployed mobile clinics to **mitigate** the humanitarian crisis after the earthquake,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "instigate",
+          "B": "prolong",
+          "C": "exacerbate",
+          "D": "alleviate",
+          "E": "dispute"
+        },
+        "answer": "D",
+        "explanation": "'Mitigate' (hafifletmek, azaltmak) fiilinin YDS'deki en temel eş anlamlısı 'alleviate' (dindirmek, hafifletmek) fiilidir."
+      },
+      {
+        "id": "yds-d1-s2-q22",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w09",
+        "targetWord": "inevitably",
+        "stem": "Chronic underinvestment in preventative maintenance ---- leads to far higher emergency repair expenditures in the long run.",
+        "options": {
+          "A": "inevitably",
+          "B": "optionally",
+          "C": "incidentally",
+          "D": "barely",
+          "E": "cautiously"
+        },
+        "answer": "A",
+        "explanation": "Önleyici bakıma yetersiz yatırım uzun vadede 'kaçınılmaz olarak' (inevitably) daha yüksek onarım giderine yol açar."
+      },
+      {
+        "id": "yds-d1-s2-q06",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w03",
+        "targetWord": "substantiate",
+        "stem": "Before granting regulatory approval, the agency demanded multi-center lab reports to ---- the manufacturer's durability figures.",
+        "options": {
+          "A": "undermine",
+          "B": "abandon",
+          "C": "substantiate",
+          "D": "suppress",
+          "E": "impede"
+        },
+        "answer": "C",
+        "explanation": "Üreticinin dayanıklılık verilerini 'doğrulamak / kanıtlamak' için substantiate kullanılır."
+      },
+      {
+        "id": "yds-d1-s2-q09",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w05",
+        "targetWord": "discrepancy",
+        "stem": "In the sentence 'The forensic accountant flagged a **discrepancy** between quarterly revenue projections and bank deposits,' the bold word is closest in meaning to ----.",
+        "options": {
+          "A": "consensus",
+          "B": "inconsistency",
+          "C": "compliance",
+          "D": "confirmation",
+          "E": "resemblance"
+        },
+        "answer": "B",
+        "explanation": "'Discrepancy' (tutarsızlık, uyuşmazlık) isminin en yakın eş anlamlısı 'inconsistency' sözcüğüdür."
+      },
+      {
+        "id": "yds-d1-s2-q08",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "Improved sanitation and mass vaccination programs dramatically lowered the ---- of waterborne infections in rural provinces.",
+        "options": {
+          "A": "aspiration",
+          "B": "discretion",
+          "C": "prevalence",
+          "D": "legitimacy",
+          "E": "coherence"
+        },
+        "answer": "C",
+        "explanation": "Su kaynaklı enfeksiyonların 'yaygınlığını / görülme sıklığını' düşürmek anlamında prevalence seçilir."
+      },
+      {
+        "id": "yds-d1-s2-q19",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w08",
+        "targetWord": "substantially",
+        "stem": "Integrating AI-assisted triage tools cut emergency room waiting times ---- without compromising diagnostic accuracy.",
+        "options": {
+          "A": "hesitantly",
+          "B": "substantially",
+          "C": "ambiguously",
+          "D": "rarely",
+          "E": "negligibly"
+        },
+        "answer": "B",
+        "explanation": "Bekleme sürelerini 'büyük oranda / önemli ölçüde' (substantially) azalttığı ifade edilmektedir."
+      },
+      {
+        "id": "yds-d1-s2-q23",
+        "section": "test2",
+        "type": "synonym_context",
+        "targetWordId": "yds-d1-w10",
+        "targetWord": "account for",
+        "stem": "In the sentence 'Genetic factors alone cannot **account for** the rapid rise in childhood myopia observed across East Asia,' the bold phrase is closest in meaning to ----.",
+        "options": {
+          "A": "explain",
+          "B": "postpone",
+          "C": "prohibit",
+          "D": "eliminate",
+          "E": "exaggerate"
+        },
+        "answer": "A",
+        "explanation": "Bu bağlamda 'account for', bir olgunun nedenini 'açıklamak' (explain) anlamında kullanılmıştır."
+      },
+      {
+        "id": "yds-d1-s2-q13",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w06",
+        "targetWord": "detrimental",
+        "stem": "Excessive micromanagement in research laboratories often proves ---- to team morale and creative problem-solving.",
+        "options": {
+          "A": "coherent",
+          "B": "lucrative",
+          "C": "constructive",
+          "D": "detrimental",
+          "E": "attainable"
+        },
+        "answer": "D",
+        "explanation": "Aşırı mikro yönetimin ekip morali üzerinde 'yıpratıcı / zararlı' (detrimental) etki yarattığı anlatılmaktadır."
+      },
+      {
+        "id": "yds-d1-s2-q15",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w07",
+        "targetWord": "ambiguous",
+        "stem": "When diagnostic imaging yields ---- results, clinicians typically order a follow-up biopsy to reach a definitive verdict.",
+        "options": {
+          "A": "conclusive",
+          "B": "unanimous",
+          "C": "explicit",
+          "D": "identical",
+          "E": "ambiguous"
+        },
+        "answer": "E",
+        "explanation": "Görüntüleme sonuçları 'belirsiz / muğlak' (ambiguous) olduğunda kesin tanı için biyopsi istenir."
+      },
+      {
+        "id": "yds-d1-s2-q04",
+        "section": "test2",
+        "type": "context_cloze",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "Prolonged economic sanctions caused public infrastructure and municipal power grids to ---- at an alarming pace.",
+        "options": {
+          "A": "innovate",
+          "B": "bolster",
+          "C": "integrate",
+          "D": "deteriorate",
+          "E": "rectify"
+        },
+        "answer": "D",
+        "explanation": "Altyapı ve elektrik şebekelerinin endişe verici bir hızla 'bozulması / kötüleşmesi' deteriorate ile anlatılır."
       }
     ],
     "reviewTest": [
       {
-        "id": "yds-d1-s3-q01",
+        "id": "yds-d1-s3-q08",
         "section": "reviewTest",
         "type": "exam_mini",
-        "targetWordId": "yds-d1-w01",
-        "targetWord": "mitigate",
-        "stem": "Because sovereign debt crises often spill across borders, multilateral lenders coordinate liquidity packages to ---- systemic contagion.",
+        "targetWordId": "yds-d1-w08",
+        "targetWord": "substantially",
+        "stem": "Replacing incandescent streetlamps with adaptive LED arrays cut municipal nighttime electricity demand ---- while improving pedestrian visibility.",
         "options": {
-          "A": "proliferate",
-          "B": "exacerbate",
-          "C": "mitigate",
-          "D": "instigate",
-          "E": "precipitate"
+          "A": "marginally",
+          "B": "ambiguously",
+          "C": "substantially",
+          "D": "sparsely",
+          "E": "faintly"
         },
         "answer": "C",
-        "explanation": "Çok taraflı kredi kuruluşları sistematik bulaşma riskini 'hafifletmek / azaltmak' (mitigate) için likidite paketleri koordine eder."
-      },
-      {
-        "id": "yds-d1-s3-q02",
-        "section": "reviewTest",
-        "type": "exam_mini",
-        "targetWordId": "yds-d1-w02",
-        "targetWord": "deteriorate",
-        "stem": "Long-term ecological monitoring revealed that coral reef biodiversity continued to ---- even after local commercial fishing was banned.",
-        "options": {
-          "A": "culminate",
-          "B": "thrive",
-          "C": "deteriorate",
-          "D": "rejuvenate",
-          "E": "consolidate"
-        },
-        "answer": "C",
-        "explanation": "'Even after' zıtlık yapısına göre balıkçılık yasaklansa bile biyoçeşitlilik 'kötüleşmeye' (deteriorate) devam etmiştir."
-      },
-      {
-        "id": "yds-d1-s3-q03",
-        "section": "reviewTest",
-        "type": "exam_mini",
-        "targetWordId": "yds-d1-w03",
-        "targetWord": "substantiate",
-        "stem": "Although the paleo-anthropologist's migration hypothesis attracted wide media attention, isotopic tooth analyses failed to ---- her proposed timeline.",
-        "options": {
-          "A": "confiscate",
-          "B": "substantiate",
-          "C": "aggravate",
-          "D": "jeopardize",
-          "E": "obstruct"
-        },
-        "answer": "B",
-        "explanation": "'Although' zıtlığı gereği medya ilgisine rağmen izotop analizleri önerilen kronolojiyi 'kanıtlayamamıştır / doğrulayamamıştır' (substantiate)."
-      },
-      {
-        "id": "yds-d1-s3-q04",
-        "section": "reviewTest",
-        "type": "exam_mini",
-        "targetWordId": "yds-d1-w04",
-        "targetWord": "prevalence",
-        "stem": "Cross-national meta-analyses indicate that the ---- of workplace burnout correlates strongly with chronic understaffing in public hospitals.",
-        "options": {
-          "A": "abolition",
-          "B": "defiance",
-          "C": "prevalence",
-          "D": "alleviation",
-          "E": "concession"
-        },
-        "answer": "C",
-        "explanation": "Tükenmişliğin 'yaygınlığı / görülme sıklığı' (prevalence) ile yetersiz personel sayısı arasındaki korelasyon vurgulanmaktadır."
-      },
-      {
-        "id": "yds-d1-s3-q05",
-        "section": "reviewTest",
-        "type": "exam_mini",
-        "targetWordId": "yds-d1-w05",
-        "targetWord": "discrepancy",
-        "stem": "Unless the statistical office resolves the ---- between census population estimates and voter registration rolls, election observers will question the turnout figures.",
-        "options": {
-          "A": "resemblance",
-          "B": "adherence",
-          "C": "uniformity",
-          "D": "solidarity",
-          "E": "discrepancy"
-        },
-        "answer": "E",
-        "explanation": "Nüfus tahminleri ile seçmen kütükleri arasındaki 'tutarsızlık / uyuşmazlık' (discrepancy) giderilmelidir."
+        "explanation": "LED dönüşümünün elektrik talebini 'önemli ölçüde' (substantially) düşürdüğü anlatılmaktadır."
       },
       {
         "id": "yds-d1-s3-q06",
@@ -1329,38 +1261,55 @@
         "explanation": "'While' zıtlığıyla yıkıcı fiyatlandırmanın piyasa inovasyonuna 'zararlı' (detrimental) olduğu belirtilmektedir."
       },
       {
-        "id": "yds-d1-s3-q07",
+        "id": "yds-d1-s3-q01",
         "section": "reviewTest",
         "type": "exam_mini",
-        "targetWordId": "yds-d1-w07",
-        "targetWord": "ambiguous",
-        "stem": "Diplomatic communiqués frequently employ ---- language so that rival delegations can claim domestic political victories without formally conceding ground.",
+        "targetWordId": "yds-d1-w01",
+        "targetWord": "mitigate",
+        "stem": "Because sovereign debt crises often spill across borders, multilateral lenders coordinate liquidity packages to ---- systemic contagion.",
         "options": {
-          "A": "ambiguous",
-          "B": "unequivocal",
-          "C": "explicit",
-          "D": "stringent",
-          "E": "lucid"
-        },
-        "answer": "A",
-        "explanation": "Her iki tarafın da farklı yorumlayabilmesi için diplomatik bildirilerde 'muğlak / çok anlamlı' (ambiguous) dil kullanılır."
-      },
-      {
-        "id": "yds-d1-s3-q08",
-        "section": "reviewTest",
-        "type": "exam_mini",
-        "targetWordId": "yds-d1-w08",
-        "targetWord": "substantially",
-        "stem": "Replacing incandescent streetlamps with adaptive LED arrays cut municipal nighttime electricity demand ---- while improving pedestrian visibility.",
-        "options": {
-          "A": "marginally",
-          "B": "ambiguously",
-          "C": "substantially",
-          "D": "sparsely",
-          "E": "faintly"
+          "A": "proliferate",
+          "B": "exacerbate",
+          "C": "mitigate",
+          "D": "instigate",
+          "E": "precipitate"
         },
         "answer": "C",
-        "explanation": "LED dönüşümünün elektrik talebini 'önemli ölçüde' (substantially) düşürdüğü anlatılmaktadır."
+        "explanation": "Çok taraflı kredi kuruluşları sistematik bulaşma riskini 'hafifletmek / azaltmak' (mitigate) için likidite paketleri koordine eder."
+      },
+      {
+        "id": "yds-d1-s3-q04",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d1-w04",
+        "targetWord": "prevalence",
+        "stem": "Cross-national meta-analyses indicate that the ---- of workplace burnout correlates strongly with chronic understaffing in public hospitals.",
+        "options": {
+          "A": "abolition",
+          "B": "defiance",
+          "C": "prevalence",
+          "D": "alleviation",
+          "E": "concession"
+        },
+        "answer": "C",
+        "explanation": "Tükenmişliğin 'yaygınlığı / görülme sıklığı' (prevalence) ile yetersiz personel sayısı arasındaki korelasyon vurgulanmaktadır."
+      },
+      {
+        "id": "yds-d1-s3-q03",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d1-w03",
+        "targetWord": "substantiate",
+        "stem": "Although the paleo-anthropologist's migration hypothesis attracted wide media attention, isotopic tooth analyses failed to ---- her proposed timeline.",
+        "options": {
+          "A": "confiscate",
+          "B": "substantiate",
+          "C": "aggravate",
+          "D": "jeopardize",
+          "E": "obstruct"
+        },
+        "answer": "B",
+        "explanation": "'Although' zıtlığı gereği medya ilgisine rağmen izotop analizleri önerilen kronolojiyi 'kanıtlayamamıştır / doğrulayamamıştır' (substantiate)."
       },
       {
         "id": "yds-d1-s3-q09",
@@ -1395,6 +1344,57 @@
         },
         "answer": "A",
         "explanation": "Ne yakıt fiyatları ne de hava anomalileri yük hacmindeki ani düşüşü tam olarak 'açıklayabilmiştir' (account for)."
+      },
+      {
+        "id": "yds-d1-s3-q07",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d1-w07",
+        "targetWord": "ambiguous",
+        "stem": "Diplomatic communiqués frequently employ ---- language so that rival delegations can claim domestic political victories without formally conceding ground.",
+        "options": {
+          "A": "ambiguous",
+          "B": "unequivocal",
+          "C": "explicit",
+          "D": "stringent",
+          "E": "lucid"
+        },
+        "answer": "A",
+        "explanation": "Her iki tarafın da farklı yorumlayabilmesi için diplomatik bildirilerde 'muğlak / çok anlamlı' (ambiguous) dil kullanılır."
+      },
+      {
+        "id": "yds-d1-s3-q05",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d1-w05",
+        "targetWord": "discrepancy",
+        "stem": "Unless the statistical office resolves the ---- between census population estimates and voter registration rolls, election observers will question the turnout figures.",
+        "options": {
+          "A": "resemblance",
+          "B": "adherence",
+          "C": "uniformity",
+          "D": "solidarity",
+          "E": "discrepancy"
+        },
+        "answer": "E",
+        "explanation": "Nüfus tahminleri ile seçmen kütükleri arasındaki 'tutarsızlık / uyuşmazlık' (discrepancy) giderilmelidir."
+      },
+      {
+        "id": "yds-d1-s3-q02",
+        "section": "reviewTest",
+        "type": "exam_mini",
+        "targetWordId": "yds-d1-w02",
+        "targetWord": "deteriorate",
+        "stem": "Long-term ecological monitoring revealed that coral reef biodiversity continued to ---- even after local commercial fishing was banned.",
+        "options": {
+          "A": "culminate",
+          "B": "thrive",
+          "C": "deteriorate",
+          "D": "rejuvenate",
+          "E": "consolidate"
+        },
+        "answer": "C",
+        "explanation": "'Even after' zıtlık yapısına göre balıkçılık yasaklansa bile biyoçeşitlilik 'kötüleşmeye' (deteriorate) devam etmiştir."
       }
     ]
   }

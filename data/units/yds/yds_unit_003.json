@@ -392,6 +392,412 @@
   "tests": {
     "test1": [
       {
+        "id": "yds-u003-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u003-w03",
+        "targetWord": "undermine",
+        "type": "context_cloze",
+        "question": "Recurring discrepancies between official economic statistics and independent trade data inevitably ---- foreign investor trust.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "bolster"
+          },
+          {
+            "key": "C",
+            "text": "elevate"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "corroborate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "undermine",
+        "explanationTr": "Resmi istatistikler ile bağımsız veriler arasındaki tutarsızlıkların (discrepancy) yatırımcı güvenini kaçınılmaz olarak (inevitably) 'zayıflattığı / baltaladığı' (undermine) anlatılır.",
+        "recycledWords": [
+          "discrepancy",
+          "inevitably"
+        ],
+        "previewWords": [
+          "foster"
+        ]
+      },
+      {
+        "id": "yds-u003-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
+        "type": "context_cloze",
+        "question": "Every deep-sea submersible must operate within the physical ---- imposed by crushing abyssal water pressure.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constraint"
+          },
+          {
+            "key": "B",
+            "text": "abundance"
+          },
+          {
+            "key": "C",
+            "text": "prevalence"
+          },
+          {
+            "key": "D",
+            "text": "admiration"
+          },
+          {
+            "key": "E",
+            "text": "solidarity"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "constraint",
+        "explanationTr": "Derin deniz basıncının dayattığı fiziksel 'kısıtlama / sınır' (constraint) içinde çalışmak zorundadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u003-w01",
+        "targetWord": "exacerbate",
+        "type": "context_cloze",
+        "question": "Unchecked disinformation campaigns during election cycles can ---- existing social polarization and weaken civic consensus.",
+        "options": [
+          {
+            "key": "A",
+            "text": "moderate"
+          },
+          {
+            "key": "B",
+            "text": "exacerbate"
+          },
+          {
+            "key": "C",
+            "text": "curb"
+          },
+          {
+            "key": "D",
+            "text": "validate"
+          },
+          {
+            "key": "E",
+            "text": "conserve"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "exacerbate",
+        "explanationTr": "Dezenformasyonun toplumsal kutuplaşmayı 'şiddetlendireceği / kötüleştireceği' (exacerbate) anlatılmaktadır.",
+        "recycledWords": [],
+        "previewWords": [
+          "consensus",
+          "curb"
+        ]
+      },
+      {
+        "id": "yds-u003-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u003-w04",
+        "targetWord": "incentive",
+        "type": "context_cloze",
+        "question": "When academic promotion depends solely on publication volume, scholars face a perverse ---- to split one solid study into fragmented papers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exemption"
+          },
+          {
+            "key": "B",
+            "text": "implication"
+          },
+          {
+            "key": "C",
+            "text": "recession"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "abolition"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "incentive",
+        "explanationTr": "Akademik terfi sadece yayın sayısına bağlandığında araştırmacılar yanlış bir 'teşvik / güdü' (incentive) ile karşılaşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u003-w02",
+        "targetWord": "allocate",
+        "type": "context_cloze",
+        "question": "University review boards rely on peer scores to ---- scarce laboratory grants among competing biomedical departments.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "omit"
+          },
+          {
+            "key": "C",
+            "text": "jeopardize"
+          },
+          {
+            "key": "D",
+            "text": "refute"
+          },
+          {
+            "key": "E",
+            "text": "hamper"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "allocate",
+        "explanationTr": "Kıt laboratuvar hibelerini yarışan bölümler arasında 'paylaştırmak / tahsis etmek' için allocate kullanılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u003-w09",
+        "targetWord": "deliberately",
+        "type": "context_cloze",
+        "question": "To prevent observers from influencing test outcomes, psychometricians ---- randomize the order of reading passages across exam booklets.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "faintly"
+          },
+          {
+            "key": "D",
+            "text": "scarcely"
+          },
+          {
+            "key": "E",
+            "text": "inadvertently"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "deliberately",
+        "explanationTr": "Sınav kitapçıklarındaki sıranın 'kasıtlı olarak / bilerek' (deliberately) rastgeleleştirildiği anlatılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
+        "type": "context_cloze",
+        "question": "Although the coastal rail corridor is technically feasible, tight municipal borrowing limits remain the primary financial ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "implication"
+          },
+          {
+            "key": "B",
+            "text": "proficiency"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "constraint"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "constraint",
+        "explanationTr": "'Although' zıtlığıyla teknik olarak uygulanabilir (feasible) olmasına rağmen mali 'kısıtlama / sınırlama' (constraint) vurgulanır.",
+        "recycledWords": [],
+        "previewWords": [
+          "feasible"
+        ]
+      },
+      {
+        "id": "yds-u003-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u003-w07",
+        "targetWord": "stringent",
+        "type": "context_cloze",
+        "question": "Central banking regulators introduced ---- capital reserve ratios to ensure lenders could withstand severe economic shocks.",
+        "options": [
+          {
+            "key": "A",
+            "text": "trivial"
+          },
+          {
+            "key": "B",
+            "text": "lax"
+          },
+          {
+            "key": "C",
+            "text": "stringent"
+          },
+          {
+            "key": "D",
+            "text": "erratic"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "stringent",
+        "explanationTr": "Bankaların şoklara dayanması için 'sıkı / katı' (stringent) sermaye karşılık oranları getirilmiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u003-w10",
+        "targetWord": "rule out",
+        "type": "context_cloze",
+        "question": "Although the preliminary data point toward a viral origin, epidemiologists cannot yet ---- environmental heavy-metal exposure.",
+        "options": [
+          {
+            "key": "A",
+            "text": "bring about"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "account for"
+          },
+          {
+            "key": "E",
+            "text": "abide by"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "rule out",
+        "explanationTr": "Ön veriler virüse işaret etse de ağır metal maruziyeti ihtimali henüz 'dışlanamamaktadır / elenememektedir' (rule out).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u003-w08",
+        "targetWord": "predominantly",
+        "type": "context_cloze",
+        "question": "While urban transit networks carry diverse commuters, intercity freight in the highland province still moves ---- by heavy diesel trucks.",
+        "options": [
+          {
+            "key": "A",
+            "text": "negligibly"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "predominantly"
+          },
+          {
+            "key": "D",
+            "text": "scarcely"
+          },
+          {
+            "key": "E",
+            "text": "vaguely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "predominantly",
+        "explanationTr": "Şehirler arası yükün hâlâ 'ağırlıklı olarak / çoğunlukla' (predominantly) ağır kamyonlarla taşındığı belirtilmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
+        "type": "context_cloze",
+        "question": "The digitization of national archives has granted historians ---- access to primary diplomatic correspondence from the nineteenth century.",
+        "options": [
+          {
+            "key": "A",
+            "text": "scarce"
+          },
+          {
+            "key": "B",
+            "text": "redundant"
+          },
+          {
+            "key": "C",
+            "text": "tenuous"
+          },
+          {
+            "key": "D",
+            "text": "detrimental"
+          },
+          {
+            "key": "E",
+            "text": "unprecedented"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "unprecedented",
+        "explanationTr": "Dijitalleşme tarihçilere birincil kaynaklara 'benzeri görülmemiş' (unprecedented) bir erişim sağlamıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u003-s1-q01",
         "stage": 1,
         "targetWordId": "yds-u003-w01",
@@ -427,6 +833,118 @@
         "recycledWords": [
           "mitigate"
         ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u003-w02",
+        "targetWord": "allocate",
+        "type": "context_cloze",
+        "question": "Because public health budgets face severe fiscal limits, ministries must ---- funds toward interventions with the highest proven efficacy.",
+        "options": [
+          {
+            "key": "A",
+            "text": "allocate"
+          },
+          {
+            "key": "B",
+            "text": "deteriorate"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "suspend"
+          },
+          {
+            "key": "E",
+            "text": "confiscate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "allocate",
+        "explanationTr": "Bakanlıkların fonları en etkili müdahalelere 'tahsis etmesi / ayırması' (allocate) gerekmektedir.",
+        "recycledWords": [],
+        "previewWords": [
+          "intervention"
+        ]
+      },
+      {
+        "id": "yds-u003-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u003-w03",
+        "targetWord": "undermine",
+        "type": "context_cloze",
+        "question": "Ambiguous enforcement of anti-trust rules can ---- fair competition and allow dominant platforms to suppress smaller rivals.",
+        "options": [
+          {
+            "key": "A",
+            "text": "safeguard"
+          },
+          {
+            "key": "B",
+            "text": "undermine"
+          },
+          {
+            "key": "C",
+            "text": "verify"
+          },
+          {
+            "key": "D",
+            "text": "cultivate"
+          },
+          {
+            "key": "E",
+            "text": "reinforce"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "undermine",
+        "explanationTr": "Muğlak (ambiguous) kural uygulamalarının adil rekabeti 'baltalayabileceği / zayıflatabileceği' (undermine) belirtilmektedir.",
+        "recycledWords": [
+          "ambiguous"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u003-w04",
+        "targetWord": "incentive",
+        "type": "context_cloze",
+        "question": "Subsidized rural housing proved to be the decisive ---- persuading newly trained physicians to serve in underserved provinces.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hesitation"
+          },
+          {
+            "key": "B",
+            "text": "deprivation"
+          },
+          {
+            "key": "C",
+            "text": "constraint"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "prevalence"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "incentive",
+        "explanationTr": "Destekli konut, hekimleri kırsalda çalışmaya yönelten belirleyici 'teşvik' (incentive) olmuştur.",
+        "recycledWords": [],
         "previewWords": []
       },
       {
@@ -470,115 +988,148 @@
         ]
       },
       {
-        "id": "yds-u003-s1-q03",
+        "id": "yds-u003-s1-q15",
         "stage": 1,
-        "targetWordId": "yds-u003-w01",
-        "targetWord": "exacerbate",
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
         "type": "context_cloze",
-        "question": "Unchecked disinformation campaigns during election cycles can ---- existing social polarization and weaken civic consensus.",
+        "question": "Strict data-protection statutes place a legal ---- on how commercial insurers may use genetic screening profiles.",
         "options": [
           {
             "key": "A",
-            "text": "moderate"
+            "text": "constraint"
           },
           {
             "key": "B",
-            "text": "exacerbate"
+            "text": "triumph"
           },
           {
             "key": "C",
-            "text": "curb"
+            "text": "surplus"
           },
           {
             "key": "D",
-            "text": "validate"
+            "text": "privilege"
           },
           {
             "key": "E",
-            "text": "conserve"
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "constraint",
+        "explanationTr": "Yasal bir 'kısıtlama / sınırlama' (legal constraint) koymak bağlama tam oturur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u003-w10",
+        "targetWord": "rule out",
+        "type": "context_cloze",
+        "question": "Because seismic sensors detected deep magma movement beneath the caldera, geologists refused to ---- a minor eruption later this year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "comply with"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "give rise to"
+          },
+          {
+            "key": "E",
+            "text": "fall back on"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "exacerbate",
-        "explanationTr": "Dezenformasyonun toplumsal kutuplaşmayı 'şiddetlendireceği / kötüleştireceği' (exacerbate) anlatılmaktadır.",
+        "correctAnswer": "rule out",
+        "explanationTr": "Jeologlar küçük bir patlama olasılığını 'ihtimal dışı bırakmayı / elemeyi' (rule out) reddetmiştir.",
         "recycledWords": [],
         "previewWords": [
-          "consensus",
-          "curb"
+          "dispense with"
         ]
       },
       {
-        "id": "yds-u003-s1-q04",
+        "id": "yds-u003-s1-q21",
         "stage": 1,
-        "targetWordId": "yds-u003-w02",
-        "targetWord": "allocate",
+        "targetWordId": "yds-u003-w08",
+        "targetWord": "predominantly",
         "type": "context_cloze",
-        "question": "Because public health budgets face severe fiscal limits, ministries must ---- funds toward interventions with the highest proven efficacy.",
+        "question": "Isotopic analyses of ancient pottery residues indicate that Bronze Age villagers relied ---- on barley and legumes for daily calories.",
         "options": [
           {
             "key": "A",
-            "text": "allocate"
+            "text": "narrowly"
           },
           {
             "key": "B",
-            "text": "deteriorate"
+            "text": "barely"
           },
           {
             "key": "C",
-            "text": "abolish"
+            "text": "ambiguously"
           },
           {
             "key": "D",
-            "text": "suspend"
+            "text": "reluctantly"
           },
           {
             "key": "E",
-            "text": "confiscate"
+            "text": "predominantly"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "allocate",
-        "explanationTr": "Bakanlıkların fonları en etkili müdahalelere 'tahsis etmesi / ayırması' (allocate) gerekmektedir.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "predominantly",
+        "explanationTr": "Günlük kalori için 'ağırlıklı olarak' (predominantly) arpa ve baklagillere dayandıkları saptanmıştır.",
         "recycledWords": [],
-        "previewWords": [
-          "intervention"
-        ]
+        "previewWords": []
       },
       {
-        "id": "yds-u003-s1-q05",
+        "id": "yds-u003-s1-q16",
         "stage": 1,
-        "targetWordId": "yds-u003-w02",
-        "targetWord": "allocate",
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
         "type": "context_cloze",
-        "question": "University review boards rely on peer scores to ---- scarce laboratory grants among competing biomedical departments.",
+        "question": "Satellite altimetry recorded an ---- rise in global sea surface temperatures across twelve consecutive months, surpassing all historic baselines.",
         "options": [
           {
             "key": "A",
-            "text": "allocate"
+            "text": "negligible"
           },
           {
             "key": "B",
-            "text": "omit"
+            "text": "ambiguous"
           },
           {
             "key": "C",
-            "text": "jeopardize"
+            "text": "unprecedented"
           },
           {
             "key": "D",
-            "text": "refute"
+            "text": "plausible"
           },
           {
             "key": "E",
-            "text": "hamper"
+            "text": "obsolete"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "allocate",
-        "explanationTr": "Kıt laboratuvar hibelerini yarışan bölümler arasında 'paylaştırmak / tahsis etmek' için allocate kullanılır.",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "unprecedented",
+        "explanationTr": "Tüm tarihsel kayıtları aşan 'eşi görülmemiş' (unprecedented) bir sıcaklık artışı anlatılmaktadır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -622,82 +1173,39 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s1-q07",
+        "id": "yds-u003-s1-q22",
         "stage": 1,
-        "targetWordId": "yds-u003-w03",
-        "targetWord": "undermine",
+        "targetWordId": "yds-u003-w09",
+        "targetWord": "deliberately",
         "type": "context_cloze",
-        "question": "Recurring discrepancies between official economic statistics and independent trade data inevitably ---- foreign investor trust.",
+        "question": "Critics alleged that the utility corporation ---- delayed disclosing the pipeline leak until after its quarterly earnings call.",
         "options": [
           {
             "key": "A",
-            "text": "undermine"
+            "text": "accidentally"
           },
           {
             "key": "B",
-            "text": "bolster"
+            "text": "virtually"
           },
           {
             "key": "C",
-            "text": "elevate"
+            "text": "inevitably"
           },
           {
             "key": "D",
-            "text": "foster"
+            "text": "substantially"
           },
           {
             "key": "E",
-            "text": "corroborate"
+            "text": "deliberately"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "undermine",
-        "explanationTr": "Resmi istatistikler ile bağımsız veriler arasındaki tutarsızlıkların (discrepancy) yatırımcı güvenini kaçınılmaz olarak (inevitably) 'zayıflattığı / baltaladığı' (undermine) anlatılır.",
-        "recycledWords": [
-          "discrepancy",
-          "inevitably"
-        ],
-        "previewWords": [
-          "foster"
-        ]
-      },
-      {
-        "id": "yds-u003-s1-q08",
-        "stage": 1,
-        "targetWordId": "yds-u003-w03",
-        "targetWord": "undermine",
-        "type": "context_cloze",
-        "question": "Ambiguous enforcement of anti-trust rules can ---- fair competition and allow dominant platforms to suppress smaller rivals.",
-        "options": [
-          {
-            "key": "A",
-            "text": "safeguard"
-          },
-          {
-            "key": "B",
-            "text": "undermine"
-          },
-          {
-            "key": "C",
-            "text": "verify"
-          },
-          {
-            "key": "D",
-            "text": "cultivate"
-          },
-          {
-            "key": "E",
-            "text": "reinforce"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "undermine",
-        "explanationTr": "Muğlak (ambiguous) kural uygulamalarının adil rekabeti 'baltalayabileceği / zayıflatabileceği' (undermine) belirtilmektedir.",
-        "recycledWords": [
-          "ambiguous"
-        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "deliberately",
+        "explanationTr": "Sızıntının bilançodan sonraya kadar 'kasten / bilerek' (deliberately) gizlendiği iddia edilmektedir.",
+        "recycledWords": [],
         "previewWords": []
       },
       {
@@ -773,260 +1281,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s1-q11",
-        "stage": 1,
-        "targetWordId": "yds-u003-w04",
-        "targetWord": "incentive",
-        "type": "context_cloze",
-        "question": "When academic promotion depends solely on publication volume, scholars face a perverse ---- to split one solid study into fragmented papers.",
-        "options": [
-          {
-            "key": "A",
-            "text": "exemption"
-          },
-          {
-            "key": "B",
-            "text": "implication"
-          },
-          {
-            "key": "C",
-            "text": "recession"
-          },
-          {
-            "key": "D",
-            "text": "incentive"
-          },
-          {
-            "key": "E",
-            "text": "abolition"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "incentive",
-        "explanationTr": "Akademik terfi sadece yayın sayısına bağlandığında araştırmacılar yanlış bir 'teşvik / güdü' (incentive) ile karşılaşır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q12",
-        "stage": 1,
-        "targetWordId": "yds-u003-w04",
-        "targetWord": "incentive",
-        "type": "context_cloze",
-        "question": "Subsidized rural housing proved to be the decisive ---- persuading newly trained physicians to serve in underserved provinces.",
-        "options": [
-          {
-            "key": "A",
-            "text": "hesitation"
-          },
-          {
-            "key": "B",
-            "text": "deprivation"
-          },
-          {
-            "key": "C",
-            "text": "constraint"
-          },
-          {
-            "key": "D",
-            "text": "incentive"
-          },
-          {
-            "key": "E",
-            "text": "prevalence"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "incentive",
-        "explanationTr": "Destekli konut, hekimleri kırsalda çalışmaya yönelten belirleyici 'teşvik' (incentive) olmuştur.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q13",
-        "stage": 1,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "context_cloze",
-        "question": "Although the coastal rail corridor is technically feasible, tight municipal borrowing limits remain the primary financial ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "implication"
-          },
-          {
-            "key": "B",
-            "text": "proficiency"
-          },
-          {
-            "key": "C",
-            "text": "consensus"
-          },
-          {
-            "key": "D",
-            "text": "constraint"
-          },
-          {
-            "key": "E",
-            "text": "incentive"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "constraint",
-        "explanationTr": "'Although' zıtlığıyla teknik olarak uygulanabilir (feasible) olmasına rağmen mali 'kısıtlama / sınırlama' (constraint) vurgulanır.",
-        "recycledWords": [],
-        "previewWords": [
-          "feasible"
-        ]
-      },
-      {
-        "id": "yds-u003-s1-q14",
-        "stage": 1,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "context_cloze",
-        "question": "Every deep-sea submersible must operate within the physical ---- imposed by crushing abyssal water pressure.",
-        "options": [
-          {
-            "key": "A",
-            "text": "constraint"
-          },
-          {
-            "key": "B",
-            "text": "abundance"
-          },
-          {
-            "key": "C",
-            "text": "prevalence"
-          },
-          {
-            "key": "D",
-            "text": "admiration"
-          },
-          {
-            "key": "E",
-            "text": "solidarity"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "constraint",
-        "explanationTr": "Derin deniz basıncının dayattığı fiziksel 'kısıtlama / sınır' (constraint) içinde çalışmak zorundadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q15",
-        "stage": 1,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "context_cloze",
-        "question": "Strict data-protection statutes place a legal ---- on how commercial insurers may use genetic screening profiles.",
-        "options": [
-          {
-            "key": "A",
-            "text": "constraint"
-          },
-          {
-            "key": "B",
-            "text": "triumph"
-          },
-          {
-            "key": "C",
-            "text": "surplus"
-          },
-          {
-            "key": "D",
-            "text": "privilege"
-          },
-          {
-            "key": "E",
-            "text": "incentive"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "constraint",
-        "explanationTr": "Yasal bir 'kısıtlama / sınırlama' (legal constraint) koymak bağlama tam oturur.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q16",
-        "stage": 1,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "context_cloze",
-        "question": "Satellite altimetry recorded an ---- rise in global sea surface temperatures across twelve consecutive months, surpassing all historic baselines.",
-        "options": [
-          {
-            "key": "A",
-            "text": "negligible"
-          },
-          {
-            "key": "B",
-            "text": "ambiguous"
-          },
-          {
-            "key": "C",
-            "text": "unprecedented"
-          },
-          {
-            "key": "D",
-            "text": "plausible"
-          },
-          {
-            "key": "E",
-            "text": "obsolete"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "unprecedented",
-        "explanationTr": "Tüm tarihsel kayıtları aşan 'eşi görülmemiş' (unprecedented) bir sıcaklık artışı anlatılmaktadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q17",
-        "stage": 1,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "context_cloze",
-        "question": "The digitization of national archives has granted historians ---- access to primary diplomatic correspondence from the nineteenth century.",
-        "options": [
-          {
-            "key": "A",
-            "text": "scarce"
-          },
-          {
-            "key": "B",
-            "text": "redundant"
-          },
-          {
-            "key": "C",
-            "text": "tenuous"
-          },
-          {
-            "key": "D",
-            "text": "detrimental"
-          },
-          {
-            "key": "E",
-            "text": "unprecedented"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "unprecedented",
-        "explanationTr": "Dijitalleşme tarihçilere birincil kaynaklara 'benzeri görülmemiş' (unprecedented) bir erişim sağlamıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u003-s1-q18",
         "stage": 1,
         "targetWordId": "yds-u003-w07",
@@ -1063,811 +1317,9 @@
           "jeopardize"
         ],
         "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q19",
-        "stage": 1,
-        "targetWordId": "yds-u003-w07",
-        "targetWord": "stringent",
-        "type": "context_cloze",
-        "question": "Central banking regulators introduced ---- capital reserve ratios to ensure lenders could withstand severe economic shocks.",
-        "options": [
-          {
-            "key": "A",
-            "text": "trivial"
-          },
-          {
-            "key": "B",
-            "text": "lax"
-          },
-          {
-            "key": "C",
-            "text": "stringent"
-          },
-          {
-            "key": "D",
-            "text": "erratic"
-          },
-          {
-            "key": "E",
-            "text": "fragile"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "stringent",
-        "explanationTr": "Bankaların şoklara dayanması için 'sıkı / katı' (stringent) sermaye karşılık oranları getirilmiştir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q20",
-        "stage": 1,
-        "targetWordId": "yds-u003-w08",
-        "targetWord": "predominantly",
-        "type": "context_cloze",
-        "question": "While urban transit networks carry diverse commuters, intercity freight in the highland province still moves ---- by heavy diesel trucks.",
-        "options": [
-          {
-            "key": "A",
-            "text": "negligibly"
-          },
-          {
-            "key": "B",
-            "text": "conversely"
-          },
-          {
-            "key": "C",
-            "text": "predominantly"
-          },
-          {
-            "key": "D",
-            "text": "scarcely"
-          },
-          {
-            "key": "E",
-            "text": "vaguely"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "predominantly",
-        "explanationTr": "Şehirler arası yükün hâlâ 'ağırlıklı olarak / çoğunlukla' (predominantly) ağır kamyonlarla taşındığı belirtilmektedir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q21",
-        "stage": 1,
-        "targetWordId": "yds-u003-w08",
-        "targetWord": "predominantly",
-        "type": "context_cloze",
-        "question": "Isotopic analyses of ancient pottery residues indicate that Bronze Age villagers relied ---- on barley and legumes for daily calories.",
-        "options": [
-          {
-            "key": "A",
-            "text": "narrowly"
-          },
-          {
-            "key": "B",
-            "text": "barely"
-          },
-          {
-            "key": "C",
-            "text": "ambiguously"
-          },
-          {
-            "key": "D",
-            "text": "reluctantly"
-          },
-          {
-            "key": "E",
-            "text": "predominantly"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "predominantly",
-        "explanationTr": "Günlük kalori için 'ağırlıklı olarak' (predominantly) arpa ve baklagillere dayandıkları saptanmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q22",
-        "stage": 1,
-        "targetWordId": "yds-u003-w09",
-        "targetWord": "deliberately",
-        "type": "context_cloze",
-        "question": "Critics alleged that the utility corporation ---- delayed disclosing the pipeline leak until after its quarterly earnings call.",
-        "options": [
-          {
-            "key": "A",
-            "text": "accidentally"
-          },
-          {
-            "key": "B",
-            "text": "virtually"
-          },
-          {
-            "key": "C",
-            "text": "inevitably"
-          },
-          {
-            "key": "D",
-            "text": "substantially"
-          },
-          {
-            "key": "E",
-            "text": "deliberately"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "deliberately",
-        "explanationTr": "Sızıntının bilançodan sonraya kadar 'kasten / bilerek' (deliberately) gizlendiği iddia edilmektedir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q23",
-        "stage": 1,
-        "targetWordId": "yds-u003-w09",
-        "targetWord": "deliberately",
-        "type": "context_cloze",
-        "question": "To prevent observers from influencing test outcomes, psychometricians ---- randomize the order of reading passages across exam booklets.",
-        "options": [
-          {
-            "key": "A",
-            "text": "deliberately"
-          },
-          {
-            "key": "B",
-            "text": "conversely"
-          },
-          {
-            "key": "C",
-            "text": "faintly"
-          },
-          {
-            "key": "D",
-            "text": "scarcely"
-          },
-          {
-            "key": "E",
-            "text": "inadvertently"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "deliberately",
-        "explanationTr": "Sınav kitapçıklarındaki sıranın 'kasıtlı olarak / bilerek' (deliberately) rastgeleleştirildiği anlatılır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q24",
-        "stage": 1,
-        "targetWordId": "yds-u003-w10",
-        "targetWord": "rule out",
-        "type": "context_cloze",
-        "question": "Although the preliminary data point toward a viral origin, epidemiologists cannot yet ---- environmental heavy-metal exposure.",
-        "options": [
-          {
-            "key": "A",
-            "text": "bring about"
-          },
-          {
-            "key": "B",
-            "text": "rule out"
-          },
-          {
-            "key": "C",
-            "text": "stem from"
-          },
-          {
-            "key": "D",
-            "text": "account for"
-          },
-          {
-            "key": "E",
-            "text": "abide by"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "rule out",
-        "explanationTr": "Ön veriler virüse işaret etse de ağır metal maruziyeti ihtimali henüz 'dışlanamamaktadır / elenememektedir' (rule out).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s1-q25",
-        "stage": 1,
-        "targetWordId": "yds-u003-w10",
-        "targetWord": "rule out",
-        "type": "context_cloze",
-        "question": "Because seismic sensors detected deep magma movement beneath the caldera, geologists refused to ---- a minor eruption later this year.",
-        "options": [
-          {
-            "key": "A",
-            "text": "comply with"
-          },
-          {
-            "key": "B",
-            "text": "rule out"
-          },
-          {
-            "key": "C",
-            "text": "dispense with"
-          },
-          {
-            "key": "D",
-            "text": "give rise to"
-          },
-          {
-            "key": "E",
-            "text": "fall back on"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "rule out",
-        "explanationTr": "Jeologlar küçük bir patlama olasılığını 'ihtimal dışı bırakmayı / elemeyi' (rule out) reddetmiştir.",
-        "recycledWords": [],
-        "previewWords": [
-          "dispense with"
-        ]
       }
     ],
     "test2": [
-      {
-        "id": "yds-u003-s2-q01",
-        "stage": 2,
-        "targetWordId": "yds-u003-w01",
-        "targetWord": "exacerbate",
-        "type": "synonym_context",
-        "question": "In the sentence 'Delayed infrastructure repairs will **exacerbate** seasonal flooding across low-lying districts,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "mitigate"
-          },
-          {
-            "key": "B",
-            "text": "aggravate"
-          },
-          {
-            "key": "C",
-            "text": "eradicate"
-          },
-          {
-            "key": "D",
-            "text": "substantiate"
-          },
-          {
-            "key": "E",
-            "text": "alleviate"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "aggravate",
-        "explanationTr": "'Exacerbate' (kötüleştirmek, ağırlaştırmak) fiilinin YDS'deki en doğrudan eş anlamlısı 'aggravate' fiilidir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q02",
-        "stage": 2,
-        "targetWordId": "yds-u003-w01",
-        "targetWord": "exacerbate",
-        "type": "context_cloze",
-        "question": "Removing fuel subsidies without compensating low-income commuters can ---- household debt burdens almost overnight.",
-        "options": [
-          {
-            "key": "A",
-            "text": "alleviate"
-          },
-          {
-            "key": "B",
-            "text": "exacerbate"
-          },
-          {
-            "key": "C",
-            "text": "validate"
-          },
-          {
-            "key": "D",
-            "text": "curb"
-          },
-          {
-            "key": "E",
-            "text": "eradicate"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "exacerbate",
-        "explanationTr": "Telafi mekanizması olmadan sübvansiyonların kaldırılması borç yükünü 'ağırlaştırabilir' (exacerbate).",
-        "recycledWords": [],
-        "previewWords": [
-          "curb"
-        ]
-      },
-      {
-        "id": "yds-u003-s2-q03",
-        "stage": 2,
-        "targetWordId": "yds-u003-w02",
-        "targetWord": "allocate",
-        "type": "synonym_context",
-        "question": "In the sentence 'Regional planners must **allocate** limited freshwater reserves carefully between agriculture and urban sanitation,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "deteriorate"
-          },
-          {
-            "key": "B",
-            "text": "apportion"
-          },
-          {
-            "key": "C",
-            "text": "hamper"
-          },
-          {
-            "key": "D",
-            "text": "jeopardize"
-          },
-          {
-            "key": "E",
-            "text": "abolish"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "apportion",
-        "explanationTr": "'Allocate' (tahsis etmek, paylaştırmak) fiilinin ileri akademik eş anlamlısı 'apportion' (bölüştürmek) fiilidir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q04",
-        "stage": 2,
-        "targetWordId": "yds-u003-w02",
-        "targetWord": "allocate",
-        "type": "context_cloze",
-        "question": "Because climate adaptation projects entail high upfront costs, multilateral banks aim to ---- concessional loans to vulnerable coastal states.",
-        "options": [
-          {
-            "key": "A",
-            "text": "suppress"
-          },
-          {
-            "key": "B",
-            "text": "undermine"
-          },
-          {
-            "key": "C",
-            "text": "contradict"
-          },
-          {
-            "key": "D",
-            "text": "deplete"
-          },
-          {
-            "key": "E",
-            "text": "allocate"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "allocate",
-        "explanationTr": "Yüksek ön maliyet gerektiren (entail) projeler için uygun koşullu krediler 'tahsis etmek' (allocate) hedeflenmektedir.",
-        "recycledWords": [],
-        "previewWords": [
-          "entail"
-        ]
-      },
-      {
-        "id": "yds-u003-s2-q05",
-        "stage": 2,
-        "targetWordId": "yds-u003-w03",
-        "targetWord": "undermine",
-        "type": "synonym_context",
-        "question": "In the sentence 'Unverified citations can **undermine** the scholarly authority of an otherwise rigorous monograph,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "erode"
-          },
-          {
-            "key": "B",
-            "text": "bolster"
-          },
-          {
-            "key": "C",
-            "text": "endorse"
-          },
-          {
-            "key": "D",
-            "text": "substantiate"
-          },
-          {
-            "key": "E",
-            "text": "foster"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "erode",
-        "explanationTr": "'Undermine' (zayıflatmak, altını oymak) fiilinin bağlamdaki en güçlü eş anlamlısı 'erode' (aşındırmak, zayıflatmak) fiilidir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q06",
-        "stage": 2,
-        "targetWordId": "yds-u003-w03",
-        "targetWord": "undermine",
-        "type": "context_cloze",
-        "question": "Frequent leadership turnover at public research agencies tends to ---- long-term strategic continuity and staff morale.",
-        "options": [
-          {
-            "key": "A",
-            "text": "undermine"
-          },
-          {
-            "key": "B",
-            "text": "promote"
-          },
-          {
-            "key": "C",
-            "text": "accelerate"
-          },
-          {
-            "key": "D",
-            "text": "strengthen"
-          },
-          {
-            "key": "E",
-            "text": "validate"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "undermine",
-        "explanationTr": "Sık yönetim değişiminin uzun vadeli sürekliliği 'zayıflattığı / baltaladığı' (undermine) vurgulanmaktadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q07",
-        "stage": 2,
-        "targetWordId": "yds-u003-w04",
-        "targetWord": "incentive",
-        "type": "synonym_context",
-        "question": "In the sentence 'Reduced corporate tax rates offered a strong **incentive** for clean-tech startups to open regional labs,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "deterrent"
-          },
-          {
-            "key": "B",
-            "text": "constraint"
-          },
-          {
-            "key": "C",
-            "text": "inducement"
-          },
-          {
-            "key": "D",
-            "text": "discrepancy"
-          },
-          {
-            "key": "E",
-            "text": "deficiency"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "inducement",
-        "explanationTr": "'Incentive' (teşvik, özendirici unsur) isminin YDS'de sık çıkan C1-C2 eş anlamlısı 'inducement' sözcüğüdür.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q08",
-        "stage": 2,
-        "targetWordId": "yds-u003-w04",
-        "targetWord": "incentive",
-        "type": "context_cloze",
-        "question": "Without measurable carbon pricing, heavy emitters have virtually no commercial ---- to invest in costly capture technology.",
-        "options": [
-          {
-            "key": "A",
-            "text": "prevalence"
-          },
-          {
-            "key": "B",
-            "text": "deficiency"
-          },
-          {
-            "key": "C",
-            "text": "constraint"
-          },
-          {
-            "key": "D",
-            "text": "implication"
-          },
-          {
-            "key": "E",
-            "text": "incentive"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "incentive",
-        "explanationTr": "Karbon fiyatlandırması olmadan neredeyse (virtually) hiçbir ticari 'teşvik' (incentive) bulunmamaktadır.",
-        "recycledWords": [
-          "virtually"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q09",
-        "stage": 2,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "synonym_context",
-        "question": "In the sentence 'Strict export quotas acted as a major **constraint** on the expansion of domestic rare-earth refineries,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "restriction"
-          },
-          {
-            "key": "B",
-            "text": "stimulus"
-          },
-          {
-            "key": "C",
-            "text": "implication"
-          },
-          {
-            "key": "D",
-            "text": "privilege"
-          },
-          {
-            "key": "E",
-            "text": "consensus"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "restriction",
-        "explanationTr": "'Constraint' (kısıtlama, sınırlama) isminin doğrudan eş anlamlısı 'restriction' sözcüğüdür.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q10",
-        "stage": 2,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "context_cloze",
-        "question": "Researchers acknowledged that small sample size represented a methodological ---- that hampered broad population generalizations.",
-        "options": [
-          {
-            "key": "A",
-            "text": "remedy"
-          },
-          {
-            "key": "B",
-            "text": "incentive"
-          },
-          {
-            "key": "C",
-            "text": "breakthrough"
-          },
-          {
-            "key": "D",
-            "text": "constraint"
-          },
-          {
-            "key": "E",
-            "text": "surplus"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "constraint",
-        "explanationTr": "Genellemeleri aksatan (hamper) metodolojik bir 'sınırlama / kısıt' (constraint) kabul edilmektedir.",
-        "recycledWords": [
-          "hamper"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q11",
-        "stage": 2,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "synonym_context",
-        "question": "In the sentence 'Global supply chains endured **unprecedented** disruption when key maritime canals closed simultaneously,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "unparalleled"
-          },
-          {
-            "key": "B",
-            "text": "commonplace"
-          },
-          {
-            "key": "C",
-            "text": "negligible"
-          },
-          {
-            "key": "D",
-            "text": "ambiguous"
-          },
-          {
-            "key": "E",
-            "text": "plausible"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "unparalleled",
-        "explanationTr": "'Unprecedented' (eşi görülmemiş) sıfatının en yaygın akademik eş anlamlısı 'unparalleled' (emsalsiz) sözcüğüdür.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q12",
-        "stage": 2,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "context_cloze",
-        "question": "Advances in cryo-electron microscopy have given structural biologists ---- clarity when visualizing complex viral proteins.",
-        "options": [
-          {
-            "key": "A",
-            "text": "unprecedented"
-          },
-          {
-            "key": "B",
-            "text": "detrimental"
-          },
-          {
-            "key": "C",
-            "text": "tenuous"
-          },
-          {
-            "key": "D",
-            "text": "obsolete"
-          },
-          {
-            "key": "E",
-            "text": "erroneous"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "unprecedented",
-        "explanationTr": "Proteinleri görüntülemede 'eşi görülmemiş / benzersiz' (unprecedented) bir netlik sağlamıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q13",
-        "stage": 2,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "context_cloze",
-        "question": "Demographic historians note that the rapid pace of urbanization in East Asia over the past forty years is ---- in modern economic records.",
-        "options": [
-          {
-            "key": "A",
-            "text": "trivial"
-          },
-          {
-            "key": "B",
-            "text": "ambiguous"
-          },
-          {
-            "key": "C",
-            "text": "deficient"
-          },
-          {
-            "key": "D",
-            "text": "routine"
-          },
-          {
-            "key": "E",
-            "text": "unprecedented"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "unprecedented",
-        "explanationTr": "Modern ekonomik kayıtlarda 'benzeri görülmemiş' (unprecedented) bir kentleşme hızı vurgulanmaktadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q14",
-        "stage": 2,
-        "targetWordId": "yds-u003-w07",
-        "targetWord": "stringent",
-        "type": "synonym_context",
-        "question": "In the sentence 'Organic certification boards apply **stringent** residue tests before approving exported olive oils,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "ambiguous"
-          },
-          {
-            "key": "B",
-            "text": "arbitrary"
-          },
-          {
-            "key": "C",
-            "text": "lenient"
-          },
-          {
-            "key": "D",
-            "text": "rigorous"
-          },
-          {
-            "key": "E",
-            "text": "redundant"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "rigorous",
-        "explanationTr": "'Stringent' (katı, sıkı, tavizsiz) sıfatının en güçlü akademik eş anlamlısı 'rigorous' (titiz, sıkı) sözcüğüdür.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q15",
-        "stage": 2,
-        "targetWordId": "yds-u003-w07",
-        "targetWord": "stringent",
-        "type": "context_cloze",
-        "question": "Following several high-profile data breaches, legislators drafted ---- cybersecurity rules carrying heavy fines for negligence.",
-        "options": [
-          {
-            "key": "A",
-            "text": "lax"
-          },
-          {
-            "key": "B",
-            "text": "mild"
-          },
-          {
-            "key": "C",
-            "text": "vague"
-          },
-          {
-            "key": "D",
-            "text": "stringent"
-          },
-          {
-            "key": "E",
-            "text": "plausible"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "stringent",
-        "explanationTr": "Veri ihlallerinin ardından ağır cezalar içeren 'sıkı / katı' (stringent) kurallar hazırlanmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
       {
         "id": "yds-u003-s2-q16",
         "stage": 2,
@@ -1905,74 +1357,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s2-q17",
+        "id": "yds-u003-s2-q24",
         "stage": 2,
-        "targetWordId": "yds-u003-w08",
-        "targetWord": "predominantly",
-        "type": "synonym_context",
-        "question": "In the sentence 'The alpine glacier's retreat has been driven **predominantly** by warmer summer nights rather than reduced winter snowfall,' the bold word is closest in meaning to ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "conversely"
-          },
-          {
-            "key": "B",
-            "text": "barely"
-          },
-          {
-            "key": "C",
-            "text": "scarcely"
-          },
-          {
-            "key": "D",
-            "text": "chiefly"
-          },
-          {
-            "key": "E",
-            "text": "marginally"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "chiefly",
-        "explanationTr": "'Predominantly' (ağırlıklı olarak, başlıca) zarfının doğrudan YDS eş anlamlısı 'chiefly' zarfıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s2-q18",
-        "stage": 2,
-        "targetWordId": "yds-u003-w08",
-        "targetWord": "predominantly",
+        "targetWordId": "yds-u003-w10",
+        "targetWord": "rule out",
         "type": "context_cloze",
-        "question": "Although the port handles container ships from five continents, its export volume consists ---- of refined petrochemicals and steel.",
+        "question": "High-resolution MRI scans enabled neurologists to ---- a structural lesion before attributing the patient's migraines to chronic stress.",
         "options": [
           {
             "key": "A",
-            "text": "vaguely"
+            "text": "rule out"
           },
           {
             "key": "B",
-            "text": "inevitably"
+            "text": "account for"
           },
           {
             "key": "C",
-            "text": "hardly"
+            "text": "lead to"
           },
           {
             "key": "D",
-            "text": "predominantly"
+            "text": "bring about"
           },
           {
             "key": "E",
-            "text": "rarely"
+            "text": "stem from"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "predominantly",
-        "explanationTr": "İhracat hacminin 'ağırlıklı olarak / çoğunlukla' (predominantly) petrokimya ve çelikten oluştuğu belirtilmektedir.",
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "rule out",
+        "explanationTr": "Yapısal bir lezyon ihtimalini 'elemek / dışlamak' (rule out) için MRI taraması yapılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2049,74 +1465,218 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s2-q21",
+        "id": "yds-u003-s2-q13",
         "stage": 2,
-        "targetWordId": "yds-u003-w09",
-        "targetWord": "deliberately",
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
         "type": "context_cloze",
-        "question": "Diplomats noted that the communiqué was ---- phrased in broad terms so that both parliaments could endorse it without losing face.",
+        "question": "Demographic historians note that the rapid pace of urbanization in East Asia over the past forty years is ---- in modern economic records.",
         "options": [
           {
             "key": "A",
-            "text": "scarcely"
+            "text": "trivial"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "ambiguous"
           },
           {
             "key": "C",
-            "text": "barely"
+            "text": "deficient"
           },
           {
             "key": "D",
-            "text": "unintentionally"
+            "text": "routine"
           },
           {
             "key": "E",
-            "text": "deliberately"
+            "text": "unprecedented"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "deliberately",
-        "explanationTr": "Bildirinin 'kasıtlı olarak / bilerek' (deliberately) geniş ifadelerle yazıldığı anlatılır.",
+        "correctAnswer": "unprecedented",
+        "explanationTr": "Modern ekonomik kayıtlarda 'benzeri görülmemiş' (unprecedented) bir kentleşme hızı vurgulanmaktadır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u003-s2-q22",
+        "id": "yds-u003-s2-q15",
         "stage": 2,
-        "targetWordId": "yds-u003-w09",
-        "targetWord": "deliberately",
+        "targetWordId": "yds-u003-w07",
+        "targetWord": "stringent",
         "type": "context_cloze",
-        "question": "Botanists ---- exposed the test seedlings to mild salt stress in order to identify genes linked to drought tolerance.",
+        "question": "Following several high-profile data breaches, legislators drafted ---- cybersecurity rules carrying heavy fines for negligence.",
         "options": [
           {
             "key": "A",
-            "text": "deliberately"
+            "text": "lax"
           },
           {
             "key": "B",
-            "text": "accidentally"
+            "text": "mild"
           },
           {
             "key": "C",
-            "text": "marginally"
+            "text": "vague"
           },
           {
             "key": "D",
-            "text": "hesitantly"
+            "text": "stringent"
           },
           {
             "key": "E",
-            "text": "vaguely"
+            "text": "plausible"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "stringent",
+        "explanationTr": "Veri ihlallerinin ardından ağır cezalar içeren 'sıkı / katı' (stringent) kurallar hazırlanmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u003-w03",
+        "targetWord": "undermine",
+        "type": "synonym_context",
+        "question": "In the sentence 'Unverified citations can **undermine** the scholarly authority of an otherwise rigorous monograph,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "erode"
+          },
+          {
+            "key": "B",
+            "text": "bolster"
+          },
+          {
+            "key": "C",
+            "text": "endorse"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "foster"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "deliberately",
-        "explanationTr": "Araştırmacıların fideleri gen tespiti için 'bilerek / kasıtlı olarak' (deliberately) tuz stresine maruz bıraktığı ifade edilmektedir.",
+        "correctAnswer": "erode",
+        "explanationTr": "'Undermine' (zayıflatmak, altını oymak) fiilinin bağlamdaki en güçlü eş anlamlısı 'erode' (aşındırmak, zayıflatmak) fiilidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
+        "type": "synonym_context",
+        "question": "In the sentence 'Global supply chains endured **unprecedented** disruption when key maritime canals closed simultaneously,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unparalleled"
+          },
+          {
+            "key": "B",
+            "text": "commonplace"
+          },
+          {
+            "key": "C",
+            "text": "negligible"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "plausible"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "unparalleled",
+        "explanationTr": "'Unprecedented' (eşi görülmemiş) sıfatının en yaygın akademik eş anlamlısı 'unparalleled' (emsalsiz) sözcüğüdür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u003-w02",
+        "targetWord": "allocate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Regional planners must **allocate** limited freshwater reserves carefully between agriculture and urban sanitation,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deteriorate"
+          },
+          {
+            "key": "B",
+            "text": "apportion"
+          },
+          {
+            "key": "C",
+            "text": "hamper"
+          },
+          {
+            "key": "D",
+            "text": "jeopardize"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "apportion",
+        "explanationTr": "'Allocate' (tahsis etmek, paylaştırmak) fiilinin ileri akademik eş anlamlısı 'apportion' (bölüştürmek) fiilidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u003-w01",
+        "targetWord": "exacerbate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Delayed infrastructure repairs will **exacerbate** seasonal flooding across low-lying districts,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mitigate"
+          },
+          {
+            "key": "B",
+            "text": "aggravate"
+          },
+          {
+            "key": "C",
+            "text": "eradicate"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "alleviate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "aggravate",
+        "explanationTr": "'Exacerbate' (kötüleştirmek, ağırlaştırmak) fiilinin YDS'deki en doğrudan eş anlamlısı 'aggravate' fiilidir.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2157,39 +1717,479 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s2-q24",
+        "id": "yds-u003-s2-q07",
         "stage": 2,
-        "targetWordId": "yds-u003-w10",
-        "targetWord": "rule out",
-        "type": "context_cloze",
-        "question": "High-resolution MRI scans enabled neurologists to ---- a structural lesion before attributing the patient's migraines to chronic stress.",
+        "targetWordId": "yds-u003-w04",
+        "targetWord": "incentive",
+        "type": "synonym_context",
+        "question": "In the sentence 'Reduced corporate tax rates offered a strong **incentive** for clean-tech startups to open regional labs,' the bold word is closest in meaning to ----.",
         "options": [
           {
             "key": "A",
-            "text": "rule out"
+            "text": "deterrent"
           },
           {
             "key": "B",
-            "text": "account for"
+            "text": "constraint"
           },
           {
             "key": "C",
-            "text": "lead to"
+            "text": "inducement"
           },
           {
             "key": "D",
-            "text": "bring about"
+            "text": "discrepancy"
           },
           {
             "key": "E",
-            "text": "stem from"
+            "text": "deficiency"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "inducement",
+        "explanationTr": "'Incentive' (teşvik, özendirici unsur) isminin YDS'de sık çıkan C1-C2 eş anlamlısı 'inducement' sözcüğüdür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u003-w08",
+        "targetWord": "predominantly",
+        "type": "context_cloze",
+        "question": "Although the port handles container ships from five continents, its export volume consists ---- of refined petrochemicals and steel.",
+        "options": [
+          {
+            "key": "A",
+            "text": "vaguely"
+          },
+          {
+            "key": "B",
+            "text": "inevitably"
+          },
+          {
+            "key": "C",
+            "text": "hardly"
+          },
+          {
+            "key": "D",
+            "text": "predominantly"
+          },
+          {
+            "key": "E",
+            "text": "rarely"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "predominantly",
+        "explanationTr": "İhracat hacminin 'ağırlıklı olarak / çoğunlukla' (predominantly) petrokimya ve çelikten oluştuğu belirtilmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
+        "type": "synonym_context",
+        "question": "In the sentence 'Strict export quotas acted as a major **constraint** on the expansion of domestic rare-earth refineries,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "restriction"
+          },
+          {
+            "key": "B",
+            "text": "stimulus"
+          },
+          {
+            "key": "C",
+            "text": "implication"
+          },
+          {
+            "key": "D",
+            "text": "privilege"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "rule out",
-        "explanationTr": "Yapısal bir lezyon ihtimalini 'elemek / dışlamak' (rule out) için MRI taraması yapılmıştır.",
+        "correctAnswer": "restriction",
+        "explanationTr": "'Constraint' (kısıtlama, sınırlama) isminin doğrudan eş anlamlısı 'restriction' sözcüğüdür.",
         "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u003-w09",
+        "targetWord": "deliberately",
+        "type": "context_cloze",
+        "question": "Botanists ---- exposed the test seedlings to mild salt stress in order to identify genes linked to drought tolerance.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "accidentally"
+          },
+          {
+            "key": "C",
+            "text": "marginally"
+          },
+          {
+            "key": "D",
+            "text": "hesitantly"
+          },
+          {
+            "key": "E",
+            "text": "vaguely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "deliberately",
+        "explanationTr": "Araştırmacıların fideleri gen tespiti için 'bilerek / kasıtlı olarak' (deliberately) tuz stresine maruz bıraktığı ifade edilmektedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u003-w01",
+        "targetWord": "exacerbate",
+        "type": "context_cloze",
+        "question": "Removing fuel subsidies without compensating low-income commuters can ---- household debt burdens almost overnight.",
+        "options": [
+          {
+            "key": "A",
+            "text": "alleviate"
+          },
+          {
+            "key": "B",
+            "text": "exacerbate"
+          },
+          {
+            "key": "C",
+            "text": "validate"
+          },
+          {
+            "key": "D",
+            "text": "curb"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "exacerbate",
+        "explanationTr": "Telafi mekanizması olmadan sübvansiyonların kaldırılması borç yükünü 'ağırlaştırabilir' (exacerbate).",
+        "recycledWords": [],
+        "previewWords": [
+          "curb"
+        ]
+      },
+      {
+        "id": "yds-u003-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u003-w04",
+        "targetWord": "incentive",
+        "type": "context_cloze",
+        "question": "Without measurable carbon pricing, heavy emitters have virtually no commercial ---- to invest in costly capture technology.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "deficiency"
+          },
+          {
+            "key": "C",
+            "text": "constraint"
+          },
+          {
+            "key": "D",
+            "text": "implication"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "incentive",
+        "explanationTr": "Karbon fiyatlandırması olmadan neredeyse (virtually) hiçbir ticari 'teşvik' (incentive) bulunmamaktadır.",
+        "recycledWords": [
+          "virtually"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u003-w07",
+        "targetWord": "stringent",
+        "type": "synonym_context",
+        "question": "In the sentence 'Organic certification boards apply **stringent** residue tests before approving exported olive oils,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "arbitrary"
+          },
+          {
+            "key": "C",
+            "text": "lenient"
+          },
+          {
+            "key": "D",
+            "text": "rigorous"
+          },
+          {
+            "key": "E",
+            "text": "redundant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "rigorous",
+        "explanationTr": "'Stringent' (katı, sıkı, tavizsiz) sıfatının en güçlü akademik eş anlamlısı 'rigorous' (titiz, sıkı) sözcüğüdür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u003-w08",
+        "targetWord": "predominantly",
+        "type": "synonym_context",
+        "question": "In the sentence 'The alpine glacier's retreat has been driven **predominantly** by warmer summer nights rather than reduced winter snowfall,' the bold word is closest in meaning to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "barely"
+          },
+          {
+            "key": "C",
+            "text": "scarcely"
+          },
+          {
+            "key": "D",
+            "text": "chiefly"
+          },
+          {
+            "key": "E",
+            "text": "marginally"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "chiefly",
+        "explanationTr": "'Predominantly' (ağırlıklı olarak, başlıca) zarfının doğrudan YDS eş anlamlısı 'chiefly' zarfıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u003-w09",
+        "targetWord": "deliberately",
+        "type": "context_cloze",
+        "question": "Diplomats noted that the communiqué was ---- phrased in broad terms so that both parliaments could endorse it without losing face.",
+        "options": [
+          {
+            "key": "A",
+            "text": "scarcely"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "barely"
+          },
+          {
+            "key": "D",
+            "text": "unintentionally"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "deliberately",
+        "explanationTr": "Bildirinin 'kasıtlı olarak / bilerek' (deliberately) geniş ifadelerle yazıldığı anlatılır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u003-w02",
+        "targetWord": "allocate",
+        "type": "context_cloze",
+        "question": "Because climate adaptation projects entail high upfront costs, multilateral banks aim to ---- concessional loans to vulnerable coastal states.",
+        "options": [
+          {
+            "key": "A",
+            "text": "suppress"
+          },
+          {
+            "key": "B",
+            "text": "undermine"
+          },
+          {
+            "key": "C",
+            "text": "contradict"
+          },
+          {
+            "key": "D",
+            "text": "deplete"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "allocate",
+        "explanationTr": "Yüksek ön maliyet gerektiren (entail) projeler için uygun koşullu krediler 'tahsis etmek' (allocate) hedeflenmektedir.",
+        "recycledWords": [],
+        "previewWords": [
+          "entail"
+        ]
+      },
+      {
+        "id": "yds-u003-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u003-w03",
+        "targetWord": "undermine",
+        "type": "context_cloze",
+        "question": "Frequent leadership turnover at public research agencies tends to ---- long-term strategic continuity and staff morale.",
+        "options": [
+          {
+            "key": "A",
+            "text": "undermine"
+          },
+          {
+            "key": "B",
+            "text": "promote"
+          },
+          {
+            "key": "C",
+            "text": "accelerate"
+          },
+          {
+            "key": "D",
+            "text": "strengthen"
+          },
+          {
+            "key": "E",
+            "text": "validate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "undermine",
+        "explanationTr": "Sık yönetim değişiminin uzun vadeli sürekliliği 'zayıflattığı / baltaladığı' (undermine) vurgulanmaktadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
+        "type": "context_cloze",
+        "question": "Advances in cryo-electron microscopy have given structural biologists ---- clarity when visualizing complex viral proteins.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unprecedented"
+          },
+          {
+            "key": "B",
+            "text": "detrimental"
+          },
+          {
+            "key": "C",
+            "text": "tenuous"
+          },
+          {
+            "key": "D",
+            "text": "obsolete"
+          },
+          {
+            "key": "E",
+            "text": "erroneous"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "unprecedented",
+        "explanationTr": "Proteinleri görüntülemede 'eşi görülmemiş / benzersiz' (unprecedented) bir netlik sağlamıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
+        "type": "context_cloze",
+        "question": "Researchers acknowledged that small sample size represented a methodological ---- that hampered broad population generalizations.",
+        "options": [
+          {
+            "key": "A",
+            "text": "remedy"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "breakthrough"
+          },
+          {
+            "key": "D",
+            "text": "constraint"
+          },
+          {
+            "key": "E",
+            "text": "surplus"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "constraint",
+        "explanationTr": "Genellemeleri aksatan (hamper) metodolojik bir 'sınırlama / kısıt' (constraint) kabul edilmektedir.",
+        "recycledWords": [
+          "hamper"
+        ],
         "previewWords": []
       },
       {
@@ -2233,43 +2233,43 @@
     ],
     "test3": [
       {
-        "id": "yds-u003-s3-q01",
+        "id": "yds-u003-s3-q10",
         "stage": 3,
-        "targetWordId": "yds-u003-w01",
-        "targetWord": "exacerbate",
+        "targetWordId": "yds-u003-w10",
+        "targetWord": "rule out",
         "type": "exam_mini",
-        "question": "While targeted subsidies can mitigate acute household poverty, poorly designed price ceilings invariably ---- supply shortages in agricultural markets.",
+        "question": "Although the initial symptoms appeared to stem from seasonal influenza, clinicians ordered cardiac imaging to ---- acute myocarditis.",
         "options": [
           {
             "key": "A",
-            "text": "curb"
+            "text": "account for"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "rule out"
           },
           {
             "key": "C",
-            "text": "alleviate"
+            "text": "bring about"
           },
           {
             "key": "D",
-            "text": "exacerbate"
+            "text": "dispense with"
           },
           {
             "key": "E",
-            "text": "eradicate"
+            "text": "stem from"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "exacerbate",
-        "explanationTr": "'While' zıtlığıyla yanlış fiyat tavanlarının arz kıtlığını şaşmaz biçimde (invariably) 'kötüleştirdiği / ağırlaştırdığı' (exacerbate) vurgulanır.",
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "rule out",
+        "explanationTr": "İlk belirtiler gripten kaynaklanıyor (stem from) gibi görünse de akut miyokarditi 'elemek / ihtimal dışı bırakmak' (rule out) için görüntüleme istenmiştir.",
         "recycledWords": [
-          "mitigate"
+          "stem from"
         ],
         "previewWords": [
-          "invariably"
+          "dispense with"
         ]
       },
       {
@@ -2308,156 +2308,6 @@
         "recycledWords": [
           "indispensable"
         ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s3-q03",
-        "stage": 3,
-        "targetWordId": "yds-u003-w03",
-        "targetWord": "undermine",
-        "type": "exam_mini",
-        "question": "Even a plausible scientific theory can quickly lose institutional backing if undisclosed conflicts of interest ---- the lead author's credibility.",
-        "options": [
-          {
-            "key": "A",
-            "text": "validate"
-          },
-          {
-            "key": "B",
-            "text": "corroborate"
-          },
-          {
-            "key": "C",
-            "text": "bolster"
-          },
-          {
-            "key": "D",
-            "text": "foster"
-          },
-          {
-            "key": "E",
-            "text": "undermine"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "undermine",
-        "explanationTr": "Gizlenmiş çıkar çatışmalarının yazarın güvenilirliğini 'zayıflatacağı / altını oyacağı' (undermine) belirtilmektedir.",
-        "recycledWords": [
-          "plausible"
-        ],
-        "previewWords": [
-          "foster"
-        ]
-      },
-      {
-        "id": "yds-u003-s3-q04",
-        "stage": 3,
-        "targetWordId": "yds-u003-w04",
-        "targetWord": "incentive",
-        "type": "exam_mini",
-        "question": "Economists observe that carbon border adjustments create a powerful commercial ---- for exporting manufacturers to decarbonize steel production.",
-        "options": [
-          {
-            "key": "A",
-            "text": "constraint"
-          },
-          {
-            "key": "B",
-            "text": "incentive"
-          },
-          {
-            "key": "C",
-            "text": "discrepancy"
-          },
-          {
-            "key": "D",
-            "text": "deficiency"
-          },
-          {
-            "key": "E",
-            "text": "implication"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "incentive",
-        "explanationTr": "İhracatçı üreticileri karbonsuzlaştırmaya yönelten güçlü bir ticari 'teşvik' (incentive) vurgulanmaktadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u003-s3-q05",
-        "stage": 3,
-        "targetWordId": "yds-u003-w05",
-        "targetWord": "constraint",
-        "type": "exam_mini",
-        "question": "In arid agricultural zones, groundwater depletion represents the binding ecological ---- that prevents farms from expanding irrigated acreage.",
-        "options": [
-          {
-            "key": "A",
-            "text": "constraint"
-          },
-          {
-            "key": "B",
-            "text": "breakthrough"
-          },
-          {
-            "key": "C",
-            "text": "consensus"
-          },
-          {
-            "key": "D",
-            "text": "prevalence"
-          },
-          {
-            "key": "E",
-            "text": "incentive"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "constraint",
-        "explanationTr": "Sulanan arazinin genişlemesini engelleyen bağlayıcı ekolojik 'kısıtlama / sınır' (constraint) anlatılmaktadır.",
-        "recycledWords": [],
-        "previewWords": [
-          "consensus"
-        ]
-      },
-      {
-        "id": "yds-u003-s3-q06",
-        "stage": 3,
-        "targetWordId": "yds-u003-w06",
-        "targetWord": "unprecedented",
-        "type": "exam_mini",
-        "question": "Combining orbital radar with machine-learning archaeology has revealed ancient Amazonian earthworks on an ---- scale previously dismissed as impossible.",
-        "options": [
-          {
-            "key": "A",
-            "text": "obsolete"
-          },
-          {
-            "key": "B",
-            "text": "negligible"
-          },
-          {
-            "key": "C",
-            "text": "unprecedented"
-          },
-          {
-            "key": "D",
-            "text": "ambiguous"
-          },
-          {
-            "key": "E",
-            "text": "detrimental"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "unprecedented",
-        "explanationTr": "Daha önce imkansız görülen 'eşi görülmemiş' (unprecedented) ölçekte yapılar ortaya çıkarılmıştır.",
-        "recycledWords": [],
         "previewWords": []
       },
       {
@@ -2573,44 +2423,194 @@
         "previewWords": []
       },
       {
-        "id": "yds-u003-s3-q10",
+        "id": "yds-u003-s3-q03",
         "stage": 3,
-        "targetWordId": "yds-u003-w10",
-        "targetWord": "rule out",
+        "targetWordId": "yds-u003-w03",
+        "targetWord": "undermine",
         "type": "exam_mini",
-        "question": "Although the initial symptoms appeared to stem from seasonal influenza, clinicians ordered cardiac imaging to ---- acute myocarditis.",
+        "question": "Even a plausible scientific theory can quickly lose institutional backing if undisclosed conflicts of interest ---- the lead author's credibility.",
         "options": [
           {
             "key": "A",
-            "text": "account for"
+            "text": "validate"
           },
           {
             "key": "B",
-            "text": "rule out"
+            "text": "corroborate"
           },
           {
             "key": "C",
-            "text": "bring about"
+            "text": "bolster"
           },
           {
             "key": "D",
-            "text": "dispense with"
+            "text": "foster"
           },
           {
             "key": "E",
-            "text": "stem from"
+            "text": "undermine"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "undermine",
+        "explanationTr": "Gizlenmiş çıkar çatışmalarının yazarın güvenilirliğini 'zayıflatacağı / altını oyacağı' (undermine) belirtilmektedir.",
+        "recycledWords": [
+          "plausible"
+        ],
+        "previewWords": [
+          "foster"
+        ]
+      },
+      {
+        "id": "yds-u003-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u003-w05",
+        "targetWord": "constraint",
+        "type": "exam_mini",
+        "question": "In arid agricultural zones, groundwater depletion represents the binding ecological ---- that prevents farms from expanding irrigated acreage.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constraint"
+          },
+          {
+            "key": "B",
+            "text": "breakthrough"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "prevalence"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "constraint",
+        "explanationTr": "Sulanan arazinin genişlemesini engelleyen bağlayıcı ekolojik 'kısıtlama / sınır' (constraint) anlatılmaktadır.",
+        "recycledWords": [],
+        "previewWords": [
+          "consensus"
+        ]
+      },
+      {
+        "id": "yds-u003-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u003-w04",
+        "targetWord": "incentive",
+        "type": "exam_mini",
+        "question": "Economists observe that carbon border adjustments create a powerful commercial ---- for exporting manufacturers to decarbonize steel production.",
+        "options": [
+          {
+            "key": "A",
+            "text": "constraint"
+          },
+          {
+            "key": "B",
+            "text": "incentive"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "deficiency"
+          },
+          {
+            "key": "E",
+            "text": "implication"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "rule out",
-        "explanationTr": "İlk belirtiler gripten kaynaklanıyor (stem from) gibi görünse de akut miyokarditi 'elemek / ihtimal dışı bırakmak' (rule out) için görüntüleme istenmiştir.",
+        "correctAnswer": "incentive",
+        "explanationTr": "İhracatçı üreticileri karbonsuzlaştırmaya yönelten güçlü bir ticari 'teşvik' (incentive) vurgulanmaktadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u003-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u003-w01",
+        "targetWord": "exacerbate",
+        "type": "exam_mini",
+        "question": "While targeted subsidies can mitigate acute household poverty, poorly designed price ceilings invariably ---- supply shortages in agricultural markets.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "alleviate"
+          },
+          {
+            "key": "D",
+            "text": "exacerbate"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "exacerbate",
+        "explanationTr": "'While' zıtlığıyla yanlış fiyat tavanlarının arz kıtlığını şaşmaz biçimde (invariably) 'kötüleştirdiği / ağırlaştırdığı' (exacerbate) vurgulanır.",
         "recycledWords": [
-          "stem from"
+          "mitigate"
         ],
         "previewWords": [
-          "dispense with"
+          "invariably"
         ]
+      },
+      {
+        "id": "yds-u003-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u003-w06",
+        "targetWord": "unprecedented",
+        "type": "exam_mini",
+        "question": "Combining orbital radar with machine-learning archaeology has revealed ancient Amazonian earthworks on an ---- scale previously dismissed as impossible.",
+        "options": [
+          {
+            "key": "A",
+            "text": "obsolete"
+          },
+          {
+            "key": "B",
+            "text": "negligible"
+          },
+          {
+            "key": "C",
+            "text": "unprecedented"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "detrimental"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "unprecedented",
+        "explanationTr": "Daha önce imkansız görülen 'eşi görülmemiş' (unprecedented) ölçekte yapılar ortaya çıkarılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
       }
     ]
   }

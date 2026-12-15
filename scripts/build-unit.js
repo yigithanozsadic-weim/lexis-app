@@ -8,9 +8,11 @@
 // İpucu verilmezse uygulama kelimenin Türkçe anlamından ve zıt anlamlılarından otomatik ipucu üretir.
 // Soru metninde **kelime** varsa tip synonym_context, test3'te exam_mini, diğerlerinde context_cloze olur.
 // Doğru şıkkın harfi her testte A-E arasında dengeli ve sabit tohumla karıştırılarak atanır.
+// Sorular kaynakta kelime kelime gruplanır; çıktıda aynı kelime art arda gelmeyecek biçimde sıralanır (scripts/question-order.js).
 // recycledWords: önceki ünitelerin kelimeleri soru metninde geçiyorsa otomatik doldurulur.
 const fs = require('fs');
 const path = require('path');
+const { reorderUnit } = require('./question-order');
 
 const root = path.join(__dirname, '..');
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -122,7 +124,7 @@ function build(spec) {
 
   return {
     problems,
-    unit: {
+    unit: reorderUnit({
       schemaVersion: '2.0',
       exam: 'YDS',
       unitNumber: n,
@@ -134,7 +136,7 @@ function build(spec) {
       testStructure: { test1: tests.test1.length, test2: tests.test2.length, test3: tests.test3.length, total: tests.test1.length + tests.test2.length + tests.test3.length },
       words,
       tests,
-    },
+    }),
   };
 }
 

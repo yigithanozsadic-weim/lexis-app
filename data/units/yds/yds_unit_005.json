@@ -385,265 +385,6 @@
   "tests": {
     "test1": [
       {
-        "id": "yds-u005-s1-q01",
-        "stage": 1,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
-        "type": "context_cloze",
-        "question": "Before approving the vaccine, regulators must carefully ---- the data gathered in all three phases of clinical trials.",
-        "options": [
-          {
-            "key": "A",
-            "text": "fabricate"
-          },
-          {
-            "key": "B",
-            "text": "exacerbate"
-          },
-          {
-            "key": "C",
-            "text": "curb"
-          },
-          {
-            "key": "D",
-            "text": "disregard"
-          },
-          {
-            "key": "E",
-            "text": "evaluate"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "evaluate",
-        "explanationTr": "Aşı onaylanmadan önce üç klinik deney aşamasındaki verilerin dikkatle 'değerlendirilmesi' (evaluate) gerekir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q02",
-        "stage": 1,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
-        "type": "context_cloze",
-        "question": "Teachers were trained to ---- student performance through portfolios rather than relying exclusively on standardized tests.",
-        "options": [
-          {
-            "key": "A",
-            "text": "evaluate"
-          },
-          {
-            "key": "B",
-            "text": "hamper"
-          },
-          {
-            "key": "C",
-            "text": "inflate"
-          },
-          {
-            "key": "D",
-            "text": "jeopardize"
-          },
-          {
-            "key": "E",
-            "text": "overlook"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "evaluate",
-        "explanationTr": "Öğretmenlerin öğrenci performansını yalnızca (exclusively) standart testlere dayanmadan portfolyolarla 'değerlendirmesi' (evaluate) anlatılıyor.",
-        "recycledWords": [
-          "exclusively"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q03",
-        "stage": 1,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
-        "type": "context_cloze",
-        "question": "A panel of independent experts was set up to ---- whether the intervention had substantially reduced childhood obesity.",
-        "options": [
-          {
-            "key": "A",
-            "text": "deteriorate"
-          },
-          {
-            "key": "B",
-            "text": "undermine"
-          },
-          {
-            "key": "C",
-            "text": "evaluate"
-          },
-          {
-            "key": "D",
-            "text": "curb"
-          },
-          {
-            "key": "E",
-            "text": "abolish"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "evaluate",
-        "explanationTr": "Uzman kurulu, müdahalenin (intervention) çocukluk çağı obezitesini önemli ölçüde azaltıp azaltmadığını 'değerlendirmek' (evaluate) için kurulmuştur; \"whether\" yapısı da bunu gerektirir.",
-        "recycledWords": [
-          "substantially",
-          "intervention"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q04",
-        "stage": 1,
-        "targetWordId": "yds-u005-w02",
-        "targetWord": "devise",
-        "type": "context_cloze",
-        "question": "Faced with severe water shortages, local engineers managed to ---- an ingenious system for collecting and storing rainwater.",
-        "options": [
-          {
-            "key": "A",
-            "text": "dismantle"
-          },
-          {
-            "key": "B",
-            "text": "abolish"
-          },
-          {
-            "key": "C",
-            "text": "neglect"
-          },
-          {
-            "key": "D",
-            "text": "devise"
-          },
-          {
-            "key": "E",
-            "text": "undermine"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "devise",
-        "explanationTr": "Su kıtlığı karşısında mühendislerin yağmur suyunu toplayan dâhiyane bir sistem 'tasarlaması' (devise) anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q05",
-        "stage": 1,
-        "targetWordId": "yds-u005-w02",
-        "targetWord": "devise",
-        "type": "context_cloze",
-        "question": "Economists have been asked to ---- a plan that would curb inflation without triggering a recession.",
-        "options": [
-          {
-            "key": "A",
-            "text": "eradicate"
-          },
-          {
-            "key": "B",
-            "text": "abolish"
-          },
-          {
-            "key": "C",
-            "text": "devise"
-          },
-          {
-            "key": "D",
-            "text": "exacerbate"
-          },
-          {
-            "key": "E",
-            "text": "deteriorate"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "devise",
-        "explanationTr": "Enflasyonu dizginleyecek (curb) bir plan 'geliştirmek / hazırlamak' (devise) istenmektedir; \"devise a plan\" kalıbı.",
-        "recycledWords": [
-          "curb"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q06",
-        "stage": 1,
-        "targetWordId": "yds-u005-w02",
-        "targetWord": "devise",
-        "type": "context_cloze",
-        "question": "It took the research team nearly a decade to ---- a reliable method for detecting the disease at an early stage.",
-        "options": [
-          {
-            "key": "A",
-            "text": "entail"
-          },
-          {
-            "key": "B",
-            "text": "devise"
-          },
-          {
-            "key": "C",
-            "text": "hamper"
-          },
-          {
-            "key": "D",
-            "text": "mitigate"
-          },
-          {
-            "key": "E",
-            "text": "abolish"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "devise",
-        "explanationTr": "Ekibin hastalığı erken teşhis edecek güvenilir bir yöntem 'geliştirmesi' (devise) on yıl sürmüştür; \"devise a method\" kalıbı.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q07",
-        "stage": 1,
-        "targetWordId": "yds-u005-w03",
-        "targetWord": "eliminate",
-        "type": "context_cloze",
-        "question": "Health officials hope that mass vaccination will ---- the disease entirely within the next decade.",
-        "options": [
-          {
-            "key": "A",
-            "text": "eliminate"
-          },
-          {
-            "key": "B",
-            "text": "allocate"
-          },
-          {
-            "key": "C",
-            "text": "foster"
-          },
-          {
-            "key": "D",
-            "text": "substantiate"
-          },
-          {
-            "key": "E",
-            "text": "entail"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "eliminate",
-        "explanationTr": "Toplu aşılamanın hastalığı tamamen (entirely) 'ortadan kaldırması' (eliminate) umulmaktadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u005-s1-q08",
         "stage": 1,
         "targetWordId": "yds-u005-w03",
@@ -680,78 +421,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s1-q09",
-        "stage": 1,
-        "targetWordId": "yds-u005-w03",
-        "targetWord": "eliminate",
-        "type": "context_cloze",
-        "question": "The new regulations aim to ---- loopholes that have allowed large corporations to avoid paying taxes.",
-        "options": [
-          {
-            "key": "A",
-            "text": "accelerate"
-          },
-          {
-            "key": "B",
-            "text": "entail"
-          },
-          {
-            "key": "C",
-            "text": "eliminate"
-          },
-          {
-            "key": "D",
-            "text": "foster"
-          },
-          {
-            "key": "E",
-            "text": "substantiate"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "eliminate",
-        "explanationTr": "Düzenlemelerin, şirketlerin vergiden kaçmasına izin veren boşlukları 'ortadan kaldırmayı' (eliminate) amaçladığı belirtiliyor.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q10",
-        "stage": 1,
-        "targetWordId": "yds-u005-w04",
-        "targetWord": "accelerate",
-        "type": "context_cloze",
-        "question": "Deforestation is likely to ---- soil erosion, especially on steep slopes exposed to heavy rainfall.",
-        "options": [
-          {
-            "key": "A",
-            "text": "curb"
-          },
-          {
-            "key": "B",
-            "text": "mitigate"
-          },
-          {
-            "key": "C",
-            "text": "evaluate"
-          },
-          {
-            "key": "D",
-            "text": "accelerate"
-          },
-          {
-            "key": "E",
-            "text": "substantiate"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "accelerate",
-        "explanationTr": "Ormansızlaşma toprak erozyonunu 'hızlandırır' (accelerate); mitigate ve curb ters anlam verir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u005-s1-q11",
         "stage": 1,
         "targetWordId": "yds-u005-w04",
@@ -784,114 +453,6 @@
         "correctKey": "A",
         "correctAnswer": "accelerate",
         "explanationTr": "Cömert sübvansiyonlar güneş panellerinin yaygınlaşmasını 'hızlandırmak' (accelerate) için verilir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q12",
-        "stage": 1,
-        "targetWordId": "yds-u005-w04",
-        "targetWord": "accelerate",
-        "type": "context_cloze",
-        "question": "Researchers found that chronic stress may ---- cellular ageing, making individuals more vulnerable to disease.",
-        "options": [
-          {
-            "key": "A",
-            "text": "substantiate"
-          },
-          {
-            "key": "B",
-            "text": "accelerate"
-          },
-          {
-            "key": "C",
-            "text": "eradicate"
-          },
-          {
-            "key": "D",
-            "text": "allocate"
-          },
-          {
-            "key": "E",
-            "text": "evaluate"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "accelerate",
-        "explanationTr": "Kronik stresin hücresel yaşlanmayı 'hızlandırarak' (accelerate) bireyleri hastalıklara karşı savunmasız bıraktığı anlatılıyor.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q13",
-        "stage": 1,
-        "targetWordId": "yds-u005-w05",
-        "targetWord": "expenditure",
-        "type": "context_cloze",
-        "question": "Despite a sharp rise in ---- on staff and equipment, the hospital has failed to reduce waiting times for routine surgery.",
-        "options": [
-          {
-            "key": "A",
-            "text": "intervention"
-          },
-          {
-            "key": "B",
-            "text": "expenditure"
-          },
-          {
-            "key": "C",
-            "text": "consensus"
-          },
-          {
-            "key": "D",
-            "text": "prevalence"
-          },
-          {
-            "key": "E",
-            "text": "discrepancy"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "expenditure",
-        "explanationTr": "\"Expenditure on\" (bir şeye yapılan harcama) kalıbı: personel ve ekipman 'harcamasındaki' artışa rağmen bekleme süreleri azalmamıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q14",
-        "stage": 1,
-        "targetWordId": "yds-u005-w05",
-        "targetWord": "expenditure",
-        "type": "context_cloze",
-        "question": "Cutting public ---- on infrastructure may balance the budget in the short term but slow growth in the long run.",
-        "options": [
-          {
-            "key": "A",
-            "text": "implication"
-          },
-          {
-            "key": "B",
-            "text": "discrepancy"
-          },
-          {
-            "key": "C",
-            "text": "expenditure"
-          },
-          {
-            "key": "D",
-            "text": "consensus"
-          },
-          {
-            "key": "E",
-            "text": "deficiency"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "expenditure",
-        "explanationTr": "Bütçeyi dengelemek için altyapıya yönelik kamu 'harcamasını' (public expenditure) kısmaktan söz ediliyor.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -934,60 +495,96 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s1-q16",
+        "id": "yds-u005-s1-q01",
         "stage": 1,
-        "targetWordId": "yds-u005-w06",
-        "targetWord": "innovation",
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
         "type": "context_cloze",
-        "question": "Countries that invest heavily in research and education tend to lead in technological ----.",
+        "question": "Before approving the vaccine, regulators must carefully ---- the data gathered in all three phases of clinical trials.",
         "options": [
           {
             "key": "A",
-            "text": "discrepancy"
+            "text": "fabricate"
           },
           {
             "key": "B",
-            "text": "prevalence"
+            "text": "exacerbate"
           },
           {
             "key": "C",
-            "text": "deficiency"
+            "text": "curb"
           },
           {
             "key": "D",
-            "text": "innovation"
+            "text": "disregard"
           },
           {
             "key": "E",
-            "text": "constraint"
+            "text": "evaluate"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "innovation",
-        "explanationTr": "Araştırma ve eğitime yatırım yapan ülkeler teknolojik 'yenilikte' (technological innovation) önde olur.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "evaluate",
+        "explanationTr": "Aşı onaylanmadan önce üç klinik deney aşamasındaki verilerin dikkatle 'değerlendirilmesi' (evaluate) gerekir.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s1-q17",
+        "id": "yds-u005-s1-q06",
         "stage": 1,
-        "targetWordId": "yds-u005-w06",
-        "targetWord": "innovation",
+        "targetWordId": "yds-u005-w02",
+        "targetWord": "devise",
         "type": "context_cloze",
-        "question": "Excessive regulation can stifle ---- by making it costly for start-ups to bring new products to market.",
+        "question": "It took the research team nearly a decade to ---- a reliable method for detecting the disease at an early stage.",
         "options": [
           {
             "key": "A",
-            "text": "discrepancy"
+            "text": "entail"
           },
           {
             "key": "B",
-            "text": "implication"
+            "text": "devise"
           },
           {
             "key": "C",
-            "text": "deficiency"
+            "text": "hamper"
+          },
+          {
+            "key": "D",
+            "text": "mitigate"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "devise",
+        "explanationTr": "Ekibin hastalığı erken teşhis edecek güvenilir bir yöntem 'geliştirmesi' (devise) on yıl sürmüştür; \"devise a method\" kalıbı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u005-w05",
+        "targetWord": "expenditure",
+        "type": "context_cloze",
+        "question": "Cutting public ---- on infrastructure may balance the budget in the short term but slow growth in the long run.",
+        "options": [
+          {
+            "key": "A",
+            "text": "implication"
+          },
+          {
+            "key": "B",
+            "text": "discrepancy"
+          },
+          {
+            "key": "C",
+            "text": "expenditure"
           },
           {
             "key": "D",
@@ -995,121 +592,13 @@
           },
           {
             "key": "E",
-            "text": "innovation"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "innovation",
-        "explanationTr": "Yeni ürünleri piyasaya sürmeyi pahalı hale getiren aşırı düzenleme 'yeniliği' (innovation) boğabilir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q18",
-        "stage": 1,
-        "targetWordId": "yds-u005-w07",
-        "targetWord": "excessive",
-        "type": "context_cloze",
-        "question": "Nutritionists warn that ---- consumption of sugary drinks is closely linked to obesity and type 2 diabetes.",
-        "options": [
-          {
-            "key": "A",
-            "text": "feasible"
-          },
-          {
-            "key": "B",
-            "text": "indispensable"
-          },
-          {
-            "key": "C",
-            "text": "plausible"
-          },
-          {
-            "key": "D",
-            "text": "mutual"
-          },
-          {
-            "key": "E",
-            "text": "excessive"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "excessive",
-        "explanationTr": "Obezite ve diyabetle ilişkilendirilen şey şekerli içeceklerin 'aşırı' (excessive) tüketimidir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q19",
-        "stage": 1,
-        "targetWordId": "yds-u005-w07",
-        "targetWord": "excessive",
-        "type": "context_cloze",
-        "question": "The court ruled that the fine was ---- and ordered it to be reduced to a reasonable amount.",
-        "options": [
-          {
-            "key": "A",
-            "text": "excessive"
-          },
-          {
-            "key": "B",
-            "text": "indispensable"
-          },
-          {
-            "key": "C",
-            "text": "plausible"
-          },
-          {
-            "key": "D",
-            "text": "feasible"
-          },
-          {
-            "key": "E",
-            "text": "mutual"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "excessive",
-        "explanationTr": "Para cezasının makul bir miktara indirilmesi istendiğine göre ceza 'aşırı' (excessive) bulunmuştur.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s1-q20",
-        "stage": 1,
-        "targetWordId": "yds-u005-w08",
-        "targetWord": "mutual",
-        "type": "context_cloze",
-        "question": "The alliance between the two countries is based on ---- respect and shared economic interests.",
-        "options": [
-          {
-            "key": "A",
-            "text": "stringent"
-          },
-          {
-            "key": "B",
-            "text": "ambiguous"
-          },
-          {
-            "key": "C",
-            "text": "mutual"
-          },
-          {
-            "key": "D",
-            "text": "detrimental"
-          },
-          {
-            "key": "E",
-            "text": "excessive"
+            "text": "deficiency"
           }
         ],
         "correctIndex": 2,
         "correctKey": "C",
-        "correctAnswer": "mutual",
-        "explanationTr": "İttifakın 'karşılıklı' (mutual) saygıya ve ortak çıkarlara dayandığı anlatılıyor.",
+        "correctAnswer": "expenditure",
+        "explanationTr": "Bütçeyi dengelemek için altyapıya yönelik kamu 'harcamasını' (public expenditure) kısmaktan söz ediliyor.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1150,75 +639,188 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s1-q22",
+        "id": "yds-u005-s1-q17",
         "stage": 1,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
+        "targetWordId": "yds-u005-w06",
+        "targetWord": "innovation",
         "type": "context_cloze",
-        "question": "The price of wheat rose ---- after the drought destroyed much of the harvest.",
+        "question": "Excessive regulation can stifle ---- by making it costly for start-ups to bring new products to market.",
         "options": [
           {
             "key": "A",
-            "text": "ambiguously"
+            "text": "discrepancy"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "implication"
           },
           {
             "key": "C",
-            "text": "plausibly"
+            "text": "deficiency"
           },
           {
             "key": "D",
-            "text": "considerably"
+            "text": "consensus"
           },
           {
             "key": "E",
-            "text": "exclusively"
+            "text": "innovation"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "considerably",
-        "explanationTr": "Kuraklık hasadın çoğunu yok edince buğday fiyatı 'önemli ölçüde' (considerably) artmıştır.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "innovation",
+        "explanationTr": "Yeni ürünleri piyasaya sürmeyi pahalı hale getiren aşırı düzenleme 'yeniliği' (innovation) boğabilir.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s1-q23",
+        "id": "yds-u005-s1-q07",
         "stage": 1,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
+        "targetWordId": "yds-u005-w03",
+        "targetWord": "eliminate",
         "type": "context_cloze",
-        "question": "Results varied ---- from one region to another, suggesting that local factors played a major role.",
+        "question": "Health officials hope that mass vaccination will ---- the disease entirely within the next decade.",
         "options": [
           {
             "key": "A",
-            "text": "considerably"
+            "text": "eliminate"
           },
           {
             "key": "B",
-            "text": "deliberately"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "conversely"
+            "text": "foster"
           },
           {
             "key": "D",
-            "text": "invariably"
+            "text": "substantiate"
           },
           {
             "key": "E",
-            "text": "exclusively"
+            "text": "entail"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "considerably",
-        "explanationTr": "Sonuçların bölgeden bölgeye 'büyük ölçüde' (considerably) farklılık göstermesi yerel etkenlerin önemini gösterir; invariably (her zaman, değişmeden) çelişkili olur.",
+        "correctAnswer": "eliminate",
+        "explanationTr": "Toplu aşılamanın hastalığı tamamen (entirely) 'ortadan kaldırması' (eliminate) umulmaktadır.",
         "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
+        "type": "context_cloze",
+        "question": "A panel of independent experts was set up to ---- whether the intervention had substantially reduced childhood obesity.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deteriorate"
+          },
+          {
+            "key": "B",
+            "text": "undermine"
+          },
+          {
+            "key": "C",
+            "text": "evaluate"
+          },
+          {
+            "key": "D",
+            "text": "curb"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "evaluate",
+        "explanationTr": "Uzman kurulu, müdahalenin (intervention) çocukluk çağı obezitesini önemli ölçüde azaltıp azaltmadığını 'değerlendirmek' (evaluate) için kurulmuştur; \"whether\" yapısı da bunu gerektirir.",
+        "recycledWords": [
+          "substantially",
+          "intervention"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u005-w04",
+        "targetWord": "accelerate",
+        "type": "context_cloze",
+        "question": "Researchers found that chronic stress may ---- cellular ageing, making individuals more vulnerable to disease.",
+        "options": [
+          {
+            "key": "A",
+            "text": "substantiate"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "eradicate"
+          },
+          {
+            "key": "D",
+            "text": "allocate"
+          },
+          {
+            "key": "E",
+            "text": "evaluate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "accelerate",
+        "explanationTr": "Kronik stresin hücresel yaşlanmayı 'hızlandırarak' (accelerate) bireyleri hastalıklara karşı savunmasız bıraktığı anlatılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u005-w02",
+        "targetWord": "devise",
+        "type": "context_cloze",
+        "question": "Economists have been asked to ---- a plan that would curb inflation without triggering a recession.",
+        "options": [
+          {
+            "key": "A",
+            "text": "eradicate"
+          },
+          {
+            "key": "B",
+            "text": "abolish"
+          },
+          {
+            "key": "C",
+            "text": "devise"
+          },
+          {
+            "key": "D",
+            "text": "exacerbate"
+          },
+          {
+            "key": "E",
+            "text": "deteriorate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "devise",
+        "explanationTr": "Enflasyonu dizginleyecek (curb) bir plan 'geliştirmek / hazırlamak' (devise) istenmektedir; \"devise a plan\" kalıbı.",
+        "recycledWords": [
+          "curb"
+        ],
         "previewWords": []
       },
       {
@@ -1258,6 +860,368 @@
         "previewWords": []
       },
       {
+        "id": "yds-u005-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
+        "type": "context_cloze",
+        "question": "The price of wheat rose ---- after the drought destroyed much of the harvest.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguously"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "plausibly"
+          },
+          {
+            "key": "D",
+            "text": "considerably"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "considerably",
+        "explanationTr": "Kuraklık hasadın çoğunu yok edince buğday fiyatı 'önemli ölçüde' (considerably) artmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u005-w07",
+        "targetWord": "excessive",
+        "type": "context_cloze",
+        "question": "Nutritionists warn that ---- consumption of sugary drinks is closely linked to obesity and type 2 diabetes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "feasible"
+          },
+          {
+            "key": "B",
+            "text": "indispensable"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "excessive"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "excessive",
+        "explanationTr": "Obezite ve diyabetle ilişkilendirilen şey şekerli içeceklerin 'aşırı' (excessive) tüketimidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u005-w06",
+        "targetWord": "innovation",
+        "type": "context_cloze",
+        "question": "Countries that invest heavily in research and education tend to lead in technological ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancy"
+          },
+          {
+            "key": "B",
+            "text": "prevalence"
+          },
+          {
+            "key": "C",
+            "text": "deficiency"
+          },
+          {
+            "key": "D",
+            "text": "innovation"
+          },
+          {
+            "key": "E",
+            "text": "constraint"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "innovation",
+        "explanationTr": "Araştırma ve eğitime yatırım yapan ülkeler teknolojik 'yenilikte' (technological innovation) önde olur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
+        "type": "context_cloze",
+        "question": "Teachers were trained to ---- student performance through portfolios rather than relying exclusively on standardized tests.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evaluate"
+          },
+          {
+            "key": "B",
+            "text": "hamper"
+          },
+          {
+            "key": "C",
+            "text": "inflate"
+          },
+          {
+            "key": "D",
+            "text": "jeopardize"
+          },
+          {
+            "key": "E",
+            "text": "overlook"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "evaluate",
+        "explanationTr": "Öğretmenlerin öğrenci performansını yalnızca (exclusively) standart testlere dayanmadan portfolyolarla 'değerlendirmesi' (evaluate) anlatılıyor.",
+        "recycledWords": [
+          "exclusively"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u005-w08",
+        "targetWord": "mutual",
+        "type": "context_cloze",
+        "question": "The alliance between the two countries is based on ---- respect and shared economic interests.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stringent"
+          },
+          {
+            "key": "B",
+            "text": "ambiguous"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "detrimental"
+          },
+          {
+            "key": "E",
+            "text": "excessive"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "mutual",
+        "explanationTr": "İttifakın 'karşılıklı' (mutual) saygıya ve ortak çıkarlara dayandığı anlatılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u005-w03",
+        "targetWord": "eliminate",
+        "type": "context_cloze",
+        "question": "The new regulations aim to ---- loopholes that have allowed large corporations to avoid paying taxes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accelerate"
+          },
+          {
+            "key": "B",
+            "text": "entail"
+          },
+          {
+            "key": "C",
+            "text": "eliminate"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "eliminate",
+        "explanationTr": "Düzenlemelerin, şirketlerin vergiden kaçmasına izin veren boşlukları 'ortadan kaldırmayı' (eliminate) amaçladığı belirtiliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u005-w07",
+        "targetWord": "excessive",
+        "type": "context_cloze",
+        "question": "The court ruled that the fine was ---- and ordered it to be reduced to a reasonable amount.",
+        "options": [
+          {
+            "key": "A",
+            "text": "excessive"
+          },
+          {
+            "key": "B",
+            "text": "indispensable"
+          },
+          {
+            "key": "C",
+            "text": "plausible"
+          },
+          {
+            "key": "D",
+            "text": "feasible"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "excessive",
+        "explanationTr": "Para cezasının makul bir miktara indirilmesi istendiğine göre ceza 'aşırı' (excessive) bulunmuştur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u005-w04",
+        "targetWord": "accelerate",
+        "type": "context_cloze",
+        "question": "Deforestation is likely to ---- soil erosion, especially on steep slopes exposed to heavy rainfall.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "mitigate"
+          },
+          {
+            "key": "C",
+            "text": "evaluate"
+          },
+          {
+            "key": "D",
+            "text": "accelerate"
+          },
+          {
+            "key": "E",
+            "text": "substantiate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "accelerate",
+        "explanationTr": "Ormansızlaşma toprak erozyonunu 'hızlandırır' (accelerate); mitigate ve curb ters anlam verir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u005-w02",
+        "targetWord": "devise",
+        "type": "context_cloze",
+        "question": "Faced with severe water shortages, local engineers managed to ---- an ingenious system for collecting and storing rainwater.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dismantle"
+          },
+          {
+            "key": "B",
+            "text": "abolish"
+          },
+          {
+            "key": "C",
+            "text": "neglect"
+          },
+          {
+            "key": "D",
+            "text": "devise"
+          },
+          {
+            "key": "E",
+            "text": "undermine"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "devise",
+        "explanationTr": "Su kıtlığı karşısında mühendislerin yağmur suyunu toplayan dâhiyane bir sistem 'tasarlaması' (devise) anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u005-w05",
+        "targetWord": "expenditure",
+        "type": "context_cloze",
+        "question": "Despite a sharp rise in ---- on staff and equipment, the hospital has failed to reduce waiting times for routine surgery.",
+        "options": [
+          {
+            "key": "A",
+            "text": "intervention"
+          },
+          {
+            "key": "B",
+            "text": "expenditure"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "prevalence"
+          },
+          {
+            "key": "E",
+            "text": "discrepancy"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "expenditure",
+        "explanationTr": "\"Expenditure on\" (bir şeye yapılan harcama) kalıbı: personel ve ekipman 'harcamasındaki' artışa rağmen bekleme süreleri azalmamıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u005-s1-q25",
         "stage": 1,
         "targetWordId": "yds-u005-w10",
@@ -1292,114 +1256,222 @@
         "explanationTr": "Ekipman eksikliği yüzünden deneyler planlandığı gibi 'gerçekleştirilememiştir' (carry out experiments).",
         "recycledWords": [],
         "previewWords": []
+      },
+      {
+        "id": "yds-u005-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
+        "type": "context_cloze",
+        "question": "Results varied ---- from one region to another, suggesting that local factors played a major role.",
+        "options": [
+          {
+            "key": "A",
+            "text": "considerably"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "invariably"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "considerably",
+        "explanationTr": "Sonuçların bölgeden bölgeye 'büyük ölçüde' (considerably) farklılık göstermesi yerel etkenlerin önemini gösterir; invariably (her zaman, değişmeden) çelişkili olur.",
+        "recycledWords": [],
+        "previewWords": []
       }
     ],
     "test2": [
       {
-        "id": "yds-u005-s2-q01",
+        "id": "yds-u005-s2-q17",
         "stage": 2,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
+        "targetWordId": "yds-u005-w08",
+        "targetWord": "mutual",
         "type": "synonym_context",
-        "question": "In the sentence 'The board will **evaluate** each applicant's research record before awarding the fellowship,' the bold word can best be replaced by ----.",
+        "question": "In the sentence 'The partnership has brought **mutual** benefits to both the university and local businesses,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "overlook"
+            "text": "reciprocal"
           },
           {
             "key": "B",
-            "text": "conceal"
+            "text": "partial"
           },
           {
             "key": "C",
-            "text": "abolish"
+            "text": "indirect"
           },
           {
             "key": "D",
-            "text": "assess"
+            "text": "temporary"
           },
           {
             "key": "E",
-            "text": "hamper"
+            "text": "unilateral"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "assess",
-        "explanationTr": "'Evaluate' (değerlendirmek) fiilinin YDS'deki en yaygın eş anlamlısı 'assess' fiilidir.",
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "reciprocal",
+        "explanationTr": "'Mutual' (karşılıklı) ile 'reciprocal' eş anlamlıdır; 'unilateral' (tek taraflı) zıt anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q02",
+        "id": "yds-u005-s2-q25",
         "stage": 2,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
+        "targetWordId": "yds-u005-w10",
+        "targetWord": "carry out",
         "type": "context_cloze",
-        "question": "It is difficult to ---- the true impact of the reform because reliable data from earlier years are scarce.",
+        "question": "The company failed to ---- the safety inspections required by law, which led to the accident.",
         "options": [
           {
             "key": "A",
-            "text": "curb"
+            "text": "rule out"
           },
           {
             "key": "B",
-            "text": "eradicate"
+            "text": "dispense with"
           },
           {
             "key": "C",
-            "text": "abolish"
+            "text": "carry out"
           },
           {
             "key": "D",
-            "text": "foster"
+            "text": "stem from"
           },
           {
             "key": "E",
-            "text": "evaluate"
+            "text": "account for"
           }
         ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "evaluate",
-        "explanationTr": "Önceki yıllara ait veri az olduğu için reformun gerçek etkisini 'değerlendirmek' (evaluate) zordur.",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "carry out",
+        "explanationTr": "Şirket yasal güvenlik denetimlerini 'yapmadığı / yürütmediği' (carry out) için kaza olmuştur.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q03",
+        "id": "yds-u005-s2-q16",
         "stage": 2,
-        "targetWordId": "yds-u005-w02",
-        "targetWord": "devise",
-        "type": "synonym_context",
-        "question": "In the sentence 'The city council **devised** a new scheme to reduce traffic congestion in the historic centre,' the bold word can best be replaced by ----.",
+        "targetWordId": "yds-u005-w07",
+        "targetWord": "excessive",
+        "type": "context_cloze",
+        "question": "Critics argue that executive salaries in the banking sector have become ---- and unjustifiable.",
         "options": [
           {
             "key": "A",
-            "text": "criticized"
+            "text": "indispensable"
           },
           {
             "key": "B",
-            "text": "formulated"
+            "text": "ambiguous"
           },
           {
             "key": "C",
-            "text": "abandoned"
+            "text": "excessive"
           },
           {
             "key": "D",
-            "text": "delayed"
+            "text": "mutual"
           },
           {
             "key": "E",
-            "text": "inherited"
+            "text": "feasible"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "excessive",
+        "explanationTr": "\"Haklı gösterilemez\" (unjustifiable) ifadesiyle uyumlu olan sıfat 'aşırı' (excessive) anlamındadır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
+        "type": "synonym_context",
+        "question": "In the sentence 'Unemployment has fallen **considerably** since the new labour policies were introduced,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unexpectedly"
+          },
+          {
+            "key": "B",
+            "text": "significantly"
+          },
+          {
+            "key": "C",
+            "text": "gradually"
+          },
+          {
+            "key": "D",
+            "text": "temporarily"
+          },
+          {
+            "key": "E",
+            "text": "slightly"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "formulated",
-        "explanationTr": "'Devise' (tasarlamak, geliştirmek) bir plan için kullanıldığında 'formulate' ile eş anlamlıdır.",
+        "correctAnswer": "significantly",
+        "explanationTr": "'Considerably' (önemli ölçüde) ile 'significantly' eş anlamlıdır; 'slightly' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u005-w06",
+        "targetWord": "innovation",
+        "type": "context_cloze",
+        "question": "The company's success is largely due to its constant ---- in product design and customer service.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficiency"
+          },
+          {
+            "key": "B",
+            "text": "innovation"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "constraint"
+          },
+          {
+            "key": "E",
+            "text": "prevalence"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "innovation",
+        "explanationTr": "Şirketin başarısı ürün tasarımı ve müşteri hizmetlerindeki sürekli 'yeniliğe' (innovation) bağlanıyor.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1440,110 +1512,146 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q05",
+        "id": "yds-u005-s2-q22",
         "stage": 2,
-        "targetWordId": "yds-u005-w03",
-        "targetWord": "eliminate",
-        "type": "synonym_context",
-        "question": "In the sentence 'The aim of the programme is to **eliminate** illiteracy among adults in rural areas,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "increase"
-          },
-          {
-            "key": "B",
-            "text": "measure"
-          },
-          {
-            "key": "C",
-            "text": "investigate"
-          },
-          {
-            "key": "D",
-            "text": "eradicate"
-          },
-          {
-            "key": "E",
-            "text": "tolerate"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "eradicate",
-        "explanationTr": "'Eliminate' (ortadan kaldırmak) ile 'eradicate' (kökünü kazımak) eş anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q06",
-        "stage": 2,
-        "targetWordId": "yds-u005-w03",
-        "targetWord": "eliminate",
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
         "type": "context_cloze",
-        "question": "Switching to renewable energy will not completely ---- carbon emissions, but it will reduce them considerably.",
+        "question": "The new model is ---- more efficient than its predecessor, using almost forty percent less fuel.",
         "options": [
           {
             "key": "A",
-            "text": "accelerate"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "conversely"
           },
           {
             "key": "C",
-            "text": "foster"
+            "text": "considerably"
           },
           {
             "key": "D",
-            "text": "eliminate"
+            "text": "ambiguously"
           },
           {
             "key": "E",
-            "text": "allocate"
+            "text": "exclusively"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "eliminate",
-        "explanationTr": "\"Tamamen ortadan kaldırmayacak ama önemli ölçüde azaltacak\" karşıtlığı 'eliminate' fiilini gerektirir.",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "considerably",
+        "explanationTr": "\"Considerably + more/higher/less\" kalıbı farkın büyüklüğünü vurgular; yüzde kırk daha az yakıt bunu destekler.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q07",
+        "id": "yds-u005-s2-q24",
         "stage": 2,
-        "targetWordId": "yds-u005-w04",
-        "targetWord": "accelerate",
-        "type": "synonym_context",
-        "question": "In the sentence 'Global warming has **accelerated** the retreat of mountain glaciers over the past thirty years,' the bold word can best be replaced by ----.",
+        "targetWordId": "yds-u005-w10",
+        "targetWord": "carry out",
+        "type": "context_cloze",
+        "question": "Volunteers were trained to ---- basic health checks in remote villages.",
         "options": [
           {
             "key": "A",
-            "text": "hastened"
+            "text": "account for"
           },
           {
             "key": "B",
-            "text": "reversed"
+            "text": "carry out"
           },
           {
             "key": "C",
-            "text": "concealed"
+            "text": "rule out"
           },
           {
             "key": "D",
-            "text": "measured"
+            "text": "dispense with"
           },
           {
             "key": "E",
-            "text": "slowed down"
+            "text": "stem from"
           }
         ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "hastened",
-        "explanationTr": "'Accelerate' (hızlandırmak) ile 'hasten' eş anlamlıdır; 'slow down' zıt anlamlıdır.",
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "carry out",
+        "explanationTr": "Gönüllüler uzak köylerde temel sağlık kontrollerini 'gerçekleştirmek' (carry out) için eğitilmiştir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The board will **evaluate** each applicant's research record before awarding the fellowship,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlook"
+          },
+          {
+            "key": "B",
+            "text": "conceal"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "assess"
+          },
+          {
+            "key": "E",
+            "text": "hamper"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "assess",
+        "explanationTr": "'Evaluate' (değerlendirmek) fiilinin YDS'deki en yaygın eş anlamlısı 'assess' fiilidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u005-w07",
+        "targetWord": "excessive",
+        "type": "context_cloze",
+        "question": "Farmers were advised to avoid ---- irrigation, which can wash nutrients out of the soil.",
+        "options": [
+          {
+            "key": "A",
+            "text": "feasible"
+          },
+          {
+            "key": "B",
+            "text": "excessive"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "unprecedented"
+          },
+          {
+            "key": "E",
+            "text": "plausible"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "excessive",
+        "explanationTr": "Besinleri topraktan yıkayan şey 'aşırı' (excessive) sulamadır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1584,38 +1692,74 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q09",
+        "id": "yds-u005-s2-q18",
         "stage": 2,
-        "targetWordId": "yds-u005-w05",
-        "targetWord": "expenditure",
-        "type": "synonym_context",
-        "question": "In the sentence 'The minister promised to reduce government **expenditure** without cutting essential services,' the bold word can best be replaced by ----.",
+        "targetWordId": "yds-u005-w08",
+        "targetWord": "mutual",
+        "type": "context_cloze",
+        "question": "Researchers from both institutions agreed to share their data for ---- benefit.",
         "options": [
           {
             "key": "A",
-            "text": "revenue"
+            "text": "ambiguous"
           },
           {
             "key": "B",
-            "text": "taxation"
+            "text": "stringent"
           },
           {
             "key": "C",
-            "text": "employment"
+            "text": "detrimental"
           },
           {
             "key": "D",
-            "text": "authority"
+            "text": "excessive"
           },
           {
             "key": "E",
-            "text": "spending"
+            "text": "mutual"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "spending",
-        "explanationTr": "'Expenditure' (harcama) kelimesinin eş anlamlısı 'spending' kelimesidir; 'revenue' (gelir) zıt anlamlıdır.",
+        "correctAnswer": "mutual",
+        "explanationTr": "\"Mutual benefit\" (karşılıklı yarar) kalıbı: iki kurum verilerini ortak yarar için paylaşmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u005-w03",
+        "targetWord": "eliminate",
+        "type": "context_cloze",
+        "question": "Switching to renewable energy will not completely ---- carbon emissions, but it will reduce them considerably.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accelerate"
+          },
+          {
+            "key": "B",
+            "text": "substantiate"
+          },
+          {
+            "key": "C",
+            "text": "foster"
+          },
+          {
+            "key": "D",
+            "text": "eliminate"
+          },
+          {
+            "key": "E",
+            "text": "allocate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "eliminate",
+        "explanationTr": "\"Tamamen ortadan kaldırmayacak ama önemli ölçüde azaltacak\" karşıtlığı 'eliminate' fiilini gerektirir.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1694,38 +1838,218 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q12",
+        "id": "yds-u005-s2-q03",
         "stage": 2,
-        "targetWordId": "yds-u005-w06",
-        "targetWord": "innovation",
-        "type": "context_cloze",
-        "question": "The company's success is largely due to its constant ---- in product design and customer service.",
+        "targetWordId": "yds-u005-w02",
+        "targetWord": "devise",
+        "type": "synonym_context",
+        "question": "In the sentence 'The city council **devised** a new scheme to reduce traffic congestion in the historic centre,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "deficiency"
+            "text": "criticized"
           },
           {
             "key": "B",
-            "text": "innovation"
+            "text": "formulated"
           },
           {
             "key": "C",
-            "text": "discrepancy"
+            "text": "abandoned"
           },
           {
             "key": "D",
-            "text": "constraint"
+            "text": "delayed"
           },
           {
             "key": "E",
-            "text": "prevalence"
+            "text": "inherited"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "innovation",
-        "explanationTr": "Şirketin başarısı ürün tasarımı ve müşteri hizmetlerindeki sürekli 'yeniliğe' (innovation) bağlanıyor.",
+        "correctAnswer": "formulated",
+        "explanationTr": "'Devise' (tasarlamak, geliştirmek) bir plan için kullanıldığında 'formulate' ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u005-w04",
+        "targetWord": "accelerate",
+        "type": "synonym_context",
+        "question": "In the sentence 'Global warming has **accelerated** the retreat of mountain glaciers over the past thirty years,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hastened"
+          },
+          {
+            "key": "B",
+            "text": "reversed"
+          },
+          {
+            "key": "C",
+            "text": "concealed"
+          },
+          {
+            "key": "D",
+            "text": "measured"
+          },
+          {
+            "key": "E",
+            "text": "slowed down"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "hastened",
+        "explanationTr": "'Accelerate' (hızlandırmak) ile 'hasten' eş anlamlıdır; 'slow down' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
+        "type": "context_cloze",
+        "question": "Thanks to improved sanitation, infant mortality has declined ---- over the last fifty years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "considerably"
+          },
+          {
+            "key": "B",
+            "text": "ambiguously"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "deliberately"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "considerably",
+        "explanationTr": "Gelişen sanitasyon sayesinde bebek ölümleri 'büyük ölçüde' (considerably) azalmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u005-w07",
+        "targetWord": "excessive",
+        "type": "synonym_context",
+        "question": "In the sentence 'Patients were warned that **excessive** doses of the painkiller could damage the liver,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "adequate"
+          },
+          {
+            "key": "B",
+            "text": "occasional"
+          },
+          {
+            "key": "C",
+            "text": "extreme"
+          },
+          {
+            "key": "D",
+            "text": "minimal"
+          },
+          {
+            "key": "E",
+            "text": "moderate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "extreme",
+        "explanationTr": "'Excessive' (aşırı) bu bağlamda 'extreme' ile eş anlamlıdır; 'moderate' zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
+        "type": "context_cloze",
+        "question": "It is difficult to ---- the true impact of the reform because reliable data from earlier years are scarce.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "foster"
+          },
+          {
+            "key": "E",
+            "text": "evaluate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "evaluate",
+        "explanationTr": "Önceki yıllara ait veri az olduğu için reformun gerçek etkisini 'değerlendirmek' (evaluate) zordur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u005-w08",
+        "targetWord": "mutual",
+        "type": "context_cloze",
+        "question": "Friendship between nations, like friendship between people, depends on ---- trust and respect.",
+        "options": [
+          {
+            "key": "A",
+            "text": "excessive"
+          },
+          {
+            "key": "B",
+            "text": "plausible"
+          },
+          {
+            "key": "C",
+            "text": "detrimental"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "ambiguous"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "mutual",
+        "explanationTr": "Uluslar arasındaki dostluk 'karşılıklı' (mutual) güven ve saygıya dayanır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1768,330 +2092,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q14",
-        "stage": 2,
-        "targetWordId": "yds-u005-w07",
-        "targetWord": "excessive",
-        "type": "synonym_context",
-        "question": "In the sentence 'Patients were warned that **excessive** doses of the painkiller could damage the liver,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "adequate"
-          },
-          {
-            "key": "B",
-            "text": "occasional"
-          },
-          {
-            "key": "C",
-            "text": "extreme"
-          },
-          {
-            "key": "D",
-            "text": "minimal"
-          },
-          {
-            "key": "E",
-            "text": "moderate"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "extreme",
-        "explanationTr": "'Excessive' (aşırı) bu bağlamda 'extreme' ile eş anlamlıdır; 'moderate' zıt anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q15",
-        "stage": 2,
-        "targetWordId": "yds-u005-w07",
-        "targetWord": "excessive",
-        "type": "context_cloze",
-        "question": "Farmers were advised to avoid ---- irrigation, which can wash nutrients out of the soil.",
-        "options": [
-          {
-            "key": "A",
-            "text": "feasible"
-          },
-          {
-            "key": "B",
-            "text": "excessive"
-          },
-          {
-            "key": "C",
-            "text": "mutual"
-          },
-          {
-            "key": "D",
-            "text": "unprecedented"
-          },
-          {
-            "key": "E",
-            "text": "plausible"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "excessive",
-        "explanationTr": "Besinleri topraktan yıkayan şey 'aşırı' (excessive) sulamadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q16",
-        "stage": 2,
-        "targetWordId": "yds-u005-w07",
-        "targetWord": "excessive",
-        "type": "context_cloze",
-        "question": "Critics argue that executive salaries in the banking sector have become ---- and unjustifiable.",
-        "options": [
-          {
-            "key": "A",
-            "text": "indispensable"
-          },
-          {
-            "key": "B",
-            "text": "ambiguous"
-          },
-          {
-            "key": "C",
-            "text": "excessive"
-          },
-          {
-            "key": "D",
-            "text": "mutual"
-          },
-          {
-            "key": "E",
-            "text": "feasible"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "excessive",
-        "explanationTr": "\"Haklı gösterilemez\" (unjustifiable) ifadesiyle uyumlu olan sıfat 'aşırı' (excessive) anlamındadır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q17",
-        "stage": 2,
-        "targetWordId": "yds-u005-w08",
-        "targetWord": "mutual",
-        "type": "synonym_context",
-        "question": "In the sentence 'The partnership has brought **mutual** benefits to both the university and local businesses,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "reciprocal"
-          },
-          {
-            "key": "B",
-            "text": "partial"
-          },
-          {
-            "key": "C",
-            "text": "indirect"
-          },
-          {
-            "key": "D",
-            "text": "temporary"
-          },
-          {
-            "key": "E",
-            "text": "unilateral"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "reciprocal",
-        "explanationTr": "'Mutual' (karşılıklı) ile 'reciprocal' eş anlamlıdır; 'unilateral' (tek taraflı) zıt anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q18",
-        "stage": 2,
-        "targetWordId": "yds-u005-w08",
-        "targetWord": "mutual",
-        "type": "context_cloze",
-        "question": "Researchers from both institutions agreed to share their data for ---- benefit.",
-        "options": [
-          {
-            "key": "A",
-            "text": "ambiguous"
-          },
-          {
-            "key": "B",
-            "text": "stringent"
-          },
-          {
-            "key": "C",
-            "text": "detrimental"
-          },
-          {
-            "key": "D",
-            "text": "excessive"
-          },
-          {
-            "key": "E",
-            "text": "mutual"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "mutual",
-        "explanationTr": "\"Mutual benefit\" (karşılıklı yarar) kalıbı: iki kurum verilerini ortak yarar için paylaşmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q19",
-        "stage": 2,
-        "targetWordId": "yds-u005-w08",
-        "targetWord": "mutual",
-        "type": "context_cloze",
-        "question": "Friendship between nations, like friendship between people, depends on ---- trust and respect.",
-        "options": [
-          {
-            "key": "A",
-            "text": "excessive"
-          },
-          {
-            "key": "B",
-            "text": "plausible"
-          },
-          {
-            "key": "C",
-            "text": "detrimental"
-          },
-          {
-            "key": "D",
-            "text": "mutual"
-          },
-          {
-            "key": "E",
-            "text": "ambiguous"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "mutual",
-        "explanationTr": "Uluslar arasındaki dostluk 'karşılıklı' (mutual) güven ve saygıya dayanır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q20",
-        "stage": 2,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
-        "type": "synonym_context",
-        "question": "In the sentence 'Unemployment has fallen **considerably** since the new labour policies were introduced,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "unexpectedly"
-          },
-          {
-            "key": "B",
-            "text": "significantly"
-          },
-          {
-            "key": "C",
-            "text": "gradually"
-          },
-          {
-            "key": "D",
-            "text": "temporarily"
-          },
-          {
-            "key": "E",
-            "text": "slightly"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "significantly",
-        "explanationTr": "'Considerably' (önemli ölçüde) ile 'significantly' eş anlamlıdır; 'slightly' zıt anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q21",
-        "stage": 2,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
-        "type": "context_cloze",
-        "question": "Thanks to improved sanitation, infant mortality has declined ---- over the last fifty years.",
-        "options": [
-          {
-            "key": "A",
-            "text": "considerably"
-          },
-          {
-            "key": "B",
-            "text": "ambiguously"
-          },
-          {
-            "key": "C",
-            "text": "conversely"
-          },
-          {
-            "key": "D",
-            "text": "deliberately"
-          },
-          {
-            "key": "E",
-            "text": "exclusively"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "considerably",
-        "explanationTr": "Gelişen sanitasyon sayesinde bebek ölümleri 'büyük ölçüde' (considerably) azalmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s2-q22",
-        "stage": 2,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
-        "type": "context_cloze",
-        "question": "The new model is ---- more efficient than its predecessor, using almost forty percent less fuel.",
-        "options": [
-          {
-            "key": "A",
-            "text": "deliberately"
-          },
-          {
-            "key": "B",
-            "text": "conversely"
-          },
-          {
-            "key": "C",
-            "text": "considerably"
-          },
-          {
-            "key": "D",
-            "text": "ambiguously"
-          },
-          {
-            "key": "E",
-            "text": "exclusively"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "considerably",
-        "explanationTr": "\"Considerably + more/higher/less\" kalıbı farkın büyüklüğünü vurgular; yüzde kırk daha az yakıt bunu destekler.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u005-s2-q23",
         "stage": 2,
         "targetWordId": "yds-u005-w10",
@@ -2128,264 +2128,113 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q24",
+        "id": "yds-u005-s2-q09",
         "stage": 2,
-        "targetWordId": "yds-u005-w10",
-        "targetWord": "carry out",
-        "type": "context_cloze",
-        "question": "Volunteers were trained to ---- basic health checks in remote villages.",
+        "targetWordId": "yds-u005-w05",
+        "targetWord": "expenditure",
+        "type": "synonym_context",
+        "question": "In the sentence 'The minister promised to reduce government **expenditure** without cutting essential services,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "account for"
+            "text": "revenue"
           },
           {
             "key": "B",
-            "text": "carry out"
+            "text": "taxation"
           },
           {
             "key": "C",
-            "text": "rule out"
+            "text": "employment"
           },
           {
             "key": "D",
-            "text": "dispense with"
+            "text": "authority"
           },
           {
             "key": "E",
-            "text": "stem from"
+            "text": "spending"
           }
         ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "carry out",
-        "explanationTr": "Gönüllüler uzak köylerde temel sağlık kontrollerini 'gerçekleştirmek' (carry out) için eğitilmiştir.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "spending",
+        "explanationTr": "'Expenditure' (harcama) kelimesinin eş anlamlısı 'spending' kelimesidir; 'revenue' (gelir) zıt anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s2-q25",
+        "id": "yds-u005-s2-q05",
         "stage": 2,
-        "targetWordId": "yds-u005-w10",
-        "targetWord": "carry out",
-        "type": "context_cloze",
-        "question": "The company failed to ---- the safety inspections required by law, which led to the accident.",
+        "targetWordId": "yds-u005-w03",
+        "targetWord": "eliminate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The aim of the programme is to **eliminate** illiteracy among adults in rural areas,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "rule out"
+            "text": "increase"
           },
           {
             "key": "B",
-            "text": "dispense with"
+            "text": "measure"
           },
           {
             "key": "C",
-            "text": "carry out"
+            "text": "investigate"
           },
           {
             "key": "D",
-            "text": "stem from"
+            "text": "eradicate"
           },
           {
             "key": "E",
-            "text": "account for"
+            "text": "tolerate"
           }
         ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "carry out",
-        "explanationTr": "Şirket yasal güvenlik denetimlerini 'yapmadığı / yürütmediği' (carry out) için kaza olmuştur.",
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "eradicate",
+        "explanationTr": "'Eliminate' (ortadan kaldırmak) ile 'eradicate' (kökünü kazımak) eş anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       }
     ],
     "test3": [
       {
-        "id": "yds-u005-s3-q01",
+        "id": "yds-u005-s3-q09",
         "stage": 3,
-        "targetWordId": "yds-u005-w01",
-        "targetWord": "evaluate",
+        "targetWordId": "yds-u005-w09",
+        "targetWord": "considerably",
         "type": "exam_mini",
-        "question": "Since self-reported questionnaires often produce ambiguous answers, researchers increasingly use objective measures to ---- the effectiveness of mental health programmes.",
+        "question": "Even though the two studies used similar methods, their findings differed ----, which has led experts to question the reliability of the data.",
         "options": [
           {
             "key": "A",
-            "text": "evaluate"
+            "text": "invariably"
           },
           {
             "key": "B",
-            "text": "curb"
+            "text": "considerably"
           },
           {
             "key": "C",
-            "text": "jeopardize"
+            "text": "exclusively"
           },
           {
             "key": "D",
-            "text": "eradicate"
+            "text": "conversely"
           },
           {
             "key": "E",
-            "text": "deteriorate"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "evaluate",
-        "explanationTr": "Belirsiz (ambiguous) yanıtlar nedeniyle programların etkinliğini 'değerlendirmek' (evaluate) için nesnel ölçütler kullanılmaktadır.",
-        "recycledWords": [
-          "ambiguous"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s3-q02",
-        "stage": 3,
-        "targetWordId": "yds-u005-w02",
-        "targetWord": "devise",
-        "type": "exam_mini",
-        "question": "Unless engineers manage to ---- a cheaper way of storing hydrogen, its widespread use as a fuel will remain unrealistic for decades.",
-        "options": [
-          {
-            "key": "A",
-            "text": "curb"
-          },
-          {
-            "key": "B",
-            "text": "eradicate"
-          },
-          {
-            "key": "C",
-            "text": "exacerbate"
-          },
-          {
-            "key": "D",
-            "text": "devise"
-          },
-          {
-            "key": "E",
-            "text": "undermine"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "devise",
-        "explanationTr": "Hidrojenin yaygınlaşması, mühendislerin onu depolamanın daha ucuz bir yolunu 'bulmasına / geliştirmesine' (devise) bağlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s3-q03",
-        "stage": 3,
-        "targetWordId": "yds-u005-w03",
-        "targetWord": "eliminate",
-        "type": "exam_mini",
-        "question": "Although the vaccine has not managed to ---- the virus completely, it has dramatically reduced the number of severe cases.",
-        "options": [
-          {
-            "key": "A",
-            "text": "substantiate"
-          },
-          {
-            "key": "B",
-            "text": "allocate"
-          },
-          {
-            "key": "C",
-            "text": "eliminate"
-          },
-          {
-            "key": "D",
-            "text": "foster"
-          },
-          {
-            "key": "E",
-            "text": "accelerate"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "eliminate",
-        "explanationTr": "\"Although\" karşıtlığı: virüsü tamamen 'ortadan kaldıramasa' (eliminate) da ağır vakaları azaltmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s3-q04",
-        "stage": 3,
-        "targetWordId": "yds-u005-w04",
-        "targetWord": "accelerate",
-        "type": "exam_mini",
-        "question": "If greenhouse gas emissions continue to rise unchecked, scientists predict that they will ---- the loss of biodiversity, which has already reached unprecedented levels.",
-        "options": [
-          {
-            "key": "A",
-            "text": "curb"
-          },
-          {
-            "key": "B",
-            "text": "accelerate"
-          },
-          {
-            "key": "C",
-            "text": "mitigate"
-          },
-          {
-            "key": "D",
-            "text": "substantiate"
-          },
-          {
-            "key": "E",
-            "text": "eradicate"
+            "text": "deliberately"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "accelerate",
-        "explanationTr": "Kontrolsüz emisyonların zaten eşi görülmemiş (unprecedented) düzeydeki biyoçeşitlilik kaybını 'hızlandıracağı' (accelerate) öngörülüyor.",
-        "recycledWords": [
-          "unprecedented"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u005-s3-q05",
-        "stage": 3,
-        "targetWordId": "yds-u005-w05",
-        "targetWord": "expenditure",
-        "type": "exam_mini",
-        "question": "As the population ages, ---- on pensions and healthcare is expected to rise, placing stringent constraints on other areas of the budget.",
-        "options": [
-          {
-            "key": "A",
-            "text": "expenditure"
-          },
-          {
-            "key": "B",
-            "text": "consensus"
-          },
-          {
-            "key": "C",
-            "text": "discrepancy"
-          },
-          {
-            "key": "D",
-            "text": "prevalence"
-          },
-          {
-            "key": "E",
-            "text": "incentive"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "expenditure",
-        "explanationTr": "Nüfus yaşlandıkça emeklilik ve sağlık 'harcamalarının' (expenditure on) artması bütçenin diğer kalemlerine sıkı (stringent) kısıtlar (constraint) getirir.",
-        "recycledWords": [
-          "constraint",
-          "stringent"
-        ],
+        "correctAnswer": "considerably",
+        "explanationTr": "Benzer yöntemlere rağmen bulguların 'önemli ölçüde' (considerably) farklılaşması verilerin güvenilirliğini sorgulatmıştır.",
+        "recycledWords": [],
         "previewWords": []
       },
       {
@@ -2428,6 +2277,80 @@
         "previewWords": []
       },
       {
+        "id": "yds-u005-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u005-w02",
+        "targetWord": "devise",
+        "type": "exam_mini",
+        "question": "Unless engineers manage to ---- a cheaper way of storing hydrogen, its widespread use as a fuel will remain unrealistic for decades.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "eradicate"
+          },
+          {
+            "key": "C",
+            "text": "exacerbate"
+          },
+          {
+            "key": "D",
+            "text": "devise"
+          },
+          {
+            "key": "E",
+            "text": "undermine"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "devise",
+        "explanationTr": "Hidrojenin yaygınlaşması, mühendislerin onu depolamanın daha ucuz bir yolunu 'bulmasına / geliştirmesine' (devise) bağlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u005-w04",
+        "targetWord": "accelerate",
+        "type": "exam_mini",
+        "question": "If greenhouse gas emissions continue to rise unchecked, scientists predict that they will ---- the loss of biodiversity, which has already reached unprecedented levels.",
+        "options": [
+          {
+            "key": "A",
+            "text": "curb"
+          },
+          {
+            "key": "B",
+            "text": "accelerate"
+          },
+          {
+            "key": "C",
+            "text": "mitigate"
+          },
+          {
+            "key": "D",
+            "text": "substantiate"
+          },
+          {
+            "key": "E",
+            "text": "eradicate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "accelerate",
+        "explanationTr": "Kontrolsüz emisyonların zaten eşi görülmemiş (unprecedented) düzeydeki biyoçeşitlilik kaybını 'hızlandıracağı' (accelerate) öngörülüyor.",
+        "recycledWords": [
+          "unprecedented"
+        ],
+        "previewWords": []
+      },
+      {
         "id": "yds-u005-s3-q07",
         "stage": 3,
         "targetWordId": "yds-u005-w07",
@@ -2464,74 +2387,76 @@
         "previewWords": []
       },
       {
-        "id": "yds-u005-s3-q08",
+        "id": "yds-u005-s3-q01",
         "stage": 3,
-        "targetWordId": "yds-u005-w08",
-        "targetWord": "mutual",
+        "targetWordId": "yds-u005-w01",
+        "targetWord": "evaluate",
         "type": "exam_mini",
-        "question": "The treaty, which was signed after years of negotiations, rests on the principle of ---- assistance in the event of a natural disaster.",
+        "question": "Since self-reported questionnaires often produce ambiguous answers, researchers increasingly use objective measures to ---- the effectiveness of mental health programmes.",
         "options": [
           {
             "key": "A",
-            "text": "ambiguous"
+            "text": "evaluate"
           },
           {
             "key": "B",
-            "text": "detrimental"
+            "text": "curb"
           },
           {
             "key": "C",
-            "text": "excessive"
+            "text": "jeopardize"
           },
           {
             "key": "D",
-            "text": "stringent"
+            "text": "eradicate"
           },
           {
             "key": "E",
-            "text": "mutual"
+            "text": "deteriorate"
           }
         ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "mutual",
-        "explanationTr": "Antlaşma doğal afet durumunda 'karşılıklı' (mutual) yardım ilkesine dayanmaktadır.",
-        "recycledWords": [],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "evaluate",
+        "explanationTr": "Belirsiz (ambiguous) yanıtlar nedeniyle programların etkinliğini 'değerlendirmek' (evaluate) için nesnel ölçütler kullanılmaktadır.",
+        "recycledWords": [
+          "ambiguous"
+        ],
         "previewWords": []
       },
       {
-        "id": "yds-u005-s3-q09",
+        "id": "yds-u005-s3-q03",
         "stage": 3,
-        "targetWordId": "yds-u005-w09",
-        "targetWord": "considerably",
+        "targetWordId": "yds-u005-w03",
+        "targetWord": "eliminate",
         "type": "exam_mini",
-        "question": "Even though the two studies used similar methods, their findings differed ----, which has led experts to question the reliability of the data.",
+        "question": "Although the vaccine has not managed to ---- the virus completely, it has dramatically reduced the number of severe cases.",
         "options": [
           {
             "key": "A",
-            "text": "invariably"
+            "text": "substantiate"
           },
           {
             "key": "B",
-            "text": "considerably"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "exclusively"
+            "text": "eliminate"
           },
           {
             "key": "D",
-            "text": "conversely"
+            "text": "foster"
           },
           {
             "key": "E",
-            "text": "deliberately"
+            "text": "accelerate"
           }
         ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "considerably",
-        "explanationTr": "Benzer yöntemlere rağmen bulguların 'önemli ölçüde' (considerably) farklılaşması verilerin güvenilirliğini sorgulatmıştır.",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "eliminate",
+        "explanationTr": "\"Although\" karşıtlığı: virüsü tamamen 'ortadan kaldıramasa' (eliminate) da ağır vakaları azaltmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2568,6 +2493,81 @@
         "correctKey": "D",
         "correctAnswer": "carry out",
         "explanationTr": "Köprü açılmadan önce mühendislerin bir dizi dayanıklılık testi 'yapması / gerçekleştirmesi' (carry out tests) gerekir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u005-w05",
+        "targetWord": "expenditure",
+        "type": "exam_mini",
+        "question": "As the population ages, ---- on pensions and healthcare is expected to rise, placing stringent constraints on other areas of the budget.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expenditure"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "prevalence"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "expenditure",
+        "explanationTr": "Nüfus yaşlandıkça emeklilik ve sağlık 'harcamalarının' (expenditure on) artması bütçenin diğer kalemlerine sıkı (stringent) kısıtlar (constraint) getirir.",
+        "recycledWords": [
+          "constraint",
+          "stringent"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u005-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u005-w08",
+        "targetWord": "mutual",
+        "type": "exam_mini",
+        "question": "The treaty, which was signed after years of negotiations, rests on the principle of ---- assistance in the event of a natural disaster.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "detrimental"
+          },
+          {
+            "key": "C",
+            "text": "excessive"
+          },
+          {
+            "key": "D",
+            "text": "stringent"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "mutual",
+        "explanationTr": "Antlaşma doğal afet durumunda 'karşılıklı' (mutual) yardım ilkesine dayanmaktadır.",
         "recycledWords": [],
         "previewWords": []
       }

@@ -387,291 +387,74 @@
   "tests": {
     "test1": [
       {
-        "id": "yds-u013-s1-q01",
+        "id": "yds-u013-s1-q13",
         "stage": 1,
-        "targetWordId": "yds-u013-w01",
-        "targetWord": "encompass",
+        "targetWordId": "yds-u013-w05",
+        "targetWord": "conservation",
         "type": "context_cloze",
-        "question": "The national park ---- more than two thousand square kilometres of forest and lakes.",
+        "question": "The organisation works for the ---- of endangered species such as the tiger.",
         "options": [
           {
             "key": "A",
-            "text": "persists"
+            "text": "conservation"
           },
           {
             "key": "B",
-            "text": "encompasses"
+            "text": "exploitation"
           },
           {
             "key": "C",
-            "text": "manipulates"
+            "text": "interval"
           },
           {
             "key": "D",
-            "text": "inherits"
+            "text": "outbreak"
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "commodity"
           }
         ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "encompasses",
-        "explanationTr": "Milli park iki bin kilometrekareden fazla orman ve gölü ‘kapsıyor’ (encompass).",
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "conservation",
+        "explanationTr": "Örgüt kaplan gibi nesli tükenmekte olan türlerin ‘korunması’ (conservation) için çalışıyor; ‘exploitation’ (sömürü) tam tersidir.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q02",
+        "id": "yds-u013-s1-q10",
         "stage": 1,
-        "targetWordId": "yds-u013-w01",
-        "targetWord": "encompass",
+        "targetWordId": "yds-u013-w04",
+        "targetWord": "diminish",
         "type": "context_cloze",
-        "question": "The new course ---- a wide range of topics, from grammar to academic writing.",
+        "question": "The pain will gradually ---- as the wound heals.",
         "options": [
           {
             "key": "A",
-            "text": "devastates"
+            "text": "classify"
           },
           {
             "key": "B",
-            "text": "persists"
+            "text": "inherit"
           },
           {
             "key": "C",
-            "text": "inherits"
+            "text": "ensure"
           },
           {
             "key": "D",
-            "text": "encompasses"
+            "text": "diminish"
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "encompass"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "encompasses",
-        "explanationTr": "“Encompass a wide range of” (geniş bir yelpazeyi kapsamak) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q03",
-        "stage": 1,
-        "targetWordId": "yds-u013-w01",
-        "targetWord": "encompass",
-        "type": "context_cloze",
-        "question": "Thick smoke from the forest fire ---- the whole town, and people were told to stay indoors.",
-        "options": [
-          {
-            "key": "A",
-            "text": "prevailed"
-          },
-          {
-            "key": "B",
-            "text": "encompassed"
-          },
-          {
-            "key": "C",
-            "text": "inherited"
-          },
-          {
-            "key": "D",
-            "text": "persisted"
-          },
-          {
-            "key": "E",
-            "text": "classified"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "encompassed",
-        "explanationTr": "‘Encompass’ burada bir yeri dört bir yandan ‘sarmak, kuşatmak’ anlamındadır.",
-        "hint": "Burada fiil “kapsamak, içermek” değil, duman gibi bir şeyin bir yeri dört bir yandan “sarması” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q04",
-        "stage": 1,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
-        "type": "context_cloze",
-        "question": "Please ---- that all windows are closed before you leave the building.",
-        "options": [
-          {
-            "key": "A",
-            "text": "ensure"
-          },
-          {
-            "key": "B",
-            "text": "inherit"
-          },
-          {
-            "key": "C",
-            "text": "classify"
-          },
-          {
-            "key": "D",
-            "text": "persist"
-          },
-          {
-            "key": "E",
-            "text": "prevail"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "ensure",
-        "explanationTr": "“Ensure that” (… olduğundan emin olmak) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q05",
-        "stage": 1,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
-        "type": "context_cloze",
-        "question": "The government must ---- that every child has access to a good education.",
-        "options": [
-          {
-            "key": "A",
-            "text": "inherit"
-          },
-          {
-            "key": "B",
-            "text": "ensure"
-          },
-          {
-            "key": "C",
-            "text": "devastate"
-          },
-          {
-            "key": "D",
-            "text": "prevail"
-          },
-          {
-            "key": "E",
-            "text": "persist"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "ensure",
-        "explanationTr": "Hükümet her çocuğun iyi eğitime erişmesini ‘sağlamalıdır’ (ensure).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q06",
-        "stage": 1,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
-        "type": "context_cloze",
-        "question": "Regular maintenance ---- the safety of passengers on the railway.",
-        "options": [
-          {
-            "key": "A",
-            "text": "inherits"
-          },
-          {
-            "key": "B",
-            "text": "persists"
-          },
-          {
-            "key": "C",
-            "text": "ensures"
-          },
-          {
-            "key": "D",
-            "text": "prevails"
-          },
-          {
-            "key": "E",
-            "text": "classifies"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "ensures",
-        "explanationTr": "Düzenli bakım, yolcuların güvenliğini ‘güvence altına alır’ (ensure).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q07",
-        "stage": 1,
-        "targetWordId": "yds-u013-w03",
-        "targetWord": "emerge",
-        "type": "context_cloze",
-        "question": "The sun ---- from behind the clouds just as the race began.",
-        "options": [
-          {
-            "key": "A",
-            "text": "emerged"
-          },
-          {
-            "key": "B",
-            "text": "manipulated"
-          },
-          {
-            "key": "C",
-            "text": "inherited"
-          },
-          {
-            "key": "D",
-            "text": "encompassed"
-          },
-          {
-            "key": "E",
-            "text": "ensured"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "emerged",
-        "explanationTr": "“Emerge from behind” (arkasından çıkmak, belirmek) kalıbı kullanılmıştır; diğer fiiller nesne ister.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q08",
-        "stage": 1,
-        "targetWordId": "yds-u013-w03",
-        "targetWord": "emerge",
-        "type": "context_cloze",
-        "question": "New technologies continue to ---- at an incredible speed.",
-        "options": [
-          {
-            "key": "A",
-            "text": "emerge"
-          },
-          {
-            "key": "B",
-            "text": "ensure"
-          },
-          {
-            "key": "C",
-            "text": "manipulate"
-          },
-          {
-            "key": "D",
-            "text": "classify"
-          },
-          {
-            "key": "E",
-            "text": "inherit"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "emerge",
-        "explanationTr": "Yeni teknolojiler inanılmaz bir hızla ‘ortaya çıkmaya’ (emerge) devam ediyor.",
+        "correctAnswer": "diminish",
+        "explanationTr": "Yara iyileştikçe ağrı yavaş yavaş ‘azalacak’ (diminish).",
         "recycledWords": [],
         "previewWords": []
       },
@@ -713,38 +496,147 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q10",
+        "id": "yds-u013-s1-q03",
         "stage": 1,
-        "targetWordId": "yds-u013-w04",
-        "targetWord": "diminish",
+        "targetWordId": "yds-u013-w01",
+        "targetWord": "encompass",
         "type": "context_cloze",
-        "question": "The pain will gradually ---- as the wound heals.",
+        "question": "Thick smoke from the forest fire ---- the whole town, and people were told to stay indoors.",
         "options": [
           {
             "key": "A",
-            "text": "classify"
+            "text": "prevailed"
           },
           {
             "key": "B",
-            "text": "inherit"
+            "text": "encompassed"
           },
           {
             "key": "C",
-            "text": "ensure"
+            "text": "inherited"
           },
           {
             "key": "D",
-            "text": "diminish"
+            "text": "persisted"
           },
           {
             "key": "E",
-            "text": "encompass"
+            "text": "classified"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "diminish",
-        "explanationTr": "Yara iyileştikçe ağrı yavaş yavaş ‘azalacak’ (diminish).",
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "encompassed",
+        "explanationTr": "‘Encompass’ burada bir yeri dört bir yandan ‘sarmak, kuşatmak’ anlamındadır.",
+        "hint": "Burada fiil “kapsamak, içermek” değil, duman gibi bir şeyin bir yeri dört bir yandan “sarması” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
+        "type": "context_cloze",
+        "question": "Regular maintenance ---- the safety of passengers on the railway.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherits"
+          },
+          {
+            "key": "B",
+            "text": "persists"
+          },
+          {
+            "key": "C",
+            "text": "ensures"
+          },
+          {
+            "key": "D",
+            "text": "prevails"
+          },
+          {
+            "key": "E",
+            "text": "classifies"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "ensures",
+        "explanationTr": "Düzenli bakım, yolcuların güvenliğini ‘güvence altına alır’ (ensure).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
+        "type": "context_cloze",
+        "question": "Each region of Italy has its own ---- style of cooking.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "distinctive"
+          },
+          {
+            "key": "C",
+            "text": "legitimate"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "adequate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "distinctive",
+        "explanationTr": "İtalya’nın her bölgesinin ‘kendine özgü’ (distinctive) bir mutfağı vardır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u013-w03",
+        "targetWord": "emerge",
+        "type": "context_cloze",
+        "question": "The sun ---- from behind the clouds just as the race began.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "manipulated"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "encompassed"
+          },
+          {
+            "key": "E",
+            "text": "ensured"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "emerged",
+        "explanationTr": "“Emerge from behind” (arkasından çıkmak, belirmek) kalıbı kullanılmıştır; diğer fiiller nesne ister.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -785,16 +677,16 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q12",
+        "id": "yds-u013-s1-q04",
         "stage": 1,
-        "targetWordId": "yds-u013-w04",
-        "targetWord": "diminish",
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
         "type": "context_cloze",
-        "question": "Nothing can ---- the importance of her discovery.",
+        "question": "Please ---- that all windows are closed before you leave the building.",
         "options": [
           {
             "key": "A",
-            "text": "prevail"
+            "text": "ensure"
           },
           {
             "key": "B",
@@ -802,94 +694,21 @@
           },
           {
             "key": "C",
-            "text": "diminish"
-          },
-          {
-            "key": "D",
             "text": "classify"
           },
           {
-            "key": "E",
-            "text": "persist"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "diminish",
-        "explanationTr": "‘Diminish’ burada bir şeyin önemini ‘küçültmek, azaltmak’ anlamındadır.",
-        "hint": "Burada fiil kendi kendine “azalmak” değil, bir şeyin önemini “küçültmek” anlamında; nesnenin “the importance” olduğuna dikkat et.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q13",
-        "stage": 1,
-        "targetWordId": "yds-u013-w05",
-        "targetWord": "conservation",
-        "type": "context_cloze",
-        "question": "The organisation works for the ---- of endangered species such as the tiger.",
-        "options": [
-          {
-            "key": "A",
-            "text": "conservation"
-          },
-          {
-            "key": "B",
-            "text": "exploitation"
-          },
-          {
-            "key": "C",
-            "text": "interval"
-          },
-          {
             "key": "D",
-            "text": "outbreak"
+            "text": "persist"
           },
           {
             "key": "E",
-            "text": "commodity"
+            "text": "prevail"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "conservation",
-        "explanationTr": "Örgüt kaplan gibi nesli tükenmekte olan türlerin ‘korunması’ (conservation) için çalışıyor; ‘exploitation’ (sömürü) tam tersidir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q14",
-        "stage": 1,
-        "targetWordId": "yds-u013-w05",
-        "targetWord": "conservation",
-        "type": "context_cloze",
-        "question": "Wildlife ---- projects have helped the number of whales to increase.",
-        "options": [
-          {
-            "key": "A",
-            "text": "interval"
-          },
-          {
-            "key": "B",
-            "text": "commodity"
-          },
-          {
-            "key": "C",
-            "text": "recession"
-          },
-          {
-            "key": "D",
-            "text": "conservation"
-          },
-          {
-            "key": "E",
-            "text": "outbreak"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "conservation",
-        "explanationTr": "“Wildlife conservation” (yaban hayatını koruma) kalıbı kullanılmıştır.",
+        "correctAnswer": "ensure",
+        "explanationTr": "“Ensure that” (… olduğundan emin olmak) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -931,74 +750,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q16",
+        "id": "yds-u013-s1-q24",
         "stage": 1,
-        "targetWordId": "yds-u013-w06",
-        "targetWord": "consumption",
+        "targetWordId": "yds-u013-w10",
+        "targetWord": "deal with",
         "type": "context_cloze",
-        "question": "Electricity ---- rises sharply in summer because people use air conditioners.",
+        "question": "The manager has to ---- complaints from customers every day.",
         "options": [
           {
             "key": "A",
-            "text": "collaboration"
+            "text": "break out"
           },
           {
             "key": "B",
-            "text": "consumption"
+            "text": "rule out"
           },
           {
             "key": "C",
-            "text": "commodity"
+            "text": "deal with"
           },
           {
             "key": "D",
-            "text": "interval"
+            "text": "stem from"
           },
           {
             "key": "E",
-            "text": "outbreak"
+            "text": "lead to"
           }
         ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "consumption",
-        "explanationTr": "Klimalar yüzünden yazın elektrik ‘tüketimi’ (consumption) keskin biçimde artar.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q17",
-        "stage": 1,
-        "targetWordId": "yds-u013-w06",
-        "targetWord": "consumption",
-        "type": "context_cloze",
-        "question": "Doctors advise reducing the ---- of salt and sugar.",
-        "options": [
-          {
-            "key": "A",
-            "text": "counterpart"
-          },
-          {
-            "key": "B",
-            "text": "interval"
-          },
-          {
-            "key": "C",
-            "text": "habitat"
-          },
-          {
-            "key": "D",
-            "text": "outbreak"
-          },
-          {
-            "key": "E",
-            "text": "consumption"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "consumption",
-        "explanationTr": "Doktorlar tuz ve şeker ‘tüketimini’ (consumption) azaltmayı öneriyor.",
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "deal with",
+        "explanationTr": "“Deal with complaints” (şikâyetlerle ilgilenmek) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1039,110 +822,74 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q19",
+        "id": "yds-u013-s1-q17",
         "stage": 1,
-        "targetWordId": "yds-u013-w07",
-        "targetWord": "harmful",
+        "targetWordId": "yds-u013-w06",
+        "targetWord": "consumption",
         "type": "context_cloze",
-        "question": "Some cleaning products contain chemicals that are ---- to children.",
+        "question": "Doctors advise reducing the ---- of salt and sugar.",
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "counterpart"
           },
           {
             "key": "B",
-            "text": "notable"
+            "text": "interval"
           },
           {
             "key": "C",
-            "text": "massive"
+            "text": "habitat"
           },
           {
             "key": "D",
-            "text": "diverse"
+            "text": "outbreak"
           },
           {
             "key": "E",
-            "text": "harmful"
+            "text": "consumption"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "harmful",
-        "explanationTr": "Bazı temizlik ürünleri çocuklar için ‘zararlı’ (harmful) kimyasallar içerir.",
+        "correctAnswer": "consumption",
+        "explanationTr": "Doktorlar tuz ve şeker ‘tüketimini’ (consumption) azaltmayı öneriyor.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q20",
+        "id": "yds-u013-s1-q01",
         "stage": 1,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
+        "targetWordId": "yds-u013-w01",
+        "targetWord": "encompass",
         "type": "context_cloze",
-        "question": "The bird is easy to recognise because of its ---- red tail.",
+        "question": "The national park ---- more than two thousand square kilometres of forest and lakes.",
         "options": [
           {
             "key": "A",
-            "text": "legitimate"
+            "text": "persists"
           },
           {
             "key": "B",
-            "text": "adequate"
+            "text": "encompasses"
           },
           {
             "key": "C",
-            "text": "cognitive"
+            "text": "manipulates"
           },
           {
             "key": "D",
-            "text": "reluctant"
+            "text": "inherits"
           },
           {
             "key": "E",
-            "text": "distinctive"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "distinctive",
-        "explanationTr": "Kuş ‘kendine özgü, ayırt edici’ (distinctive) kırmızı kuyruğu sayesinde kolayca tanınır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s1-q21",
-        "stage": 1,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
-        "type": "context_cloze",
-        "question": "Each region of Italy has its own ---- style of cooking.",
-        "options": [
-          {
-            "key": "A",
-            "text": "reluctant"
-          },
-          {
-            "key": "B",
-            "text": "distinctive"
-          },
-          {
-            "key": "C",
-            "text": "legitimate"
-          },
-          {
-            "key": "D",
-            "text": "hazardous"
-          },
-          {
-            "key": "E",
-            "text": "adequate"
+            "text": "prevails"
           }
         ],
         "correctIndex": 1,
         "correctKey": "B",
-        "correctAnswer": "distinctive",
-        "explanationTr": "İtalya’nın her bölgesinin ‘kendine özgü’ (distinctive) bir mutfağı vardır.",
+        "correctAnswer": "encompasses",
+        "explanationTr": "Milli park iki bin kilometrekareden fazla orman ve gölü ‘kapsıyor’ (encompass).",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1183,6 +930,115 @@
         "previewWords": []
       },
       {
+        "id": "yds-u013-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u013-w10",
+        "targetWord": "deal with",
+        "type": "context_cloze",
+        "question": "The book ---- the history of medicine in the Middle Ages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "gives up"
+          },
+          {
+            "key": "B",
+            "text": "picks up"
+          },
+          {
+            "key": "C",
+            "text": "rules out"
+          },
+          {
+            "key": "D",
+            "text": "deals with"
+          },
+          {
+            "key": "E",
+            "text": "breaks out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "deals with",
+        "explanationTr": "‘Deal with’ burada bir kitabın bir konuyu ‘ele alması, konu edinmesi’ anlamındadır.",
+        "hint": "Burada kalıp bir sorunu “halletmek” değil, bir kitabın bir konuyu “ele alması, konu edinmesi” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u013-w06",
+        "targetWord": "consumption",
+        "type": "context_cloze",
+        "question": "Electricity ---- rises sharply in summer because people use air conditioners.",
+        "options": [
+          {
+            "key": "A",
+            "text": "collaboration"
+          },
+          {
+            "key": "B",
+            "text": "consumption"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "outbreak"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "consumption",
+        "explanationTr": "Klimalar yüzünden yazın elektrik ‘tüketimi’ (consumption) keskin biçimde artar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
+        "type": "context_cloze",
+        "question": "The government must ---- that every child has access to a good education.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "ensure"
+          },
+          {
+            "key": "C",
+            "text": "devastate"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "ensure",
+        "explanationTr": "Hükümet her çocuğun iyi eğitime erişmesini ‘sağlamalıdır’ (ensure).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
         "id": "yds-u013-s1-q23",
         "stage": 1,
         "targetWordId": "yds-u013-w09",
@@ -1219,123 +1075,121 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q24",
+        "id": "yds-u013-s1-q12",
         "stage": 1,
-        "targetWordId": "yds-u013-w10",
-        "targetWord": "deal with",
+        "targetWordId": "yds-u013-w04",
+        "targetWord": "diminish",
         "type": "context_cloze",
-        "question": "The manager has to ---- complaints from customers every day.",
+        "question": "Nothing can ---- the importance of her discovery.",
         "options": [
           {
             "key": "A",
-            "text": "break out"
+            "text": "prevail"
           },
           {
             "key": "B",
-            "text": "rule out"
+            "text": "inherit"
           },
           {
             "key": "C",
-            "text": "deal with"
+            "text": "diminish"
           },
           {
             "key": "D",
-            "text": "stem from"
+            "text": "classify"
           },
           {
             "key": "E",
-            "text": "lead to"
+            "text": "persist"
           }
         ],
         "correctIndex": 2,
         "correctKey": "C",
-        "correctAnswer": "deal with",
-        "explanationTr": "“Deal with complaints” (şikâyetlerle ilgilenmek) kalıbı kullanılmıştır.",
+        "correctAnswer": "diminish",
+        "explanationTr": "‘Diminish’ burada bir şeyin önemini ‘küçültmek, azaltmak’ anlamındadır.",
+        "hint": "Burada fiil kendi kendine “azalmak” değil, bir şeyin önemini “küçültmek” anlamında; nesnenin “the importance” olduğuna dikkat et.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s1-q25",
+        "id": "yds-u013-s1-q20",
         "stage": 1,
-        "targetWordId": "yds-u013-w10",
-        "targetWord": "deal with",
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
         "type": "context_cloze",
-        "question": "The book ---- the history of medicine in the Middle Ages.",
+        "question": "The bird is easy to recognise because of its ---- red tail.",
         "options": [
           {
             "key": "A",
-            "text": "gives up"
+            "text": "legitimate"
           },
           {
             "key": "B",
-            "text": "picks up"
+            "text": "adequate"
           },
           {
             "key": "C",
-            "text": "rules out"
+            "text": "cognitive"
           },
           {
             "key": "D",
-            "text": "deals with"
+            "text": "reluctant"
           },
           {
             "key": "E",
-            "text": "breaks out"
+            "text": "distinctive"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "deals with",
-        "explanationTr": "‘Deal with’ burada bir kitabın bir konuyu ‘ele alması, konu edinmesi’ anlamındadır.",
-        "hint": "Burada kalıp bir sorunu “halletmek” değil, bir kitabın bir konuyu “ele alması, konu edinmesi” anlamında.",
-        "recycledWords": [],
-        "previewWords": []
-      }
-    ],
-    "test2": [
-      {
-        "id": "yds-u013-s2-q01",
-        "stage": 2,
-        "targetWordId": "yds-u013-w01",
-        "targetWord": "encompass",
-        "type": "synonym_context",
-        "question": "In the sentence 'The study **encompasses** data from over fifty countries,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "sells"
-          },
-          {
-            "key": "B",
-            "text": "hides"
-          },
-          {
-            "key": "C",
-            "text": "excludes"
-          },
-          {
-            "key": "D",
-            "text": "includes"
-          },
-          {
-            "key": "E",
-            "text": "ignores"
-          }
-        ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "includes",
-        "explanationTr": "‘Encompass’ (kapsamak) ile ‘include’ eş anlamlıdır; ‘exclude’ zıt anlamlıdır.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "distinctive",
+        "explanationTr": "Kuş ‘kendine özgü, ayırt edici’ (distinctive) kırmızı kuyruğu sayesinde kolayca tanınır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q02",
-        "stage": 2,
+        "id": "yds-u013-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u013-w07",
+        "targetWord": "harmful",
+        "type": "context_cloze",
+        "question": "Some cleaning products contain chemicals that are ---- to children.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "notable"
+          },
+          {
+            "key": "C",
+            "text": "massive"
+          },
+          {
+            "key": "D",
+            "text": "diverse"
+          },
+          {
+            "key": "E",
+            "text": "harmful"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "harmful",
+        "explanationTr": "Bazı temizlik ürünleri çocuklar için ‘zararlı’ (harmful) kimyasallar içerir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q02",
+        "stage": 1,
         "targetWordId": "yds-u013-w01",
         "targetWord": "encompass",
         "type": "context_cloze",
-        "question": "Modern medicine ---- not only the treatment of disease but also its prevention.",
+        "question": "The new course ---- a wide range of topics, from grammar to academic writing.",
         "options": [
           {
             "key": "A",
@@ -1351,125 +1205,309 @@
           },
           {
             "key": "D",
-            "text": "prevails"
-          },
-          {
-            "key": "E",
             "text": "encompasses"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "encompasses",
-        "explanationTr": "Modern tıp yalnızca tedaviyi değil korumayı da ‘kapsar’ (encompass).",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q03",
-        "stage": 2,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
-        "type": "synonym_context",
-        "question": "In the sentence 'Strict rules **ensure** that the food is safe to eat,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "doubt"
-          },
-          {
-            "key": "B",
-            "text": "forget"
-          },
-          {
-            "key": "C",
-            "text": "suggest"
-          },
-          {
-            "key": "D",
-            "text": "guarantee"
           },
           {
             "key": "E",
-            "text": "deny"
+            "text": "prevails"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "guarantee",
-        "explanationTr": "‘Ensure’ (sağlamak, garanti etmek) ile ‘guarantee’ eş anlamlıdır.",
+        "correctAnswer": "encompasses",
+        "explanationTr": "“Encompass a wide range of” (geniş bir yelpazeyi kapsamak) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q04",
-        "stage": 2,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
+        "id": "yds-u013-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u013-w03",
+        "targetWord": "emerge",
         "type": "context_cloze",
-        "question": "Teachers check every exam paper twice to ---- that no mistakes are made.",
+        "question": "New technologies continue to ---- at an incredible speed.",
         "options": [
           {
             "key": "A",
-            "text": "overlook"
+            "text": "emerge"
           },
           {
             "key": "B",
-            "text": "inherit"
-          },
-          {
-            "key": "C",
             "text": "ensure"
           },
           {
-            "key": "D",
-            "text": "prevail"
-          },
-          {
-            "key": "E",
-            "text": "persist"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "ensure",
-        "explanationTr": "Öğretmenler hata yapılmadığından ‘emin olmak’ (ensure) için her kâğıdı iki kez kontrol eder.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q05",
-        "stage": 2,
-        "targetWordId": "yds-u013-w03",
-        "targetWord": "emerge",
-        "type": "synonym_context",
-        "question": "In the sentence 'A clear pattern **emerged** from the survey results,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "appeared"
-          },
-          {
-            "key": "B",
-            "text": "shrank"
-          },
-          {
             "key": "C",
-            "text": "vanished"
+            "text": "manipulate"
           },
           {
             "key": "D",
-            "text": "suffered"
+            "text": "classify"
           },
           {
             "key": "E",
-            "text": "failed"
+            "text": "inherit"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "appeared",
-        "explanationTr": "‘Emerge’ (ortaya çıkmak) ile ‘appear’ eş anlamlıdır; ‘vanish’ zıt anlamlıdır.",
+        "correctAnswer": "emerge",
+        "explanationTr": "Yeni teknolojiler inanılmaz bir hızla ‘ortaya çıkmaya’ (emerge) devam ediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u013-w05",
+        "targetWord": "conservation",
+        "type": "context_cloze",
+        "question": "Wildlife ---- projects have helped the number of whales to increase.",
+        "options": [
+          {
+            "key": "A",
+            "text": "interval"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "recession"
+          },
+          {
+            "key": "D",
+            "text": "conservation"
+          },
+          {
+            "key": "E",
+            "text": "outbreak"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "conservation",
+        "explanationTr": "“Wildlife conservation” (yaban hayatını koruma) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u013-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u013-w10",
+        "targetWord": "deal with",
+        "type": "context_cloze",
+        "question": "Firefighters are trained to ---- dangerous situations calmly.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "deal with"
+          },
+          {
+            "key": "C",
+            "text": "give up"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "break out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "deal with",
+        "explanationTr": "İtfaiyeciler tehlikeli durumlarla sakin biçimde ‘başa çıkmak’ (deal with) için eğitilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
+        "type": "context_cloze",
+        "question": "Durian fruit has a strong and ---- smell that many people dislike.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "distinctive"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "adequate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "distinctive",
+        "explanationTr": "Durian meyvesinin güçlü ve ‘kendine özgü’ (distinctive) bir kokusu var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u013-w06",
+        "targetWord": "consumption",
+        "type": "context_cloze",
+        "question": "The car is popular because of its low fuel ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consumption"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "collaboration"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "consumption",
+        "explanationTr": "“Fuel consumption” (yakıt tüketimi) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u013-w07",
+        "targetWord": "harmful",
+        "type": "context_cloze",
+        "question": "Plastic waste has a ---- effect on sea birds and fish.",
+        "options": [
+          {
+            "key": "A",
+            "text": "delicate"
+          },
+          {
+            "key": "B",
+            "text": "harmful"
+          },
+          {
+            "key": "C",
+            "text": "notable"
+          },
+          {
+            "key": "D",
+            "text": "diverse"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "harmful",
+        "explanationTr": "Plastik atıkların deniz kuşları ve balıklar üzerinde ‘zararlı’ (harmful) bir etkisi var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u013-w09",
+        "targetWord": "permanently",
+        "type": "context_cloze",
+        "question": "Some species have ---- disappeared because of hunting and habitat loss.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "permanently"
+          },
+          {
+            "key": "C",
+            "text": "notably"
+          },
+          {
+            "key": "D",
+            "text": "precisely"
+          },
+          {
+            "key": "E",
+            "text": "relatively"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "permanently",
+        "explanationTr": "Bazı türler avlanma ve yaşam alanı kaybı yüzünden ‘ebediyen’ (permanently) yok oldu.",
+        "recycledWords": [
+          "habitat"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
+        "type": "synonym_context",
+        "question": "In the sentence 'The singer has a very **distinctive** voice,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "tired"
+          },
+          {
+            "key": "B",
+            "text": "boring"
+          },
+          {
+            "key": "C",
+            "text": "ordinary"
+          },
+          {
+            "key": "D",
+            "text": "weak"
+          },
+          {
+            "key": "E",
+            "text": "unique"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "unique",
+        "explanationTr": "‘Distinctive’ (kendine özgü) ile ‘unique’ eş anlamlıdır; ‘ordinary’ zıt anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1510,38 +1548,110 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q07",
+        "id": "yds-u013-s2-q04",
         "stage": 2,
-        "targetWordId": "yds-u013-w04",
-        "targetWord": "diminish",
-        "type": "synonym_context",
-        "question": "In the sentence 'Her enthusiasm for the project never **diminished**,' the bold word can best be replaced by ----.",
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
+        "type": "context_cloze",
+        "question": "Teachers check every exam paper twice to ---- that no mistakes are made.",
         "options": [
           {
             "key": "A",
-            "text": "increased"
+            "text": "overlook"
           },
           {
             "key": "B",
-            "text": "returned"
+            "text": "inherit"
           },
           {
             "key": "C",
-            "text": "decreased"
+            "text": "ensure"
           },
           {
             "key": "D",
-            "text": "began"
+            "text": "prevail"
           },
           {
             "key": "E",
-            "text": "changed"
+            "text": "persist"
           }
         ],
         "correctIndex": 2,
         "correctKey": "C",
-        "correctAnswer": "decreased",
-        "explanationTr": "‘Diminish’ (azalmak) ile ‘decrease’ eş anlamlıdır; ‘increase’ zıt anlamlıdır.",
+        "correctAnswer": "ensure",
+        "explanationTr": "Öğretmenler hata yapılmadığından ‘emin olmak’ (ensure) için her kâğıdı iki kez kontrol eder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u013-w10",
+        "targetWord": "deal with",
+        "type": "synonym_context",
+        "question": "In the sentence 'The government must **deal with** rising unemployment,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "tackle"
+          },
+          {
+            "key": "B",
+            "text": "measure"
+          },
+          {
+            "key": "C",
+            "text": "ignore"
+          },
+          {
+            "key": "D",
+            "text": "cause"
+          },
+          {
+            "key": "E",
+            "text": "celebrate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "tackle",
+        "explanationTr": "‘Deal with’ (ele almak, üstesinden gelmeye çalışmak) ile ‘tackle’ eş anlamlıdır; ‘ignore’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u013-w09",
+        "targetWord": "permanently",
+        "type": "context_cloze",
+        "question": "Drivers are reminded that the old bridge is now ---- closed to traffic.",
+        "options": [
+          {
+            "key": "A",
+            "text": "relatively"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "permanently"
+          },
+          {
+            "key": "D",
+            "text": "notably"
+          },
+          {
+            "key": "E",
+            "text": "extensively"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "permanently",
+        "explanationTr": "“Permanently closed” (kalıcı olarak kapalı) kalıbı kullanılmıştır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1584,38 +1694,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q09",
+        "id": "yds-u013-s2-q01",
         "stage": 2,
-        "targetWordId": "yds-u013-w05",
-        "targetWord": "conservation",
+        "targetWordId": "yds-u013-w01",
+        "targetWord": "encompass",
         "type": "synonym_context",
-        "question": "In the sentence 'The **conservation** of historic buildings is expensive,' the bold word can best be replaced by ----.",
+        "question": "In the sentence 'The study **encompasses** data from over fifty countries,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "construction"
+            "text": "sells"
           },
           {
             "key": "B",
-            "text": "design"
+            "text": "hides"
           },
           {
             "key": "C",
-            "text": "sale"
+            "text": "excludes"
           },
           {
             "key": "D",
-            "text": "preservation"
+            "text": "includes"
           },
           {
             "key": "E",
-            "text": "destruction"
+            "text": "ignores"
           }
         ],
         "correctIndex": 3,
         "correctKey": "D",
-        "correctAnswer": "preservation",
-        "explanationTr": "‘Conservation’ (koruma) ile ‘preservation’ eş anlamlıdır; ‘destruction’ zıt anlamlıdır.",
+        "correctAnswer": "includes",
+        "explanationTr": "‘Encompass’ (kapsamak) ile ‘include’ eş anlamlıdır; ‘exclude’ zıt anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -1692,78 +1802,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q12",
-        "stage": 2,
-        "targetWordId": "yds-u013-w06",
-        "targetWord": "consumption",
-        "type": "context_cloze",
-        "question": "The car is popular because of its low fuel ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "consumption"
-          },
-          {
-            "key": "B",
-            "text": "outbreak"
-          },
-          {
-            "key": "C",
-            "text": "collaboration"
-          },
-          {
-            "key": "D",
-            "text": "interval"
-          },
-          {
-            "key": "E",
-            "text": "habitat"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "consumption",
-        "explanationTr": "“Fuel consumption” (yakıt tüketimi) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q13",
-        "stage": 2,
-        "targetWordId": "yds-u013-w06",
-        "targetWord": "consumption",
-        "type": "context_cloze",
-        "question": "Meat ---- has fallen in many European countries as more people become vegetarian.",
-        "options": [
-          {
-            "key": "A",
-            "text": "counterpart"
-          },
-          {
-            "key": "B",
-            "text": "outbreak"
-          },
-          {
-            "key": "C",
-            "text": "habitat"
-          },
-          {
-            "key": "D",
-            "text": "interval"
-          },
-          {
-            "key": "E",
-            "text": "consumption"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "consumption",
-        "explanationTr": "Daha çok kişi vejetaryen oldukça et ‘tüketimi’ (consumption) azaldı.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u013-s2-q14",
         "stage": 2,
         "targetWordId": "yds-u013-w07",
@@ -1800,182 +1838,38 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q15",
+        "id": "yds-u013-s2-q02",
         "stage": 2,
-        "targetWordId": "yds-u013-w07",
-        "targetWord": "harmful",
+        "targetWordId": "yds-u013-w01",
+        "targetWord": "encompass",
         "type": "context_cloze",
-        "question": "Plastic waste has a ---- effect on sea birds and fish.",
+        "question": "Modern medicine ---- not only the treatment of disease but also its prevention.",
         "options": [
           {
             "key": "A",
-            "text": "delicate"
+            "text": "devastates"
           },
           {
             "key": "B",
-            "text": "harmful"
+            "text": "persists"
           },
           {
             "key": "C",
-            "text": "notable"
+            "text": "inherits"
           },
           {
             "key": "D",
-            "text": "diverse"
+            "text": "prevails"
           },
           {
             "key": "E",
-            "text": "reluctant"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "harmful",
-        "explanationTr": "Plastik atıkların deniz kuşları ve balıklar üzerinde ‘zararlı’ (harmful) bir etkisi var.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q16",
-        "stage": 2,
-        "targetWordId": "yds-u013-w07",
-        "targetWord": "harmful",
-        "type": "context_cloze",
-        "question": "Scientists are studying whether using mobile phones for many hours a day is ---- to health.",
-        "options": [
-          {
-            "key": "A",
-            "text": "diverse"
-          },
-          {
-            "key": "B",
-            "text": "notable"
-          },
-          {
-            "key": "C",
-            "text": "massive"
-          },
-          {
-            "key": "D",
-            "text": "reluctant"
-          },
-          {
-            "key": "E",
-            "text": "harmful"
+            "text": "encompasses"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "harmful",
-        "explanationTr": "Bilim insanları uzun süre telefon kullanmanın sağlığa ‘zararlı’ (harmful) olup olmadığını inceliyor.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q17",
-        "stage": 2,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
-        "type": "synonym_context",
-        "question": "In the sentence 'The singer has a very **distinctive** voice,' the bold word can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "tired"
-          },
-          {
-            "key": "B",
-            "text": "boring"
-          },
-          {
-            "key": "C",
-            "text": "ordinary"
-          },
-          {
-            "key": "D",
-            "text": "weak"
-          },
-          {
-            "key": "E",
-            "text": "unique"
-          }
-        ],
-        "correctIndex": 4,
-        "correctKey": "E",
-        "correctAnswer": "unique",
-        "explanationTr": "‘Distinctive’ (kendine özgü) ile ‘unique’ eş anlamlıdır; ‘ordinary’ zıt anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q18",
-        "stage": 2,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
-        "type": "context_cloze",
-        "question": "Durian fruit has a strong and ---- smell that many people dislike.",
-        "options": [
-          {
-            "key": "A",
-            "text": "reluctant"
-          },
-          {
-            "key": "B",
-            "text": "distinctive"
-          },
-          {
-            "key": "C",
-            "text": "cognitive"
-          },
-          {
-            "key": "D",
-            "text": "legitimate"
-          },
-          {
-            "key": "E",
-            "text": "adequate"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "distinctive",
-        "explanationTr": "Durian meyvesinin güçlü ve ‘kendine özgü’ (distinctive) bir kokusu var.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q19",
-        "stage": 2,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
-        "type": "context_cloze",
-        "question": "The building's ---- shape makes it one of the city's best-known landmarks.",
-        "options": [
-          {
-            "key": "A",
-            "text": "legitimate"
-          },
-          {
-            "key": "B",
-            "text": "hazardous"
-          },
-          {
-            "key": "C",
-            "text": "distinctive"
-          },
-          {
-            "key": "D",
-            "text": "cognitive"
-          },
-          {
-            "key": "E",
-            "text": "reluctant"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "distinctive",
-        "explanationTr": "Binanın ‘ayırt edici’ (distinctive) şekli onu şehrin simgelerinden biri yapıyor.",
+        "correctAnswer": "encompasses",
+        "explanationTr": "Modern tıp yalnızca tedaviyi değil korumayı da ‘kapsar’ (encompass).",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2016,152 +1910,6 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s2-q21",
-        "stage": 2,
-        "targetWordId": "yds-u013-w09",
-        "targetWord": "permanently",
-        "type": "context_cloze",
-        "question": "Some species have ---- disappeared because of hunting and habitat loss.",
-        "options": [
-          {
-            "key": "A",
-            "text": "conversely"
-          },
-          {
-            "key": "B",
-            "text": "permanently"
-          },
-          {
-            "key": "C",
-            "text": "notably"
-          },
-          {
-            "key": "D",
-            "text": "precisely"
-          },
-          {
-            "key": "E",
-            "text": "relatively"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "permanently",
-        "explanationTr": "Bazı türler avlanma ve yaşam alanı kaybı yüzünden ‘ebediyen’ (permanently) yok oldu.",
-        "recycledWords": [
-          "habitat"
-        ],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q22",
-        "stage": 2,
-        "targetWordId": "yds-u013-w09",
-        "targetWord": "permanently",
-        "type": "context_cloze",
-        "question": "Drivers are reminded that the old bridge is now ---- closed to traffic.",
-        "options": [
-          {
-            "key": "A",
-            "text": "relatively"
-          },
-          {
-            "key": "B",
-            "text": "conversely"
-          },
-          {
-            "key": "C",
-            "text": "permanently"
-          },
-          {
-            "key": "D",
-            "text": "notably"
-          },
-          {
-            "key": "E",
-            "text": "extensively"
-          }
-        ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "permanently",
-        "explanationTr": "“Permanently closed” (kalıcı olarak kapalı) kalıbı kullanılmıştır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q23",
-        "stage": 2,
-        "targetWordId": "yds-u013-w10",
-        "targetWord": "deal with",
-        "type": "synonym_context",
-        "question": "In the sentence 'The government must **deal with** rising unemployment,' the bold phrase can best be replaced by ----.",
-        "options": [
-          {
-            "key": "A",
-            "text": "tackle"
-          },
-          {
-            "key": "B",
-            "text": "measure"
-          },
-          {
-            "key": "C",
-            "text": "ignore"
-          },
-          {
-            "key": "D",
-            "text": "cause"
-          },
-          {
-            "key": "E",
-            "text": "celebrate"
-          }
-        ],
-        "correctIndex": 0,
-        "correctKey": "A",
-        "correctAnswer": "tackle",
-        "explanationTr": "‘Deal with’ (ele almak, üstesinden gelmeye çalışmak) ile ‘tackle’ eş anlamlıdır; ‘ignore’ zıt anlamlıdır.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
-        "id": "yds-u013-s2-q24",
-        "stage": 2,
-        "targetWordId": "yds-u013-w10",
-        "targetWord": "deal with",
-        "type": "context_cloze",
-        "question": "Firefighters are trained to ---- dangerous situations calmly.",
-        "options": [
-          {
-            "key": "A",
-            "text": "stem from"
-          },
-          {
-            "key": "B",
-            "text": "deal with"
-          },
-          {
-            "key": "C",
-            "text": "give up"
-          },
-          {
-            "key": "D",
-            "text": "rule out"
-          },
-          {
-            "key": "E",
-            "text": "break out"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "deal with",
-        "explanationTr": "İtfaiyeciler tehlikeli durumlarla sakin biçimde ‘başa çıkmak’ (deal with) için eğitilir.",
-        "recycledWords": [],
-        "previewWords": []
-      },
-      {
         "id": "yds-u013-s2-q25",
         "stage": 2,
         "targetWordId": "yds-u013-w10",
@@ -2196,117 +1944,261 @@
         "explanationTr": "Çocukların öfkeyle sağlıklı biçimde ‘başa çıkmayı’ (deal with) öğrenmesi gerekir.",
         "recycledWords": [],
         "previewWords": []
-      }
-    ],
-    "test3": [
-      {
-        "id": "yds-u013-s3-q01",
-        "stage": 3,
-        "targetWordId": "yds-u013-w01",
-        "targetWord": "encompass",
-        "type": "exam_mini",
-        "question": "The term 'environment' ---- far more than nature, since it also includes the social and economic conditions in which people live.",
-        "options": [
-          {
-            "key": "A",
-            "text": "inherits"
-          },
-          {
-            "key": "B",
-            "text": "encompasses"
-          },
-          {
-            "key": "C",
-            "text": "persists"
-          },
-          {
-            "key": "D",
-            "text": "prevails"
-          },
-          {
-            "key": "E",
-            "text": "manipulates"
-          }
-        ],
-        "correctIndex": 1,
-        "correctKey": "B",
-        "correctAnswer": "encompasses",
-        "explanationTr": "‘Çevre’ terimi doğadan çok daha fazlasını ‘kapsar’ (encompass); sosyal ve ekonomik koşulları da içerir.",
-        "recycledWords": [],
-        "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q02",
-        "stage": 3,
-        "targetWordId": "yds-u013-w02",
-        "targetWord": "ensure",
-        "type": "exam_mini",
-        "question": "To ---- that the new vaccine is safe, researchers tested it on thousands of volunteers over a period of three years.",
+        "id": "yds-u013-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u013-w06",
+        "targetWord": "consumption",
+        "type": "context_cloze",
+        "question": "Meat ---- has fallen in many European countries as more people become vegetarian.",
         "options": [
           {
             "key": "A",
-            "text": "persist"
+            "text": "counterpart"
           },
           {
             "key": "B",
-            "text": "classify"
+            "text": "outbreak"
           },
           {
             "key": "C",
-            "text": "inherit"
+            "text": "habitat"
           },
           {
             "key": "D",
-            "text": "prevail"
+            "text": "interval"
           },
           {
             "key": "E",
-            "text": "ensure"
+            "text": "consumption"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "ensure",
-        "explanationTr": "Aşının güvenli olduğundan ‘emin olmak’ (ensure) için binlerce gönüllüde üç yıl test edildi.",
+        "correctAnswer": "consumption",
+        "explanationTr": "Daha çok kişi vejetaryen oldukça et ‘tüketimi’ (consumption) azaldı.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q03",
-        "stage": 3,
-        "targetWordId": "yds-u013-w03",
-        "targetWord": "emerge",
-        "type": "exam_mini",
-        "question": "Several important facts ---- during the trial, and as a result the jury found the defendant not guilty.",
+        "id": "yds-u013-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u013-w05",
+        "targetWord": "conservation",
+        "type": "synonym_context",
+        "question": "In the sentence 'The **conservation** of historic buildings is expensive,' the bold word can best be replaced by ----.",
         "options": [
           {
             "key": "A",
-            "text": "emerged"
+            "text": "construction"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "design"
           },
           {
             "key": "C",
-            "text": "encompassed"
+            "text": "sale"
           },
           {
             "key": "D",
-            "text": "classified"
+            "text": "preservation"
           },
           {
             "key": "E",
-            "text": "ensured"
+            "text": "destruction"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "preservation",
+        "explanationTr": "‘Conservation’ (koruma) ile ‘preservation’ eş anlamlıdır; ‘destruction’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u013-w03",
+        "targetWord": "emerge",
+        "type": "synonym_context",
+        "question": "In the sentence 'A clear pattern **emerged** from the survey results,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "appeared"
+          },
+          {
+            "key": "B",
+            "text": "shrank"
+          },
+          {
+            "key": "C",
+            "text": "vanished"
+          },
+          {
+            "key": "D",
+            "text": "suffered"
+          },
+          {
+            "key": "E",
+            "text": "failed"
           }
         ],
         "correctIndex": 0,
         "correctKey": "A",
-        "correctAnswer": "emerged",
-        "explanationTr": "Duruşma sırasında bazı önemli gerçekler ‘ortaya çıktı’ (emerge) ve jüri sanığı suçsuz buldu.",
+        "correctAnswer": "appeared",
+        "explanationTr": "‘Emerge’ (ortaya çıkmak) ile ‘appear’ eş anlamlıdır; ‘vanish’ zıt anlamlıdır.",
         "recycledWords": [],
         "previewWords": []
       },
+      {
+        "id": "yds-u013-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u013-w07",
+        "targetWord": "harmful",
+        "type": "context_cloze",
+        "question": "Scientists are studying whether using mobile phones for many hours a day is ---- to health.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diverse"
+          },
+          {
+            "key": "B",
+            "text": "notable"
+          },
+          {
+            "key": "C",
+            "text": "massive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "harmful"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "harmful",
+        "explanationTr": "Bilim insanları uzun süre telefon kullanmanın sağlığa ‘zararlı’ (harmful) olup olmadığını inceliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
+        "type": "synonym_context",
+        "question": "In the sentence 'Strict rules **ensure** that the food is safe to eat,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "doubt"
+          },
+          {
+            "key": "B",
+            "text": "forget"
+          },
+          {
+            "key": "C",
+            "text": "suggest"
+          },
+          {
+            "key": "D",
+            "text": "guarantee"
+          },
+          {
+            "key": "E",
+            "text": "deny"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "guarantee",
+        "explanationTr": "‘Ensure’ (sağlamak, garanti etmek) ile ‘guarantee’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u013-w04",
+        "targetWord": "diminish",
+        "type": "synonym_context",
+        "question": "In the sentence 'Her enthusiasm for the project never **diminished**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "increased"
+          },
+          {
+            "key": "B",
+            "text": "returned"
+          },
+          {
+            "key": "C",
+            "text": "decreased"
+          },
+          {
+            "key": "D",
+            "text": "began"
+          },
+          {
+            "key": "E",
+            "text": "changed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "decreased",
+        "explanationTr": "‘Diminish’ (azalmak) ile ‘decrease’ eş anlamlıdır; ‘increase’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
+        "type": "context_cloze",
+        "question": "The building's ---- shape makes it one of the city's best-known landmarks.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "distinctive"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "distinctive",
+        "explanationTr": "Binanın ‘ayırt edici’ (distinctive) şekli onu şehrin simgelerinden biri yapıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
       {
         "id": "yds-u013-s3-q04",
         "stage": 3,
@@ -2344,74 +2236,74 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q05",
+        "id": "yds-u013-s3-q08",
         "stage": 3,
-        "targetWordId": "yds-u013-w05",
-        "targetWord": "conservation",
+        "targetWordId": "yds-u013-w08",
+        "targetWord": "distinctive",
         "type": "exam_mini",
-        "question": "Whereas the previous government allowed large-scale logging, the new one has made forest ---- a top priority.",
+        "question": "Although the two languages are closely related, each has ---- features that make it difficult for speakers of the other to understand.",
         "options": [
           {
             "key": "A",
-            "text": "commodity"
+            "text": "adequate"
           },
           {
             "key": "B",
-            "text": "outbreak"
+            "text": "hazardous"
           },
           {
             "key": "C",
-            "text": "conservation"
+            "text": "distinctive"
           },
           {
             "key": "D",
-            "text": "interval"
+            "text": "reluctant"
           },
           {
             "key": "E",
-            "text": "deficit"
+            "text": "legitimate"
           }
         ],
         "correctIndex": 2,
         "correctKey": "C",
-        "correctAnswer": "conservation",
-        "explanationTr": "“Whereas” karşıtlığı: önceki hükümet ağaç kesimine izin verirken yenisi ormanların ‘korunmasını’ (conservation) öncelik yaptı.",
+        "correctAnswer": "distinctive",
+        "explanationTr": "“Although … closely related” karşıtlığı: iki dil yakın akraba olsa da her birinin ‘kendine özgü’ (distinctive) özellikleri var.",
         "recycledWords": [],
         "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q06",
+        "id": "yds-u013-s3-q10",
         "stage": 3,
-        "targetWordId": "yds-u013-w06",
-        "targetWord": "consumption",
+        "targetWordId": "yds-u013-w10",
+        "targetWord": "deal with",
         "type": "exam_mini",
-        "question": "Although the population of the city has remained stable, its water ---- has risen by forty percent because of new hotels and swimming pools.",
+        "question": "Although the city council promised to ---- the problem of air pollution, little has been done in the past five years.",
         "options": [
           {
             "key": "A",
-            "text": "counterpart"
+            "text": "give up"
           },
           {
             "key": "B",
-            "text": "outbreak"
+            "text": "stem from"
           },
           {
             "key": "C",
-            "text": "interval"
+            "text": "rely on"
           },
           {
             "key": "D",
-            "text": "consumption"
+            "text": "break out"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "deal with"
           }
         ],
-        "correctIndex": 3,
-        "correctKey": "D",
-        "correctAnswer": "consumption",
-        "explanationTr": "“Although” karşıtlığı: nüfus sabit kalsa da otel ve havuzlar yüzünden su ‘tüketimi’ (consumption) arttı.",
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "deal with",
+        "explanationTr": "“Although … little has been done” karşıtlığı: belediye hava kirliliği sorununu ‘ele alma’ (deal with) sözü verdi ama pek bir şey yapılmadı.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2452,38 +2344,74 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q08",
+        "id": "yds-u013-s3-q06",
         "stage": 3,
-        "targetWordId": "yds-u013-w08",
-        "targetWord": "distinctive",
+        "targetWordId": "yds-u013-w06",
+        "targetWord": "consumption",
         "type": "exam_mini",
-        "question": "Although the two languages are closely related, each has ---- features that make it difficult for speakers of the other to understand.",
+        "question": "Although the population of the city has remained stable, its water ---- has risen by forty percent because of new hotels and swimming pools.",
         "options": [
           {
             "key": "A",
-            "text": "adequate"
+            "text": "counterpart"
           },
           {
             "key": "B",
-            "text": "hazardous"
+            "text": "outbreak"
           },
           {
             "key": "C",
-            "text": "distinctive"
+            "text": "interval"
           },
           {
             "key": "D",
-            "text": "reluctant"
+            "text": "consumption"
           },
           {
             "key": "E",
-            "text": "legitimate"
+            "text": "habitat"
           }
         ],
-        "correctIndex": 2,
-        "correctKey": "C",
-        "correctAnswer": "distinctive",
-        "explanationTr": "“Although … closely related” karşıtlığı: iki dil yakın akraba olsa da her birinin ‘kendine özgü’ (distinctive) özellikleri var.",
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "consumption",
+        "explanationTr": "“Although” karşıtlığı: nüfus sabit kalsa da otel ve havuzlar yüzünden su ‘tüketimi’ (consumption) arttı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u013-w01",
+        "targetWord": "encompass",
+        "type": "exam_mini",
+        "question": "The term 'environment' ---- far more than nature, since it also includes the social and economic conditions in which people live.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherits"
+          },
+          {
+            "key": "B",
+            "text": "encompasses"
+          },
+          {
+            "key": "C",
+            "text": "persists"
+          },
+          {
+            "key": "D",
+            "text": "prevails"
+          },
+          {
+            "key": "E",
+            "text": "manipulates"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "encompasses",
+        "explanationTr": "‘Çevre’ terimi doğadan çok daha fazlasını ‘kapsar’ (encompass); sosyal ve ekonomik koşulları da içerir.",
         "recycledWords": [],
         "previewWords": []
       },
@@ -2526,38 +2454,110 @@
         "previewWords": []
       },
       {
-        "id": "yds-u013-s3-q10",
+        "id": "yds-u013-s3-q02",
         "stage": 3,
-        "targetWordId": "yds-u013-w10",
-        "targetWord": "deal with",
+        "targetWordId": "yds-u013-w02",
+        "targetWord": "ensure",
         "type": "exam_mini",
-        "question": "Although the city council promised to ---- the problem of air pollution, little has been done in the past five years.",
+        "question": "To ---- that the new vaccine is safe, researchers tested it on thousands of volunteers over a period of three years.",
         "options": [
           {
             "key": "A",
-            "text": "give up"
+            "text": "persist"
           },
           {
             "key": "B",
-            "text": "stem from"
+            "text": "classify"
           },
           {
             "key": "C",
-            "text": "rely on"
+            "text": "inherit"
           },
           {
             "key": "D",
-            "text": "break out"
+            "text": "prevail"
           },
           {
             "key": "E",
-            "text": "deal with"
+            "text": "ensure"
           }
         ],
         "correctIndex": 4,
         "correctKey": "E",
-        "correctAnswer": "deal with",
-        "explanationTr": "“Although … little has been done” karşıtlığı: belediye hava kirliliği sorununu ‘ele alma’ (deal with) sözü verdi ama pek bir şey yapılmadı.",
+        "correctAnswer": "ensure",
+        "explanationTr": "Aşının güvenli olduğundan ‘emin olmak’ (ensure) için binlerce gönüllüde üç yıl test edildi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u013-w05",
+        "targetWord": "conservation",
+        "type": "exam_mini",
+        "question": "Whereas the previous government allowed large-scale logging, the new one has made forest ---- a top priority.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "conservation"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "conservation",
+        "explanationTr": "“Whereas” karşıtlığı: önceki hükümet ağaç kesimine izin verirken yenisi ormanların ‘korunmasını’ (conservation) öncelik yaptı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u013-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u013-w03",
+        "targetWord": "emerge",
+        "type": "exam_mini",
+        "question": "Several important facts ---- during the trial, and as a result the jury found the defendant not guilty.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "encompassed"
+          },
+          {
+            "key": "D",
+            "text": "classified"
+          },
+          {
+            "key": "E",
+            "text": "ensured"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "emerged",
+        "explanationTr": "Duruşma sırasında bazı önemli gerçekler ‘ortaya çıktı’ (emerge) ve jüri sanığı suçsuz buldu.",
         "recycledWords": [],
         "previewWords": []
       }
