@@ -122,6 +122,20 @@ app.whenReady().then(() => {
     if (typeof exam !== 'string' || !Array.isArray(nums)) return { words: {}, sets: {}, units: {}, failed: [], errors: [] };
     return content.units.loadUnits(exam, nums.map(Number).filter(Number.isInteger).slice(0, 200));
   });
+  // Kelime penceresi sözlüğü (soru metinlerindeki kelimeler; WordNet + Lexis). İlk istekte okunur.
+  let gloss = null;
+  ipcMain.handle('content:gloss', () => {
+    if (gloss) return gloss;
+    try {
+      const dir = path.join(__dirname, 'data', 'gloss');
+      const g = JSON.parse(fs.readFileSync(path.join(dir, 'gloss.json'), 'utf8'));
+      gloss = { entries: g.entries || {}, forms: g.forms || {}, license: fs.readFileSync(path.join(dir, 'WORDNET-LICENSE.txt'), 'utf8') };
+    } catch (err) {
+      console.error('[sözlük] okunamadı: ' + err.message);
+      gloss = { entries: {}, forms: {}, license: '' };
+    }
+    return gloss;
+  });
   ipcMain.handle('content:review', (_event, exam, type, index) => {
     if (typeof exam !== 'string' || !['weekly', 'monthly'].includes(type)) return null;
     const r = content.units.loadReview(exam, type, Number(index));

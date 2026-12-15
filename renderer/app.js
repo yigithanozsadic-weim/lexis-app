@@ -23,6 +23,80 @@
   // Soru metni: önce kaçış, sonra **kelime** -> kalın (eş anlam sorularındaki vurgulu kelime).
   const qText = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
+  // ---------- Kelime penceresi (soru metnindeki kelimeler) ----------
+  // Sözlük: data/gloss/gloss.json (Princeton WordNet tanımları + Lexis/özgün Türkçe ve örnekler).
+  // Cevabı ele verebilecek kelimeler (hedef kelimenin kendisi ya da eş/zıt anlamlısı, tanımında doğru şık geçen) işaretlenmez.
+  let GL = null;
+  const glossLemma = (tok) => {
+    if (!GL) return null;
+    const t = tok.toLowerCase();
+    return GL.entries[t] ? t : GL.forms[t] || null;
+  };
+  function answerTerms(q) {
+    const terms = new Set();
+    const add = (x) => {
+      if (!x) return;
+      const t = String(x).toLowerCase().trim();
+      terms.add(t);
+      const l = glossLemma(t);
+      if (l) terms.add(l);
+    };
+    add(q.options[q.answer]);
+    (q.target || []).forEach((id) => { const w = words()[id]; if (w) add(w.word); });
+    return [...terms];
+  }
+  function glossSafe(lemma, terms) {
+    const e = GL.entries[lemma];
+    const has = (txt) => terms.some((t) => new RegExp('\\b' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(txt));
+    if (terms.includes(lemma)) return false;
+    const list = [...(e.syn || []), ...(e.ant || [])].map((x) => x.toLowerCase());
+    if (list.some((x) => terms.includes(x))) return false;
+    return !has(e.def || '') && !has(e.ex || '') && !has(list.join(' | '));
+  }
+  // Aktif test sorusunun metni: sözlükte olan kelimeler üzerine gelinince pencere açan <span> içine alınır.
+  function qTextGloss(s, q) {
+    if (!GL) return qText(s);
+    const terms = answerTerms(q);
+    const plain = (part) => {
+      let out = '';
+      let last = 0;
+      const re = /[A-Za-z]+(?:-[A-Za-z]+)*/g;
+      let m;
+      while ((m = re.exec(part))) {
+        out += esc(part.slice(last, m.index));
+        const l = glossLemma(m[0]);
+        out += l && glossSafe(l, terms) ? `<span class="gw" data-gw="${esc(l)}">${esc(m[0])}</span>` : esc(m[0]);
+        last = m.index + m[0].length;
+      }
+      return out + esc(part.slice(last));
+    };
+    // **vurgulu** kelime eş anlam sorusunun hedefidir: işaretlenmez.
+    return s.split(/(\*\*.+?\*\*)/).map((part) => (/^\*\*.+\*\*$/.test(part) ? `<strong>${esc(part.slice(2, -2))}</strong>` : plain(part))).join('');
+  }
+  let $pop = null;
+  function glossHide() { if ($pop) $pop.classList.remove('open'); }
+  function glossShow(el) {
+    const e = GL && GL.entries[el.dataset.gw];
+    if (!e) return;
+    if (!$pop) { $pop = document.createElement('div'); $pop.className = 'gloss-pop'; $pop.setAttribute('role', 'tooltip'); document.body.appendChild($pop); }
+    const chips = (list, cls) => list.map((x) => `<span class="gp-chip ${cls}">${esc(x)}</span>`).join('');
+    $pop.innerHTML = `
+      <div class="gp-head"><b>${esc(el.dataset.gw)}</b>${e.pos ? `<span class="gp-pos">${esc(e.pos)}</span>` : ''}</div>
+      ${e.tr ? `<div class="gp-tr">${esc(e.tr)}</div>` : ''}
+      <div class="gp-sec"><span class="gp-label">İngilizce anlam</span><p>${esc(e.def)}</p></div>
+      ${e.ex ? `<div class="gp-sec"><span class="gp-label">Örnek</span><p class="gp-ex">${esc(e.ex)}</p></div>` : ''}
+      ${e.syn && e.syn.length ? `<div class="gp-sec"><span class="gp-label">Eş anlamlılar</span><div class="gp-chips">${chips(e.syn, 'syn')}</div></div>` : ''}
+      ${e.ant && e.ant.length ? `<div class="gp-sec"><span class="gp-label">Zıt anlamlılar</span><div class="gp-chips">${chips(e.ant, 'ant')}</div></div>` : ''}`;
+    const r = el.getBoundingClientRect();
+    const W = 300;
+    const H = $pop.offsetHeight || 300;
+    const left = Math.max(12, Math.min(r.left + r.width / 2 - W / 2, window.innerWidth - W - 12));
+    const below = r.bottom + 10 + H < window.innerHeight;
+    $pop.style.left = left + 'px';
+    $pop.style.top = (below ? r.bottom + 10 : Math.max(12, r.top - 10 - H)) + 'px';
+    $pop.classList.add('open');
+  }
+
   function save() {
     window.lexis.saveProgress(S.progress);
   }
@@ -659,7 +733,7 @@
               <div class="q-meta-r"><span class="muted">Soru ${t.current + 1} / ${t.ids.length}</span>
                 <button class="btn btn-sm hint-btn ${hintOpen ? 'open' : ''}" data-action="hint" ${hintOpen ? 'disabled' : ''} title="İpucu (H)">${icon('bulb')}${hintOpen ? 'İpucu açık' : 'İpucu'}</button></div></div>
             <div class="q-body">
-            <div class="q-text">${qText(q.text)}</div>
+            <div class="q-text">${qTextGloss(q.text, q)}</div>
             ${hintOpen ? `<div class="hint-box">${icon('bulb')}<div><b>İpucu</b>${esc(hintFor(q))}</div></div>` : ''}
             <div class="options">
               ${L.map((letter) => `
@@ -1082,6 +1156,8 @@
           <button class="btn btn-danger-soft" data-action="reset-progress">Sıfırla</button></div>
         <div class="settings-row"><div><h3>Lisans</h3><p>${lic ? `Aktif · ${esc(lic.keyHint)} · ${new Date(lic.activatedAt).toLocaleDateString('tr-TR')}` : '—'}</p></div>
           <span class="badge">Sürüm ${esc(S.version)}</span></div>
+        <div class="settings-row settings-col"><div><h3>Sözlük verisi</h3><p>Testlerde kelimelerin üzerine gelince açılan penceredeki İngilizce tanımlar Princeton WordNet 3.1'den alınmıştır. Türkçe karşılıklar ve örnek cümleler Lexis'e aittir.</p></div>
+          ${GL && GL.license ? `<details class="license"><summary>WordNet lisansını göster</summary><pre>${esc(GL.license)}</pre></details>` : ''}</div>
       </div>`;
   }
 
@@ -1096,6 +1172,7 @@
   }
 
   function render(scrollTop) {
+    glossHide();
     applyAnim(scrollTop);
     if (!S.license) { $app.innerHTML = viewActivation(); bindActivation(); return; }
     if (!S.progress.exam) { $app.innerHTML = viewExamSelect(); return; }
@@ -1231,6 +1308,16 @@
     )
   };
 
+  $app.addEventListener('mouseover', (e) => {
+    const el = e.target.closest && e.target.closest('.gw');
+    if (el) glossShow(el);
+  });
+  $app.addEventListener('mouseout', (e) => {
+    if (e.target.closest && e.target.closest('.gw') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.gw') === e.target.closest('.gw'))) glossHide();
+  });
+  window.addEventListener('scroll', glossHide, true);
+  window.addEventListener('resize', glossHide);
+
   $app.addEventListener('click', (e) => {
     const el = e.target.closest('[data-action]');
     if (!el || el.disabled) return;
@@ -1269,6 +1356,13 @@
     // Tek çizim: açılış animasyonu ikinci bir render ile yarıda kesilmesin.
     if (S.license && S.progress.exam) refresh(true).catch(() => render(true));
     else render(true);
+    // Sözlük arka planda yüklenir; o sırada bir test açıksa kelimeler işaretlensin diye yeniden çizilir.
+    if (window.lexis.loadGloss) {
+      window.lexis.loadGloss().then((g) => {
+        GL = g && g.entries ? g : null;
+        if (GL && activeTest()) render(false);
+      }).catch(() => {});
+    }
 
     window.lexis.onUpdate(applyUpdateState);
     window.lexis.getUpdate().then((u) => {

@@ -1,0 +1,2827 @@
+{
+ "abandoned": {
+  "tr": "terk edilmiş, sahipsiz",
+  "ex": "The abandoned factory was turned into a museum."
+ },
+ "abroad": {
+  "tr": "yurt dışında, yurt dışına",
+  "ex": "She plans to study abroad next year."
+ },
+ "abrupt": {
+  "tr": "ani, beklenmedik, sert",
+  "ex": "The meeting came to an abrupt end."
+ },
+ "absorb": {
+  "tr": "emmek, içine çekmek",
+  "ex": "A sponge absorbs water quickly.",
+  "sense": "v4"
+ },
+ "absorption": {
+  "tr": "emilme, soğurma",
+  "ex": "Vitamin D helps the absorption of calcium."
+ },
+ "accident": {
+  "tr": "kaza",
+  "ex": "Nobody was hurt in the accident."
+ },
+ "accuracy": {
+  "tr": "doğruluk, kesinlik",
+  "ex": "The accuracy of the new test is very high."
+ },
+ "accused": {
+  "tr": "sanık",
+  "ex": "The accused denied all the charges."
+ },
+ "across": null,
+ "act": {
+  "tr": "harekete geçmek, davranmak",
+  "ex": "The government must act quickly to stop the crisis."
+ },
+ "action": {
+  "tr": "eylem, hareket, önlem",
+  "ex": "We need action, not more promises."
+ },
+ "activity": {
+  "tr": "etkinlik, faaliyet",
+  "ex": "Physical activity is good for the heart."
+ },
+ "acute": {
+  "tr": "akut, ani ve şiddetli",
+  "ex": "He was taken to hospital with acute pain."
+ },
+ "adaptation": {
+  "tr": "uyum, uyum sağlama",
+  "ex": "Adaptation to a new climate takes time.",
+  "sense": "n2"
+ },
+ "adjustment": {
+  "tr": "uyum, ayarlama",
+  "ex": "Moving to a new country requires some adjustment."
+ },
+ "administer": {
+  "tr": "yönetmek, idare etmek",
+  "ex": "A small team administers the fund."
+ },
+ "administration": {
+  "tr": "yönetim, idare",
+  "ex": "The administration of the school is very efficient."
+ },
+ "admit": {
+  "tr": "kabul etmek, itiraf etmek",
+  "ex": "He admitted that he had been wrong."
+ },
+ "adolescence": {
+  "tr": "ergenlik",
+  "ex": "Adolescence can be a difficult time for many people."
+ },
+ "adolescent": {
+  "tr": "ergen, genç",
+  "ex": "Adolescents need more sleep than adults."
+ },
+ "adoption": {
+  "tr": "benimseme, kabul",
+  "ex": "The adoption of the new law took two years."
+ },
+ "advance": {
+  "tr": "ilerlemek",
+  "ex": "The army advanced towards the capital."
+ },
+ "advertisement": {
+  "tr": "reklam, ilan",
+  "ex": "I saw an advertisement for the job online."
+ },
+ "advertising": {
+  "tr": "reklamcılık, reklam",
+  "ex": "Companies spend billions on advertising."
+ },
+ "advise": {
+  "tr": "tavsiye etmek, öğüt vermek",
+  "ex": "Doctors advise patients to walk every day."
+ },
+ "affected": {
+  "tr": "etkilenmiş",
+  "ex": "Aid was sent to the affected areas."
+ },
+ "afford": {
+  "tr": "(parası, zamanı) yetmek, karşılayabilmek",
+  "ex": "Many families cannot afford a new car."
+ },
+ "affordable": {
+  "tr": "uygun fiyatlı, karşılanabilir",
+  "ex": "The city needs more affordable housing."
+ },
+ "agency": {
+  "tr": "kurum, ajans, daire",
+  "ex": "The agency is responsible for food safety."
+ },
+ "aggressive": {
+  "tr": "saldırgan; atak, iddialı",
+  "ex": "The company has an aggressive marketing plan."
+ },
+ "agricultural": {
+  "tr": "tarımsal",
+  "ex": "Most of the land is used for agricultural purposes."
+ },
+ "agriculture": {
+  "tr": "tarım",
+  "ex": "Agriculture employs half of the population."
+ },
+ "aid": {
+  "tr": "yardım, destek",
+  "ex": "The village depends on foreign aid."
+ },
+ "aim": {
+  "tr": "hedeflemek, nişan almak",
+  "ex": "The project aims to reduce air pollution."
+ },
+ "allegation": {
+  "tr": "iddia, suçlama",
+  "ex": "He denied the allegations of fraud."
+ },
+ "alliance": {
+  "tr": "ittifak, birlik",
+  "ex": "The two countries formed an alliance."
+ },
+ "alone": null,
+ "alongside": null,
+ "altogether": null,
+ "anger": {
+  "tr": "öfke",
+  "ex": "She could not hide her anger."
+ },
+ "annual": {
+  "tr": "yıllık",
+  "ex": "The festival is an annual event."
+ },
+ "anxiety": {
+  "tr": "kaygı, endişe",
+  "ex": "Exams cause anxiety for many students."
+ },
+ "appear": {
+  "tr": "görünmek, ortaya çıkmak",
+  "ex": "The problem appears to be serious."
+ },
+ "apply": {
+  "tr": "uygulamak; başvurmak",
+  "ex": "The same rules apply to everyone."
+ },
+ "approval": {
+  "tr": "onay",
+  "ex": "The plan needs the approval of the council."
+ },
+ "arbitrary": {
+  "tr": "keyfi, gelişigüzel",
+  "ex": "The decision seemed completely arbitrary."
+ },
+ "argue": {
+  "tr": "tartışmak; savunmak, ileri sürmek",
+  "ex": "Some experts argue that the tax is unfair."
+ },
+ "argument": {
+  "tr": "argüman, gerekçe; tartışma",
+  "ex": "Her argument was clear and convincing."
+ },
+ "arid": {
+  "tr": "kurak, çorak",
+  "ex": "Few plants grow in arid regions."
+ },
+ "around": null,
+ "arrival": {
+  "tr": "varış, geliş",
+  "ex": "The arrival of the train was delayed."
+ },
+ "art": {
+  "tr": "sanat",
+  "ex": "The museum has a large collection of modern art."
+ },
+ "artificial": {
+  "tr": "yapay",
+  "ex": "The drink contains no artificial colours."
+ },
+ "ash": {
+  "tr": "kül",
+  "ex": "The volcano covered the town in ash."
+ },
+ "attractive": {
+  "tr": "çekici, cazip",
+  "ex": "The city is an attractive place to live."
+ },
+ "authentic": {
+  "tr": "gerçek, otantik, sahici",
+  "ex": "The restaurant serves authentic Italian food."
+ },
+ "author": {
+  "tr": "yazar",
+  "ex": "The author signed copies of her new book."
+ },
+ "authority": {
+  "tr": "yetki, otorite",
+  "ex": "Only the manager has the authority to approve this."
+ },
+ "autonomy": {
+  "tr": "özerklik",
+  "ex": "The region wants more autonomy."
+ },
+ "awareness": {
+  "tr": "farkındalık, bilinç",
+  "ex": "The campaign aims to raise awareness of cancer."
+ },
+ "background": {
+  "tr": "geçmiş, arka plan",
+  "ex": "She has a background in engineering."
+ },
+ "backing": {
+  "tr": "destek",
+  "ex": "The project has the backing of the government."
+ },
+ "ban": {
+  "tr": "yasaklamak",
+  "ex": "The city banned cars from the centre."
+ },
+ "barrier": {
+  "tr": "engel, bariyer",
+  "ex": "Language can be a barrier to finding work."
+ },
+ "basin": {
+  "tr": "havza; leğen",
+  "ex": "The river basin is home to many birds."
+ },
+ "battle": {
+  "tr": "savaş, muharebe",
+  "ex": "Thousands died in the battle."
+ },
+ "beam": {
+  "tr": "ışın, huzme",
+  "ex": "A beam of light came through the window."
+ },
+ "bear": {
+  "tr": "katlanmak, dayanmak",
+  "ex": "She could not bear the noise any longer.",
+  "sense": "v3"
+ },
+ "beneath": null,
+ "beyond": null,
+ "bill": {
+  "tr": "yasa tasarısı; fatura",
+  "ex": "Parliament will vote on the bill next week."
+ },
+ "birth": {
+  "tr": "doğum",
+  "ex": "The baby weighed three kilos at birth."
+ },
+ "bit": null,
+ "blanket": {
+  "tr": "battaniye",
+  "ex": "She put a blanket over the sleeping child."
+ },
+ "block": {
+  "tr": "blok, kütle",
+  "ex": "The wall is made of stone blocks."
+ },
+ "board": {
+  "tr": "kurul, yönetim kurulu",
+  "ex": "The board approved the new budget."
+ },
+ "bold": {
+  "tr": "cesur, gözü pek",
+  "ex": "It was a bold decision to leave her job."
+ },
+ "book": null,
+ "boom": {
+  "tr": "patlama (ekonomik), hızlı büyüme",
+  "ex": "The country enjoyed an economic boom.",
+  "sense": "n2"
+ },
+ "border": {
+  "tr": "sınır",
+  "ex": "They crossed the border at night."
+ },
+ "brain": {
+  "tr": "beyin",
+  "ex": "The brain uses a lot of energy."
+ },
+ "breathe": {
+  "tr": "nefes almak",
+  "ex": "It is hard to breathe in polluted air."
+ },
+ "bridge": {
+  "tr": "köprü",
+  "ex": "A new bridge will connect the two towns."
+ },
+ "brief": {
+  "tr": "kısa, kısa süreli",
+  "ex": "He made a brief visit to the factory."
+ },
+ "bright": {
+  "tr": "parlak",
+  "ex": "The room was bright and sunny."
+ },
+ "brisk": {
+  "tr": "canlı, tempolu, hızlı",
+  "ex": "We went for a brisk walk after lunch."
+ },
+ "broad": {
+  "tr": "geniş",
+  "ex": "The river is broad and slow here."
+ },
+ "broadly": {
+  "tr": "genel olarak, kabaca",
+  "ex": "The two plans are broadly similar."
+ },
+ "burden": {
+  "tr": "yük, külfet",
+  "ex": "Rising prices are a burden on poor families."
+ },
+ "bureaucracy": {
+  "tr": "bürokrasi",
+  "ex": "Too much bureaucracy slows down small businesses."
+ },
+ "burn": {
+  "tr": "yakmak, yanmak",
+  "ex": "Farmers burn the dry grass every spring."
+ },
+ "campaign": {
+  "tr": "seçim kampanyası, kampanya",
+  "ex": "She spent millions on her election campaign."
+ },
+ "canopy": {
+  "tr": "örtü, tente; (orman) taç örtüsü",
+  "ex": "The tall trees form a thick canopy.",
+  "sense": "n3"
+ },
+ "canvas": {
+  "tr": "kanvas, tuval bezi",
+  "ex": "The tent is made of canvas."
+ },
+ "capacity": {
+  "tr": "kapasite, güç",
+  "ex": "The stadium has a capacity of fifty thousand."
+ },
+ "capture": {
+  "tr": "yansıtmak, ifade etmek; yakalamak",
+  "ex": "The photo captures the beauty of the coast."
+ },
+ "carefully": {
+  "tr": "dikkatlice",
+  "ex": "Read the instructions carefully."
+ },
+ "carpet": {
+  "tr": "halı",
+  "ex": "The cat slept on the carpet."
+ },
+ "case": {
+  "tr": "vaka, durum",
+  "ex": "There were ten new cases of the disease."
+ },
+ "caution": {
+  "tr": "dikkat, ihtiyat, temkin",
+  "ex": "Drivers should use caution in fog."
+ },
+ "ceiling": {
+  "tr": "tavan",
+  "ex": "Water was dripping from the ceiling."
+ },
+ "celebrate": {
+  "tr": "kutlamak",
+  "ex": "They celebrated their victory all night."
+ },
+ "celebrity": {
+  "tr": "ünlü kişi",
+  "ex": "The event was full of celebrities."
+ },
+ "celestial": {
+  "tr": "göksel, gökyüzüyle ilgili",
+  "ex": "Stars and planets are celestial bodies."
+ },
+ "census": {
+  "tr": "nüfus sayımı",
+  "ex": "The census takes place every ten years."
+ },
+ "central": {
+  "tr": "temel, merkezi",
+  "ex": "Education is central to the plan."
+ },
+ "cereal": {
+  "tr": "tahıl",
+  "ex": "Wheat and rice are the most important cereals."
+ },
+ "certain": null,
+ "challenging": {
+  "tr": "zorlayıcı, zorlu",
+  "ex": "Teaching young children is a challenging job."
+ },
+ "chapter": {
+  "tr": "bölüm",
+  "ex": "The first chapter describes the author's childhood."
+ },
+ "charge": {
+  "tr": "suçlamak, itham etmek",
+  "ex": "He was charged with theft.",
+  "sense": "v2"
+ },
+ "charity": {
+  "tr": "hayır kurumu, yardım derneği",
+  "ex": "The charity helps homeless people."
+ },
+ "check": {
+  "tr": "kontrol etmek",
+  "ex": "Please check your answers before you finish."
+ },
+ "choice": {
+  "tr": "seçim, tercih",
+  "ex": "Coffee was the popular choice at breakfast."
+ },
+ "circuit": {
+  "tr": "devre",
+  "ex": "The circuit was broken by the storm."
+ },
+ "civic": {
+  "tr": "kentsel, yurttaşlıkla ilgili",
+  "ex": "Voting is a civic duty."
+ },
+ "claim": {
+  "tr": "hak talebi, iddia",
+  "ex": "The company rejected his insurance claim."
+ },
+ "clarity": {
+  "tr": "açıklık, netlik",
+  "ex": "The report lacks clarity."
+ },
+ "class": {
+  "tr": "sınıf, grup, kategori",
+  "ex": "This class of drugs is very effective."
+ },
+ "client": {
+  "tr": "müşteri, danışan",
+  "ex": "The lawyer met her client in prison."
+ },
+ "climate": {
+  "tr": "iklim",
+  "ex": "The climate here is hot and dry."
+ },
+ "coastal": {
+  "tr": "kıyı, sahil",
+  "ex": "Coastal towns are at risk from rising seas."
+ },
+ "collapse": {
+  "tr": "çöküş, çökme",
+  "ex": "The collapse of the bank shocked investors."
+ },
+ "collection": {
+  "tr": "koleksiyon, derleme",
+  "ex": "She has a large collection of old coins."
+ },
+ "colonial": null,
+ "colour": {
+  "tr": "renkli",
+  "ex": "The book has many colour photographs."
+ },
+ "combination": {
+  "tr": "birleşim, kombinasyon",
+  "ex": "A combination of factors caused the crisis."
+ },
+ "comet": {
+  "tr": "kuyruklu yıldız",
+  "ex": "The comet can be seen without a telescope."
+ },
+ "comfortable": {
+  "tr": "rahat, konforlu",
+  "ex": "The hotel rooms are clean and comfortable."
+ },
+ "command": {
+  "tr": "emir, komut",
+  "ex": "The soldiers waited for the command to attack."
+ },
+ "commercial": {
+  "tr": "ticari",
+  "ex": "The area is used for commercial purposes."
+ },
+ "commit": {
+  "tr": "(suç) işlemek",
+  "ex": "He committed the crime alone."
+ },
+ "commitment": {
+  "tr": "bağlılık, kararlılık",
+  "ex": "Her commitment to the project impressed everyone."
+ },
+ "community": {
+  "tr": "topluluk, toplum",
+  "ex": "The local community opposed the new airport."
+ },
+ "complaint": {
+  "tr": "şikâyet",
+  "ex": "The hotel received many complaints about the noise.",
+  "sense": "n3"
+ },
+ "complete": {
+  "tr": "tam, eksiksiz, bütün",
+  "ex": "The room was in complete silence.",
+  "sense": "a1"
+ },
+ "complex": {
+  "tr": "kompleks, yapı topluluğu",
+  "ex": "The sports complex has three pools.",
+  "sense": "n4"
+ },
+ "comprehensive": {
+  "tr": "kapsamlı",
+  "ex": "The report gives a comprehensive review of the problem."
+ },
+ "conceal": {
+  "tr": "gizlemek, saklamak",
+  "ex": "He tried to conceal the truth from his family."
+ },
+ "concentration": {
+  "tr": "yoğunluk, derişim",
+  "ex": "The concentration of salt in the water is high."
+ },
+ "concrete": {
+  "tr": "beton",
+  "ex": "The house is built of concrete."
+ },
+ "confidence": {
+  "tr": "güven, özgüven",
+  "ex": "She answered the questions with confidence."
+ },
+ "confirm": {
+  "tr": "doğrulamak, teyit etmek",
+  "ex": "New data confirm the earlier results."
+ },
+ "conflict": {
+  "tr": "çatışma, anlaşmazlık",
+  "ex": "The conflict lasted for ten years."
+ },
+ "confused": {
+  "tr": "kafası karışık, şaşkın",
+  "ex": "I was confused by the instructions."
+ },
+ "congestion": {
+  "tr": "(trafik) sıkışıklık, tıkanıklık",
+  "ex": "Traffic congestion is worse in the morning.",
+  "sense": "n2"
+ },
+ "consecutive": {
+  "tr": "art arda, ardışık",
+  "ex": "It rained for five consecutive days."
+ },
+ "consider": {
+  "tr": "saymak, kabul etmek; düşünmek",
+  "ex": "He is considered the best player in the team."
+ },
+ "considerable": {
+  "tr": "önemli ölçüde, hatırı sayılır",
+  "ex": "The repairs cost a considerable amount of money."
+ },
+ "constant": {
+  "tr": "sabit, değişmeyen; sürekli",
+  "ex": "The room is kept at a constant temperature."
+ },
+ "constantly": {
+  "tr": "sürekli, devamlı",
+  "ex": "Prices are constantly changing."
+ },
+ "construct": {
+  "tr": "inşa etmek, kurmak",
+  "ex": "They constructed a wall around the city."
+ },
+ "consultation": {
+  "tr": "danışma, görüşme",
+  "ex": "The plan was changed after public consultation."
+ },
+ "consumer": {
+  "tr": "tüketici",
+  "ex": "Consumers are spending less this year."
+ },
+ "contagious": {
+  "tr": "bulaşıcı",
+  "ex": "The disease is highly contagious."
+ },
+ "container": {
+  "tr": "kap, konteyner",
+  "ex": "Keep the food in a closed container."
+ },
+ "contamination": {
+  "tr": "kirlenme, bulaşma",
+  "ex": "Contamination of the water made many people ill."
+ },
+ "contemporary": {
+  "tr": "çağdaş",
+  "ex": "The gallery shows contemporary art."
+ },
+ "continent": {
+  "tr": "kıta",
+  "ex": "Africa is the second largest continent."
+ },
+ "contract": {
+  "tr": "sözleşme",
+  "ex": "Both sides signed the contract.",
+  "sense": "n1"
+ },
+ "convenient": {
+  "tr": "uygun, elverişli",
+  "ex": "Is Monday a convenient time for you?"
+ },
+ "convention": {
+  "tr": "kongre, toplantı",
+  "ex": "The party held its annual convention in May."
+ },
+ "cool": {
+  "tr": "soğutmak",
+  "ex": "Let the cake cool before you cut it."
+ },
+ "cooling": {
+  "tr": "soğuma, serinleme",
+  "ex": "The cooling of the ocean affects fish."
+ },
+ "cooperation": {
+  "tr": "işbirliği",
+  "ex": "The project depends on international cooperation."
+ },
+ "coordinate": {
+  "tr": "koordine etmek, düzenlemek",
+  "ex": "She coordinates the work of three teams."
+ },
+ "coordination": {
+  "tr": "koordinasyon, eşgüdüm",
+  "ex": "The rescue needed close coordination between teams.",
+  "sense": "n2"
+ },
+ "copper": {
+  "tr": "bakır",
+  "ex": "Copper is used in electrical wires."
+ },
+ "correlate": {
+  "tr": "ilişkili olmak, bağlantılı olmak",
+  "ex": "Income correlates with level of education."
+ },
+ "correspondence": {
+  "tr": "yazışma",
+  "ex": "The museum keeps the writer's correspondence."
+ },
+ "corruption": {
+  "tr": "yolsuzluk, rüşvet",
+  "ex": "The minister resigned after a corruption scandal."
+ },
+ "costly": {
+  "tr": "pahalı; bedeli ağır",
+  "ex": "The mistake proved costly for the company."
+ },
+ "countless": {
+  "tr": "sayısız",
+  "ex": "The film has been shown countless times."
+ },
+ "couple": {
+  "tr": "çift",
+  "ex": "The couple married last summer."
+ },
+ "crack": {
+  "tr": "çatlak",
+  "ex": "There is a crack in the window.",
+  "sense": "n2"
+ },
+ "craft": {
+  "tr": "zanaat, el sanatı",
+  "ex": "Pottery is an ancient craft."
+ },
+ "credibility": {
+  "tr": "güvenilirlik, inandırıcılık",
+  "ex": "The scandal damaged the newspaper's credibility."
+ },
+ "credit": {
+  "tr": "takdir, itibar",
+  "ex": "She deserves credit for her hard work."
+ },
+ "crew": {
+  "tr": "mürettebat, ekip",
+  "ex": "The ship's crew were all rescued."
+ },
+ "crime": {
+  "tr": "suç",
+  "ex": "Crime has fallen in the city centre."
+ },
+ "crisis": {
+  "tr": "kriz, bunalım",
+  "ex": "The country is facing an economic crisis."
+ },
+ "critical": {
+  "tr": "eleştirel",
+  "ex": "The report is highly critical of the police."
+ },
+ "criticize": {
+  "tr": "eleştirmek",
+  "ex": "The plan was criticized by local people."
+ },
+ "crop": {
+  "tr": "ürün, mahsul",
+  "ex": "Farmers expect a good crop this year."
+ },
+ "crowd": {
+  "tr": "kalabalık",
+  "ex": "A large crowd gathered in the square.",
+  "sense": "n1"
+ },
+ "crowded": {
+  "tr": "kalabalık",
+  "ex": "The bus was so crowded that I had to stand."
+ },
+ "crust": {
+  "tr": "yer kabuğu",
+  "ex": "Earthquakes start in the Earth's crust."
+ },
+ "cultivation": {
+  "tr": "tarım, ekip biçme",
+  "ex": "The land is used for the cultivation of rice.",
+  "sense": "n2"
+ },
+ "culture": {
+  "tr": "kültür",
+  "ex": "Food is an important part of every culture."
+ },
+ "cup": null,
+ "cure": {
+  "tr": "iyileştirmek, tedavi etmek",
+  "ex": "The new drug may cure the disease."
+ },
+ "curiosity": {
+  "tr": "merak",
+  "ex": "Children are full of curiosity."
+ },
+ "curriculum": {
+  "tr": "müfredat, öğretim programı",
+  "ex": "Coding is now part of the school curriculum."
+ },
+ "cycle": {
+  "tr": "döngü, devir",
+  "ex": "The economy goes through cycles of growth."
+ },
+ "daily": {
+  "tr": "günlük, her gün",
+  "ex": "The museum is open daily."
+ },
+ "dam": {
+  "tr": "baraj, set",
+  "ex": "The dam provides electricity for the region."
+ },
+ "danger": {
+  "tr": "tehlike",
+  "ex": "The building is in danger of collapse."
+ },
+ "date": null,
+ "decade": {
+  "tr": "on yıl",
+  "ex": "Prices have doubled in the last decade."
+ },
+ "decision": {
+  "tr": "karar",
+  "ex": "It was a difficult decision to make."
+ },
+ "decisive": {
+  "tr": "belirleyici, kesin",
+  "ex": "The final match was decisive."
+ },
+ "defer": {
+  "tr": "ertelemek",
+  "ex": "The decision was deferred until next month."
+ },
+ "definition": {
+  "tr": "tanım",
+  "ex": "Look up the definition of the word."
+ },
+ "deforestation": {
+  "tr": "ormansızlaşma",
+  "ex": "Deforestation destroys the homes of many animals."
+ },
+ "degree": {
+  "tr": "derece, ölçü",
+  "ex": "There is a high degree of risk."
+ },
+ "delay": {
+  "tr": "gecikme",
+  "ex": "The train arrived after a long delay.",
+  "sense": "n1"
+ },
+ "delegate": {
+  "tr": "(yetki, görev) devretmek",
+  "ex": "Good managers delegate work to their staff."
+ },
+ "demand": {
+  "tr": "talep, istek",
+  "ex": "Workers repeated their demand for higher pay."
+ },
+ "demonstrate": {
+  "tr": "göstermek, sergilemek",
+  "ex": "The engineer demonstrated the new machine."
+ },
+ "demonstration": {
+  "tr": "gösteri, tanıtım",
+  "ex": "She gave a demonstration of the software."
+ },
+ "dense": {
+  "tr": "yoğun, sık",
+  "ex": "The plane flew through dense cloud."
+ },
+ "densely": {
+  "tr": "yoğun biçimde, sık",
+  "ex": "The city is densely populated.",
+  "sense": "a2"
+ },
+ "deny": {
+  "tr": "reddetmek, inkâr etmek",
+  "ex": "The minister denied the reports."
+ },
+ "department": {
+  "tr": "bölüm, departman",
+  "ex": "She works in the sales department."
+ },
+ "deplete": {
+  "tr": "tüketmek, azaltmak",
+  "ex": "Overfishing has depleted fish stocks."
+ },
+ "depleted": {
+  "tr": "tükenmiş, azalmış",
+  "ex": "Water supplies are badly depleted."
+ },
+ "depletion": {
+  "tr": "tükenme, azalma",
+  "ex": "The depletion of the ozone layer is a global concern."
+ },
+ "deploy": {
+  "tr": "konuşlandırmak",
+  "ex": "More troops were deployed to the border."
+ },
+ "deposit": {
+  "tr": "tortu, yatak (maden)",
+  "ex": "Large gold deposits were found in the hills.",
+  "sense": "n2"
+ },
+ "deputy": {
+  "tr": "vekil, yardımcı",
+  "ex": "The deputy took control while the sheriff was away."
+ },
+ "desert": {
+  "tr": "çöl",
+  "ex": "Few plants can survive in the desert.",
+  "sense": "n1"
+ },
+ "despite": null,
+ "destination": {
+  "tr": "varış yeri, hedef",
+  "ex": "Paris is a popular tourist destination."
+ },
+ "destruction": {
+  "tr": "yıkım, tahribat",
+  "ex": "The war caused great destruction."
+ },
+ "determine": {
+  "tr": "belirlemek, saptamak",
+  "ex": "Tests will determine the cause of the fire."
+ },
+ "determined": {
+  "tr": "kararlı, azimli",
+  "ex": "She was determined to win."
+ },
+ "devastating": {
+  "tr": "yıkıcı, çok tahrip edici",
+  "ex": "The fire had a devastating effect on the forest.",
+  "sense": "a2"
+ },
+ "developed": {
+  "tr": "gelişmiş",
+  "ex": "Developed countries produce more waste."
+ },
+ "developing": null,
+ "differ": {
+  "tr": "farklı olmak",
+  "ex": "Customs differ from country to country."
+ },
+ "direct": {
+  "tr": "doğrudan, dolaysız",
+  "ex": "There is a direct link between diet and health.",
+  "sense": "a2"
+ },
+ "director": {
+  "tr": "müdür, yönetici",
+  "ex": "The director of the company resigned."
+ },
+ "disability": {
+  "tr": "engellilik",
+  "ex": "The building is accessible to people with disabilities."
+ },
+ "disclose": {
+  "tr": "açıklamak, ifşa etmek",
+  "ex": "The company refused to disclose its profits."
+ },
+ "discovery": {
+  "tr": "keşif, buluş",
+  "ex": "The discovery of oil changed the country."
+ },
+ "discrimination": {
+  "tr": "ayrımcılık",
+  "ex": "Discrimination against women is illegal."
+ },
+ "displace": {
+  "tr": "yerinden etmek",
+  "ex": "The war displaced millions of people."
+ },
+ "disposal": {
+  "tr": "atma, bertaraf etme",
+  "ex": "The safe disposal of waste is expensive.",
+  "sense": "n3"
+ },
+ "dispute": {
+  "tr": "anlaşmazlık, uyuşmazlık",
+  "ex": "The two firms settled their dispute out of court.",
+  "sense": "n1"
+ },
+ "disrupt": {
+  "tr": "kesintiye uğratmak, bozmak",
+  "ex": "The strike disrupted train services."
+ },
+ "disruption": {
+  "tr": "kesinti, aksama",
+  "ex": "The storm caused severe disruption to flights."
+ },
+ "distance": {
+  "tr": "uzaklık, mesafe",
+  "ex": "The distance between the two cities is 200 km."
+ },
+ "distant": {
+  "tr": "uzak",
+  "ex": "We could hear distant thunder."
+ },
+ "distort": {
+  "tr": "çarpıtmak, bozmak",
+  "ex": "The newspaper distorted his words."
+ },
+ "distribute": {
+  "tr": "dağıtmak",
+  "ex": "Volunteers distributed food to the families."
+ },
+ "district": {
+  "tr": "bölge, ilçe",
+  "ex": "She lives in a quiet district of the city."
+ },
+ "disturb": {
+  "tr": "rahatsız etmek",
+  "ex": "Please do not disturb the sleeping baby.",
+  "sense": "v4"
+ },
+ "diversity": {
+  "tr": "çeşitlilik",
+  "ex": "The city is famous for its cultural diversity."
+ },
+ "document": {
+  "tr": "belge",
+  "ex": "Please sign the document."
+ },
+ "domestic": {
+  "tr": "yurt içi, iç",
+  "ex": "Domestic flights are cheaper this year."
+ },
+ "dominant": {
+  "tr": "baskın, hâkim",
+  "ex": "One company is dominant in the market."
+ },
+ "don": null,
+ "donor": {
+  "tr": "bağışçı, bağış yapan",
+  "ex": "An anonymous donor gave the hospital a million dollars."
+ },
+ "dose": {
+  "tr": "doz",
+  "ex": "Take one dose of the medicine every morning."
+ },
+ "double": {
+  "tr": "iki katına çıkarmak",
+  "ex": "The company doubled its profits this year."
+ },
+ "doubt": {
+  "tr": "şüphe, kuşku",
+  "ex": "There is no doubt that he is guilty."
+ },
+ "draft": {
+  "tr": "taslak",
+  "ex": "She sent me the first draft of her report.",
+  "sense": "n3"
+ },
+ "drug": {
+  "tr": "ilaç; uyuşturucu",
+  "ex": "The new drug reduces blood pressure."
+ },
+ "due": null,
+ "early": null,
+ "earn": {
+  "tr": "kazanmak",
+  "ex": "She earns a good salary as a nurse."
+ },
+ "earthquake": {
+  "tr": "deprem",
+  "ex": "The earthquake destroyed hundreds of homes."
+ },
+ "echo": {
+  "tr": "yankı",
+  "ex": "We heard the echo of our voices in the cave.",
+  "sense": "n1"
+ },
+ "ecosystem": {
+  "tr": "ekosistem",
+  "ex": "Pollution can damage the whole ecosystem."
+ },
+ "edition": {
+  "tr": "baskı",
+  "ex": "The book is now in its third edition."
+ },
+ "effective": {
+  "tr": "etkili",
+  "ex": "The vaccine is highly effective."
+ },
+ "effectiveness": {
+  "tr": "etkililik",
+  "ex": "Scientists tested the effectiveness of the drug."
+ },
+ "efficiency": {
+  "tr": "verimlilik",
+  "ex": "New engines have improved fuel efficiency."
+ },
+ "efficient": {
+  "tr": "verimli, etkin",
+  "ex": "The new system is fast and efficient."
+ },
+ "election": {
+  "tr": "seçim",
+  "ex": "The election will be held in June."
+ },
+ "elevated": {
+  "tr": "yükseltilmiş, yüksek",
+  "ex": "The house was built on elevated ground."
+ },
+ "embrace": {
+  "tr": "kapsamak, içine almak",
+  "ex": "The course embraces both history and politics."
+ },
+ "emerging": {
+  "tr": "yeni ortaya çıkan, gelişmekte olan",
+  "ex": "Emerging markets are growing fast."
+ },
+ "emit": {
+  "tr": "(gaz, ışık) yaymak, salmak",
+  "ex": "Cars emit harmful gases."
+ },
+ "empire": {
+  "tr": "imparatorluk",
+  "ex": "The empire lasted for six hundred years."
+ },
+ "employ": {
+  "tr": "kullanmak, faydalanmak",
+  "ex": "The study employed several new methods."
+ },
+ "employee": {
+  "tr": "çalışan, işçi",
+  "ex": "The company has two hundred employees."
+ },
+ "employment": {
+  "tr": "istihdam, iş",
+  "ex": "Employment rates have risen this year."
+ },
+ "encryption": {
+  "tr": "şifreleme",
+  "ex": "Encryption protects online payments."
+ },
+ "end": null,
+ "endangered": {
+  "tr": "nesli tükenmekte olan",
+  "ex": "The tiger is an endangered species."
+ },
+ "endemic": {
+  "tr": "(bir yere) özgü, yerleşik, endemik",
+  "ex": "Malaria is endemic in the region.",
+  "sense": "a1"
+ },
+ "enforce": {
+  "tr": "uygulamak, yürürlüğe koymak",
+  "ex": "The police must enforce the law."
+ },
+ "enforcement": {
+  "tr": "uygulama, yürürlüğe koyma",
+  "ex": "Law enforcement has become stricter."
+ },
+ "engage": {
+  "tr": "katılmak, uğraşmak",
+  "ex": "Students engage in many activities after school."
+ },
+ "engineer": {
+  "tr": "mühendis",
+  "ex": "She works as a civil engineer."
+ },
+ "enjoy": {
+  "tr": "zevk almak, keyfini çıkarmak",
+  "ex": "We enjoyed the concert very much."
+ },
+ "enough": null,
+ "enterprise": {
+  "tr": "girişim, iş",
+  "ex": "Starting a business is a risky enterprise."
+ },
+ "enthusiasm": {
+  "tr": "heves, coşku",
+  "ex": "He spoke about the project with great enthusiasm."
+ },
+ "entire": {
+  "tr": "bütün, tüm",
+  "ex": "The entire village came to the wedding."
+ },
+ "epidemic": {
+  "tr": "salgın",
+  "ex": "The flu epidemic closed many schools."
+ },
+ "erode": {
+  "tr": "aşınmak, aşındırmak",
+  "ex": "The cliffs are slowly eroding."
+ },
+ "erosion": {
+  "tr": "erozyon, aşınma",
+  "ex": "Trees help prevent soil erosion."
+ },
+ "error": {
+  "tr": "hata",
+  "ex": "The accident was caused by human error."
+ },
+ "erupt": {
+  "tr": "aniden patlak vermek",
+  "ex": "Violence erupted after the match."
+ },
+ "eruption": {
+  "tr": "(yanardağ) püskürme, patlama",
+  "ex": "The eruption covered the island in ash."
+ },
+ "essential": {
+  "tr": "temel, çok gerekli",
+  "ex": "Water is essential for life."
+ },
+ "established": {
+  "tr": "yerleşik, köklü",
+  "ex": "It is an established fact that smoking causes cancer."
+ },
+ "estimate": {
+  "tr": "tahmin",
+  "ex": "By some estimates, the city has ten million people."
+ },
+ "exact": {
+  "tr": "tam, kesin",
+  "ex": "I don't know the exact number of guests."
+ },
+ "exactly": {
+  "tr": "tam olarak",
+  "ex": "The train arrived at exactly six o'clock."
+ },
+ "excavation": {
+  "tr": "kazı",
+  "ex": "The excavation revealed an ancient temple."
+ },
+ "excellent": {
+  "tr": "mükemmel, harika",
+  "ex": "The hotel offers excellent service."
+ },
+ "executive": {
+  "tr": "yönetici",
+  "ex": "She is a senior executive at a bank."
+ },
+ "exert": {
+  "tr": "(güç, etki) uygulamak",
+  "ex": "The moon exerts a pull on the oceans."
+ },
+ "exhaust": {
+  "tr": "egzoz (gazı)",
+  "ex": "Car exhaust pollutes the air in cities.",
+  "sense": "n1"
+ },
+ "exhausted": {
+  "tr": "bitkin, tükenmiş",
+  "ex": "The runners were exhausted after the race."
+ },
+ "exhibit": {
+  "tr": "sergilenen eser, sergi parçası",
+  "ex": "The museum added new exhibits this year.",
+  "sense": "n2"
+ },
+ "existing": {
+  "tr": "mevcut, var olan",
+  "ex": "The existing rules are too complicated."
+ },
+ "expand": {
+  "tr": "genişlemek, genişletmek",
+  "ex": "The company plans to expand into Asia."
+ },
+ "expansion": {
+  "tr": "genişleme, büyüme",
+  "ex": "The expansion of the airport will create jobs."
+ },
+ "expectation": {
+  "tr": "beklenti",
+  "ex": "The results exceeded our expectations."
+ },
+ "experienced": {
+  "tr": "deneyimli",
+  "ex": "We need an experienced teacher."
+ },
+ "experimental": {
+  "tr": "deneysel",
+  "ex": "The drug is still experimental."
+ },
+ "expert": {
+  "tr": "uzman",
+  "ex": "Experts disagree about the cause."
+ },
+ "explanation": {
+  "tr": "açıklama",
+  "ex": "There is no simple explanation for the change."
+ },
+ "explorer": {
+  "tr": "kâşif",
+  "ex": "The explorer crossed the desert on foot."
+ },
+ "expose": {
+  "tr": "maruz bırakmak",
+  "ex": "Workers were exposed to dangerous chemicals."
+ },
+ "extensive": {
+  "tr": "geniş, kapsamlı",
+  "ex": "The storm caused extensive damage."
+ },
+ "extinct": {
+  "tr": "nesli tükenmiş",
+  "ex": "Dinosaurs have been extinct for millions of years."
+ },
+ "extinction": {
+  "tr": "yok olma, neslin tükenmesi",
+  "ex": "Many species face extinction.",
+  "sense": "n2"
+ },
+ "extraordinary": {
+  "tr": "olağanüstü",
+  "ex": "She has an extraordinary memory."
+ },
+ "extreme": {
+  "tr": "aşırı, uç",
+  "ex": "The region has extreme temperatures."
+ },
+ "facility": {
+  "tr": "tesis",
+  "ex": "The new sports facility opens next month."
+ },
+ "fact": null,
+ "fail": {
+  "tr": "başaramamak, yapmamak",
+  "ex": "The government failed to keep its promise."
+ },
+ "fair": {
+  "tr": "adil, hakkaniyetli",
+  "ex": "Everyone deserves a fair trial."
+ },
+ "false": {
+  "tr": "yanlış, asılsız",
+  "ex": "The report contained false information."
+ },
+ "famine": {
+  "tr": "kıtlık",
+  "ex": "Millions died in the famine."
+ },
+ "fan": {
+  "tr": "hayran, taraftar",
+  "ex": "Thousands of fans waited outside the stadium.",
+  "sense": "n3"
+ },
+ "far": null,
+ "fare": {
+  "tr": "yol ücreti, bilet ücreti",
+  "ex": "Bus fares will rise next month.",
+  "sense": "n2"
+ },
+ "fasten": {
+  "tr": "bağlamak, tutturmak",
+  "ex": "Please fasten your seat belt."
+ },
+ "fatigue": {
+  "tr": "yorgunluk, bitkinlik",
+  "ex": "Fatigue is a common cause of road accidents."
+ },
+ "fee": {
+  "tr": "ücret",
+  "ex": "The entrance fee is ten euros."
+ },
+ "female": {
+  "tr": "dişi",
+  "ex": "The female lays her eggs in the sand."
+ },
+ "fertile": {
+  "tr": "doğurgan; verimli",
+  "ex": "Rabbits are very fertile animals."
+ },
+ "fever": {
+  "tr": "ateş (hastalık)",
+  "ex": "The child has a high fever."
+ },
+ "field": {
+  "tr": "tarla, alan",
+  "ex": "Cows were grazing in the field."
+ },
+ "fierce": {
+  "tr": "şiddetli, sert, vahşi",
+  "ex": "A fierce storm hit the coast."
+ },
+ "final": {
+  "tr": "son, nihai",
+  "ex": "The final decision will be made tomorrow."
+ },
+ "find": null,
+ "fine": null,
+ "firm": {
+  "tr": "kararlı, kesin",
+  "ex": "She gave a firm answer."
+ },
+ "fit": {
+  "tr": "uymak, (ölçü olarak) olmak",
+  "ex": "These shoes don't fit me.",
+  "sense": "v2"
+ },
+ "fleet": {
+  "tr": "filo",
+  "ex": "The airline has a fleet of forty planes."
+ },
+ "flexibility": {
+  "tr": "esneklik",
+  "ex": "Yoga improves flexibility."
+ },
+ "flight": {
+  "tr": "uçuş",
+  "ex": "The flight to Rome takes three hours.",
+  "sense": "n2"
+ },
+ "flood": {
+  "tr": "sel, taşkın",
+  "ex": "The flood destroyed the bridge."
+ },
+ "floor": {
+  "tr": "zemin, taban",
+  "ex": "The book fell on the floor."
+ },
+ "flow": {
+  "tr": "akış",
+  "ex": "The flow of the river is very strong."
+ },
+ "following": null,
+ "foot": null,
+ "forecast": {
+  "tr": "tahmin, öngörü",
+  "ex": "The weather forecast says it will rain.",
+  "sense": "n1"
+ },
+ "foreign": {
+  "tr": "dış, yabancı",
+  "ex": "The minister is responsible for foreign policy."
+ },
+ "fossil": {
+  "tr": "fosil",
+  "ex": "Scientists found the fossil of an early bird.",
+  "sense": "n2"
+ },
+ "foundation": {
+  "tr": "temel, dayanak",
+  "ex": "Trust is the foundation of a good friendship."
+ },
+ "fountain": {
+  "tr": "çeşme, fıskiye",
+  "ex": "Children played around the fountain."
+ },
+ "fraction": {
+  "tr": "küçük bir kısım, parça",
+  "ex": "Only a fraction of the money was spent.",
+  "sense": "n2"
+ },
+ "fraud": {
+  "tr": "dolandırıcılık, sahtekârlık",
+  "ex": "He was arrested for tax fraud."
+ },
+ "freeze": {
+  "tr": "donup kalmak, hareketsiz kalmak",
+  "ex": "The deer froze when it saw the car."
+ },
+ "freight": {
+  "tr": "yük, navlun",
+  "ex": "The train carries freight from the port."
+ },
+ "frequent": {
+  "tr": "sık, sık sık olan",
+  "ex": "Frequent changes in the rules confused the players.",
+  "sense": "a1"
+ },
+ "frequently": {
+  "tr": "sık sık",
+  "ex": "He frequently travels for work."
+ },
+ "fresh": {
+  "tr": "taze",
+  "ex": "The market sells fresh fruit and vegetables."
+ },
+ "front": {
+  "tr": "ön, ön taraf",
+  "ex": "The front of the house faces the sea."
+ },
+ "fuel": {
+  "tr": "yakıt",
+  "ex": "The car runs on cheap fuel."
+ },
+ "function": {
+  "tr": "işlev, görev",
+  "ex": "The main function of the heart is to pump blood.",
+  "sense": "n2"
+ },
+ "further": null,
+ "game": {
+  "tr": "oyun, maç",
+  "ex": "The game ended in a draw."
+ },
+ "gene": {
+  "tr": "gen",
+  "ex": "Scientists found a gene linked to the disease."
+ },
+ "generation": {
+  "tr": "kuşak, nesil",
+  "ex": "The younger generation uses social media more."
+ },
+ "generous": {
+  "tr": "cömert",
+  "ex": "He is generous with his time and money."
+ },
+ "gesture": {
+  "tr": "jest, el hareketi",
+  "ex": "She made a gesture to show we should sit."
+ },
+ "giant": {
+  "tr": "dev",
+  "ex": "The giant was the hero of the old story."
+ },
+ "gift": {
+  "tr": "hediye",
+  "ex": "She received many gifts on her birthday."
+ },
+ "glacier": {
+  "tr": "buzul",
+  "ex": "The glacier is melting because of rising temperatures."
+ },
+ "global": {
+  "tr": "küresel",
+  "ex": "Climate change is a global problem."
+ },
+ "good": null,
+ "govern": {
+  "tr": "yönetmek",
+  "ex": "The party has governed the country for ten years.",
+  "sense": "v3"
+ },
+ "governance": {
+  "tr": "yönetim, yönetişim",
+  "ex": "The report criticises the governance of the bank.",
+  "sense": "n2"
+ },
+ "grant": {
+  "tr": "vermek, tanımak",
+  "ex": "The court granted him permission to leave."
+ },
+ "greatly": {
+  "tr": "büyük ölçüde",
+  "ex": "Her health has greatly improved."
+ },
+ "green": null,
+ "greenhouse": {
+  "tr": "sera",
+  "ex": "Tomatoes grow well in a greenhouse."
+ },
+ "grid": {
+  "tr": "ızgara, şebeke",
+  "ex": "The city streets follow a grid."
+ },
+ "ground": {
+  "tr": "yer, zemin",
+  "ex": "The ground was wet after the rain."
+ },
+ "guidance": {
+  "tr": "rehberlik, yol gösterme",
+  "ex": "Students need guidance when choosing a career."
+ },
+ "gut": {
+  "tr": "bağırsak",
+  "ex": "Healthy bacteria live in the gut."
+ },
+ "hand": null,
+ "handle": {
+  "tr": "ilgilenmek, ele almak",
+  "ex": "A special team handles customer complaints."
+ },
+ "handling": {
+  "tr": "taşıma, elleçleme",
+  "ex": "Careful handling of the boxes is required."
+ },
+ "hard": null,
+ "hardware": {
+  "tr": "donanım",
+  "ex": "The computer hardware needs to be replaced.",
+  "sense": "n3"
+ },
+ "harsh": {
+  "tr": "sert, katı",
+  "ex": "The prisoners lived under harsh rules."
+ },
+ "harvest": {
+  "tr": "hasat, ürün",
+  "ex": "This year's harvest was poor."
+ },
+ "heal": {
+  "tr": "iyileşmek, iyileştirmek",
+  "ex": "The wound healed quickly."
+ },
+ "healthy": {
+  "tr": "sağlıklı",
+  "ex": "A healthy diet includes fruit and vegetables."
+ },
+ "heighten": {
+  "tr": "artırmak, yoğunlaştırmak",
+  "ex": "The news heightened fears of war."
+ },
+ "hemisphere": {
+  "tr": "yarıküre",
+  "ex": "Australia is in the southern hemisphere."
+ },
+ "herb": {
+  "tr": "ot, şifalı bitki",
+  "ex": "Fresh herbs give the soup a nice flavour."
+ },
+ "highlight": {
+  "tr": "vurgulamak, öne çıkarmak",
+  "ex": "The report highlights the need for reform."
+ },
+ "highly": {
+  "tr": "son derece, çok",
+  "ex": "The disease is highly contagious."
+ },
+ "hit": {
+  "tr": "vurmak, çarpmak",
+  "ex": "He hit the ball over the fence."
+ },
+ "hold": null,
+ "holiday": {
+  "tr": "tatil",
+  "ex": "We spent our holiday by the sea."
+ },
+ "homeless": {
+  "tr": "evsiz",
+  "ex": "The charity provides beds for the homeless."
+ },
+ "hope": {
+  "tr": "umut",
+  "ex": "There is still hope that they will be found."
+ },
+ "hormone": {
+  "tr": "hormon",
+  "ex": "Stress hormones affect sleep."
+ },
+ "host": {
+  "tr": "ev sahibi",
+  "ex": "The host welcomed the guests at the door."
+ },
+ "hostility": {
+  "tr": "düşmanlık",
+  "ex": "There was open hostility between the two groups."
+ },
+ "house": null,
+ "household": {
+  "tr": "hane, ev halkı",
+  "ex": "Most households own a car."
+ },
+ "humid": {
+  "tr": "nemli",
+  "ex": "The summers here are hot and humid."
+ },
+ "hurricane": {
+  "tr": "kasırga",
+  "ex": "The hurricane destroyed thousands of homes."
+ },
+ "hygiene": {
+  "tr": "hijyen, temizlik",
+  "ex": "Good hygiene prevents the spread of disease."
+ },
+ "hypothesis": {
+  "tr": "hipotez, varsayım",
+  "ex": "The experiment supports the hypothesis."
+ },
+ "identical": {
+  "tr": "aynı, özdeş",
+  "ex": "The two pictures look identical."
+ },
+ "ignore": {
+  "tr": "görmezden gelmek",
+  "ex": "He ignored the doctor's advice."
+ },
+ "illegal": {
+  "tr": "yasa dışı",
+  "ex": "Selling the drug is illegal."
+ },
+ "immediate": {
+  "tr": "ani, hemen olan; acil",
+  "ex": "The new law had an immediate effect.",
+  "sense": "a4"
+ },
+ "immigrant": {
+  "tr": "göçmen",
+  "ex": "Many immigrants work in agriculture."
+ },
+ "impair": {
+  "tr": "bozmak, zayıflatmak",
+  "ex": "Alcohol impairs your ability to drive."
+ },
+ "impossible": {
+  "tr": "imkânsız",
+  "ex": "It is impossible to finish the work today."
+ },
+ "improved": {
+  "tr": "gelişmiş, iyileştirilmiş",
+  "ex": "The improved design uses less energy."
+ },
+ "improvement": {
+  "tr": "iyileşme, gelişme",
+  "ex": "There has been a big improvement in her health."
+ },
+ "incidence": {
+  "tr": "görülme sıklığı",
+  "ex": "The incidence of the disease is rising."
+ },
+ "incorporate": {
+  "tr": "dahil etmek, katmak",
+  "ex": "The new design incorporates solar panels."
+ },
+ "increased": {
+  "tr": "artmış",
+  "ex": "Increased demand has pushed prices up."
+ },
+ "increasingly": {
+  "tr": "giderek artan biçimde",
+  "ex": "The roads are becoming increasingly crowded."
+ },
+ "incredible": {
+  "tr": "inanılmaz",
+  "ex": "The view from the top was incredible."
+ },
+ "indefinitely": {
+  "tr": "süresiz olarak",
+  "ex": "The project has been postponed indefinitely."
+ },
+ "independence": {
+  "tr": "bağımsızlık",
+  "ex": "The country gained independence in 1960."
+ },
+ "independent": {
+  "tr": "bağımsız",
+  "ex": "The report was written by an independent expert."
+ },
+ "indicate": {
+  "tr": "göstermek, işaret etmek",
+  "ex": "The results indicate a serious problem."
+ },
+ "inevitable": {
+  "tr": "kaçınılmaz",
+  "ex": "Change is inevitable."
+ },
+ "infant": {
+  "tr": "bebek",
+  "ex": "Infants need to be fed every few hours."
+ },
+ "infection": {
+  "tr": "enfeksiyon",
+  "ex": "The wound developed an infection."
+ },
+ "infectious": {
+  "tr": "bulaşıcı",
+  "ex": "Measles is a highly infectious disease."
+ },
+ "inflation": {
+  "tr": "enflasyon",
+  "ex": "Inflation reached ten percent last year."
+ },
+ "infrastructure": {
+  "tr": "altyapı",
+  "ex": "The country needs to invest in infrastructure."
+ },
+ "inhabit": {
+  "tr": "yaşamak, ikamet etmek",
+  "ex": "Many rare birds inhabit the island."
+ },
+ "inhabitant": {
+  "tr": "sakin, yerli halk",
+  "ex": "The town has fewer than a thousand inhabitants."
+ },
+ "inherited": {
+  "tr": "kalıtsal, irsi",
+  "ex": "The disease is inherited."
+ },
+ "initial": null,
+ "injury": {
+  "tr": "yaralanma",
+  "ex": "He missed the season because of an injury."
+ },
+ "inmate": {
+  "tr": "mahkûm",
+  "ex": "The prison holds two thousand inmates."
+ },
+ "innocent": {
+  "tr": "masum, suçsuz",
+  "ex": "The court found him innocent."
+ },
+ "innovative": {
+  "tr": "yenilikçi",
+  "ex": "The company is known for its innovative products."
+ },
+ "insight": {
+  "tr": "içgörü, kavrayış",
+  "ex": "The book gives a rare insight into life in prison."
+ },
+ "inspection": {
+  "tr": "denetim, teftiş",
+  "ex": "The restaurant failed the safety inspection."
+ },
+ "inspector": {
+  "tr": "müfettiş, denetçi; komiser",
+  "ex": "A police inspector led the investigation."
+ },
+ "install": {
+  "tr": "kurmak, yerleştirmek",
+  "ex": "They installed solar panels on the roof."
+ },
+ "instead": null,
+ "institution": {
+  "tr": "kurum",
+  "ex": "Banks and other financial institutions were affected."
+ },
+ "institutional": {
+  "tr": "kurumsal",
+  "ex": "The report calls for institutional reform."
+ },
+ "instrument": {
+  "tr": "alet, araç",
+  "ex": "Surgeons use very precise instruments."
+ },
+ "insurance": {
+  "tr": "sigorta",
+  "ex": "Travel insurance is a good idea."
+ },
+ "intact": {
+  "tr": "bozulmamış, sağlam",
+  "ex": "The old church survived the war intact."
+ },
+ "integrated": {
+  "tr": "bütünleşik, entegre",
+  "ex": "The city has an integrated transport system."
+ },
+ "intellectual": {
+  "tr": "zihinsel, entelektüel",
+  "ex": "Chess requires intellectual effort."
+ },
+ "intensity": {
+  "tr": "yoğunluk, şiddet",
+  "ex": "The intensity of the light can be adjusted."
+ },
+ "intensive": {
+  "tr": "yoğun",
+  "ex": "She took an intensive English course."
+ },
+ "intention": {
+  "tr": "niyet, amaç",
+  "ex": "He has no intention of leaving."
+ },
+ "intentionally": {
+  "tr": "kasıtlı olarak, bilerek",
+  "ex": "The fire was started intentionally."
+ },
+ "internal": {
+  "tr": "iç, dahili",
+  "ex": "The company carried out an internal investigation."
+ },
+ "international": {
+  "tr": "uluslararası",
+  "ex": "English is an international language."
+ },
+ "interpret": {
+  "tr": "yorumlamak",
+  "ex": "Scientists interpret the data differently."
+ },
+ "interpretation": {
+  "tr": "yorum",
+  "ex": "There are many interpretations of the poem."
+ },
+ "interview": {
+  "tr": "görüşme, mülakat",
+  "ex": "The interview lasted about an hour.",
+  "sense": "n1"
+ },
+ "introduce": {
+  "tr": "tanıştırmak",
+  "ex": "Let me introduce you to my sister."
+ },
+ "invention": {
+  "tr": "icat, buluş",
+  "ex": "The invention of the printing press changed the world."
+ },
+ "investigation": {
+  "tr": "soruşturma, araştırma",
+  "ex": "The police started an investigation into the fire."
+ },
+ "investment": {
+  "tr": "yatırım",
+  "ex": "The project requires a large investment."
+ },
+ "investor": {
+  "tr": "yatırımcı",
+  "ex": "Investors are worried about the economy."
+ },
+ "involve": {
+  "tr": "içermek, gerektirmek",
+  "ex": "The job involves a lot of travel.",
+  "sense": "v3"
+ },
+ "iron": {
+  "tr": "demir",
+  "ex": "The bridge is made of iron."
+ },
+ "irreversible": {
+  "tr": "geri dönüşü olmayan",
+  "ex": "The damage to the forest may be irreversible."
+ },
+ "irrigation": {
+  "tr": "sulama",
+  "ex": "Irrigation allows farmers to grow crops in dry areas."
+ },
+ "isolated": {
+  "tr": "izole, yalıtılmış, ıssız",
+  "ex": "They live in an isolated village in the mountains.",
+  "sense": "a2"
+ },
+ "jail": {
+  "tr": "hapishane, cezaevi",
+  "ex": "He spent two years in jail."
+ },
+ "jam": null,
+ "joint": {
+  "tr": "eklem",
+  "ex": "Running can hurt your knee joints."
+ },
+ "junior": null,
+ "keep": null,
+ "lab": {
+  "tr": "laboratuvar",
+  "ex": "The samples were sent to the lab."
+ },
+ "labour": {
+  "tr": "işçi sınıfı, emek",
+  "ex": "The new law angered organised labour."
+ },
+ "lack": {
+  "tr": "eksiklik, yokluk",
+  "ex": "The plants died from lack of water."
+ },
+ "lake": {
+  "tr": "göl",
+  "ex": "We swam in the lake every morning."
+ },
+ "land": {
+  "tr": "arazi, toprak",
+  "ex": "They bought land to build a house."
+ },
+ "landing": {
+  "tr": "iniş",
+  "ex": "The plane made a safe landing.",
+  "sense": "n3"
+ },
+ "landmark": {
+  "tr": "simge yapı, dönüm noktası",
+  "ex": "The tower is the city's most famous landmark."
+ },
+ "landslide": {
+  "tr": "toprak kayması, heyelan",
+  "ex": "Heavy rain caused a landslide.",
+  "sense": "n2"
+ },
+ "large-scale": {
+  "tr": "büyük ölçekli",
+  "ex": "The government started a large-scale building programme."
+ },
+ "largely": {
+  "tr": "büyük ölçüde",
+  "ex": "The success was largely due to luck."
+ },
+ "late": null,
+ "latest": {
+  "tr": "en son, en yeni",
+  "ex": "Have you seen the latest news?"
+ },
+ "latitude": {
+  "tr": "enlem",
+  "ex": "The city lies at a latitude of forty degrees north."
+ },
+ "law": {
+  "tr": "yasa, hukuk",
+  "ex": "The new law comes into force in January."
+ },
+ "leading": {
+  "tr": "önde gelen, başrol",
+  "ex": "She played the leading role in the film."
+ },
+ "leak": {
+  "tr": "sızıntı, delik",
+  "ex": "A leak in the pipe flooded the kitchen."
+ },
+ "learning": {
+  "tr": "öğrenme",
+  "ex": "Games can make learning more fun."
+ },
+ "lecture": {
+  "tr": "ders, konferans",
+  "ex": "The lecture starts at nine.",
+  "sense": "n3"
+ },
+ "legacy": {
+  "tr": "miras, vasiyetle bırakılan",
+  "ex": "She left a small legacy to her nephew."
+ },
+ "legal": {
+  "tr": "yasal, hukuki",
+  "ex": "The company took legal action against him."
+ },
+ "legend": {
+  "tr": "efsane",
+  "ex": "The legend tells of a dragon in the mountains."
+ },
+ "legislation": {
+  "tr": "yasa, mevzuat",
+  "ex": "New legislation protects workers' rights."
+ },
+ "lifelong": {
+  "tr": "ömür boyu süren",
+  "ex": "They have been lifelong friends."
+ },
+ "lifetime": {
+  "tr": "ömür, kullanım süresi",
+  "ex": "The battery has a lifetime of ten years."
+ },
+ "limit": {
+  "tr": "sınır, had",
+  "ex": "There is a limit to how much we can spend."
+ },
+ "line": {
+  "tr": "sıra, kuyruk; çizgi",
+  "ex": "People waited in a long line outside the shop."
+ },
+ "liquid": {
+  "tr": "sıvı",
+  "ex": "Water is a liquid at room temperature."
+ },
+ "literacy": {
+  "tr": "okuryazarlık",
+  "ex": "Adult literacy has risen sharply."
+ },
+ "literary": {
+  "tr": "edebi",
+  "ex": "The magazine publishes literary essays."
+ },
+ "live": null,
+ "liver": {
+  "tr": "karaciğer",
+  "ex": "Alcohol can damage the liver."
+ },
+ "loan": {
+  "tr": "kredi, borç",
+  "ex": "They took out a loan to buy a house."
+ },
+ "local": {
+  "tr": "yerel",
+  "ex": "Local people opposed the new road."
+ },
+ "long": null,
+ "loss": {
+  "tr": "kayıp",
+  "ex": "The company reported a loss of two million dollars."
+ },
+ "lower": null,
+ "lung": {
+  "tr": "akciğer",
+  "ex": "Smoking causes lung disease."
+ },
+ "main": null,
+ "mainly": {
+  "tr": "çoğunlukla, başlıca",
+  "ex": "The visitors were mainly students."
+ },
+ "maintain": {
+  "tr": "sürdürmek, korumak",
+  "ex": "It is important to maintain a healthy weight."
+ },
+ "maintenance": {
+  "tr": "bakım",
+  "ex": "The road is closed for maintenance."
+ },
+ "majority": {
+  "tr": "çoğunluk",
+  "ex": "The majority of voters supported the plan."
+ },
+ "malnutrition": {
+  "tr": "yetersiz beslenme",
+  "ex": "Malnutrition is common in poor rural areas."
+ },
+ "mammal": {
+  "tr": "memeli",
+  "ex": "Whales are mammals, not fish."
+ },
+ "man": null,
+ "manage": {
+  "tr": "başarmak, becermek",
+  "ex": "She managed to finish the race."
+ },
+ "management": {
+  "tr": "yönetim",
+  "ex": "Good management is the key to success."
+ },
+ "mandatory": {
+  "tr": "zorunlu",
+  "ex": "Wearing a helmet is mandatory."
+ },
+ "manifest": {
+  "tr": "göstermek, ortaya koymak",
+  "ex": "The illness manifests itself as a rash."
+ },
+ "manual": {
+  "tr": "elle yapılan, el ile",
+  "ex": "Manual counting of the votes took two days.",
+  "sense": "a2"
+ },
+ "manuscript": {
+  "tr": "el yazması, müsvedde",
+  "ex": "The writer sent the manuscript to a publisher."
+ },
+ "marine": null,
+ "mark": {
+  "tr": "işaretlemek",
+  "ex": "Mark the correct answer with a cross."
+ },
+ "market": {
+  "tr": "piyasa, pazar",
+  "ex": "The housing market is slowing down."
+ },
+ "mass": {
+  "tr": "kütle",
+  "ex": "The mass of the planet is huge."
+ },
+ "master": {
+  "tr": "usta",
+  "ex": "The painting is the work of a master."
+ },
+ "material": {
+  "tr": "malzeme, madde",
+  "ex": "The house is built from local materials."
+ },
+ "meal": {
+  "tr": "öğün, yemek",
+  "ex": "We had a light meal before the flight."
+ },
+ "meat": {
+  "tr": "et",
+  "ex": "He does not eat meat."
+ },
+ "medical": {
+  "tr": "tıbbi",
+  "ex": "She needs urgent medical care."
+ },
+ "medication": {
+  "tr": "ilaç",
+  "ex": "He takes medication for high blood pressure."
+ },
+ "medicine": {
+  "tr": "tıp",
+  "ex": "She studied medicine at university."
+ },
+ "medieval": {
+  "tr": "ortaçağa ait",
+  "ex": "The town has a medieval castle."
+ },
+ "meet": null,
+ "member": {
+  "tr": "üye",
+  "ex": "She is a member of the tennis club."
+ },
+ "memory": {
+  "tr": "anı, hatıra",
+  "ex": "I have happy memories of my childhood."
+ },
+ "mental": {
+  "tr": "zihinsel, ruhsal",
+  "ex": "Exercise is good for mental health."
+ },
+ "merchant": {
+  "tr": "tüccar",
+  "ex": "The merchant sold silk and spices."
+ },
+ "migrate": {
+  "tr": "göç etmek",
+  "ex": "Many birds migrate south in winter."
+ },
+ "migration": {
+  "tr": "göç",
+  "ex": "The migration of workers to cities continues."
+ },
+ "mild": {
+  "tr": "hafif, ılıman",
+  "ex": "She had a mild headache."
+ },
+ "mine": {
+  "tr": "maden ocağı",
+  "ex": "He worked in a coal mine for years."
+ },
+ "minimize": {
+  "tr": "en aza indirmek",
+  "ex": "We must minimize the risk of fire."
+ },
+ "minister": {
+  "tr": "bakan",
+  "ex": "The minister announced new tax rules.",
+  "sense": "n2"
+ },
+ "minor": {
+  "tr": "küçük, önemsiz",
+  "ex": "There were a few minor problems."
+ },
+ "misleading": {
+  "tr": "yanıltıcı",
+  "ex": "The advertisement was misleading."
+ },
+ "moderate": {
+  "tr": "ılımlı, orta düzeyde",
+  "ex": "Moderate exercise is good for the heart.",
+  "sense": "a1"
+ },
+ "monument": {
+  "tr": "anıt",
+  "ex": "A monument was built in memory of the soldiers."
+ },
+ "mood": {
+  "tr": "ruh hali, keyif",
+  "ex": "She is in a good mood today."
+ },
+ "moral": {
+  "tr": "ders, ahlaki sonuç",
+  "ex": "The moral of the story is to be honest."
+ },
+ "morale": {
+  "tr": "moral, manevi güç",
+  "ex": "The win improved the team's morale."
+ },
+ "movement": {
+  "tr": "hareket",
+  "ex": "Any sudden movement can scare the birds."
+ },
+ "native": {
+  "tr": "yerli, doğal",
+  "ex": "The plant is native to South America."
+ },
+ "nature": {
+  "tr": "doğa, öz, nitelik",
+  "ex": "The nature of the problem is not clear."
+ },
+ "navigation": {
+  "tr": "seyir, yön bulma",
+  "ex": "Satellites are used for navigation."
+ },
+ "negligence": {
+  "tr": "ihmal",
+  "ex": "The accident was caused by negligence."
+ },
+ "negotiation": {
+  "tr": "müzakere",
+  "ex": "After long negotiations, they signed the deal."
+ },
+ "neighbour": {
+  "tr": "komşu",
+  "ex": "Our neighbours are very friendly."
+ },
+ "nervous": {
+  "tr": "gergin, sinirli, endişeli",
+  "ex": "She felt nervous before the exam."
+ },
+ "network": {
+  "tr": "ağ",
+  "ex": "The country has a good rail network."
+ },
+ "noise": {
+  "tr": "gürültü, ses",
+  "ex": "The noise from the street kept me awake."
+ },
+ "novel": {
+  "tr": "roman",
+  "ex": "She is writing her first novel."
+ },
+ "novelist": {
+  "tr": "romancı",
+  "ex": "He is a famous Russian novelist."
+ },
+ "nuclear": {
+  "tr": "nükleer",
+  "ex": "Nuclear weapons are very dangerous."
+ },
+ "nutrient": {
+  "tr": "besin maddesi",
+  "ex": "Plants take nutrients from the soil."
+ },
+ "nutrition": {
+  "tr": "beslenme",
+  "ex": "Good nutrition is important for children."
+ },
+ "obesity": {
+  "tr": "obezite",
+  "ex": "Obesity increases the risk of heart disease."
+ },
+ "object": {
+  "tr": "nesne, cisim",
+  "ex": "A strange object appeared in the sky."
+ },
+ "objective": {
+  "tr": "amaç, hedef",
+  "ex": "Our main objective is to reduce costs."
+ },
+ "observation": {
+  "tr": "gözlem",
+  "ex": "The patient is under observation in hospital."
+ },
+ "occasionally": {
+  "tr": "ara sıra",
+  "ex": "We occasionally eat out on Fridays."
+ },
+ "occupation": {
+  "tr": "meslek, iş",
+  "ex": "Please write your name and occupation."
+ },
+ "occur": {
+  "tr": "meydana gelmek, olmak",
+  "ex": "The accident occurred at night."
+ },
+ "officer": {
+  "tr": "subay; memur",
+  "ex": "The officer gave orders to his soldiers."
+ },
+ "official": {
+  "tr": "resmi",
+  "ex": "The official results will be announced tomorrow."
+ },
+ "oil": {
+  "tr": "petrol, yağ",
+  "ex": "The country exports oil."
+ },
+ "once": null,
+ "online": null,
+ "operate": {
+  "tr": "işletmek, yönetmek",
+  "ex": "The company operates three factories."
+ },
+ "operation": {
+  "tr": "operasyon, harekât",
+  "ex": "The rescue operation lasted two days.",
+  "sense": "n3"
+ },
+ "opposition": {
+  "tr": "muhalefet, karşı çıkma",
+  "ex": "There was strong opposition to the plan."
+ },
+ "optimistic": {
+  "tr": "iyimser",
+  "ex": "She is optimistic about the future."
+ },
+ "option": {
+  "tr": "seçenek",
+  "ex": "We have no other option.",
+  "sense": "n2"
+ },
+ "orbit": {
+  "tr": "yörünge",
+  "ex": "The satellite is in orbit around the Earth."
+ },
+ "orchard": {
+  "tr": "meyve bahçesi",
+  "ex": "There is an apple orchard behind the house."
+ },
+ "organism": {
+  "tr": "organizma, canlı",
+  "ex": "Tiny organisms live in the soil."
+ },
+ "origin": {
+  "tr": "köken, kaynak",
+  "ex": "The origin of the word is unknown."
+ },
+ "originally": {
+  "tr": "başlangıçta, aslen",
+  "ex": "The house was originally a school.",
+  "sense": "a3"
+ },
+ "originate": {
+  "tr": "ortaya çıkmak, kaynaklanmak",
+  "ex": "The tradition originated in China."
+ },
+ "otherwise": null,
+ "outcome": {
+  "tr": "sonuç",
+  "ex": "We are waiting for the outcome of the election."
+ },
+ "outline": {
+  "tr": "ana hat, dış çizgi",
+  "ex": "We could see the outline of the mountains."
+ },
+ "outlook": {
+  "tr": "bakış açısı, görüş",
+  "ex": "She has a positive outlook on life."
+ },
+ "output": {
+  "tr": "çıktı, üretim",
+  "ex": "Factory output fell last month."
+ },
+ "overly": {
+  "tr": "aşırı, gereğinden fazla",
+  "ex": "The plan is overly complicated."
+ },
+ "overnight": null,
+ "owner": {
+  "tr": "sahip, mal sahibi",
+  "ex": "The owner of the shop is very kind."
+ },
+ "pandemic": {
+  "tr": "pandemi, küresel salgın",
+  "ex": "The pandemic changed the way we work."
+ },
+ "panel": {
+  "tr": "panel, levha",
+  "ex": "Solar panels cover the roof."
+ },
+ "panic": {
+  "tr": "panik",
+  "ex": "There was panic when the fire alarm rang."
+ },
+ "paper": null,
+ "parent": {
+  "tr": "ebeveyn",
+  "ex": "Parents should read to their children."
+ },
+ "parliament": {
+  "tr": "parlamento, meclis",
+  "ex": "Parliament passed the new law."
+ },
+ "participation": {
+  "tr": "katılım",
+  "ex": "Student participation in class is important."
+ },
+ "particularly": {
+  "tr": "özellikle",
+  "ex": "The film is particularly popular with children."
+ },
+ "partner": {
+  "tr": "eş, partner",
+  "ex": "She lives with her partner in London."
+ },
+ "pass": {
+  "tr": "geçmek",
+  "ex": "The road passes through the forest."
+ },
+ "passage": {
+  "tr": "geçiş",
+  "ex": "The passage from childhood to adulthood is not easy."
+ },
+ "patch": {
+  "tr": "parça, leke, yama",
+  "ex": "There were patches of snow on the hills."
+ },
+ "pathway": {
+  "tr": "patika, yol",
+  "ex": "A narrow pathway leads to the beach.",
+  "sense": "n2"
+ },
+ "patrol": {
+  "tr": "devriye",
+  "ex": "A police patrol stopped the car."
+ },
+ "peak": {
+  "tr": "zirve, en yüksek nokta",
+  "ex": "Prices reached a peak in July."
+ },
+ "pedestrian": {
+  "tr": "yaya",
+  "ex": "The street is closed to cars and open to pedestrians."
+ },
+ "peer": {
+  "tr": "akran, emsal",
+  "ex": "Teenagers are influenced by their peers."
+ },
+ "percent": {
+  "tr": "yüzde",
+  "ex": "Ten percent of the students failed."
+ },
+ "peripheral": {
+  "tr": "çevresel, dış",
+  "ex": "The town is on the peripheral edge of the city."
+ },
+ "permission": {
+  "tr": "izin",
+  "ex": "You need permission to use the photos."
+ },
+ "permit": {
+  "tr": "izin belgesi, ruhsat",
+  "ex": "You need a permit to fish here."
+ },
+ "persistent": {
+  "tr": "sürekli, ısrarlı",
+  "ex": "She has a persistent cough."
+ },
+ "personal": {
+  "tr": "kişisel",
+  "ex": "Please do not ask personal questions."
+ },
+ "pesticide": {
+  "tr": "tarım ilacı, böcek ilacı",
+  "ex": "Pesticides can harm bees."
+ },
+ "phase": {
+  "tr": "aşama, evre",
+  "ex": "The project is in its final phase."
+ },
+ "physician": {
+  "tr": "hekim, doktor",
+  "ex": "Consult your physician before taking the medicine."
+ },
+ "place": null,
+ "planet": {
+  "tr": "gezegen",
+  "ex": "Mars is the fourth planet from the sun."
+ },
+ "plate": {
+  "tr": "tabak",
+  "ex": "She put the food on a plate.",
+  "sense": "n4"
+ },
+ "plenty": {
+  "tr": "bolluk",
+  "ex": "There is plenty of food for everyone."
+ },
+ "poem": {
+  "tr": "şiir",
+  "ex": "She wrote a poem about the sea."
+ },
+ "poet": {
+  "tr": "şair",
+  "ex": "He is one of the greatest poets of his time."
+ },
+ "polluted": {
+  "tr": "kirli, kirlenmiş",
+  "ex": "The river is badly polluted."
+ },
+ "pollution": {
+  "tr": "kirlilik",
+  "ex": "Air pollution is a serious problem in big cities."
+ },
+ "pool": {
+  "tr": "havuz",
+  "ex": "The hotel has an outdoor pool."
+ },
+ "poor": null,
+ "port": {
+  "tr": "liman",
+  "ex": "The ship arrived at the port in the morning."
+ },
+ "possible": null,
+ "postpone": {
+  "tr": "ertelemek",
+  "ex": "The match was postponed because of rain."
+ },
+ "poverty": {
+  "tr": "yoksulluk",
+  "ex": "Millions of people live in poverty."
+ },
+ "powerful": {
+  "tr": "güçlü",
+  "ex": "The president is a powerful man."
+ },
+ "practical": {
+  "tr": "pratik, uygulamaya dönük",
+  "ex": "She gave us some practical advice."
+ },
+ "practice": {
+  "tr": "uygulama, alışkanlık",
+  "ex": "It is common practice to tip waiters here."
+ },
+ "praise": {
+  "tr": "övgü",
+  "ex": "The teacher's praise made him happy."
+ },
+ "precious": {
+  "tr": "değerli, kıymetli",
+  "ex": "Gold is a precious metal.",
+  "sense": "a2"
+ },
+ "predator": {
+  "tr": "yırtıcı hayvan, avcı",
+  "ex": "Lions are top predators.",
+  "sense": "n2"
+ },
+ "predecessor": {
+  "tr": "selef, öncel",
+  "ex": "The new manager is younger than his predecessor."
+ },
+ "prefer": {
+  "tr": "tercih etmek",
+  "ex": "I prefer tea to coffee."
+ },
+ "preliminary": {
+  "tr": "ön, hazırlık niteliğinde",
+  "ex": "Preliminary results look promising."
+ },
+ "prepare": {
+  "tr": "hazırlamak",
+  "ex": "We prepared the room for the guests."
+ },
+ "prescribe": {
+  "tr": "(ilaç, tedavi) reçete etmek",
+  "ex": "The doctor prescribed antibiotics.",
+  "sense": "v3"
+ },
+ "presence": {
+  "tr": "varlık, bulunma",
+  "ex": "The presence of police calmed the crowd."
+ },
+ "president": {
+  "tr": "başkan, genel müdür",
+  "ex": "The president of the company resigned."
+ },
+ "prevent": {
+  "tr": "önlemek",
+  "ex": "Washing your hands helps prevent illness."
+ },
+ "prevention": {
+  "tr": "önleme, korunma",
+  "ex": "Prevention is better than cure."
+ },
+ "previous": {
+  "tr": "önceki",
+  "ex": "The previous owner painted the walls red."
+ },
+ "primary": {
+  "tr": "birincil, temel",
+  "ex": "Our primary goal is safety."
+ },
+ "prior": {
+  "tr": "önceki, önce",
+  "ex": "No prior experience is needed."
+ },
+ "priority": {
+  "tr": "öncelik",
+  "ex": "Safety is our top priority."
+ },
+ "prisoner": {
+  "tr": "mahkûm, tutsak",
+  "ex": "The prisoners were released after the war."
+ },
+ "private": null,
+ "prize": {
+  "tr": "ödül",
+  "ex": "She won first prize in the competition."
+ },
+ "procedure": {
+  "tr": "prosedür, işlem",
+  "ex": "Follow the safety procedure carefully."
+ },
+ "processing": {
+  "tr": "işleme",
+  "ex": "Food processing creates many jobs."
+ },
+ "produce": {
+  "tr": "üretmek, vermek",
+  "ex": "The tree produces a lot of fruit."
+ },
+ "project": {
+  "tr": "proje, tasarı",
+  "ex": "The project will be finished next year.",
+  "sense": "n1"
+ },
+ "proliferation": {
+  "tr": "çoğalma, yayılma",
+  "ex": "The proliferation of nuclear weapons is a danger."
+ },
+ "prolong": {
+  "tr": "uzatmak",
+  "ex": "The drug can prolong the patient's life."
+ },
+ "prolonged": {
+  "tr": "uzun süreli",
+  "ex": "Prolonged use of the drug is harmful."
+ },
+ "promotion": {
+  "tr": "tanıtım, promosyon",
+  "ex": "The shop is running a special promotion."
+ },
+ "prompt": {
+  "tr": "yol açmak, harekete geçirmek",
+  "ex": "The accident prompted a review of safety rules."
+ },
+ "proof": {
+  "tr": "kanıt",
+  "ex": "There is no proof that he stole the money."
+ },
+ "property": {
+  "tr": "mülk, mal",
+  "ex": "The house is private property."
+ },
+ "proposal": {
+  "tr": "öneri, teklif",
+  "ex": "The council rejected the proposal."
+ },
+ "propose": {
+  "tr": "önermek",
+  "ex": "She proposed a new plan."
+ },
+ "prosecution": {
+  "tr": "kovuşturma; iddia makamı",
+  "ex": "The prosecution of the case took years."
+ },
+ "protection": {
+  "tr": "koruma",
+  "ex": "The law provides protection for workers."
+ },
+ "protective": {
+  "tr": "koruyucu",
+  "ex": "Wear protective clothing in the lab."
+ },
+ "protocol": {
+  "tr": "protokol",
+  "ex": "The computers use the same protocol."
+ },
+ "province": {
+  "tr": "il, eyalet",
+  "ex": "The province is famous for its wine."
+ },
+ "provincial": {
+  "tr": "taşraya ait, eyalet",
+  "ex": "Provincial governments control education."
+ },
+ "published": {
+  "tr": "yayımlanmış",
+  "ex": "The published report contained errors."
+ },
+ "purchase": {
+  "tr": "satın alma",
+  "ex": "Keep the receipt as proof of purchase."
+ },
+ "push": {
+  "tr": "itmek",
+  "ex": "He pushed the door open."
+ },
+ "quantity": {
+  "tr": "miktar",
+  "ex": "Large quantities of oil were spilled."
+ },
+ "quarter": {
+  "tr": "çeyrek, dörtte bir",
+  "ex": "A quarter of the students are foreign."
+ },
+ "quota": {
+  "tr": "kota",
+  "ex": "The country has a quota for immigrants."
+ },
+ "rainfall": {
+  "tr": "yağış, yağış miktarı",
+  "ex": "Rainfall was low this year."
+ },
+ "random": {
+  "tr": "rastgele",
+  "ex": "The winners were chosen at random."
+ },
+ "rapid": {
+  "tr": "hızlı",
+  "ex": "The city has seen rapid growth."
+ },
+ "rather": null,
+ "ratio": {
+  "tr": "oran",
+  "ex": "The ratio of teachers to students is one to twenty."
+ },
+ "raw": {
+  "tr": "ham, işlenmemiş",
+  "ex": "The factory imports raw materials."
+ },
+ "rebel": null,
+ "recall": {
+  "tr": "hatırlamak",
+  "ex": "I can't recall his name."
+ },
+ "recede": {
+  "tr": "geri çekilmek",
+  "ex": "The flood waters slowly receded."
+ },
+ "receive": {
+  "tr": "almak",
+  "ex": "She received a letter from her brother."
+ },
+ "recent": {
+  "tr": "yakın zamandaki, son",
+  "ex": "Recent studies show a different result."
+ },
+ "recognition": {
+  "tr": "tanınma, takdir",
+  "ex": "She received recognition for her work."
+ },
+ "recommend": {
+  "tr": "tavsiye etmek, önermek",
+  "ex": "The doctor recommended more rest."
+ },
+ "reconstruction": {
+  "tr": "yeniden inşa",
+  "ex": "The reconstruction of the bridge will take a year.",
+  "sense": "n2"
+ },
+ "recovery": {
+  "tr": "iyileşme, toparlanma",
+  "ex": "The economy is showing signs of recovery."
+ },
+ "recruit": {
+  "tr": "(üye, eleman) almak",
+  "ex": "The army recruits young people."
+ },
+ "reduction": {
+  "tr": "azalma, indirim",
+  "ex": "There has been a reduction in crime."
+ },
+ "reform": {
+  "tr": "reform, iyileştirme",
+  "ex": "The education system needs reform."
+ },
+ "refuse": {
+  "tr": "reddetmek",
+  "ex": "He refused to answer the question."
+ },
+ "regard": null,
+ "regular": {
+  "tr": "düzenli",
+  "ex": "Regular exercise keeps you healthy."
+ },
+ "regulation": {
+  "tr": "düzenleme, yönetmelik",
+  "ex": "New regulations limit air pollution."
+ },
+ "regulator": {
+  "tr": "düzenleyici kurum, denetleyici",
+  "ex": "The regulator fined the bank.",
+  "sense": "n2"
+ },
+ "regulatory": {
+  "tr": "düzenleyici",
+  "ex": "A regulatory body controls the banks."
+ },
+ "rejection": {
+  "tr": "ret, reddetme",
+  "ex": "The rejection of the plan surprised many."
+ },
+ "related": {
+  "tr": "ilgili, bağlantılı",
+  "ex": "Stress-related illnesses are increasing."
+ },
+ "release": {
+  "tr": "serbest bırakmak",
+  "ex": "They released the bird from the cage."
+ },
+ "relevant": {
+  "tr": "ilgili, konuyla bağlantılı",
+  "ex": "Please send all relevant documents."
+ },
+ "reliability": {
+  "tr": "güvenilirlik",
+  "ex": "The reliability of the data is questionable."
+ },
+ "reliable": {
+  "tr": "güvenilir",
+  "ex": "We need a reliable source of energy."
+ },
+ "reliance": {
+  "tr": "güven, bağımlılık",
+  "ex": "The country's reliance on oil is a problem."
+ },
+ "remains": {
+  "tr": "kalıntılar",
+  "ex": "The remains of a Roman wall were found."
+ },
+ "remarkable": {
+  "tr": "dikkate değer, olağanüstü",
+  "ex": "She made a remarkable recovery."
+ },
+ "remarkably": {
+  "tr": "dikkat çekici biçimde",
+  "ex": "The two cities are remarkably similar."
+ }
+}

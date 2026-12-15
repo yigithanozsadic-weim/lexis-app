@@ -567,3 +567,30 @@ h1, h2, h3 { color: var(--ink); margin: 0; line-height: 1.25; font-family: "Sego
   @keyframes lx-letter { from { opacity: 1; } }
   .tile:hover, .option:hover, .nav-item:hover .nav-icon { transform: none; }
 }
+
+/* ---------- Kelime penceresi (soru metnindeki kelimeler) ---------- */
+.q-text .gw { cursor: help; border-bottom: 1.5px dotted rgba(117, 53, 224, .45); transition: background .15s, border-color .15s; border-radius: 3px; }
+.q-text .gw:hover { background: var(--violet-soft); border-bottom-color: var(--violet); }
+.gloss-pop {
+  position: fixed; z-index: 60; width: 300px; height: 300px; overflow: auto; box-sizing: border-box;
+  padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: var(--shadow-lg); color: var(--text); font-size: 13.5px; line-height: 1.45;
+  pointer-events: none; opacity: 0; transform: translateY(4px) scale(.98); transition: opacity .14s ease, transform .14s ease;
+}
+.gloss-pop.open { opacity: 1; transform: none; }
+.gloss-pop::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--grad); border-radius: 16px 16px 0 0; }
+.gp-head { display: flex; align-items: baseline; gap: 8px; }
+.gp-head b { font-size: 18px; color: var(--ink); font-weight: 750; }
+.gp-pos { font-size: 11px; font-weight: 650; text-transform: uppercase; letter-spacing: .04em; color: var(--violet); background: var(--violet-soft); padding: 2px 7px; border-radius: 999px; }
+.gp-tr { margin-top: 4px; font-weight: 650; color: var(--ink-2); }
+.gp-sec { margin-top: 10px; }
+.gp-sec p { margin: 2px 0 0; }
+.gp-label { display: block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.gp-ex { font-style: italic; color: var(--ink-2); }
+.gp-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.gp-chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; }
+.gp-chip.syn { background: var(--cyan-soft); color: var(--cyan-dark); }
+.gp-chip.ant { background: var(--pink-soft); color: var(--pink); }
+.settings-col { flex-direction: column; align-items: stretch; }
+.license summary { cursor: pointer; color: var(--violet); font-size: 13.5px; font-weight: 600; }
+.license pre { white-space: pre-wrap; font-size: 11.5px; color: var(--muted); background: var(--surface-soft); border-radius: var(--radius-sm); padding: 12px; max-height: 220px; overflow: auto; margin: 8px 0 0; }
