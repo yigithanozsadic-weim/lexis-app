@@ -1,0 +1,2555 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 15,
+  "dayMapping": {
+    "mode10": 15,
+    "mode20": 8,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 15 — Etki, Neden ve Çare",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u015-w01",
+      "word": "influence",
+      "pos": "verb",
+      "turkish": "etkilemek, etki etmek, yönlendirmek",
+      "synonyms": [
+        "affect",
+        "shape",
+        "sway",
+        "impact"
+      ],
+      "antonyms": [
+        "leave unaffected"
+      ],
+      "collocations": [
+        "influence a decision",
+        "strongly influence",
+        "be influenced by"
+      ],
+      "examples": [
+        {
+          "en": "The weather can influence our mood.",
+          "tr": "Hava durumu ruh halimizi etkileyebilir."
+        },
+        {
+          "en": "Her parents influenced her choice of career.",
+          "tr": "Ailesi meslek seçimini etkiledi."
+        },
+        {
+          "en": "Advertising strongly influences what children want to buy.",
+          "tr": "Reklamlar çocukların ne satın almak istediğini güçlü biçimde etkiler."
+        }
+      ],
+      "sourceRegister": "General / Social sciences"
+    },
+    {
+      "id": "yds-u015-w02",
+      "word": "attribute",
+      "pos": "verb",
+      "turkish": "(bir nedene) bağlamak, -e atfetmek; (eseri) birine ait saymak",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "link",
+        "put down to"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "attribute something to",
+        "be attributed to",
+        "attribute success to"
+      ],
+      "examples": [
+        {
+          "en": "She attributes her good health to a simple diet.",
+          "tr": "İyi sağlığını sade bir beslenmeye bağlıyor."
+        },
+        {
+          "en": "The accident was attributed to human error.",
+          "tr": "Kaza insan hatasına bağlandı."
+        },
+        {
+          "en": "This painting is attributed to a famous Dutch artist.",
+          "tr": "Bu tablo ünlü bir Hollandalı ressama atfediliyor."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u015-w03",
+      "word": "launch",
+      "pos": "verb",
+      "turkish": "başlatmak, açmak; (ürün) piyasaya sürmek; (roket, uydu) fırlatmak",
+      "synonyms": [
+        "start",
+        "introduce",
+        "initiate",
+        "set up"
+      ],
+      "antonyms": [
+        "end",
+        "cancel",
+        "withdraw"
+      ],
+      "collocations": [
+        "launch a campaign",
+        "launch an investigation",
+        "launch a product"
+      ],
+      "examples": [
+        {
+          "en": "The company will launch its new phone next month.",
+          "tr": "Şirket yeni telefonunu gelecek ay piyasaya sürecek."
+        },
+        {
+          "en": "The police have launched an investigation into the fire.",
+          "tr": "Polis yangınla ilgili bir soruşturma başlattı."
+        },
+        {
+          "en": "The rocket was launched from a base in Kazakhstan.",
+          "tr": "Roket Kazakistan'daki bir üsten fırlatıldı."
+        }
+      ],
+      "sourceRegister": "Business / News"
+    },
+    {
+      "id": "yds-u015-w04",
+      "word": "pose",
+      "pos": "verb",
+      "turkish": "(tehdit, sorun, risk) oluşturmak; (soru) sormak, ortaya atmak; poz vermek",
+      "synonyms": [
+        "present",
+        "cause",
+        "create",
+        "raise"
+      ],
+      "antonyms": [
+        "remove",
+        "solve"
+      ],
+      "collocations": [
+        "pose a threat",
+        "pose a risk",
+        "pose a question"
+      ],
+      "examples": [
+        {
+          "en": "Plastic waste poses a serious threat to sea life.",
+          "tr": "Plastik atıklar deniz yaşamı için ciddi bir tehdit oluşturuyor."
+        },
+        {
+          "en": "The new rules pose a problem for small businesses.",
+          "tr": "Yeni kurallar küçük işletmeler için bir sorun oluşturuyor."
+        },
+        {
+          "en": "The players posed for a photo after the match.",
+          "tr": "Oyuncular maçtan sonra fotoğraf için poz verdi."
+        }
+      ],
+      "sourceRegister": "Academic / News"
+    },
+    {
+      "id": "yds-u015-w05",
+      "word": "remedy",
+      "pos": "noun",
+      "turkish": "çare, çözüm; ilaç, tedavi",
+      "synonyms": [
+        "cure",
+        "treatment",
+        "solution",
+        "medicine"
+      ],
+      "antonyms": [
+        "problem",
+        "illness"
+      ],
+      "collocations": [
+        "a remedy for",
+        "herbal remedy",
+        "home remedy"
+      ],
+      "examples": [
+        {
+          "en": "Honey is a traditional remedy for a sore throat.",
+          "tr": "Bal boğaz ağrısı için geleneksel bir ilaçtır."
+        },
+        {
+          "en": "There is no simple remedy for unemployment.",
+          "tr": "İşsizliğin basit bir çaresi yok."
+        },
+        {
+          "en": "My grandmother knows many herbal remedies.",
+          "tr": "Büyükannem pek çok bitkisel ilaç biliyor."
+        }
+      ],
+      "sourceRegister": "Health / General"
+    },
+    {
+      "id": "yds-u015-w06",
+      "word": "drought",
+      "pos": "noun",
+      "turkish": "kuraklık",
+      "synonyms": [
+        "dry spell",
+        "water shortage",
+        "aridity",
+        "dryness"
+      ],
+      "antonyms": [
+        "flood",
+        "rainfall"
+      ],
+      "collocations": [
+        "severe drought",
+        "suffer from drought",
+        "drought-resistant"
+      ],
+      "examples": [
+        {
+          "en": "The drought lasted for three years.",
+          "tr": "Kuraklık üç yıl sürdü."
+        },
+        {
+          "en": "Farmers lost most of their crops because of the drought.",
+          "tr": "Çiftçiler kuraklık yüzünden ürünlerinin çoğunu kaybetti."
+        },
+        {
+          "en": "Scientists expect more droughts as the climate gets warmer.",
+          "tr": "Bilim insanları iklim ısındıkça daha fazla kuraklık bekliyor."
+        }
+      ],
+      "sourceRegister": "Environment / Agriculture"
+    },
+    {
+      "id": "yds-u015-w07",
+      "word": "enormous",
+      "pos": "adjective",
+      "turkish": "muazzam, devasa, çok büyük",
+      "synonyms": [
+        "huge",
+        "massive",
+        "vast",
+        "immense"
+      ],
+      "antonyms": [
+        "tiny",
+        "small",
+        "minor"
+      ],
+      "collocations": [
+        "an enormous amount",
+        "enormous success",
+        "enormous pressure"
+      ],
+      "examples": [
+        {
+          "en": "They live in an enormous house by the lake.",
+          "tr": "Göl kenarında devasa bir evde yaşıyorlar."
+        },
+        {
+          "en": "The project cost an enormous amount of money.",
+          "tr": "Proje muazzam miktarda paraya mal oldu."
+        },
+        {
+          "en": "Her first novel was an enormous success.",
+          "tr": "İlk romanı büyük bir başarı oldu."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u015-w08",
+      "word": "intense",
+      "pos": "adjective",
+      "turkish": "yoğun, şiddetli, aşırı, keskin",
+      "synonyms": [
+        "strong",
+        "extreme",
+        "severe",
+        "fierce"
+      ],
+      "antonyms": [
+        "mild",
+        "weak",
+        "gentle"
+      ],
+      "collocations": [
+        "intense heat",
+        "intense competition",
+        "intense pressure"
+      ],
+      "examples": [
+        {
+          "en": "The heat in the desert was intense.",
+          "tr": "Çöldeki sıcak çok şiddetliydi."
+        },
+        {
+          "en": "There is intense competition between the two companies.",
+          "tr": "İki şirket arasında yoğun bir rekabet var."
+        },
+        {
+          "en": "After weeks of intense training, the team won the cup.",
+          "tr": "Haftalarca yoğun antrenmandan sonra takım kupayı kazandı."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u015-w09",
+      "word": "rapidly",
+      "pos": "adverb",
+      "turkish": "hızla, süratle, çabucak",
+      "synonyms": [
+        "quickly",
+        "swiftly",
+        "fast",
+        "speedily"
+      ],
+      "antonyms": [
+        "slowly",
+        "gradually"
+      ],
+      "collocations": [
+        "grow rapidly",
+        "change rapidly",
+        "rapidly increasing"
+      ],
+      "examples": [
+        {
+          "en": "The city is growing rapidly.",
+          "tr": "Şehir hızla büyüyor."
+        },
+        {
+          "en": "The fire spread rapidly through the old building.",
+          "tr": "Yangın eski binada hızla yayıldı."
+        },
+        {
+          "en": "Prices rose rapidly after the war began.",
+          "tr": "Savaş başladıktan sonra fiyatlar hızla yükseldi."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u015-w10",
+      "word": "contribute to",
+      "pos": "phrasal verb",
+      "turkish": "-e katkıda bulunmak; -de payı olmak, -e yol açan etkenlerden biri olmak",
+      "synonyms": [
+        "add to",
+        "play a part in",
+        "help cause",
+        "lead to"
+      ],
+      "antonyms": [
+        "prevent",
+        "hinder"
+      ],
+      "collocations": [
+        "contribute to success",
+        "contribute to the problem",
+        "contribute to a fund"
+      ],
+      "examples": [
+        {
+          "en": "Many factors contributed to his success.",
+          "tr": "Başarısına pek çok etken katkıda bulundu."
+        },
+        {
+          "en": "Air pollution contributes to heart disease.",
+          "tr": "Hava kirliliği kalp hastalığında rol oynayan etkenlerden biridir."
+        },
+        {
+          "en": "Everyone in the office contributed to the gift.",
+          "tr": "Ofisteki herkes hediyeye katkıda bulundu."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u015-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "context_cloze",
+        "question": "Many factors ---- the price of oil, including the weather and political events.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "influence"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "influence",
+        "explanationTr": "Hava ve siyasi olaylar gibi pek çok etken petrol fiyatını ‘etkiler’ (influence).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "context_cloze",
+        "question": "The book deeply ---- his way of thinking when he was young.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "influenced"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "influenced",
+        "explanationTr": "Kitap gençken onun düşünme biçimini derinden ‘etkiledi’ (influence).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "context_cloze",
+        "question": "Scientists are studying how social media ---- the opinions of young voters.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persists"
+          },
+          {
+            "key": "B",
+            "text": "prevails"
+          },
+          {
+            "key": "C",
+            "text": "emerges"
+          },
+          {
+            "key": "D",
+            "text": "inherits"
+          },
+          {
+            "key": "E",
+            "text": "influences"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "influences",
+        "explanationTr": "Bilim insanları sosyal medyanın genç seçmenlerin görüşlerini nasıl ‘etkilediğini’ (influence) inceliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "context_cloze",
+        "question": "Doctors ---- the rise in heart disease to poor diet and lack of exercise.",
+        "options": [
+          {
+            "key": "A",
+            "text": "attribute"
+          },
+          {
+            "key": "B",
+            "text": "emerge"
+          },
+          {
+            "key": "C",
+            "text": "prevail"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "attribute",
+        "explanationTr": "“Attribute something to” (bir şeyi bir nedene bağlamak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "context_cloze",
+        "question": "The team's success was ---- to its excellent coach.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "persisted"
+          },
+          {
+            "key": "C",
+            "text": "prevailed"
+          },
+          {
+            "key": "D",
+            "text": "emerged"
+          },
+          {
+            "key": "E",
+            "text": "attributed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "attributed",
+        "explanationTr": "“Be attributed to” (… -e bağlanmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "context_cloze",
+        "question": "The poem, which is ---- to Shakespeare, may actually have been written by another writer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "attributed"
+          },
+          {
+            "key": "D",
+            "text": "diminished"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "attributed",
+        "explanationTr": "‘Attribute’ burada bir eseri birine ‘ait saymak, atfetmek’ anlamındadır.",
+        "hint": "Burada fiil bir sonucu bir nedene bağlamak değil, bir eseri birine “ait saymak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "context_cloze",
+        "question": "The government has ---- a campaign to encourage people to eat more vegetables.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "launched"
+          },
+          {
+            "key": "D",
+            "text": "persisted"
+          },
+          {
+            "key": "E",
+            "text": "emerged"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "launched",
+        "explanationTr": "“Launch a campaign” (kampanya başlatmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "context_cloze",
+        "question": "The company usually ---- its new products in September.",
+        "options": [
+          {
+            "key": "A",
+            "text": "launches"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "emerges"
+          },
+          {
+            "key": "D",
+            "text": "persists"
+          },
+          {
+            "key": "E",
+            "text": "prevails"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "launches",
+        "explanationTr": "Şirket yeni ürünlerini genellikle eylülde ‘piyasaya sürer’ (launch).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "context_cloze",
+        "question": "The satellite will be ---- into space next week.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classified"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "diminished"
+          },
+          {
+            "key": "D",
+            "text": "launched"
+          },
+          {
+            "key": "E",
+            "text": "persisted"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "launched",
+        "explanationTr": "‘Launch’ burada bir uyduyu uzaya ‘fırlatmak’ anlamındadır.",
+        "hint": "Burada fiil bir işi “başlatmak” değil, bir uyduyu uzaya “fırlatmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "context_cloze",
+        "question": "Rising sea levels ---- a serious threat to coastal towns.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "pose"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "pose",
+        "explanationTr": "“Pose a threat” (tehdit oluşturmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "context_cloze",
+        "question": "Smoking ---- a risk not only to smokers but also to the people around them.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerges"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "prevails"
+          },
+          {
+            "key": "D",
+            "text": "persists"
+          },
+          {
+            "key": "E",
+            "text": "poses"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "poses",
+        "explanationTr": "“Pose a risk” (risk oluşturmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "context_cloze",
+        "question": "The students ---- many interesting questions during the lecture.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "posed"
+          },
+          {
+            "key": "C",
+            "text": "prevailed"
+          },
+          {
+            "key": "D",
+            "text": "persisted"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "posed",
+        "explanationTr": "“Pose a question” (soru sormak, ortaya atmak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir tehdit “oluşturmak” değil, soru “sormak, ortaya atmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "context_cloze",
+        "question": "Hot tea with lemon is a popular ---- for colds.",
+        "options": [
+          {
+            "key": "A",
+            "text": "remedy"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "remedy",
+        "explanationTr": "Limonlu sıcak çay soğuk algınlığı için yaygın bir ‘ilaçtır’ (remedy).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "context_cloze",
+        "question": "Experts agree that there is no quick ---- for the housing crisis.",
+        "options": [
+          {
+            "key": "A",
+            "text": "remedy"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "outbreak"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "remedy",
+        "explanationTr": "Uzmanlara göre konut krizinin hızlı bir ‘çaresi’ (remedy) yok.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "context_cloze",
+        "question": "Many people prefer herbal ---- to modern medicines.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterparts"
+          },
+          {
+            "key": "B",
+            "text": "outbreaks"
+          },
+          {
+            "key": "C",
+            "text": "habitats"
+          },
+          {
+            "key": "D",
+            "text": "remedies"
+          },
+          {
+            "key": "E",
+            "text": "intervals"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "remedies",
+        "explanationTr": "“Herbal remedies” (bitkisel ilaçlar) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "context_cloze",
+        "question": "After months without rain, the region is suffering from a severe ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "drought",
+        "explanationTr": "Aylarca yağmur yağmadığı için bölge şiddetli bir ‘kuraklık’ (drought) yaşıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "context_cloze",
+        "question": "The ---- has dried up rivers and lakes across the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "interval"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "outbreak"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "drought",
+        "explanationTr": "‘Kuraklık’ (drought) ülkenin dört bir yanındaki nehir ve gölleri kuruttu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "context_cloze",
+        "question": "Building the new airport cost ---- sums of money.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ambiguous"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "enormous"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "enormous",
+        "explanationTr": "Yeni havalimanını inşa etmek ‘muazzam’ (enormous) paralara mal oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "context_cloze",
+        "question": "Blue whales are ---- animals that can grow up to thirty metres long.",
+        "options": [
+          {
+            "key": "A",
+            "text": "enormous"
+          },
+          {
+            "key": "B",
+            "text": "ambiguous"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "enormous",
+        "explanationTr": "Mavi balinalar otuz metreye kadar uzayabilen ‘devasa’ (enormous) hayvanlardır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "context_cloze",
+        "question": "The players felt tired after two hours of ---- training.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "intense"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "notable"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "intense",
+        "explanationTr": "Oyuncular iki saatlik ‘yoğun’ (intense) antrenmandan sonra yoruldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "context_cloze",
+        "question": "She suffered from ---- pain in her back after the fall.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diverse"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "notable"
+          },
+          {
+            "key": "D",
+            "text": "intense"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "intense",
+        "explanationTr": "Düştükten sonra sırtında ‘şiddetli’ (intense) bir ağrı çekti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "context_cloze",
+        "question": "The virus spread ---- from one country to another.",
+        "options": [
+          {
+            "key": "A",
+            "text": "virtually"
+          },
+          {
+            "key": "B",
+            "text": "rapidly"
+          },
+          {
+            "key": "C",
+            "text": "precisely"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "rapidly",
+        "explanationTr": "Virüs bir ülkeden diğerine ‘hızla’ (rapidly) yayıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "context_cloze",
+        "question": "Technology is changing so ---- that it is hard to keep up.",
+        "options": [
+          {
+            "key": "A",
+            "text": "virtually"
+          },
+          {
+            "key": "B",
+            "text": "notably"
+          },
+          {
+            "key": "C",
+            "text": "precisely"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "rapidly"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "rapidly",
+        "explanationTr": "Teknoloji o kadar ‘hızlı’ (rapidly) değişiyor ki yetişmek zor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "context_cloze",
+        "question": "Lack of sleep can ---- weight gain.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dispense with"
+          },
+          {
+            "key": "B",
+            "text": "pick up"
+          },
+          {
+            "key": "C",
+            "text": "contribute to"
+          },
+          {
+            "key": "D",
+            "text": "give up"
+          },
+          {
+            "key": "E",
+            "text": "break out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "contribute to",
+        "explanationTr": "Uykusuzluk kilo almaya ‘yol açan etkenlerden biri olabilir’ (contribute to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "context_cloze",
+        "question": "All the players ---- the team's victory.",
+        "options": [
+          {
+            "key": "A",
+            "text": "picked up"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "stemmed from"
+          },
+          {
+            "key": "D",
+            "text": "contributed to"
+          },
+          {
+            "key": "E",
+            "text": "dispensed with"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "contributed to",
+        "explanationTr": "Bütün oyuncular takımın zaferine ‘katkıda bulundu’ (contribute to).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u015-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "synonym_context",
+        "question": "In the sentence 'Television can **influence** the way children behave,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reward"
+          },
+          {
+            "key": "B",
+            "text": "affect"
+          },
+          {
+            "key": "C",
+            "text": "repeat"
+          },
+          {
+            "key": "D",
+            "text": "measure"
+          },
+          {
+            "key": "E",
+            "text": "describe"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "affect",
+        "explanationTr": "‘Influence’ (etkilemek) ile ‘affect’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "context_cloze",
+        "question": "A good leader ---- people without forcing them to do anything.",
+        "options": [
+          {
+            "key": "A",
+            "text": "influences"
+          },
+          {
+            "key": "B",
+            "text": "emerges"
+          },
+          {
+            "key": "C",
+            "text": "persists"
+          },
+          {
+            "key": "D",
+            "text": "inherits"
+          },
+          {
+            "key": "E",
+            "text": "prevails"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "influences",
+        "explanationTr": "İyi bir lider insanları zorlamadan ‘etkiler, yönlendirir’ (influence).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "synonym_context",
+        "question": "In the sentence 'Scientists **attribute** the rise in temperatures to human activity,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prefer"
+          },
+          {
+            "key": "B",
+            "text": "reduce"
+          },
+          {
+            "key": "C",
+            "text": "return"
+          },
+          {
+            "key": "D",
+            "text": "link"
+          },
+          {
+            "key": "E",
+            "text": "limit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "link",
+        "explanationTr": "‘Attribute … to’ (… -e bağlamak) burada ‘link … to’ ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "context_cloze",
+        "question": "The writer ---- her success to hard work and a bit of luck.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persists"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "emerges"
+          },
+          {
+            "key": "D",
+            "text": "attributes"
+          },
+          {
+            "key": "E",
+            "text": "prevails"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "attributes",
+        "explanationTr": "Yazar başarısını sıkı çalışmaya ve biraz şansa ‘bağlıyor’ (attribute).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "synonym_context",
+        "question": "In the sentence 'The charity **launched** a new campaign last week,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ended"
+          },
+          {
+            "key": "B",
+            "text": "opposed"
+          },
+          {
+            "key": "C",
+            "text": "ignored"
+          },
+          {
+            "key": "D",
+            "text": "lost"
+          },
+          {
+            "key": "E",
+            "text": "started"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "started",
+        "explanationTr": "‘Launch’ (başlatmak) ile ‘start’ eş anlamlıdır; ‘end’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "context_cloze",
+        "question": "The firm plans to ---- a new range of electric cars next year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "launch"
+          },
+          {
+            "key": "D",
+            "text": "emerge"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "launch",
+        "explanationTr": "Firma gelecek yıl yeni bir elektrikli otomobil serisini ‘piyasaya sürmeyi’ (launch) planlıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "synonym_context",
+        "question": "In the sentence 'Climate change **poses** a threat to food supplies,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "presents"
+          },
+          {
+            "key": "B",
+            "text": "ignores"
+          },
+          {
+            "key": "C",
+            "text": "removes"
+          },
+          {
+            "key": "D",
+            "text": "solves"
+          },
+          {
+            "key": "E",
+            "text": "reduces"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "presents",
+        "explanationTr": "‘Pose a threat’ (tehdit oluşturmak) burada ‘present a threat’ ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "context_cloze",
+        "question": "The famous actor agreed to ---- for photos with his fans.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerge"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "pose"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "pose",
+        "explanationTr": "‘Pose for photos’ (fotoğraf için poz vermek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir tehdit “oluşturmak” değil, fotoğraf için “poz vermek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "synonym_context",
+        "question": "In the sentence 'Rest is the best **remedy** for a cold,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "sign"
+          },
+          {
+            "key": "B",
+            "text": "cure"
+          },
+          {
+            "key": "C",
+            "text": "cause"
+          },
+          {
+            "key": "D",
+            "text": "reason"
+          },
+          {
+            "key": "E",
+            "text": "result"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "cure",
+        "explanationTr": "‘Remedy’ (çare, ilaç) ile ‘cure’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "context_cloze",
+        "question": "The government is looking for a ---- for rising food prices.",
+        "options": [
+          {
+            "key": "A",
+            "text": "remedy"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "remedy",
+        "explanationTr": "Hükümet yükselen gıda fiyatlarına bir ‘çare’ (remedy) arıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "synonym_context",
+        "question": "In the sentence 'The **drought** destroyed most of the wheat harvest,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "frost"
+          },
+          {
+            "key": "B",
+            "text": "storm"
+          },
+          {
+            "key": "C",
+            "text": "dry spell"
+          },
+          {
+            "key": "D",
+            "text": "flood"
+          },
+          {
+            "key": "E",
+            "text": "fire"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "dry spell",
+        "explanationTr": "‘Drought’ (kuraklık) ile ‘dry spell’ (kurak dönem) eş anlamlıdır; ‘flood’ zıt anlam taşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "context_cloze",
+        "question": "Africa's worst ---- in sixty years has left millions of people without enough water.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "drought"
+          },
+          {
+            "key": "E",
+            "text": "interval"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "drought",
+        "explanationTr": "Altmış yılın en kötü ‘kuraklığı’ (drought) milyonlarca insanı yeterli sudan yoksun bıraktı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "context_cloze",
+        "question": "Farmers are worried because there has been almost no rain this year, and the ---- may destroy their crops.",
+        "options": [
+          {
+            "key": "A",
+            "text": "interval"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "drought",
+        "explanationTr": "Neredeyse hiç yağmur yağmadığı için ‘kuraklık’ (drought) ürünleri yok edebilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "synonym_context",
+        "question": "In the sentence 'The film was an **enormous** success,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "quiet"
+          },
+          {
+            "key": "B",
+            "text": "huge"
+          },
+          {
+            "key": "C",
+            "text": "small"
+          },
+          {
+            "key": "D",
+            "text": "strange"
+          },
+          {
+            "key": "E",
+            "text": "early"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "huge",
+        "explanationTr": "‘Enormous’ (muazzam) ile ‘huge’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "context_cloze",
+        "question": "The storm caused ---- damage to the city's roads and bridges.",
+        "options": [
+          {
+            "key": "A",
+            "text": "enormous"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "legitimate"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "ambiguous"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "enormous",
+        "explanationTr": "Fırtına şehrin yol ve köprülerine ‘muazzam’ (enormous) zarar verdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "context_cloze",
+        "question": "Running a country brings ---- responsibilities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "ambiguous"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "enormous"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "enormous",
+        "explanationTr": "Bir ülkeyi yönetmek ‘çok büyük’ (enormous) sorumluluklar getirir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "synonym_context",
+        "question": "In the sentence 'The **intense** heat made it hard to work outside,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "sudden"
+          },
+          {
+            "key": "B",
+            "text": "mild"
+          },
+          {
+            "key": "C",
+            "text": "usual"
+          },
+          {
+            "key": "D",
+            "text": "extreme"
+          },
+          {
+            "key": "E",
+            "text": "pleasant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "extreme",
+        "explanationTr": "‘Intense’ (şiddetli) ile ‘extreme’ eş anlamlıdır; ‘mild’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "context_cloze",
+        "question": "There is ---- competition among universities for the best students.",
+        "options": [
+          {
+            "key": "A",
+            "text": "intense"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "legitimate"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "intense",
+        "explanationTr": "“Intense competition” (yoğun rekabet) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "context_cloze",
+        "question": "The negotiations were long and ----, but in the end both sides reached an agreement.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diverse"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "intense"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "notable"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "intense",
+        "explanationTr": "Müzakereler uzun ve ‘yoğun’ (intense) geçti ama sonunda anlaşmaya varıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "synonym_context",
+        "question": "In the sentence 'The population of the town grew **rapidly**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "gently"
+          },
+          {
+            "key": "B",
+            "text": "hardly"
+          },
+          {
+            "key": "C",
+            "text": "rarely"
+          },
+          {
+            "key": "D",
+            "text": "quickly"
+          },
+          {
+            "key": "E",
+            "text": "slowly"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "quickly",
+        "explanationTr": "‘Rapidly’ (hızla) ile ‘quickly’ eş anlamlıdır; ‘slowly’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "context_cloze",
+        "question": "The patient's condition improved ---- after the operation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "precisely"
+          },
+          {
+            "key": "B",
+            "text": "virtually"
+          },
+          {
+            "key": "C",
+            "text": "rapidly"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "rapidly",
+        "explanationTr": "Hastanın durumu ameliyattan sonra ‘hızla’ (rapidly) iyileşti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "context_cloze",
+        "question": "Ice in the Arctic is melting more ---- than scientists expected.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "precisely"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "virtually"
+          },
+          {
+            "key": "E",
+            "text": "rapidly"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "rapidly",
+        "explanationTr": "Kuzey Kutbu’ndaki buzlar bilim insanlarının beklediğinden daha ‘hızlı’ (rapidly) eriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "synonym_context",
+        "question": "In the sentence 'Stress can **contribute to** high blood pressure,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "get rid of"
+          },
+          {
+            "key": "B",
+            "text": "look after"
+          },
+          {
+            "key": "C",
+            "text": "recover from"
+          },
+          {
+            "key": "D",
+            "text": "protect against"
+          },
+          {
+            "key": "E",
+            "text": "play a part in"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "play a part in",
+        "explanationTr": "‘Contribute to’ (-de payı olmak) ile ‘play a part in’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "context_cloze",
+        "question": "Volunteers ---- the success of the festival every year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "break out"
+          },
+          {
+            "key": "B",
+            "text": "contribute to"
+          },
+          {
+            "key": "C",
+            "text": "dispense with"
+          },
+          {
+            "key": "D",
+            "text": "stem from"
+          },
+          {
+            "key": "E",
+            "text": "figure out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "contribute to",
+        "explanationTr": "Gönüllüler her yıl festivalin başarısına ‘katkıda bulunur’ (contribute to).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "context_cloze",
+        "question": "Burning coal ---- air pollution in many big cities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "picks up"
+          },
+          {
+            "key": "B",
+            "text": "dispenses with"
+          },
+          {
+            "key": "C",
+            "text": "contributes to"
+          },
+          {
+            "key": "D",
+            "text": "breaks out"
+          },
+          {
+            "key": "E",
+            "text": "stems from"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "contributes to",
+        "explanationTr": "Kömür yakmak pek çok büyük şehirde hava kirliliğine ‘yol açan etkenlerden biridir’ (contribute to).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u015-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u015-w01",
+        "targetWord": "influence",
+        "type": "exam_mini",
+        "question": "Although many people believe that advertising has no effect on them, research shows that it strongly ---- their choices as consumers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "influences"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "emerges"
+          },
+          {
+            "key": "D",
+            "text": "persists"
+          },
+          {
+            "key": "E",
+            "text": "prevails"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "influences",
+        "explanationTr": "“Although” karşıtlığı: insanlar reklamdan etkilenmediğini düşünse de reklam seçimlerini güçlü biçimde ‘etkiliyor’ (influence).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u015-w02",
+        "targetWord": "attribute",
+        "type": "exam_mini",
+        "question": "Whereas earlier scientists ---- the disease to bad air, we now know that it is caused by bacteria in drinking water.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "prevailed"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "attributed"
+          },
+          {
+            "key": "E",
+            "text": "emerged"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "attributed",
+        "explanationTr": "“Whereas” karşıtlığı: eski bilim insanları hastalığı kötü havaya ‘bağlıyordu’ (attribute), şimdi bakterilerin neden olduğunu biliyoruz.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u015-w03",
+        "targetWord": "launch",
+        "type": "exam_mini",
+        "question": "Although the company ---- its new tablet with a huge advertising campaign, sales were much lower than expected.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "diminished"
+          },
+          {
+            "key": "C",
+            "text": "prevailed"
+          },
+          {
+            "key": "D",
+            "text": "launched"
+          },
+          {
+            "key": "E",
+            "text": "persisted"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "launched",
+        "explanationTr": "“Although” karşıtlığı: şirket tableti büyük bir reklam kampanyasıyla ‘piyasaya sürse de’ (launch) satışlar düşük kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u015-w04",
+        "targetWord": "pose",
+        "type": "exam_mini",
+        "question": "Although the volcano has been quiet for centuries, experts warn that it still ---- a serious risk to the towns around it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persists"
+          },
+          {
+            "key": "B",
+            "text": "prevails"
+          },
+          {
+            "key": "C",
+            "text": "poses"
+          },
+          {
+            "key": "D",
+            "text": "emerges"
+          },
+          {
+            "key": "E",
+            "text": "inherits"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "poses",
+        "explanationTr": "“Although … still” karşıtlığı: yanardağ yüzyıllardır sessiz olsa da hâlâ ciddi bir risk ‘oluşturuyor’ (pose).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u015-w05",
+        "targetWord": "remedy",
+        "type": "exam_mini",
+        "question": "Although the old ---- may relieve the symptoms of a cold for a few hours, it cannot actually cure the illness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "remedy"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "remedy",
+        "explanationTr": "“Although … cannot actually cure” karşıtlığı: eski ‘ilaç’ (remedy) belirtileri hafifletse de hastalığı iyileştiremez.",
+        "recycledWords": [
+          "relieve"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u015-w06",
+        "targetWord": "drought",
+        "type": "exam_mini",
+        "question": "While the north of the country has had heavy floods this year, the south has suffered its longest ---- in fifty years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "drought",
+        "explanationTr": "“While” karşıtlığı: kuzeyde sel olurken güney elli yılın en uzun ‘kuraklığını’ (drought) yaşadı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u015-w07",
+        "targetWord": "enormous",
+        "type": "exam_mini",
+        "question": "Although the first computers were ---- machines that filled entire rooms, today a far more powerful computer fits in your pocket.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "enormous"
+          },
+          {
+            "key": "D",
+            "text": "ambiguous"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "enormous",
+        "explanationTr": "“Although” karşıtlığı: ilk bilgisayarlar odaları dolduran ‘devasa’ (enormous) makinelerdi, bugün cebe sığıyorlar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u015-w08",
+        "targetWord": "intense",
+        "type": "exam_mini",
+        "question": "Although the pain was ---- at first, it slowly became weaker after she took the medicine.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "diverse"
+          },
+          {
+            "key": "D",
+            "text": "notable"
+          },
+          {
+            "key": "E",
+            "text": "intense"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "intense",
+        "explanationTr": "“Although … became weaker” karşıtlığı: ağrı başta ‘şiddetliydi’ (intense), ilaçtan sonra hafifledi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u015-w09",
+        "targetWord": "rapidly",
+        "type": "exam_mini",
+        "question": "Whereas the economy grew ---- in the 1990s, it has expanded only slowly in recent years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rapidly"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "precisely"
+          },
+          {
+            "key": "D",
+            "text": "virtually"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "rapidly",
+        "explanationTr": "“Whereas … only slowly” karşıtlığı: ekonomi 1990’larda ‘hızla’ (rapidly) büyüdü, son yıllarda ise yavaş büyüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u015-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u015-w10",
+        "targetWord": "contribute to",
+        "type": "exam_mini",
+        "question": "Although genes play a role, experts agree that an unhealthy diet and lack of exercise also ---- obesity.",
+        "options": [
+          {
+            "key": "A",
+            "text": "break out"
+          },
+          {
+            "key": "B",
+            "text": "contribute to"
+          },
+          {
+            "key": "C",
+            "text": "pick up"
+          },
+          {
+            "key": "D",
+            "text": "figure out"
+          },
+          {
+            "key": "E",
+            "text": "dispense with"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "contribute to",
+        "explanationTr": "“Although … also” yapısı: genlerin yanında sağlıksız beslenme ve hareketsizlik de obeziteye ‘yol açan etkenlerdendir’ (contribute to).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

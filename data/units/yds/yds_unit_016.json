@@ -1,0 +1,2559 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 16,
+  "dayMapping": {
+    "mode10": 16,
+    "mode20": 8,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 16 — Gözlem, Oran ve Benimseme",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u016-w01",
+      "word": "cease",
+      "pos": "verb",
+      "turkish": "durmak, sona ermek, bitmek; durdurmak, kesmek",
+      "synonyms": [
+        "stop",
+        "end",
+        "halt",
+        "discontinue"
+      ],
+      "antonyms": [
+        "begin",
+        "start",
+        "continue"
+      ],
+      "collocations": [
+        "cease to exist",
+        "cease production",
+        "cease fire"
+      ],
+      "examples": [
+        {
+          "en": "The rain finally ceased in the afternoon.",
+          "tr": "Yağmur nihayet öğleden sonra durdu."
+        },
+        {
+          "en": "The factory ceased production last year.",
+          "tr": "Fabrika geçen yıl üretimi durdurdu."
+        },
+        {
+          "en": "The company ceased to exist in 2010.",
+          "tr": "Şirket 2010'da kapanıp ortadan kalktı."
+        }
+      ],
+      "sourceRegister": "Formal / News"
+    },
+    {
+      "id": "yds-u016-w02",
+      "word": "observe",
+      "pos": "verb",
+      "turkish": "gözlemlemek, izlemek; fark etmek; (kural, yasa) uymak",
+      "synonyms": [
+        "watch",
+        "notice",
+        "monitor",
+        "obey"
+      ],
+      "antonyms": [
+        "ignore",
+        "break",
+        "disobey"
+      ],
+      "collocations": [
+        "observe behaviour",
+        "observe the rules",
+        "closely observe"
+      ],
+      "examples": [
+        {
+          "en": "Scientists observed the birds for three months.",
+          "tr": "Bilim insanları kuşları üç ay boyunca gözlemledi."
+        },
+        {
+          "en": "I observed that he looked very tired.",
+          "tr": "Çok yorgun göründüğünü fark ettim."
+        },
+        {
+          "en": "All drivers must observe the speed limit.",
+          "tr": "Tüm sürücüler hız sınırına uymak zorunda."
+        }
+      ],
+      "sourceRegister": "Science / Law"
+    },
+    {
+      "id": "yds-u016-w03",
+      "word": "adopt",
+      "pos": "verb",
+      "turkish": "benimsemek, kabul edip uygulamak; evlat edinmek, sahiplenmek",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "accept",
+        "choose"
+      ],
+      "antonyms": [
+        "reject",
+        "abandon"
+      ],
+      "collocations": [
+        "adopt a policy",
+        "adopt an approach",
+        "adopt a child"
+      ],
+      "examples": [
+        {
+          "en": "The school has adopted a new teaching method.",
+          "tr": "Okul yeni bir öğretim yöntemi benimsedi."
+        },
+        {
+          "en": "They adopted a baby girl from an orphanage.",
+          "tr": "Bir yetimhaneden kız bebek evlat edindiler."
+        },
+        {
+          "en": "Many people adopt a healthier lifestyle after an illness.",
+          "tr": "Pek çok insan bir hastalıktan sonra daha sağlıklı bir yaşam tarzı benimser."
+        }
+      ],
+      "sourceRegister": "Politics / General"
+    },
+    {
+      "id": "yds-u016-w04",
+      "word": "exaggerate",
+      "pos": "verb",
+      "turkish": "abartmak, büyütmek, olduğundan fazla göstermek",
+      "synonyms": [
+        "overstate",
+        "overdo",
+        "inflate",
+        "overemphasize"
+      ],
+      "antonyms": [
+        "understate",
+        "play down",
+        "minimize"
+      ],
+      "collocations": [
+        "greatly exaggerate",
+        "exaggerate the danger",
+        "hard to exaggerate"
+      ],
+      "examples": [
+        {
+          "en": "Don't exaggerate – it wasn't that bad!",
+          "tr": "Abartma, o kadar da kötü değildi!"
+        },
+        {
+          "en": "The newspaper exaggerated the size of the protest.",
+          "tr": "Gazete protestonun büyüklüğünü abarttı."
+        },
+        {
+          "en": "It is hard to exaggerate the importance of clean water.",
+          "tr": "Temiz suyun önemini abartmak zor."
+        }
+      ],
+      "sourceRegister": "General / Media"
+    },
+    {
+      "id": "yds-u016-w05",
+      "word": "pattern",
+      "pos": "noun",
+      "turkish": "örüntü, düzen, eğilim; desen, motif",
+      "synonyms": [
+        "trend",
+        "model",
+        "design",
+        "arrangement"
+      ],
+      "antonyms": [
+        "randomness",
+        "chaos"
+      ],
+      "collocations": [
+        "a clear pattern",
+        "sleep patterns",
+        "weather patterns"
+      ],
+      "examples": [
+        {
+          "en": "Doctors noticed a pattern in the patients' symptoms.",
+          "tr": "Doktorlar hastaların belirtilerinde bir örüntü fark etti."
+        },
+        {
+          "en": "Sleep patterns change as we get older.",
+          "tr": "Uyku düzenimiz yaşlandıkça değişir."
+        },
+        {
+          "en": "The dress has a pattern of small flowers.",
+          "tr": "Elbisenin küçük çiçeklerden oluşan bir deseni var."
+        }
+      ],
+      "sourceRegister": "Science / General"
+    },
+    {
+      "id": "yds-u016-w06",
+      "word": "proportion",
+      "pos": "noun",
+      "turkish": "oran, pay, kısım; orantı",
+      "synonyms": [
+        "ratio",
+        "share",
+        "percentage",
+        "part"
+      ],
+      "antonyms": [
+        "whole"
+      ],
+      "collocations": [
+        "a large proportion of",
+        "the proportion of",
+        "in proportion to"
+      ],
+      "examples": [
+        {
+          "en": "A large proportion of the students live at home.",
+          "tr": "Öğrencilerin büyük bir kısmı ailesiyle yaşıyor."
+        },
+        {
+          "en": "The proportion of older people in the population is rising.",
+          "tr": "Nüfus içinde yaşlıların oranı artıyor."
+        },
+        {
+          "en": "The price rises in proportion to the size of the room.",
+          "tr": "Fiyat odanın büyüklüğüyle orantılı olarak artar."
+        }
+      ],
+      "sourceRegister": "Academic / Statistics"
+    },
+    {
+      "id": "yds-u016-w07",
+      "word": "accessible",
+      "pos": "adjective",
+      "turkish": "ulaşılabilir, erişilebilir; anlaşılır, kolay anlaşılan",
+      "synonyms": [
+        "reachable",
+        "available",
+        "approachable",
+        "understandable"
+      ],
+      "antonyms": [
+        "inaccessible",
+        "unreachable"
+      ],
+      "collocations": [
+        "accessible by boat",
+        "accessible to everyone",
+        "in an accessible way"
+      ],
+      "examples": [
+        {
+          "en": "The island is only accessible by boat.",
+          "tr": "Adaya yalnızca tekneyle ulaşılabiliyor."
+        },
+        {
+          "en": "The new building is accessible to wheelchair users.",
+          "tr": "Yeni bina tekerlekli sandalye kullananlar için erişilebilir."
+        },
+        {
+          "en": "The book explains science in an accessible way.",
+          "tr": "Kitap bilimi anlaşılır bir dille anlatıyor."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u016-w08",
+      "word": "prone",
+      "pos": "adjective",
+      "turkish": "(kötü bir şeye) yatkın, eğilimli, meyilli",
+      "synonyms": [
+        "liable",
+        "likely",
+        "susceptible",
+        "inclined"
+      ],
+      "antonyms": [
+        "resistant",
+        "immune"
+      ],
+      "collocations": [
+        "prone to flooding",
+        "prone to errors",
+        "accident-prone"
+      ],
+      "examples": [
+        {
+          "en": "This area is prone to flooding.",
+          "tr": "Bu bölgede sık sık sel olur."
+        },
+        {
+          "en": "Older people are more prone to falls.",
+          "tr": "Yaşlılar düşmeye daha yatkındır."
+        },
+        {
+          "en": "He is prone to making careless mistakes when he is tired.",
+          "tr": "Yorgunken dikkatsiz hatalar yapmaya meyillidir."
+        }
+      ],
+      "sourceRegister": "Health / General"
+    },
+    {
+      "id": "yds-u016-w09",
+      "word": "accurately",
+      "pos": "adverb",
+      "turkish": "doğru olarak, tam olarak, kesin biçimde",
+      "synonyms": [
+        "correctly",
+        "exactly",
+        "precisely",
+        "properly"
+      ],
+      "antonyms": [
+        "inaccurately",
+        "wrongly"
+      ],
+      "collocations": [
+        "accurately measure",
+        "accurately predict",
+        "accurately describe"
+      ],
+      "examples": [
+        {
+          "en": "It is difficult to predict the weather accurately.",
+          "tr": "Havayı doğru tahmin etmek zordur."
+        },
+        {
+          "en": "The report accurately describes the problem.",
+          "tr": "Rapor sorunu doğru biçimde anlatıyor."
+        },
+        {
+          "en": "Please measure the room accurately before you buy a carpet.",
+          "tr": "Halı almadan önce lütfen odayı tam olarak ölçün."
+        }
+      ],
+      "sourceRegister": "Science / General"
+    },
+    {
+      "id": "yds-u016-w10",
+      "word": "call for",
+      "pos": "phrasal verb",
+      "turkish": "gerektirmek; talep etmek, çağrıda bulunmak",
+      "synonyms": [
+        "demand",
+        "require",
+        "need",
+        "ask for"
+      ],
+      "antonyms": [
+        "reject",
+        "oppose"
+      ],
+      "collocations": [
+        "call for action",
+        "call for a ban",
+        "call for patience"
+      ],
+      "examples": [
+        {
+          "en": "The situation calls for quick action.",
+          "tr": "Durum hızlı hareket etmeyi gerektiriyor."
+        },
+        {
+          "en": "Protesters called for the minister to resign.",
+          "tr": "Protestocular bakanın istifa etmesini talep etti."
+        },
+        {
+          "en": "This job calls for a lot of patience.",
+          "tr": "Bu iş çok sabır gerektiriyor."
+        }
+      ],
+      "sourceRegister": "News / General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u016-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "context_cloze",
+        "question": "The fighting finally ---- after the two sides signed a peace agreement.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "manipulated"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "encompassed"
+          },
+          {
+            "key": "E",
+            "text": "ceased"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "ceased",
+        "explanationTr": "İki taraf barış anlaşması imzalayınca çatışmalar nihayet ‘sona erdi’ (cease).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "context_cloze",
+        "question": "The company ---- production of the old model in 2020.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "encompassed"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "ceased"
+          },
+          {
+            "key": "E",
+            "text": "classified"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "ceased",
+        "explanationTr": "“Cease production” (üretimi durdurmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "context_cloze",
+        "question": "The small newspaper ---- to exist after it lost most of its readers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "encompassed"
+          },
+          {
+            "key": "B",
+            "text": "ceased"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "ceased",
+        "explanationTr": "“Cease to exist” (var olmayı bırakmak, ortadan kalkmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "context_cloze",
+        "question": "The researchers ---- the behaviour of the monkeys for two years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerged"
+          },
+          {
+            "key": "B",
+            "text": "prevailed"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "persisted"
+          },
+          {
+            "key": "E",
+            "text": "observed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "observed",
+        "explanationTr": "Araştırmacılar maymunların davranışlarını iki yıl boyunca ‘gözlemledi’ (observe).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "context_cloze",
+        "question": "Astronomers ---- a new comet near Jupiter last month.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "persisted"
+          },
+          {
+            "key": "C",
+            "text": "observed"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "observed",
+        "explanationTr": "Gökbilimciler geçen ay Jüpiter yakınında yeni bir kuyruklu yıldız ‘gözlemledi’ (observe).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "context_cloze",
+        "question": "Everyone on the building site must ---- the safety rules.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persist"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "observe"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "observe",
+        "explanationTr": "‘Observe the rules’ (kurallara uymak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir şeyi “gözlemlemek” değil, kurallara “uymak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "context_cloze",
+        "question": "The council has ---- a new plan to reduce traffic in the city centre.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "persisted"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "adopted"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "adopted",
+        "explanationTr": "Belediye şehir merkezindeki trafiği azaltmak için yeni bir planı ‘kabul edip benimsedi’ (adopt).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "context_cloze",
+        "question": "More and more people are ---- a vegetarian diet.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailing"
+          },
+          {
+            "key": "B",
+            "text": "diminishing"
+          },
+          {
+            "key": "C",
+            "text": "adopting"
+          },
+          {
+            "key": "D",
+            "text": "persisting"
+          },
+          {
+            "key": "E",
+            "text": "emerging"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "adopting",
+        "explanationTr": "Gittikçe daha fazla insan vejetaryen beslenmeyi ‘benimsiyor’ (adopt).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "context_cloze",
+        "question": "The couple decided to ---- a child because they could not have one of their own.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persist"
+          },
+          {
+            "key": "B",
+            "text": "emerge"
+          },
+          {
+            "key": "C",
+            "text": "diminish"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "adopt"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "adopt",
+        "explanationTr": "‘Adopt a child’ (evlat edinmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir fikri “benimsemek” değil, bir çocuğu “evlat edinmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "context_cloze",
+        "question": "He always ---- his stories to make them more exciting.",
+        "options": [
+          {
+            "key": "A",
+            "text": "emerges"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "exaggerates"
+          },
+          {
+            "key": "D",
+            "text": "persists"
+          },
+          {
+            "key": "E",
+            "text": "prevails"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exaggerates",
+        "explanationTr": "Hikâyelerini daha heyecanlı göstermek için hep ‘abartır’ (exaggerate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "context_cloze",
+        "question": "The danger of the new virus has been greatly ----; in fact, most people only get a mild illness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "exaggerated"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exaggerated",
+        "explanationTr": "“In fact … only a mild illness” ifadesi tehlikenin ‘abartıldığını’ (exaggerate) gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "context_cloze",
+        "question": "It is impossible to ---- the importance of a good education.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "exaggerate"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "emerge"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exaggerate",
+        "explanationTr": "İyi bir eğitimin önemini ‘abartmak’ (exaggerate) imkânsızdır; yani önemi çok büyüktür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "context_cloze",
+        "question": "Researchers found a clear ---- in the data: crime rises when unemployment rises.",
+        "options": [
+          {
+            "key": "A",
+            "text": "pattern"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "pattern",
+        "explanationTr": "Araştırmacılar verilerde net bir ‘örüntü’ (pattern) buldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "context_cloze",
+        "question": "Night shifts can disturb your sleep ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "patterns"
+          },
+          {
+            "key": "B",
+            "text": "commodities"
+          },
+          {
+            "key": "C",
+            "text": "outbreaks"
+          },
+          {
+            "key": "D",
+            "text": "habitats"
+          },
+          {
+            "key": "E",
+            "text": "counterparts"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "patterns",
+        "explanationTr": "“Sleep patterns” (uyku düzeni) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "context_cloze",
+        "question": "The carpet has a beautiful ---- of red and blue flowers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "pattern"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "pattern",
+        "explanationTr": "‘Pattern’ burada bir kumaş ya da halıdaki ‘desen’ anlamındadır.",
+        "hint": "Burada isim verilerdeki bir “düzen, eğilim” değil, bir halının üzerindeki “desen, motif” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "context_cloze",
+        "question": "A high ---- of the country's energy comes from solar power.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "proportion"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "proportion",
+        "explanationTr": "Ülkenin enerjisinin büyük bir ‘kısmı’ (proportion) güneş enerjisinden geliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "context_cloze",
+        "question": "The ---- of women in parliament has doubled since 1990.",
+        "options": [
+          {
+            "key": "A",
+            "text": "outbreak"
+          },
+          {
+            "key": "B",
+            "text": "proportion"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "proportion",
+        "explanationTr": "Mecliste kadınların ‘oranı’ (proportion) 1990’dan beri iki katına çıktı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "context_cloze",
+        "question": "The village is only ---- by a narrow mountain road.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notorious"
+          },
+          {
+            "key": "B",
+            "text": "accessible"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "accessible",
+        "explanationTr": "Köye yalnızca dar bir dağ yolundan ‘ulaşılabiliyor’ (accessible).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "context_cloze",
+        "question": "The museum is fully ---- to people in wheelchairs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accessible"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "accessible",
+        "explanationTr": "Müze tekerlekli sandalye kullananlar için tamamen ‘erişilebilir’ (accessible).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "context_cloze",
+        "question": "Children are more ---- to ear infections than adults.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "prone"
+          },
+          {
+            "key": "C",
+            "text": "diverse"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "prone",
+        "explanationTr": "“Be prone to” (… -e yatkın olmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "context_cloze",
+        "question": "This part of the coast is ---- to earthquakes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "prone"
+          },
+          {
+            "key": "C",
+            "text": "delicate"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "prone",
+        "explanationTr": "Kıyının bu bölümü depremlere ‘yatkın’ (prone).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "context_cloze",
+        "question": "Modern instruments can measure the temperature of the ocean very ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "virtually"
+          },
+          {
+            "key": "C",
+            "text": "permanently"
+          },
+          {
+            "key": "D",
+            "text": "accurately"
+          },
+          {
+            "key": "E",
+            "text": "inevitably"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "accurately",
+        "explanationTr": "Modern aletler okyanusun sıcaklığını çok ‘doğru’ (accurately) ölçebilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "context_cloze",
+        "question": "It is impossible to say ---- how many people live in the city.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inevitably"
+          },
+          {
+            "key": "B",
+            "text": "permanently"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "accurately"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "accurately",
+        "explanationTr": "Şehirde kaç kişinin yaşadığını ‘tam olarak’ (accurately) söylemek imkânsız.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "context_cloze",
+        "question": "Doctors are ---- a ban on junk food advertising.",
+        "options": [
+          {
+            "key": "A",
+            "text": "calling for"
+          },
+          {
+            "key": "B",
+            "text": "giving up"
+          },
+          {
+            "key": "C",
+            "text": "picking up"
+          },
+          {
+            "key": "D",
+            "text": "stemming from"
+          },
+          {
+            "key": "E",
+            "text": "breaking out"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "calling for",
+        "explanationTr": "“Call for a ban” (yasak talep etmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "context_cloze",
+        "question": "This difficult situation ---- careful planning.",
+        "options": [
+          {
+            "key": "A",
+            "text": "calls for"
+          },
+          {
+            "key": "B",
+            "text": "breaks out"
+          },
+          {
+            "key": "C",
+            "text": "gives up"
+          },
+          {
+            "key": "D",
+            "text": "figures out"
+          },
+          {
+            "key": "E",
+            "text": "picks up"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "calls for",
+        "explanationTr": "‘Call for’ burada bir durumun bir şeyi ‘gerektirmesi’ anlamındadır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u016-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "synonym_context",
+        "question": "In the sentence 'The noise from the factory finally **ceased**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stopped"
+          },
+          {
+            "key": "B",
+            "text": "started"
+          },
+          {
+            "key": "C",
+            "text": "grew"
+          },
+          {
+            "key": "D",
+            "text": "returned"
+          },
+          {
+            "key": "E",
+            "text": "changed"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "stopped",
+        "explanationTr": "‘Cease’ (durmak) ile ‘stop’ eş anlamlıdır; ‘start’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "context_cloze",
+        "question": "The airline ---- all flights to the country because of the war.",
+        "options": [
+          {
+            "key": "A",
+            "text": "encompassed"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "ceased"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "ceased",
+        "explanationTr": "Havayolu savaş nedeniyle o ülkeye tüm uçuşları ‘durdurdu’ (cease).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "synonym_context",
+        "question": "In the sentence 'Police **observed** the man entering the bank,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "warned"
+          },
+          {
+            "key": "B",
+            "text": "called"
+          },
+          {
+            "key": "C",
+            "text": "watched"
+          },
+          {
+            "key": "D",
+            "text": "stopped"
+          },
+          {
+            "key": "E",
+            "text": "helped"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "watched",
+        "explanationTr": "‘Observe’ (gözlemlemek, izlemek) ile ‘watch’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "context_cloze",
+        "question": "The scientist ---- that the plants grew faster under blue light.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "observed"
+          },
+          {
+            "key": "C",
+            "text": "diminished"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "observed",
+        "explanationTr": "‘Observe that’ (… olduğunu fark etmek, gözlemlemek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "synonym_context",
+        "question": "In the sentence 'The company **adopted** a more flexible working policy,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "delayed"
+          },
+          {
+            "key": "B",
+            "text": "took up"
+          },
+          {
+            "key": "C",
+            "text": "forgot"
+          },
+          {
+            "key": "D",
+            "text": "rejected"
+          },
+          {
+            "key": "E",
+            "text": "criticised"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "took up",
+        "explanationTr": "‘Adopt’ (benimsemek) ile ‘take up’ eş anlamlıdır; ‘reject’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "context_cloze",
+        "question": "Many countries have ---- the euro as their currency.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "diminished"
+          },
+          {
+            "key": "C",
+            "text": "prevailed"
+          },
+          {
+            "key": "D",
+            "text": "adopted"
+          },
+          {
+            "key": "E",
+            "text": "emerged"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adopted",
+        "explanationTr": "Pek çok ülke euroyu para birimi olarak ‘kabul etti’ (adopt).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The media often **exaggerate** the dangers of flying,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overstate"
+          },
+          {
+            "key": "B",
+            "text": "understand"
+          },
+          {
+            "key": "C",
+            "text": "explain"
+          },
+          {
+            "key": "D",
+            "text": "ignore"
+          },
+          {
+            "key": "E",
+            "text": "measure"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "overstate",
+        "explanationTr": "‘Exaggerate’ (abartmak) ile ‘overstate’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "context_cloze",
+        "question": "I'm not ----; there were at least a thousand people at the concert.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classifying"
+          },
+          {
+            "key": "B",
+            "text": "emerging"
+          },
+          {
+            "key": "C",
+            "text": "inheriting"
+          },
+          {
+            "key": "D",
+            "text": "encompassing"
+          },
+          {
+            "key": "E",
+            "text": "exaggerating"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "exaggerating",
+        "explanationTr": "“I’m not exaggerating” (abartmıyorum) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "synonym_context",
+        "question": "In the sentence 'Scientists noticed a **pattern** in the animals' behaviour,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reward"
+          },
+          {
+            "key": "B",
+            "text": "problem"
+          },
+          {
+            "key": "C",
+            "text": "trend"
+          },
+          {
+            "key": "D",
+            "text": "danger"
+          },
+          {
+            "key": "E",
+            "text": "mistake"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "trend",
+        "explanationTr": "‘Pattern’ (örüntü, eğilim) burada ‘trend’ ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "context_cloze",
+        "question": "Weather ---- are changing because of global warming.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodities"
+          },
+          {
+            "key": "B",
+            "text": "counterparts"
+          },
+          {
+            "key": "C",
+            "text": "outbreaks"
+          },
+          {
+            "key": "D",
+            "text": "intervals"
+          },
+          {
+            "key": "E",
+            "text": "patterns"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "patterns",
+        "explanationTr": "“Weather patterns” (hava düzeni) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "synonym_context",
+        "question": "In the sentence 'A small **proportion** of the money was spent on research,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "lack"
+          },
+          {
+            "key": "B",
+            "text": "price"
+          },
+          {
+            "key": "C",
+            "text": "value"
+          },
+          {
+            "key": "D",
+            "text": "source"
+          },
+          {
+            "key": "E",
+            "text": "part"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "part",
+        "explanationTr": "‘Proportion’ (pay, kısım) burada ‘part’ ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "context_cloze",
+        "question": "Only a tiny ---- of the population owns most of the country's wealth.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "proportion"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "counterpart"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "proportion",
+        "explanationTr": "Nüfusun yalnızca çok küçük bir ‘kısmı’ (proportion) ülkenin servetinin çoğuna sahip.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "context_cloze",
+        "question": "The amount you pay in tax rises in ---- to your income.",
+        "options": [
+          {
+            "key": "A",
+            "text": "counterpart"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "interval"
+          },
+          {
+            "key": "D",
+            "text": "proportion"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "proportion",
+        "explanationTr": "“In proportion to” (… ile orantılı olarak) kalıbı kullanılmıştır.",
+        "hint": "Burada isim bir “pay, kısım” değil, iki şey arasındaki “orantı” anlamında; “in ---- to” yapısına dikkat et.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "synonym_context",
+        "question": "In the sentence 'The park is easily **accessible** by bus,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "famous"
+          },
+          {
+            "key": "B",
+            "text": "reachable"
+          },
+          {
+            "key": "C",
+            "text": "expensive"
+          },
+          {
+            "key": "D",
+            "text": "dangerous"
+          },
+          {
+            "key": "E",
+            "text": "crowded"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "reachable",
+        "explanationTr": "‘Accessible’ (ulaşılabilir) ile ‘reachable’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "context_cloze",
+        "question": "Online courses make education ---- to people who live far from universities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accessible"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "accessible",
+        "explanationTr": "Çevrimiçi kurslar eğitimi üniversitelerden uzakta yaşayanlar için ‘erişilebilir’ (accessible) kılıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "context_cloze",
+        "question": "The author writes about difficult scientific ideas in a clear and ---- way.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accessible"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "accessible",
+        "explanationTr": "‘Accessible’ burada bir anlatımın ‘anlaşılır, kolay anlaşılan’ olması anlamındadır.",
+        "hint": "Burada sıfat bir yere “ulaşılabilir” değil, bir anlatımın “anlaşılır” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "synonym_context",
+        "question": "In the sentence 'Some people are more **prone** to anxiety than others,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "unrelated"
+          },
+          {
+            "key": "B",
+            "text": "attracted"
+          },
+          {
+            "key": "C",
+            "text": "opposed"
+          },
+          {
+            "key": "D",
+            "text": "susceptible"
+          },
+          {
+            "key": "E",
+            "text": "immune"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "susceptible",
+        "explanationTr": "‘Prone to’ (… -e yatkın) ile ‘susceptible to’ eş anlamlıdır; ‘immune’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "context_cloze",
+        "question": "Old wooden houses are ---- to fire.",
+        "options": [
+          {
+            "key": "A",
+            "text": "delicate"
+          },
+          {
+            "key": "B",
+            "text": "prone"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "prone",
+        "explanationTr": "Eski ahşap evler yangına ‘yatkındır’ (prone).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "context_cloze",
+        "question": "People who sit at a desk all day are ---- to back problems.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notorious"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "diverse"
+          },
+          {
+            "key": "D",
+            "text": "prone"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "prone",
+        "explanationTr": "Bütün gün masa başında oturanlar bel sorunlarına ‘yatkındır’ (prone).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "synonym_context",
+        "question": "In the sentence 'The witness described the thief very **accurately**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "quietly"
+          },
+          {
+            "key": "B",
+            "text": "slowly"
+          },
+          {
+            "key": "C",
+            "text": "briefly"
+          },
+          {
+            "key": "D",
+            "text": "angrily"
+          },
+          {
+            "key": "E",
+            "text": "correctly"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "correctly",
+        "explanationTr": "‘Accurately’ (doğru olarak) ile ‘correctly’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "context_cloze",
+        "question": "Satellites allow scientists to predict storms more ---- than before.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accurately"
+          },
+          {
+            "key": "B",
+            "text": "inevitably"
+          },
+          {
+            "key": "C",
+            "text": "virtually"
+          },
+          {
+            "key": "D",
+            "text": "permanently"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "accurately",
+        "explanationTr": "Uydular bilim insanlarının fırtınaları eskisinden daha ‘doğru’ (accurately) tahmin etmesini sağlıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "context_cloze",
+        "question": "The new test can ---- identify the disease in its early stages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "accurately"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "permanently"
+          },
+          {
+            "key": "E",
+            "text": "inevitably"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "accurately",
+        "explanationTr": "Yeni test hastalığı erken evrede ‘doğru biçimde’ (accurately) teşhis edebiliyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "synonym_context",
+        "question": "In the sentence 'The job **calls for** good communication skills,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ignores"
+          },
+          {
+            "key": "B",
+            "text": "avoids"
+          },
+          {
+            "key": "C",
+            "text": "requires"
+          },
+          {
+            "key": "D",
+            "text": "teaches"
+          },
+          {
+            "key": "E",
+            "text": "improves"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "requires",
+        "explanationTr": "‘Call for’ (gerektirmek) ile ‘require’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "context_cloze",
+        "question": "Environmental groups are ---- stricter laws on plastic waste.",
+        "options": [
+          {
+            "key": "A",
+            "text": "picking up"
+          },
+          {
+            "key": "B",
+            "text": "breaking out"
+          },
+          {
+            "key": "C",
+            "text": "giving up"
+          },
+          {
+            "key": "D",
+            "text": "calling for"
+          },
+          {
+            "key": "E",
+            "text": "stemming from"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "calling for",
+        "explanationTr": "Çevre grupları plastik atık konusunda daha sıkı yasalar ‘talep ediyor’ (call for).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "context_cloze",
+        "question": "The opposition party ---- the minister's resignation after the scandal.",
+        "options": [
+          {
+            "key": "A",
+            "text": "gave up"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "picked up"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "called for"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "called for",
+        "explanationTr": "Muhalefet partisi skandalın ardından bakanın istifasını ‘talep etti’ (call for).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u016-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u016-w01",
+        "targetWord": "cease",
+        "type": "exam_mini",
+        "question": "Although the factory ---- operations ten years ago, the river near it is still polluted with chemicals.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "ceased"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "encompassed"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "ceased",
+        "explanationTr": "“Although … still” karşıtlığı: fabrika faaliyetlerini on yıl önce ‘durdursa da’ (cease) nehir hâlâ kirli.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u016-w02",
+        "targetWord": "observe",
+        "type": "exam_mini",
+        "question": "Whereas earlier studies relied on interviews, this research team ---- the children directly in their classrooms for a whole year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "observed"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "persisted"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "observed",
+        "explanationTr": "“Whereas” karşıtlığı: önceki çalışmalar görüşmelere dayanırken bu ekip çocukları sınıflarında doğrudan ‘gözlemledi’ (observe).",
+        "recycledWords": [
+          "rely on"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u016-w03",
+        "targetWord": "adopt",
+        "type": "exam_mini",
+        "question": "Although the government ---- several measures to reduce unemployment, the number of jobless people continued to rise.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "emerged"
+          },
+          {
+            "key": "C",
+            "text": "diminished"
+          },
+          {
+            "key": "D",
+            "text": "adopted"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adopted",
+        "explanationTr": "“Although” karşıtlığı: hükümet işsizliği azaltmak için çeşitli önlemler ‘benimsese de’ (adopt) işsiz sayısı arttı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u016-w04",
+        "targetWord": "exaggerate",
+        "type": "exam_mini",
+        "question": "Although some newspapers ---- the risks of the new vaccine, scientists insist that it is completely safe.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exaggerated"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "persisted"
+          },
+          {
+            "key": "D",
+            "text": "emerged"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "exaggerated",
+        "explanationTr": "“Although … completely safe” karşıtlığı: bazı gazeteler aşının risklerini ‘abartsa da’ (exaggerate) bilim insanları güvenli olduğunu söylüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u016-w05",
+        "targetWord": "pattern",
+        "type": "exam_mini",
+        "question": "Although each earthquake seems random, scientists have discovered a ---- that may help them predict future ones.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "pattern"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "pattern",
+        "explanationTr": "“Although … seems random” karşıtlığı: depremler rastgele görünse de bilim insanları bir ‘örüntü’ (pattern) buldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u016-w06",
+        "targetWord": "proportion",
+        "type": "exam_mini",
+        "question": "Although the total number of farmers has fallen, the ---- of young people working in agriculture has actually increased.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "proportion"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "interval"
+          },
+          {
+            "key": "E",
+            "text": "outbreak"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "proportion",
+        "explanationTr": "“Although … actually increased” karşıtlığı: çiftçi sayısı düşse de tarımda çalışan gençlerin ‘oranı’ (proportion) arttı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u016-w07",
+        "targetWord": "accessible",
+        "type": "exam_mini",
+        "question": "Although the national park is a popular destination, many of its most beautiful areas are ---- only on foot.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "accessible"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "accessible",
+        "explanationTr": "“Although” karşıtlığı: park popüler olsa da en güzel yerlerine yalnızca yürüyerek ‘ulaşılabiliyor’ (accessible).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u016-w08",
+        "targetWord": "prone",
+        "type": "exam_mini",
+        "question": "Although the region is ---- to floods, many people continue to build houses close to the river.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prone"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "delicate"
+          },
+          {
+            "key": "E",
+            "text": "cognitive"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "prone",
+        "explanationTr": "“Although” karşıtlığı: bölge sellere ‘yatkın’ (prone) olsa da insanlar nehrin yanına ev yapmaya devam ediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u016-w09",
+        "targetWord": "accurately",
+        "type": "exam_mini",
+        "question": "Although weather forecasts have improved, it is still difficult to predict ---- where a storm will hit.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "inevitably"
+          },
+          {
+            "key": "D",
+            "text": "permanently"
+          },
+          {
+            "key": "E",
+            "text": "accurately"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "accurately",
+        "explanationTr": "“Although … still difficult” karşıtlığı: tahminler gelişse de fırtınanın nereyi vuracağını ‘tam olarak’ (accurately) bilmek hâlâ zor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u016-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u016-w10",
+        "targetWord": "call for",
+        "type": "exam_mini",
+        "question": "Although many experts have ---- a total ban on smoking in public places, the government has so far refused.",
+        "options": [
+          {
+            "key": "A",
+            "text": "picked up"
+          },
+          {
+            "key": "B",
+            "text": "given up"
+          },
+          {
+            "key": "C",
+            "text": "broken out"
+          },
+          {
+            "key": "D",
+            "text": "stemmed from"
+          },
+          {
+            "key": "E",
+            "text": "called for"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "called for",
+        "explanationTr": "“Although … refused” karşıtlığı: uzmanlar tam bir sigara yasağı ‘talep etse de’ (call for) hükümet reddetti.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}
