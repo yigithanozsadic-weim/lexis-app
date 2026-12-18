@@ -257,6 +257,10 @@
   "tr": "uygun fiyatlı, karşılanabilir",
   "ex": "The city needs more affordable housing."
  },
+ "afraid": {
+  "tr": "korkmuş, korkan",
+  "ex": "She is afraid of dogs."
+ },
  "africa": {
   "tr": "Afrika",
   "ex": "Africa is the second largest continent."
@@ -1144,6 +1148,12 @@
   "tr": "ağartma; çamaşır suyu",
   "ex": "Coral bleaching is caused by warm water.",
   "sense": "n3"
+ },
+ "blind": {
+  "tr": "kör, görme engelli",
+  "ex": "The old dog is almost blind.",
+  "def": "not able to see",
+  "pos": "adj"
  },
  "block": {
   "tr": "blok, kütle",
@@ -2896,6 +2906,10 @@
   "tr": "yoğun biçimde, sık",
   "ex": "The city is densely populated.",
   "sense": "a2"
+ },
+ "dentist": {
+  "tr": "diş hekimi",
+  "ex": "I go to the dentist twice a year."
  },
  "deny": {
   "tr": "reddetmek, inkâr etmek",
@@ -5140,6 +5154,10 @@
   "tr": "sağlıklı",
   "ex": "A healthy diet includes fruit and vegetables."
  },
+ "hear": {
+  "tr": "duymak",
+  "ex": "Can you hear the music?"
+ },
  "hearing": {
   "tr": "işitme (duyusu)",
   "ex": "Loud music can damage your hearing.",
@@ -5447,6 +5465,10 @@
   "tr": "tanımlamak, belirlemek",
   "ex": "Police identified the man."
  },
+ "identity": {
+  "tr": "kimlik",
+  "ex": "The police checked his identity."
+ },
  "idiom": {
   "tr": "deyim",
   "ex": "English has many idioms."
@@ -5458,6 +5480,10 @@
  "ignore": {
   "tr": "görmezden gelmek",
   "ex": "He ignored the doctor's advice."
+ },
+ "ill": {
+  "tr": "hasta",
+  "ex": "She was ill for a week."
  },
  "illegal": {
   "tr": "yasa dışı",
@@ -6064,6 +6090,10 @@
   "tr": "gazeteci",
   "ex": "The journalist wrote about the war."
  },
+ "journey": {
+  "tr": "yolculuk",
+  "ex": "The journey took six hours."
+ },
  "judge": {
   "tr": "hâkim, yargıç",
   "ex": "The judge listened to both sides.",
@@ -6300,6 +6330,10 @@
  "ledger": {
   "tr": "muhasebe defteri, kayıt defteri",
   "ex": "The clerk kept a ledger."
+ },
+ "leg": {
+  "tr": "bacak",
+  "ex": "He hurt his leg playing football."
  },
  "legacy": {
   "tr": "miras, vasiyetle bırakılan",
@@ -6572,6 +6606,10 @@
  "loud": {
   "tr": "yüksek sesli",
   "ex": "The music is too loud."
+ },
+ "love": {
+  "tr": "sevgi, aşk",
+  "ex": "A mother's love is strong."
  },
  "low": {
   "tr": "düşük, alçak",
@@ -7097,6 +7135,10 @@
  "moment": {
   "tr": "an",
   "ex": "Wait a moment, please."
+ },
+ "monday": {
+  "tr": "pazartesi",
+  "ex": "The shop opens on Monday."
  },
  "monetary": {
   "tr": "parasal",
@@ -7958,6 +8000,12 @@
   "tr": "akran, emsal",
   "ex": "Teenagers are influenced by their peers."
  },
+ "penalty": {
+  "tr": "ceza",
+  "ex": "The death penalty was abolished.",
+  "def": "a punishment for breaking a law or rule",
+  "pos": "noun"
+ },
  "pension": {
   "tr": "emekli maaşı",
   "ex": "He lives on a pension."
@@ -8419,6 +8467,10 @@
   "tr": "ön, hazırlık niteliğinde",
   "ex": "Preliminary results look promising."
  },
+ "preparation": {
+  "tr": "hazırlık",
+  "ex": "Preparations for the festival began early."
+ },
  "prepare": {
   "tr": "hazırlamak",
   "ex": "We prepared the room for the guests."
@@ -8778,6 +8830,10 @@
  "push": {
   "tr": "itmek",
   "ex": "He pushed the door open."
+ },
+ "put": {
+  "tr": "koymak",
+  "ex": "Put the book on the table."
  },
  "quality": {
   "tr": "kalite",
@@ -9632,6 +9688,14 @@
   "tr": "rutin olarak",
   "ex": "Doctors routinely check blood pressure."
  },
+ "royal": {
+  "tr": "kraliyet, kraliyete ait",
+  "ex": "The royal family lives in the palace."
+ },
+ "rub": {
+  "tr": "sürtmek, ovmak",
+  "ex": "He rubbed his eyes."
+ },
  "ruin": {
   "tr": "harabe; mahvetmek",
   "ex": "They visited ancient ruins."
@@ -10201,6 +10265,10 @@
   "tr": "gökyüzü",
   "ex": "The sky is blue."
  },
+ "slavery": {
+  "tr": "kölelik",
+  "ex": "Slavery was common in the ancient world."
+ },
  "sleep": {
   "tr": "uyku",
   "ex": "I need more sleep."
@@ -10349,6 +10417,10 @@
   "tr": "bazen",
   "ex": "I sometimes walk to work."
  },
+ "son": {
+  "tr": "oğul",
+  "ex": "They have two sons."
+ },
  "soon": {
   "tr": "yakında",
   "ex": "See you soon."
@@ -10488,6 +10560,12 @@
  "spur": {
   "tr": "teşvik etmek, hızlandırmak",
   "ex": "Low rates can spur growth."
+ },
+ "spy": {
+  "tr": "casus",
+  "ex": "The spy was arrested at the border.",
+  "def": "a person who secretly collects information about an enemy or rival",
+  "pos": "noun"
  },
  "square": {
   "tr": "kare; meydan",
@@ -11755,6 +11833,10 @@
   "tr": "beklenmedik şekilde",
   "ex": "Prices rose unexpectedly."
  },
+ "unfair": {
+  "tr": "haksız, adaletsiz",
+  "ex": "The decision was unfair."
+ },
  "unfamiliar": {
   "tr": "yabancı, bilinmeyen",
   "ex": "The word is unfamiliar."
@@ -11762,6 +11844,12 @@
  "unhealthy": {
   "tr": "sağlıksız",
   "ex": "Fast food is unhealthy."
+ },
+ "uniform": {
+  "tr": "üniforma",
+  "ex": "Students wear a uniform at school.",
+  "def": "special clothes worn by all members of a school, team or organization",
+  "pos": "noun"
  },
  "union": {
   "tr": "birlik; sendika",
@@ -11780,6 +11868,10 @@
   "tr": "evrensel",
   "ex": "They want universal healthcare."
  },
+ "universe": {
+  "tr": "evren",
+  "ex": "The universe is very old."
+ },
  "university": {
   "tr": "üniversite",
   "ex": "She goes to university."
@@ -11787,6 +11879,10 @@
  "unjustifiable": {
   "tr": "savunulamaz",
   "ex": "The cost is unjustifiable."
+ },
+ "unknown": {
+  "tr": "bilinmeyen",
+  "ex": "The cause of the fire is unknown."
  },
  "unplug": {
   "tr": "fişini çekmek",
@@ -12211,6 +12307,13 @@
   "tr": "web sitesi",
   "ex": "Visit our website."
  },
+ "wed": null,
+ "wedding": {
+  "tr": "düğün",
+  "ex": "Their wedding is in June.",
+  "def": "a marriage ceremony and the party after it",
+  "pos": "noun"
+ },
  "week": {
   "tr": "hafta",
   "ex": "See you next week."
@@ -12234,6 +12337,10 @@
  "welfare": {
   "tr": "refah; sosyal yardım",
   "ex": "Child welfare is a priority."
+ },
+ "well": {
+  "tr": "iyi, güzel bir şekilde",
+  "ex": "She speaks English well."
  },
  "well-being": {
   "tr": "esenlik, iyi oluş",
@@ -12462,5 +12569,6 @@
  "zone": {
   "tr": "bölge",
   "ex": "It is a seismic zone."
- }
+ },
+ "heard": "hear"
 }

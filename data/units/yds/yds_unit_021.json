@@ -1,0 +1,2541 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 21,
+  "dayMapping": {
+    "mode10": 21,
+    "mode20": 11,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 21 — Mücadele, Varsayım ve Evrim",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u021-w01",
+      "word": "combat",
+      "pos": "verb",
+      "turkish": "mücadele etmek, savaşmak, karşı koymak",
+      "synonyms": [
+        "fight",
+        "tackle",
+        "counter"
+      ],
+      "antonyms": [
+        "support",
+        "encourage"
+      ],
+      "collocations": [
+        "combat crime",
+        "combat climate change",
+        "combat disease"
+      ],
+      "examples": [
+        {
+          "en": "The police are working to combat crime.",
+          "tr": "Polis suçla mücadele için çalışıyor."
+        },
+        {
+          "en": "New drugs help to combat the disease.",
+          "tr": "Yeni ilaçlar hastalıkla savaşmaya yardım ediyor."
+        },
+        {
+          "en": "Countries must work together to combat climate change.",
+          "tr": "Ülkeler iklim değişikliğiyle mücadele etmek için birlikte çalışmalı."
+        }
+      ],
+      "sourceRegister": "News / Politics"
+    },
+    {
+      "id": "yds-u021-w02",
+      "word": "assert",
+      "pos": "verb",
+      "turkish": "öne sürmek, iddia etmek, kesinlikle söylemek; (hakkını) savunmak",
+      "synonyms": [
+        "claim",
+        "state",
+        "declare",
+        "insist"
+      ],
+      "antonyms": [
+        "deny"
+      ],
+      "collocations": [
+        "assert that",
+        "assert your rights",
+        "firmly assert"
+      ],
+      "examples": [
+        {
+          "en": "He asserted that he was innocent.",
+          "tr": "Masum olduğunu öne sürdü."
+        },
+        {
+          "en": "The report asserts that prices will rise.",
+          "tr": "Rapor fiyatların artacağını ileri sürüyor."
+        },
+        {
+          "en": "She learned to assert her rights.",
+          "tr": "Haklarını savunmayı öğrendi."
+        }
+      ],
+      "sourceRegister": "Academic / Law"
+    },
+    {
+      "id": "yds-u021-w03",
+      "word": "abolish",
+      "pos": "verb",
+      "turkish": "(yasa, uygulama) kaldırmak, yürürlükten kaldırmak, son vermek",
+      "synonyms": [
+        "end",
+        "eliminate",
+        "cancel",
+        "do away with"
+      ],
+      "antonyms": [
+        "establish",
+        "create",
+        "introduce"
+      ],
+      "collocations": [
+        "abolish slavery",
+        "abolish the death penalty",
+        "abolish a tax"
+      ],
+      "examples": [
+        {
+          "en": "Slavery was abolished in the 19th century.",
+          "tr": "Kölelik 19. yüzyılda kaldırıldı."
+        },
+        {
+          "en": "The government plans to abolish the tax.",
+          "tr": "Hükümet vergiyi kaldırmayı planlıyor."
+        },
+        {
+          "en": "Many countries have abolished the death penalty.",
+          "tr": "Pek çok ülke idam cezasını kaldırdı."
+        }
+      ],
+      "sourceRegister": "Law / Politics"
+    },
+    {
+      "id": "yds-u021-w04",
+      "word": "assume",
+      "pos": "verb",
+      "turkish": "varsaymak, farz etmek; (sorumluluk, görev) üstlenmek",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take on"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "assume that",
+        "assume responsibility",
+        "wrongly assume"
+      ],
+      "examples": [
+        {
+          "en": "I assume you know the answer.",
+          "tr": "Cevabı bildiğini varsayıyorum."
+        },
+        {
+          "en": "Don't assume that everyone agrees with you.",
+          "tr": "Herkesin seninle aynı fikirde olduğunu farz etme."
+        },
+        {
+          "en": "She assumed responsibility for the project.",
+          "tr": "Projenin sorumluluğunu üstlendi."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u021-w05",
+      "word": "evolution",
+      "pos": "noun",
+      "turkish": "evrim; gelişim, değişim süreci",
+      "synonyms": [
+        "development",
+        "progress",
+        "growth"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "the theory of evolution",
+        "human evolution",
+        "the evolution of language"
+      ],
+      "examples": [
+        {
+          "en": "Darwin developed the theory of evolution.",
+          "tr": "Darwin evrim teorisini geliştirdi."
+        },
+        {
+          "en": "The book describes the evolution of the English language.",
+          "tr": "Kitap İngilizcenin gelişimini anlatıyor."
+        },
+        {
+          "en": "Human evolution took millions of years.",
+          "tr": "İnsan evrimi milyonlarca yıl sürdü."
+        }
+      ],
+      "sourceRegister": "Science / History"
+    },
+    {
+      "id": "yds-u021-w06",
+      "word": "affection",
+      "pos": "noun",
+      "turkish": "sevgi, şefkat, düşkünlük",
+      "synonyms": [
+        "love",
+        "fondness",
+        "warmth",
+        "tenderness"
+      ],
+      "antonyms": [
+        "hatred",
+        "dislike",
+        "indifference"
+      ],
+      "collocations": [
+        "show affection",
+        "deep affection",
+        "affection for"
+      ],
+      "examples": [
+        {
+          "en": "She has a deep affection for her grandmother.",
+          "tr": "Büyükannesine derin bir sevgi besliyor."
+        },
+        {
+          "en": "Dogs show affection by wagging their tails.",
+          "tr": "Köpekler kuyruk sallayarak sevgi gösterir."
+        },
+        {
+          "en": "He spoke of his old school with affection.",
+          "tr": "Eski okulundan sevgiyle söz etti."
+        }
+      ],
+      "sourceRegister": "General / Psychology"
+    },
+    {
+      "id": "yds-u021-w07",
+      "word": "controversial",
+      "pos": "adjective",
+      "turkish": "tartışmalı, çok tartışılan, tartışma yaratan",
+      "synonyms": [
+        "debatable",
+        "disputed",
+        "contentious"
+      ],
+      "antonyms": [
+        "uncontroversial",
+        "accepted"
+      ],
+      "collocations": [
+        "a controversial issue",
+        "highly controversial",
+        "controversial comments"
+      ],
+      "examples": [
+        {
+          "en": "Nuclear power is a controversial issue.",
+          "tr": "Nükleer enerji tartışmalı bir konu."
+        },
+        {
+          "en": "The new law is highly controversial.",
+          "tr": "Yeni yasa çok tartışmalı."
+        },
+        {
+          "en": "His controversial comments angered many people.",
+          "tr": "Tartışma yaratan sözleri pek çok kişiyi kızdırdı."
+        }
+      ],
+      "sourceRegister": "News / Politics"
+    },
+    {
+      "id": "yds-u021-w08",
+      "word": "elaborate",
+      "pos": "adjective",
+      "turkish": "ayrıntılı, özenle hazırlanmış; karmaşık, süslü",
+      "synonyms": [
+        "detailed",
+        "intricate",
+        "complex",
+        "complicated"
+      ],
+      "antonyms": [
+        "simple",
+        "plain"
+      ],
+      "collocations": [
+        "elaborate plans",
+        "an elaborate design",
+        "elaborate preparations"
+      ],
+      "examples": [
+        {
+          "en": "They made elaborate plans for the wedding.",
+          "tr": "Düğün için ayrıntılı planlar yaptılar."
+        },
+        {
+          "en": "The palace walls are covered in elaborate designs.",
+          "tr": "Sarayın duvarları özenli desenlerle kaplı."
+        },
+        {
+          "en": "The thieves used an elaborate system to avoid the cameras.",
+          "tr": "Hırsızlar kameralardan kaçmak için karmaşık bir sistem kullandı."
+        }
+      ],
+      "sourceRegister": "General / Art"
+    },
+    {
+      "id": "yds-u021-w09",
+      "word": "approximately",
+      "pos": "adverb",
+      "turkish": "yaklaşık olarak, aşağı yukarı",
+      "synonyms": [
+        "about",
+        "around",
+        "roughly",
+        "nearly"
+      ],
+      "antonyms": [
+        "exactly",
+        "precisely"
+      ],
+      "collocations": [
+        "approximately half",
+        "approximately equal",
+        "approximately 100 people"
+      ],
+      "examples": [
+        {
+          "en": "The trip takes approximately three hours.",
+          "tr": "Yolculuk yaklaşık üç saat sürüyor."
+        },
+        {
+          "en": "Approximately 200 people attended the meeting.",
+          "tr": "Toplantıya yaklaşık 200 kişi katıldı."
+        },
+        {
+          "en": "The city has a population of approximately one million.",
+          "tr": "Şehrin nüfusu aşağı yukarı bir milyon."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    },
+    {
+      "id": "yds-u021-w10",
+      "word": "put off",
+      "pos": "phrasal verb",
+      "turkish": "ertelemek; (birinin) hevesini kaçırmak, soğutmak",
+      "synonyms": [
+        "postpone",
+        "delay",
+        "discourage"
+      ],
+      "antonyms": [
+        "bring forward"
+      ],
+      "collocations": [
+        "put off a meeting",
+        "put off doing something",
+        "be put off by"
+      ],
+      "examples": [
+        {
+          "en": "We had to put off the meeting until next week.",
+          "tr": "Toplantıyı gelecek haftaya ertelemek zorunda kaldık."
+        },
+        {
+          "en": "Don't put off going to the doctor.",
+          "tr": "Doktora gitmeyi erteleme."
+        },
+        {
+          "en": "The bad reviews put me off the film.",
+          "tr": "Kötü eleştiriler filme olan hevesimi kaçırdı."
+        }
+      ],
+      "sourceRegister": "General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u021-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "context_cloze",
+        "question": "The new government promised to ---- tuition fees at state universities.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "cultivate"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "abolish",
+        "explanationTr": "Yeni hükümet devlet üniversitelerindeki harçları ‘kaldırma’ (abolish) sözü verdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "context_cloze",
+        "question": "Genetic engineering remains a ---- topic among scientists.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "controversial"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "controversial",
+        "explanationTr": "Genetik mühendisliği bilim insanları arasında ‘tartışmalı’ (controversial) bir konu olmayı sürdürüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "context_cloze",
+        "question": "After the director resigned, her deputy ---- responsibility for the project.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assumed"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "distracted"
+          },
+          {
+            "key": "E",
+            "text": "infected"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "assumed",
+        "explanationTr": "“Assume responsibility” (sorumluluğu üstlenmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir şeyi “varsaymak” değil, sorumluluğu “üstlenmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "context_cloze",
+        "question": "The government has introduced new measures to ---- crime in the city centre.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "distract"
+          },
+          {
+            "key": "C",
+            "text": "assign"
+          },
+          {
+            "key": "D",
+            "text": "combat"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "combat",
+        "explanationTr": "Hükümet şehir merkezinde suçla ‘mücadele etmek’ (combat) için yeni önlemler aldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "context_cloze",
+        "question": "The thieves used ---- methods to avoid the security cameras.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "elaborate"
+          },
+          {
+            "key": "D",
+            "text": "arbitrary"
+          },
+          {
+            "key": "E",
+            "text": "fatal"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "elaborate",
+        "explanationTr": "Hırsızlar güvenlik kameralarından kaçmak için ‘karmaşık’ (elaborate) yöntemler kullandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "context_cloze",
+        "question": "Darwin's theory of ---- changed the way we think about life on Earth.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficit"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "evolution"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "evolution",
+        "explanationTr": "Darwin’in ‘evrim’ (evolution) teorisi Dünya’daki yaşam hakkındaki düşüncemizi değiştirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "context_cloze",
+        "question": "The old man had a deep ---- for his dog.",
+        "options": [
+          {
+            "key": "A",
+            "text": "illusion"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "affection"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "affection",
+        "explanationTr": "Yaşlı adam köpeğine derin bir ‘sevgi’ (affection) besliyordu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "context_cloze",
+        "question": "I ---- you have already heard the news.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "cultivate"
+          },
+          {
+            "key": "E",
+            "text": "assume"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "assume",
+        "explanationTr": "Haberi zaten duyduğunu ‘varsayıyorum’ (assume).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "context_cloze",
+        "question": "Young people need to learn to ---- their rights.",
+        "options": [
+          {
+            "key": "A",
+            "text": "absorb"
+          },
+          {
+            "key": "B",
+            "text": "assert"
+          },
+          {
+            "key": "C",
+            "text": "disrupt"
+          },
+          {
+            "key": "D",
+            "text": "cultivate"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "assert",
+        "explanationTr": "Gençlerin haklarını ‘savunmayı’ (assert) öğrenmesi gerekir.",
+        "hint": "Burada fiil bir şeyi “öne sürmek” değil, haklarını “kararlılıkla savunmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "context_cloze",
+        "question": "The concert was attended by ---- 500 people.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "thoroughly"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "approximately"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "approximately",
+        "explanationTr": "Konsere ‘yaklaşık’ (approximately) 500 kişi katıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u021-w10",
+        "targetWord": "put off",
+        "type": "context_cloze",
+        "question": "Stop ---- your homework and do it now!",
+        "options": [
+          {
+            "key": "A",
+            "text": "breaking out"
+          },
+          {
+            "key": "B",
+            "text": "stemming from"
+          },
+          {
+            "key": "C",
+            "text": "putting off"
+          },
+          {
+            "key": "D",
+            "text": "figuring out"
+          },
+          {
+            "key": "E",
+            "text": "ruling out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "putting off",
+        "explanationTr": "Ödevini ‘ertelemeyi’ (put off) bırak ve şimdi yap!",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "context_cloze",
+        "question": "The walls of the palace are covered with ---- designs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fatal"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "arbitrary"
+          },
+          {
+            "key": "D",
+            "text": "elaborate"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "elaborate",
+        "explanationTr": "Sarayın duvarları ‘süslü, özenli’ (elaborate) desenlerle kaplı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "context_cloze",
+        "question": "The plan to build a nuclear power station near the city is highly ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "mature"
+          },
+          {
+            "key": "C",
+            "text": "controversial"
+          },
+          {
+            "key": "D",
+            "text": "intensive"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "controversial",
+        "explanationTr": "Şehrin yakınına nükleer santral kurma planı çok ‘tartışmalı’ (controversial).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "context_cloze",
+        "question": "Planting trees is one way to ---- climate change.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "assign"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "combat"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "combat",
+        "explanationTr": "Ağaç dikmek iklim değişikliğiyle ‘mücadele etmenin’ (combat) bir yoludur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "context_cloze",
+        "question": "Slavery was ---- in the United States in 1865.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "cultivated"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "abolished",
+        "explanationTr": "Kölelik Amerika Birleşik Devletleri’nde 1865’te ‘kaldırıldı’ (abolish).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "context_cloze",
+        "question": "Don't ---- that everyone agrees with you.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "cultivate"
+          },
+          {
+            "key": "C",
+            "text": "assume"
+          },
+          {
+            "key": "D",
+            "text": "absorb"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "assume",
+        "explanationTr": "Herkesin seninle aynı fikirde olduğunu ‘farz etme’ (assume).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "context_cloze",
+        "question": "The minister made some ---- comments that angered many teachers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "controversial"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "mature"
+          },
+          {
+            "key": "D",
+            "text": "intensive"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "controversial",
+        "explanationTr": "Bakan pek çok öğretmeni kızdıran ‘tartışma yaratan’ (controversial) sözler söyledi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "context_cloze",
+        "question": "They made ---- preparations for the royal visit.",
+        "options": [
+          {
+            "key": "A",
+            "text": "elaborate"
+          },
+          {
+            "key": "B",
+            "text": "arbitrary"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "elaborate",
+        "explanationTr": "Kraliyet ziyareti için ‘özenli, ayrıntılı’ (elaborate) hazırlıklar yaptılar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u021-w10",
+        "targetWord": "put off",
+        "type": "context_cloze",
+        "question": "We had to ---- the meeting until next week because the manager was ill.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "pick up"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "figure out"
+          },
+          {
+            "key": "E",
+            "text": "put off"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "put off",
+        "explanationTr": "Müdür hasta olduğu için toplantıyı gelecek haftaya ‘ertelemek’ (put off) zorunda kaldık.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "context_cloze",
+        "question": "Doctors are using new drugs to ---- the disease.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "expand"
+          },
+          {
+            "key": "D",
+            "text": "assign"
+          },
+          {
+            "key": "E",
+            "text": "combat"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "combat",
+        "explanationTr": "Doktorlar hastalıkla ‘savaşmak’ (combat) için yeni ilaçlar kullanıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "context_cloze",
+        "question": "The suspect ---- that he had been at home all evening.",
+        "options": [
+          {
+            "key": "A",
+            "text": "absorbed"
+          },
+          {
+            "key": "B",
+            "text": "asserted"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "cultivated"
+          },
+          {
+            "key": "E",
+            "text": "disrupted"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "asserted",
+        "explanationTr": "Şüpheli bütün akşam evde olduğunu ‘öne sürdü’ (assert).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "context_cloze",
+        "question": "The museum shows the ---- of the car from 1900 to today.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "evolution"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "drought"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "evolution",
+        "explanationTr": "Müze arabanın 1900’den bugüne ‘gelişimini’ (evolution) gösteriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "context_cloze",
+        "question": "The journey takes ---- three hours by train.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "predominantly"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "approximately"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "approximately",
+        "explanationTr": "Yolculuk trenle ‘yaklaşık’ (approximately) üç saat sürüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "context_cloze",
+        "question": "Children need love and ---- from their parents.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "affection"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "drought"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "affection",
+        "explanationTr": "Çocukların anne babalarından sevgi ve ‘şefkat’ (affection) görmeye ihtiyacı vardır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "context_cloze",
+        "question": "Many countries have ---- the death penalty.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolished"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "cultivated"
+          },
+          {
+            "key": "D",
+            "text": "distracted"
+          },
+          {
+            "key": "E",
+            "text": "classified"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "abolished",
+        "explanationTr": "Pek çok ülke idam cezasını ‘kaldırdı’ (abolish).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u021-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "synonym_context",
+        "question": "In the sentence 'The room is **approximately** ten metres long,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hardly"
+          },
+          {
+            "key": "B",
+            "text": "already"
+          },
+          {
+            "key": "C",
+            "text": "roughly"
+          },
+          {
+            "key": "D",
+            "text": "exactly"
+          },
+          {
+            "key": "E",
+            "text": "only"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "roughly",
+        "explanationTr": "‘Approximately’ (yaklaşık) ile ‘roughly’ eş anlamlıdır; ‘exactly’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "context_cloze",
+        "question": "The report ---- that prices will continue to rise.",
+        "options": [
+          {
+            "key": "A",
+            "text": "asserts"
+          },
+          {
+            "key": "B",
+            "text": "absorbs"
+          },
+          {
+            "key": "C",
+            "text": "inherits"
+          },
+          {
+            "key": "D",
+            "text": "disrupts"
+          },
+          {
+            "key": "E",
+            "text": "cultivates"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "asserts",
+        "explanationTr": "Rapor fiyatların artmaya devam edeceğini ‘ileri sürüyor’ (assert).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "context_cloze",
+        "question": "Scientists are developing new vaccines to ---- the virus.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assign"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "expand"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "combat"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "combat",
+        "explanationTr": "Bilim insanları virüsle ‘savaşmak’ (combat) için yeni aşılar geliştiriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "context_cloze",
+        "question": "This book describes the ---- of the English language over a thousand years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "evolution"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "evolution",
+        "explanationTr": "Bu kitap İngilizcenin bin yıl boyunca geçirdiği ‘gelişimi’ (evolution) anlatıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "context_cloze",
+        "question": "Cats show ---- by rubbing against your legs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "drought"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "affection"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "affection",
+        "explanationTr": "Kediler bacaklarınıza sürtünerek ‘sevgi’ (affection) gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "context_cloze",
+        "question": "The spy created ---- false identities so that nobody could find him.",
+        "options": [
+          {
+            "key": "A",
+            "text": "elaborate"
+          },
+          {
+            "key": "B",
+            "text": "fatal"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "arbitrary"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "elaborate",
+        "explanationTr": "Casus kimse onu bulamasın diye ‘ayrıntılı’ (elaborate) sahte kimlikler oluşturdu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "synonym_context",
+        "question": "In the sentence 'The school **abolished** uniforms,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "sold"
+          },
+          {
+            "key": "B",
+            "text": "did away with"
+          },
+          {
+            "key": "C",
+            "text": "washed"
+          },
+          {
+            "key": "D",
+            "text": "designed"
+          },
+          {
+            "key": "E",
+            "text": "introduced"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "did away with",
+        "explanationTr": "‘Abolish’ (kaldırmak) ile ‘do away with’ eş anlamlıdır; ‘introduce’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "synonym_context",
+        "question": "In the sentence 'The film's ending was **controversial**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "popular"
+          },
+          {
+            "key": "B",
+            "text": "boring"
+          },
+          {
+            "key": "C",
+            "text": "disputed"
+          },
+          {
+            "key": "D",
+            "text": "predictable"
+          },
+          {
+            "key": "E",
+            "text": "short"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "disputed",
+        "explanationTr": "‘Controversial’ (tartışmalı) ile ‘disputed’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "context_cloze",
+        "question": "Schools are trying to ---- bullying.",
+        "options": [
+          {
+            "key": "A",
+            "text": "expand"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "assign"
+          },
+          {
+            "key": "E",
+            "text": "combat"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "combat",
+        "explanationTr": "Okullar zorbalıkla ‘mücadele etmeye’ (combat) çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "synonym_context",
+        "question": "In the sentence 'I **assume** that the train will be late,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "know"
+          },
+          {
+            "key": "B",
+            "text": "deny"
+          },
+          {
+            "key": "C",
+            "text": "regret"
+          },
+          {
+            "key": "D",
+            "text": "suppose"
+          },
+          {
+            "key": "E",
+            "text": "prove"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "suppose",
+        "explanationTr": "‘Assume’ (varsaymak) ile ‘suppose’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "synonym_context",
+        "question": "In the sentence 'The **evolution** of the internet has been rapid,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cost"
+          },
+          {
+            "key": "B",
+            "text": "size"
+          },
+          {
+            "key": "C",
+            "text": "development"
+          },
+          {
+            "key": "D",
+            "text": "failure"
+          },
+          {
+            "key": "E",
+            "text": "danger"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "development",
+        "explanationTr": "‘Evolution’ (gelişim) ile ‘development’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "context_cloze",
+        "question": "He spoke about his old teachers with great ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "affection"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "affection",
+        "explanationTr": "Eski öğretmenlerinden büyük bir ‘sevgiyle’ (affection) söz etti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "context_cloze",
+        "question": "The city has a population of ---- two million.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "deliberately"
+          },
+          {
+            "key": "E",
+            "text": "approximately"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "approximately",
+        "explanationTr": "Şehrin nüfusu ‘yaklaşık’ (approximately) iki milyon.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u021-w10",
+        "targetWord": "put off",
+        "type": "context_cloze",
+        "question": "Many people ---- going to the dentist because they are afraid.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figure out"
+          },
+          {
+            "key": "B",
+            "text": "put off"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "break out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "put off",
+        "explanationTr": "Pek çok kişi korktuğu için dişçiye gitmeyi ‘erteliyor’ (put off).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "context_cloze",
+        "question": "Critics ---- that the new law is unfair to poor families.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disrupt"
+          },
+          {
+            "key": "B",
+            "text": "cultivate"
+          },
+          {
+            "key": "C",
+            "text": "assert"
+          },
+          {
+            "key": "D",
+            "text": "absorb"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "assert",
+        "explanationTr": "Eleştirmenler yeni yasanın yoksul ailelere haksızlık olduğunu ‘öne sürüyor’ (assert).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "context_cloze",
+        "question": "The government plans to ---- the tax on books.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "cultivate"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "abolish",
+        "explanationTr": "Hükümet kitaplardaki vergiyi ‘kaldırmayı’ (abolish) planlıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The design of the building is **elaborate**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "detailed"
+          },
+          {
+            "key": "B",
+            "text": "modern"
+          },
+          {
+            "key": "C",
+            "text": "simple"
+          },
+          {
+            "key": "D",
+            "text": "cheap"
+          },
+          {
+            "key": "E",
+            "text": "plain"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "detailed",
+        "explanationTr": "‘Elaborate’ (ayrıntılı, özenli) ile ‘detailed’ eş anlamlıdır; ‘simple’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u021-w10",
+        "targetWord": "put off",
+        "type": "synonym_context",
+        "question": "In the sentence 'They **put off** the wedding,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "planned"
+          },
+          {
+            "key": "B",
+            "text": "attended"
+          },
+          {
+            "key": "C",
+            "text": "paid for"
+          },
+          {
+            "key": "D",
+            "text": "enjoyed"
+          },
+          {
+            "key": "E",
+            "text": "postponed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "postponed",
+        "explanationTr": "‘Put off’ (ertelemek) ile ‘postpone’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "context_cloze",
+        "question": "Each lesson lasts ---- forty minutes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "deliberately"
+          },
+          {
+            "key": "C",
+            "text": "predominantly"
+          },
+          {
+            "key": "D",
+            "text": "approximately"
+          },
+          {
+            "key": "E",
+            "text": "thoroughly"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "approximately",
+        "explanationTr": "Her ders ‘aşağı yukarı’ (approximately) kırk dakika sürüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "context_cloze",
+        "question": "The ---- of whales from land animals took millions of years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "evolution",
+        "explanationTr": "Balinaların kara hayvanlarından ‘evrimi’ (evolution) milyonlarca yıl sürdü.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "synonym_context",
+        "question": "In the sentence 'She looked at her son with **affection**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "love"
+          },
+          {
+            "key": "B",
+            "text": "surprise"
+          },
+          {
+            "key": "C",
+            "text": "boredom"
+          },
+          {
+            "key": "D",
+            "text": "fear"
+          },
+          {
+            "key": "E",
+            "text": "anger"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "love",
+        "explanationTr": "‘Affection’ (sevgi) ile ‘love’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "context_cloze",
+        "question": "Scientists used to ---- that the universe never changed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "assume"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "cultivate"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "assume",
+        "explanationTr": "Bilim insanları eskiden evrenin hiç değişmediğini ‘varsayardı’ (assume).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "synonym_context",
+        "question": "In the sentence 'He **asserted** that the report was false,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "doubted"
+          },
+          {
+            "key": "B",
+            "text": "forgot"
+          },
+          {
+            "key": "C",
+            "text": "claimed"
+          },
+          {
+            "key": "D",
+            "text": "hoped"
+          },
+          {
+            "key": "E",
+            "text": "denied"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "claimed",
+        "explanationTr": "‘Assert’ (öne sürmek) ile ‘claim’ eş anlamlıdır; ‘deny’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "synonym_context",
+        "question": "In the sentence 'We must **combat** poverty,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "study"
+          },
+          {
+            "key": "B",
+            "text": "fight"
+          },
+          {
+            "key": "C",
+            "text": "ignore"
+          },
+          {
+            "key": "D",
+            "text": "create"
+          },
+          {
+            "key": "E",
+            "text": "measure"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "fight",
+        "explanationTr": "‘Combat’ (mücadele etmek) ile ‘fight’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "context_cloze",
+        "question": "Plans to close the hospital have proved very ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "intensive"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "controversial"
+          },
+          {
+            "key": "E",
+            "text": "mature"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "controversial",
+        "explanationTr": "Hastaneyi kapatma planları çok ‘tartışmalı’ (controversial) oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u021-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u021-w09",
+        "targetWord": "approximately",
+        "type": "exam_mini",
+        "question": "Although the exact number is unknown, ---- 300 species live in the lake.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "predominantly"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "approximately",
+        "explanationTr": "“Although … exact number is unknown” karşıtlığı: kesin sayı bilinmese de gölde ‘yaklaşık’ (approximately) 300 tür yaşıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u021-w10",
+        "targetWord": "put off",
+        "type": "exam_mini",
+        "question": "Although she had planned to finish the report today, she ---- it until Monday.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ruled out"
+          },
+          {
+            "key": "B",
+            "text": "figured out"
+          },
+          {
+            "key": "C",
+            "text": "broke out"
+          },
+          {
+            "key": "D",
+            "text": "stemmed from"
+          },
+          {
+            "key": "E",
+            "text": "put off"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "put off",
+        "explanationTr": "“Although … planned to finish today” karşıtlığı: raporu bugün bitirmeyi planlasa da pazartesiye ‘erteledi’ (put off).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u021-w07",
+        "targetWord": "controversial",
+        "type": "exam_mini",
+        "question": "Although the decision was ---- at first, most people now agree that it was right.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "controversial"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "intensive"
+          },
+          {
+            "key": "E",
+            "text": "mature"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "controversial",
+        "explanationTr": "“Although … now agree” karşıtlığı: karar başta ‘tartışmalı’ (controversial) olsa da artık çoğu kişi doğru olduğunu kabul ediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u021-w03",
+        "targetWord": "abolish",
+        "type": "exam_mini",
+        "question": "Although the tax was ---- ten years ago, some people still believe that they have to pay it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "infected"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "abolished",
+        "explanationTr": "“Although … still” karşıtlığı: vergi on yıl önce ‘kaldırılsa da’ (abolish) bazı insanlar hâlâ ödemeleri gerektiğini sanıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u021-w04",
+        "targetWord": "assume",
+        "type": "exam_mini",
+        "question": "Although many people ---- that bats are blind, most of them can actually see quite well.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "cultivate"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "assume"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "assume",
+        "explanationTr": "“Although … actually” karşıtlığı: pek çok kişi yarasaların kör olduğunu ‘varsaysa da’ (assume) çoğu aslında iyi görür.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u021-w08",
+        "targetWord": "elaborate",
+        "type": "exam_mini",
+        "question": "Although the instructions were very ----, the machine was surprisingly easy to build.",
+        "options": [
+          {
+            "key": "A",
+            "text": "elaborate"
+          },
+          {
+            "key": "B",
+            "text": "arbitrary"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "fatal"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "elaborate",
+        "explanationTr": "“Although … surprisingly easy” karşıtlığı: talimatlar çok ‘ayrıntılı, karmaşık’ (elaborate) olsa da makineyi kurmak şaşırtıcı derecede kolaydı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u021-w06",
+        "targetWord": "affection",
+        "type": "exam_mini",
+        "question": "Although he rarely showed his ----, he loved his children deeply.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficit"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "affection"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "affection",
+        "explanationTr": "“Although … rarely showed” karşıtlığı: ‘sevgisini’ (affection) nadiren gösterse de çocuklarını çok severdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u021-w02",
+        "targetWord": "assert",
+        "type": "exam_mini",
+        "question": "Although the company ---- that its products are safe, several customers have been injured.",
+        "options": [
+          {
+            "key": "A",
+            "text": "disrupts"
+          },
+          {
+            "key": "B",
+            "text": "absorbs"
+          },
+          {
+            "key": "C",
+            "text": "asserts"
+          },
+          {
+            "key": "D",
+            "text": "cultivates"
+          },
+          {
+            "key": "E",
+            "text": "inherits"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "asserts",
+        "explanationTr": "“Although” karşıtlığı: şirket ürünlerinin güvenli olduğunu ‘öne sürse de’ (assert) birkaç müşteri yaralandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u021-w01",
+        "targetWord": "combat",
+        "type": "exam_mini",
+        "question": "Although the government has spent millions to ---- air pollution, the air in the capital is still dirty.",
+        "options": [
+          {
+            "key": "A",
+            "text": "combat"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "assign"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "combat",
+        "explanationTr": "“Although … still dirty” karşıtlığı: hükümet hava kirliliğiyle ‘mücadeleye’ (combat) milyonlar harcasa da başkentin havası hâlâ kirli.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u021-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u021-w05",
+        "targetWord": "evolution",
+        "type": "exam_mini",
+        "question": "Although the theory of ---- is widely accepted by scientists, some people still reject it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficit"
+          },
+          {
+            "key": "B",
+            "text": "evolution"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "evolution",
+        "explanationTr": "“Although … still reject” karşıtlığı: ‘evrim’ (evolution) teorisi bilim insanlarınca kabul görse de bazıları hâlâ reddediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}
