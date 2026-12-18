@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2026.12.15-3",
+  "contentVersion": "2026.12.18-1",
   "exams": {
     "YDS": {
       "mode": "units",
@@ -21,7 +21,9 @@
         { "unit": 13, "file": "units/yds/yds_unit_013.json", "title": "YDS Ünite 13 — Koruma, Tüketim ve Değişim" },
         { "unit": 14, "file": "units/yds/yds_unit_014.json", "title": "YDS Ünite 14 — Uygulama, Öngörü ve Kriz" },
         { "unit": 15, "file": "units/yds/yds_unit_015.json", "title": "YDS Ünite 15 — Etki, Neden ve Çare" },
-        { "unit": 16, "file": "units/yds/yds_unit_016.json", "title": "YDS Ünite 16 — Gözlem, Oran ve Benimseme" }
+        { "unit": 16, "file": "units/yds/yds_unit_016.json", "title": "YDS Ünite 16 — Gözlem, Oran ve Benimseme" },
+        { "unit": 17, "file": "units/yds/yds_unit_017.json", "title": "YDS Ünite 17 — Talep, Kusur ve Değişim" },
+        { "unit": 18, "file": "units/yds/yds_unit_018.json", "title": "YDS Ünite 18 — Yetiştirme, Gösterge ve Başa Çıkma" }
       ],
       "reviews": [
         { "type": "weekly", "index": 1, "file": "reviews/yds/yds_weekly_review_demo_u001_u004.json", "title": "YDS Haftalık Genel Tekrar & Kontrol Testleri (Ünite 1–4 Demo)" }

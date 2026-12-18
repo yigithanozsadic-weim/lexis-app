@@ -1,0 +1,2546 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 17,
+  "dayMapping": {
+    "mode10": 17,
+    "mode20": 9,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 17 — Talep, Kusur ve Değişim",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u017-w01",
+      "word": "demand",
+      "pos": "verb",
+      "turkish": "talep etmek, istemek; gerektirmek",
+      "synonyms": [
+        "require",
+        "insist on",
+        "request",
+        "call for"
+      ],
+      "antonyms": [
+        "offer",
+        "waive"
+      ],
+      "collocations": [
+        "demand an apology",
+        "demand justice",
+        "demand attention"
+      ],
+      "examples": [
+        {
+          "en": "The workers demanded higher wages.",
+          "tr": "İşçiler daha yüksek ücret talep etti."
+        },
+        {
+          "en": "The customer demanded to see the manager.",
+          "tr": "Müşteri müdürle görüşmeyi talep etti."
+        },
+        {
+          "en": "This job demands a lot of patience.",
+          "tr": "Bu iş çok sabır gerektirir."
+        }
+      ],
+      "sourceRegister": "News / General"
+    },
+    {
+      "id": "yds-u017-w02",
+      "word": "occur",
+      "pos": "verb",
+      "turkish": "olmak, meydana gelmek; (aklına) gelmek",
+      "synonyms": [
+        "happen",
+        "take place",
+        "arise"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "occur naturally",
+        "occur frequently",
+        "it occurred to me"
+      ],
+      "examples": [
+        {
+          "en": "The accident occurred at about nine in the evening.",
+          "tr": "Kaza akşam saat dokuz sularında meydana geldi."
+        },
+        {
+          "en": "Earthquakes occur frequently in this region.",
+          "tr": "Bu bölgede depremler sık sık olur."
+        },
+        {
+          "en": "It never occurred to me that she might be lying.",
+          "tr": "Onun yalan söylüyor olabileceği hiç aklıma gelmedi."
+        }
+      ],
+      "sourceRegister": "Science / General"
+    },
+    {
+      "id": "yds-u017-w03",
+      "word": "absorb",
+      "pos": "verb",
+      "turkish": "emmek, soğurmak; (bilgiyi) kavramak, özümsemek",
+      "synonyms": [
+        "soak up",
+        "take in",
+        "digest"
+      ],
+      "antonyms": [
+        "release",
+        "emit"
+      ],
+      "collocations": [
+        "absorb water",
+        "absorb heat",
+        "absorb information"
+      ],
+      "examples": [
+        {
+          "en": "A sponge absorbs water quickly.",
+          "tr": "Sünger suyu hızla emer."
+        },
+        {
+          "en": "Dark surfaces absorb more heat.",
+          "tr": "Koyu yüzeyler daha fazla ısı emer."
+        },
+        {
+          "en": "Children absorb new languages easily.",
+          "tr": "Çocuklar yeni dilleri kolayca özümser."
+        }
+      ],
+      "sourceRegister": "Science / General"
+    },
+    {
+      "id": "yds-u017-w04",
+      "word": "halt",
+      "pos": "verb",
+      "turkish": "durdurmak; durmak",
+      "synonyms": [
+        "stop",
+        "suspend",
+        "cease"
+      ],
+      "antonyms": [
+        "continue",
+        "resume",
+        "start"
+      ],
+      "collocations": [
+        "halt production",
+        "halt the spread",
+        "come to a halt"
+      ],
+      "examples": [
+        {
+          "en": "The police halted the traffic for an hour.",
+          "tr": "Polis trafiği bir saatliğine durdurdu."
+        },
+        {
+          "en": "The company halted production after the fire.",
+          "tr": "Şirket yangından sonra üretimi durdurdu."
+        },
+        {
+          "en": "Scientists are trying to halt the spread of the disease.",
+          "tr": "Bilim insanları hastalığın yayılmasını durdurmaya çalışıyor."
+        }
+      ],
+      "sourceRegister": "News / Formal"
+    },
+    {
+      "id": "yds-u017-w05",
+      "word": "defect",
+      "pos": "noun",
+      "turkish": "kusur, hata, arıza",
+      "synonyms": [
+        "fault",
+        "flaw",
+        "weakness"
+      ],
+      "antonyms": [
+        "strength",
+        "perfection"
+      ],
+      "collocations": [
+        "birth defect",
+        "a serious defect",
+        "design defect"
+      ],
+      "examples": [
+        {
+          "en": "The car was recalled because of a defect in the brakes.",
+          "tr": "Araba frenlerdeki bir arıza yüzünden geri çağrıldı."
+        },
+        {
+          "en": "Some birth defects can be prevented.",
+          "tr": "Bazı doğum kusurları önlenebilir."
+        },
+        {
+          "en": "Every product is checked for defects.",
+          "tr": "Her ürün kusurlara karşı kontrol edilir."
+        }
+      ],
+      "sourceRegister": "Technical / Medicine"
+    },
+    {
+      "id": "yds-u017-w06",
+      "word": "objective",
+      "pos": "noun",
+      "turkish": "amaç, hedef",
+      "synonyms": [
+        "goal",
+        "aim",
+        "target",
+        "purpose"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "main objective",
+        "achieve an objective",
+        "set objectives"
+      ],
+      "examples": [
+        {
+          "en": "Our main objective is to reduce costs.",
+          "tr": "Temel amacımız maliyetleri azaltmak."
+        },
+        {
+          "en": "The team achieved all its objectives this year.",
+          "tr": "Ekip bu yıl tüm hedeflerine ulaştı."
+        },
+        {
+          "en": "Every lesson should have a clear objective.",
+          "tr": "Her dersin net bir amacı olmalı."
+        }
+      ],
+      "sourceRegister": "Business / Academic"
+    },
+    {
+      "id": "yds-u017-w07",
+      "word": "mature",
+      "pos": "adjective",
+      "turkish": "olgun, yetişkin; (bitki, şarap vb.) tam gelişmiş, olgunlaşmış",
+      "synonyms": [
+        "grown-up",
+        "adult",
+        "sensible",
+        "ripe"
+      ],
+      "antonyms": [
+        "immature",
+        "childish"
+      ],
+      "collocations": [
+        "emotionally mature",
+        "mature student",
+        "mature trees"
+      ],
+      "examples": [
+        {
+          "en": "She is very mature for her age.",
+          "tr": "Yaşına göre çok olgun."
+        },
+        {
+          "en": "Mature trees need less water.",
+          "tr": "Yetişkin ağaçlar daha az suya ihtiyaç duyar."
+        },
+        {
+          "en": "He handled the problem in a mature way.",
+          "tr": "Sorunu olgunca ele aldı."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u017-w08",
+      "word": "distinct",
+      "pos": "adjective",
+      "turkish": "belirgin, açık; farklı, ayrı",
+      "synonyms": [
+        "clear",
+        "different",
+        "separate",
+        "noticeable"
+      ],
+      "antonyms": [
+        "similar",
+        "vague",
+        "indistinct"
+      ],
+      "collocations": [
+        "distinct from",
+        "a distinct possibility",
+        "two distinct groups"
+      ],
+      "examples": [
+        {
+          "en": "There is a distinct smell of gas in the kitchen.",
+          "tr": "Mutfakta belirgin bir gaz kokusu var."
+        },
+        {
+          "en": "The two languages are quite distinct from each other.",
+          "tr": "İki dil birbirinden oldukça farklı."
+        },
+        {
+          "en": "The study divided the patients into three distinct groups.",
+          "tr": "Çalışma hastaları üç ayrı gruba ayırdı."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u017-w09",
+      "word": "gradually",
+      "pos": "adverb",
+      "turkish": "yavaş yavaş, giderek, adım adım",
+      "synonyms": [
+        "slowly",
+        "progressively",
+        "steadily",
+        "little by little"
+      ],
+      "antonyms": [
+        "suddenly",
+        "abruptly",
+        "rapidly"
+      ],
+      "collocations": [
+        "gradually increase",
+        "gradually improve",
+        "change gradually"
+      ],
+      "examples": [
+        {
+          "en": "The weather gradually improved.",
+          "tr": "Hava yavaş yavaş düzeldi."
+        },
+        {
+          "en": "Prices have gradually increased over the years.",
+          "tr": "Fiyatlar yıllar içinde giderek arttı."
+        },
+        {
+          "en": "Her English is gradually getting better.",
+          "tr": "İngilizcesi adım adım gelişiyor."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u017-w10",
+      "word": "bring about",
+      "pos": "phrasal verb",
+      "turkish": "neden olmak, yol açmak; (değişiklik) gerçekleştirmek",
+      "synonyms": [
+        "cause",
+        "produce",
+        "lead to",
+        "result in"
+      ],
+      "antonyms": [
+        "prevent"
+      ],
+      "collocations": [
+        "bring about change",
+        "bring about reform",
+        "bring about a revolution"
+      ],
+      "examples": [
+        {
+          "en": "The internet has brought about huge changes in education.",
+          "tr": "İnternet eğitimde büyük değişikliklere yol açtı."
+        },
+        {
+          "en": "The new leader promised to bring about reform.",
+          "tr": "Yeni lider reform gerçekleştireceğine söz verdi."
+        },
+        {
+          "en": "What brought about this sudden decision?",
+          "tr": "Bu ani karara ne neden oldu?"
+        }
+      ],
+      "sourceRegister": "Academic / News"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u017-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "context_cloze",
+        "question": "The researchers divided the birds into three ---- groups according to their size.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "distinct"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "distinct",
+        "explanationTr": "Araştırmacılar kuşları büyüklüklerine göre üç ‘ayrı’ (distinct) gruba ayırdı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "context_cloze",
+        "question": "Although she is only fifteen, she is very ---- for her age.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "mature"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "mature",
+        "explanationTr": "Henüz on beş yaşında olsa da yaşına göre çok ‘olgun’ (mature).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "context_cloze",
+        "question": "The students were so tired that they could not ---- any more information.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "encompass"
+          },
+          {
+            "key": "C",
+            "text": "persist"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "absorb"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "absorb",
+        "explanationTr": "Öğrenciler o kadar yorgundu ki daha fazla bilgiyi ‘kavrayamadılar’ (absorb).",
+        "hint": "Burada fiil bir sıvıyı “emmek” değil, bilgiyi “kavramak, özümsemek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "context_cloze",
+        "question": "The angry customer ---- to speak to the manager.",
+        "options": [
+          {
+            "key": "A",
+            "text": "diminished"
+          },
+          {
+            "key": "B",
+            "text": "persisted"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "demanded"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "demanded",
+        "explanationTr": "Kızgın müşteri müdürle konuşmayı ‘talep etti’ (demand).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "context_cloze",
+        "question": "It suddenly ---- to me that I had left my keys at home.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "persisted"
+          },
+          {
+            "key": "C",
+            "text": "occurred"
+          },
+          {
+            "key": "D",
+            "text": "diminished"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "occurred",
+        "explanationTr": "“It occurred to me that …” (… aklıma geldi) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir olayın “meydana gelmesi” değil, bir düşüncenin “aklına gelmesi” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "context_cloze",
+        "question": "Smoking during pregnancy increases the risk of birth ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "defects"
+          },
+          {
+            "key": "B",
+            "text": "incentives"
+          },
+          {
+            "key": "C",
+            "text": "counterparts"
+          },
+          {
+            "key": "D",
+            "text": "habitats"
+          },
+          {
+            "key": "E",
+            "text": "commodities"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "defects",
+        "explanationTr": "“Birth defects” (doğum kusurları) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "context_cloze",
+        "question": "The snow began to melt ---- as the temperature rose.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "predominantly"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "gradually"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "gradually",
+        "explanationTr": "Sıcaklık yükseldikçe kar ‘yavaş yavaş’ (gradually) erimeye başladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "context_cloze",
+        "question": "Black clothes ---- more heat from the sun than white ones.",
+        "options": [
+          {
+            "key": "A",
+            "text": "absorb"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "encompass"
+          },
+          {
+            "key": "E",
+            "text": "abandon"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "absorb",
+        "explanationTr": "Siyah giysiler güneşten beyazlara göre daha fazla ısı ‘emer’ (absorb).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "context_cloze",
+        "question": "The team met all of its ---- ahead of schedule.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodities"
+          },
+          {
+            "key": "B",
+            "text": "habitats"
+          },
+          {
+            "key": "C",
+            "text": "objectives"
+          },
+          {
+            "key": "D",
+            "text": "outbreaks"
+          },
+          {
+            "key": "E",
+            "text": "droughts"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "objectives",
+        "explanationTr": "Ekip tüm ‘hedeflerine’ (objective) planlanandan önce ulaştı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "context_cloze",
+        "question": "It takes about ten years for these trees to become fully ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "mature"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "mature",
+        "explanationTr": "Bu ağaçların tamamen ‘gelişip olgunlaşması’ (mature) yaklaşık on yıl sürer.",
+        "hint": "Burada sıfat bir insanın davranışının “olgun” olması değil, bir bitkinin “tam gelişmiş” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "context_cloze",
+        "question": "The accident ---- on a foggy morning near the bridge.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "encompassed"
+          },
+          {
+            "key": "C",
+            "text": "occurred"
+          },
+          {
+            "key": "D",
+            "text": "abandoned"
+          },
+          {
+            "key": "E",
+            "text": "classified"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "occurred",
+        "explanationTr": "Kaza sisli bir sabah köprünün yakınında ‘meydana geldi’ (occur).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "context_cloze",
+        "question": "British and American English are similar, but they have some ---- differences in spelling.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "distinct"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "distinct",
+        "explanationTr": "İngiliz ve Amerikan İngilizcesi benzer olsa da yazımda bazı ‘belirgin’ (distinct) farkları var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "context_cloze",
+        "question": "The government ---- the construction of the dam after protests.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classified"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "persisted"
+          },
+          {
+            "key": "D",
+            "text": "halted"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "halted",
+        "explanationTr": "Hükümet protestoların ardından barajın inşaatını ‘durdurdu’ (halt).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "context_cloze",
+        "question": "Nursing is a job that ---- both physical strength and patience.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherits"
+          },
+          {
+            "key": "B",
+            "text": "demands"
+          },
+          {
+            "key": "C",
+            "text": "diminishes"
+          },
+          {
+            "key": "D",
+            "text": "overlooks"
+          },
+          {
+            "key": "E",
+            "text": "classifies"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "demands",
+        "explanationTr": "Hemşirelik hem fiziksel güç hem sabır ‘gerektiren’ (demand) bir iştir.",
+        "hint": "Burada fiil birinin bir şeyi “talep etmesi” değil, bir işin bir şeyi “gerektirmesi” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u017-w10",
+        "targetWord": "bring about",
+        "type": "context_cloze",
+        "question": "The invention of the printing press ---- major changes in European society.",
+        "options": [
+          {
+            "key": "A",
+            "text": "broke out"
+          },
+          {
+            "key": "B",
+            "text": "brought about"
+          },
+          {
+            "key": "C",
+            "text": "gave up"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "picked up"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "brought about",
+        "explanationTr": "Matbaanın icadı Avrupa toplumunda büyük değişikliklere ‘yol açtı’ (bring about).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "context_cloze",
+        "question": "The company recalled thousands of phones because of a ---- in the battery.",
+        "options": [
+          {
+            "key": "A",
+            "text": "defect"
+          },
+          {
+            "key": "B",
+            "text": "commodity"
+          },
+          {
+            "key": "C",
+            "text": "habitat"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "defect",
+        "explanationTr": "Şirket bataryadaki bir ‘arıza’ (defect) nedeniyle binlerce telefonu geri çağırdı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "context_cloze",
+        "question": "There was a ---- smell of smoke in the room.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "distinct"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "distinct",
+        "explanationTr": "Odada ‘belirgin’ (distinct) bir duman kokusu vardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "context_cloze",
+        "question": "Plants ---- water and minerals through their roots.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "overlook"
+          },
+          {
+            "key": "C",
+            "text": "abandon"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "absorb"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "absorb",
+        "explanationTr": "Bitkiler su ve mineralleri kökleriyle ‘emer’ (absorb).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "context_cloze",
+        "question": "Doctors hope the new drug will ---- the spread of the virus.",
+        "options": [
+          {
+            "key": "A",
+            "text": "halt"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "persist"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "halt",
+        "explanationTr": "Doktorlar yeni ilacın virüsün yayılmasını ‘durduracağını’ (halt) umuyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u017-w10",
+        "targetWord": "bring about",
+        "type": "context_cloze",
+        "question": "Only education can ---- real change in people's attitudes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "break out"
+          },
+          {
+            "key": "B",
+            "text": "figure out"
+          },
+          {
+            "key": "C",
+            "text": "pick up"
+          },
+          {
+            "key": "D",
+            "text": "give up"
+          },
+          {
+            "key": "E",
+            "text": "bring about"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "bring about",
+        "explanationTr": "İnsanların tutumlarında gerçek bir değişikliği yalnızca eğitim ‘gerçekleştirebilir’ (bring about).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "context_cloze",
+        "question": "The main ---- of the project is to provide clean water to rural villages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancy"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "outbreak"
+          },
+          {
+            "key": "D",
+            "text": "objective"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "objective",
+        "explanationTr": "Projenin temel ‘amacı’ (objective) kırsal köylere temiz su sağlamaktır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "context_cloze",
+        "question": "Floods ---- more often in this region than they did fifty years ago.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abandon"
+          },
+          {
+            "key": "B",
+            "text": "overlook"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "occur"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "occur",
+        "explanationTr": "Bu bölgede seller elli yıl öncesine göre daha sık ‘oluyor’ (occur).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "context_cloze",
+        "question": "Instead of shouting, he dealt with the problem in a calm and ---- way.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mature"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "mature",
+        "explanationTr": "Bağırmak yerine sorunu sakin ve ‘olgun’ (mature) bir şekilde ele aldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "context_cloze",
+        "question": "The protesters ---- the immediate release of the journalists.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "diminished"
+          },
+          {
+            "key": "D",
+            "text": "encompassed"
+          },
+          {
+            "key": "E",
+            "text": "demanded"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "demanded",
+        "explanationTr": "Protestocular gazetecilerin derhal serbest bırakılmasını ‘talep etti’ (demand).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "context_cloze",
+        "question": "The patient's condition ---- improved over several weeks.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "gradually"
+          },
+          {
+            "key": "D",
+            "text": "deliberately"
+          },
+          {
+            "key": "E",
+            "text": "invariably"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "gradually",
+        "explanationTr": "Hastanın durumu birkaç hafta içinde ‘yavaş yavaş’ (gradually) düzeldi.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u017-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "context_cloze",
+        "question": "Learning a language is a slow process; your vocabulary grows ---- over time.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "invariably"
+          },
+          {
+            "key": "C",
+            "text": "deliberately"
+          },
+          {
+            "key": "D",
+            "text": "gradually"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "gradually",
+        "explanationTr": "“Slow process” ifadesi kelime dağarcığının ‘adım adım’ (gradually) büyüdüğünü gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "context_cloze",
+        "question": "Before you start a business, you should set clear ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "outbreaks"
+          },
+          {
+            "key": "B",
+            "text": "habitats"
+          },
+          {
+            "key": "C",
+            "text": "droughts"
+          },
+          {
+            "key": "D",
+            "text": "deficits"
+          },
+          {
+            "key": "E",
+            "text": "objectives"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "objectives",
+        "explanationTr": "“Set objectives” (hedef belirlemek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "context_cloze",
+        "question": "The factory had to ---- production because of a shortage of parts.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "halt"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "halt",
+        "explanationTr": "Fabrika parça sıkıntısı yüzünden üretimi ‘durdurmak’ (halt) zorunda kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "synonym_context",
+        "question": "In the sentence 'Engineers found a **defect** in the engine,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "tool"
+          },
+          {
+            "key": "B",
+            "text": "sound"
+          },
+          {
+            "key": "C",
+            "text": "part"
+          },
+          {
+            "key": "D",
+            "text": "feature"
+          },
+          {
+            "key": "E",
+            "text": "fault"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "fault",
+        "explanationTr": "‘Defect’ (kusur, arıza) ile ‘fault’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "synonym_context",
+        "question": "In the sentence 'The incident **occurred** late at night,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "returned"
+          },
+          {
+            "key": "B",
+            "text": "happened"
+          },
+          {
+            "key": "C",
+            "text": "stopped"
+          },
+          {
+            "key": "D",
+            "text": "failed"
+          },
+          {
+            "key": "E",
+            "text": "ended"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "happened",
+        "explanationTr": "‘Occur’ (meydana gelmek) ile ‘happen’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "synonym_context",
+        "question": "In the sentence 'He is a very **mature** young man,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "lazy"
+          },
+          {
+            "key": "B",
+            "text": "careless"
+          },
+          {
+            "key": "C",
+            "text": "nervous"
+          },
+          {
+            "key": "D",
+            "text": "sensible"
+          },
+          {
+            "key": "E",
+            "text": "childish"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "sensible",
+        "explanationTr": "‘Mature’ (olgun) ile ‘sensible’ (aklı başında) eş anlamlıdır; ‘childish’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "context_cloze",
+        "question": "Heavy snow ---- traffic on the motorway for several hours.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "halted"
+          },
+          {
+            "key": "E",
+            "text": "prevailed"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "halted",
+        "explanationTr": "Yoğun kar otoyoldaki trafiği birkaç saat ‘durdurdu’ (halt).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "context_cloze",
+        "question": "One of the ---- of the new law is to protect children online.",
+        "options": [
+          {
+            "key": "A",
+            "text": "discrepancies"
+          },
+          {
+            "key": "B",
+            "text": "objectives"
+          },
+          {
+            "key": "C",
+            "text": "outbreaks"
+          },
+          {
+            "key": "D",
+            "text": "habitats"
+          },
+          {
+            "key": "E",
+            "text": "droughts"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "objectives",
+        "explanationTr": "Yeni yasanın ‘amaçlarından’ (objective) biri çocukları internette korumaktır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "synonym_context",
+        "question": "In the sentence 'There has been a **distinct** improvement in her work,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "slight"
+          },
+          {
+            "key": "B",
+            "text": "clear"
+          },
+          {
+            "key": "C",
+            "text": "sudden"
+          },
+          {
+            "key": "D",
+            "text": "hidden"
+          },
+          {
+            "key": "E",
+            "text": "doubtful"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "clear",
+        "explanationTr": "‘Distinct’ (belirgin) ile ‘clear’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "synonym_context",
+        "question": "In the sentence 'The towel **absorbed** most of the water,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "soaked up"
+          },
+          {
+            "key": "B",
+            "text": "poured out"
+          },
+          {
+            "key": "C",
+            "text": "held back"
+          },
+          {
+            "key": "D",
+            "text": "threw away"
+          },
+          {
+            "key": "E",
+            "text": "gave off"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "soaked up",
+        "explanationTr": "‘Absorb’ (emmek) ile ‘soak up’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "context_cloze",
+        "question": "The baby was born with a heart ---- that needed surgery.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "defect"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "defect",
+        "explanationTr": "Bebek ameliyat gerektiren bir kalp ‘kusuruyla’ (defect) doğdu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "context_cloze",
+        "question": "Most car accidents ---- within a few kilometres of the driver's home.",
+        "options": [
+          {
+            "key": "A",
+            "text": "occur"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "encompass"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "overlook"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "occur",
+        "explanationTr": "Trafik kazalarının çoğu sürücünün evine birkaç kilometre mesafede ‘meydana gelir’ (occur).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "context_cloze",
+        "question": "The population of the village has ---- decreased since the factory closed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deliberately"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "gradually"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "predominantly"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "gradually",
+        "explanationTr": "Fabrika kapandığından beri köyün nüfusu ‘giderek’ (gradually) azaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u017-w10",
+        "targetWord": "bring about",
+        "type": "context_cloze",
+        "question": "Social media has ---- a revolution in the way people get the news.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figured out"
+          },
+          {
+            "key": "B",
+            "text": "picked up"
+          },
+          {
+            "key": "C",
+            "text": "broken out"
+          },
+          {
+            "key": "D",
+            "text": "brought about"
+          },
+          {
+            "key": "E",
+            "text": "given up"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "brought about",
+        "explanationTr": "Sosyal medya insanların haber alma biçiminde bir devrime ‘yol açtı’ (bring about).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "synonym_context",
+        "question": "In the sentence 'The union **demanded** a meeting with the minister,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "refused"
+          },
+          {
+            "key": "B",
+            "text": "cancelled"
+          },
+          {
+            "key": "C",
+            "text": "insisted on"
+          },
+          {
+            "key": "D",
+            "text": "postponed"
+          },
+          {
+            "key": "E",
+            "text": "avoided"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "insisted on",
+        "explanationTr": "‘Demand’ (talep etmek) ile ‘insist on’ (… için ısrar etmek) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "context_cloze",
+        "question": "Trees help fight climate change because they ---- carbon dioxide from the air.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "overlook"
+          },
+          {
+            "key": "D",
+            "text": "abandon"
+          },
+          {
+            "key": "E",
+            "text": "absorb"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "absorb",
+        "explanationTr": "Ağaçlar havadaki karbondioksiti ‘emdikleri’ (absorb) için iklim değişikliğiyle mücadeleye yardım eder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "synonym_context",
+        "question": "In the sentence 'The noise **gradually** faded away,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "loudly"
+          },
+          {
+            "key": "B",
+            "text": "slowly"
+          },
+          {
+            "key": "C",
+            "text": "rarely"
+          },
+          {
+            "key": "D",
+            "text": "angrily"
+          },
+          {
+            "key": "E",
+            "text": "suddenly"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "slowly",
+        "explanationTr": "‘Gradually’ (yavaş yavaş) ile ‘slowly’ eş anlamlıdır; ‘suddenly’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "synonym_context",
+        "question": "In the sentence 'The strike **halted** all train services,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "improved"
+          },
+          {
+            "key": "B",
+            "text": "stopped"
+          },
+          {
+            "key": "C",
+            "text": "started"
+          },
+          {
+            "key": "D",
+            "text": "extended"
+          },
+          {
+            "key": "E",
+            "text": "increased"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "stopped",
+        "explanationTr": "‘Halt’ (durdurmak) ile ‘stop’ eş anlamlıdır; ‘start’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "context_cloze",
+        "question": "All the cars are tested for ---- before they leave the factory.",
+        "options": [
+          {
+            "key": "A",
+            "text": "defects"
+          },
+          {
+            "key": "B",
+            "text": "counterparts"
+          },
+          {
+            "key": "C",
+            "text": "habitats"
+          },
+          {
+            "key": "D",
+            "text": "incentives"
+          },
+          {
+            "key": "E",
+            "text": "commodities"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "defects",
+        "explanationTr": "Bütün arabalar fabrikadan çıkmadan önce ‘kusurlara’ (defect) karşı test edilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "synonym_context",
+        "question": "In the sentence 'Our **objective** is to double sales next year,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reason"
+          },
+          {
+            "key": "B",
+            "text": "doubt"
+          },
+          {
+            "key": "C",
+            "text": "problem"
+          },
+          {
+            "key": "D",
+            "text": "fear"
+          },
+          {
+            "key": "E",
+            "text": "aim"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "aim",
+        "explanationTr": "‘Objective’ (amaç, hedef) ile ‘aim’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "context_cloze",
+        "question": "Vitamin D ---- naturally in only a few foods, such as oily fish.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classifies"
+          },
+          {
+            "key": "B",
+            "text": "overlooks"
+          },
+          {
+            "key": "C",
+            "text": "occurs"
+          },
+          {
+            "key": "D",
+            "text": "inherits"
+          },
+          {
+            "key": "E",
+            "text": "abandons"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "occurs",
+        "explanationTr": "“Occur naturally” (doğal olarak bulunmak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "context_cloze",
+        "question": "Cheese tastes stronger when it is fully ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "legitimate"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "mature"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "mature",
+        "explanationTr": "Peynir tamamen ‘olgunlaştığında’ (mature) tadı daha keskin olur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "context_cloze",
+        "question": "Parents are ---- better safety measures at the school after the accident.",
+        "options": [
+          {
+            "key": "A",
+            "text": "demanding"
+          },
+          {
+            "key": "B",
+            "text": "classifying"
+          },
+          {
+            "key": "C",
+            "text": "prevailing"
+          },
+          {
+            "key": "D",
+            "text": "persisting"
+          },
+          {
+            "key": "E",
+            "text": "inheriting"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "demanding",
+        "explanationTr": "Veliler kazadan sonra okulda daha iyi güvenlik önlemleri ‘talep ediyor’ (demand).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u017-w10",
+        "targetWord": "bring about",
+        "type": "synonym_context",
+        "question": "In the sentence 'The new law **brought about** many changes,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "caused"
+          },
+          {
+            "key": "B",
+            "text": "delayed"
+          },
+          {
+            "key": "C",
+            "text": "prevented"
+          },
+          {
+            "key": "D",
+            "text": "reported"
+          },
+          {
+            "key": "E",
+            "text": "ignored"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "caused",
+        "explanationTr": "‘Bring about’ (yol açmak) ile ‘cause’ eş anlamlıdır; ‘prevent’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "context_cloze",
+        "question": "Each region of the country has its own ---- style of cooking.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "distinct"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "distinct",
+        "explanationTr": "Ülkenin her bölgesinin kendine ‘özgü, ayrı’ (distinct) bir yemek tarzı var.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u017-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u017-w06",
+        "targetWord": "objective",
+        "type": "exam_mini",
+        "question": "Although the conference did not solve the problem completely, it achieved its main ---- of bringing the two sides together.",
+        "options": [
+          {
+            "key": "A",
+            "text": "habitat"
+          },
+          {
+            "key": "B",
+            "text": "outbreak"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "objective"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "objective",
+        "explanationTr": "“Although” karşıtlığı: konferans sorunu tamamen çözmese de iki tarafı bir araya getirme ‘amacına’ (objective) ulaştı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u017-w10",
+        "targetWord": "bring about",
+        "type": "exam_mini",
+        "question": "Although the protests did not ---- an immediate change in the law, they raised public awareness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "pick up"
+          },
+          {
+            "key": "B",
+            "text": "bring about"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "give up"
+          },
+          {
+            "key": "E",
+            "text": "figure out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "bring about",
+        "explanationTr": "“Although” karşıtlığı: protestolar yasada hemen bir değişikliğe ‘yol açmasa da’ (bring about) farkındalık yarattı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u017-w08",
+        "targetWord": "distinct",
+        "type": "exam_mini",
+        "question": "Although the two species look almost the same, genetic tests show that they are completely ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "hazardous"
+          },
+          {
+            "key": "E",
+            "text": "distinct"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "distinct",
+        "explanationTr": "“Although … almost the same” karşıtlığı: iki tür neredeyse aynı görünse de genetik olarak tamamen ‘farklı’ (distinct).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u017-w09",
+        "targetWord": "gradually",
+        "type": "exam_mini",
+        "question": "Although the economy collapsed suddenly, it recovered only ---- over the next ten years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "precisely"
+          },
+          {
+            "key": "C",
+            "text": "gradually"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "deliberately"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "gradually",
+        "explanationTr": "“Although … suddenly” karşıtlığı: ekonomi aniden çökse de sonraki on yılda ancak ‘yavaş yavaş’ (gradually) toparlandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u017-w05",
+        "targetWord": "defect",
+        "type": "exam_mini",
+        "question": "Although the manufacturer claimed that the brakes were safe, independent tests revealed a serious ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "defect"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "counterpart"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "defect",
+        "explanationTr": "“Although” karşıtlığı: üretici frenlerin güvenli olduğunu söylese de testler ciddi bir ‘kusur’ (defect) ortaya çıkardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u017-w07",
+        "targetWord": "mature",
+        "type": "exam_mini",
+        "question": "Although he is the youngest member of the team, he is the most ---- and calm of them all.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "mature"
+          },
+          {
+            "key": "D",
+            "text": "legitimate"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "mature",
+        "explanationTr": "“Although … youngest” karşıtlığı: takımın en genci olsa da en ‘olgun’ (mature) ve sakin olanı o.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u017-w04",
+        "targetWord": "halt",
+        "type": "exam_mini",
+        "question": "Although the company ---- production for two weeks after the flood, it still delivered all its orders on time.",
+        "options": [
+          {
+            "key": "A",
+            "text": "halted"
+          },
+          {
+            "key": "B",
+            "text": "prevailed"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "persisted"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "halted",
+        "explanationTr": "“Although … still” karşıtlığı: şirket selden sonra üretimi iki hafta ‘durdursa da’ (halt) siparişleri zamanında teslim etti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u017-w02",
+        "targetWord": "occur",
+        "type": "exam_mini",
+        "question": "Although earthquakes ---- frequently in this region, most buildings are not designed to survive them.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlook"
+          },
+          {
+            "key": "B",
+            "text": "abandon"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "occur"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "occur",
+        "explanationTr": "“Although” karşıtlığı: bölgede depremler sık ‘olsa da’ (occur) binaların çoğu depreme dayanıklı değil.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u017-w01",
+        "targetWord": "demand",
+        "type": "exam_mini",
+        "question": "Although the workers ---- a 20 percent pay rise, the company offered them only 5 percent.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "demanded"
+          },
+          {
+            "key": "C",
+            "text": "overlooked"
+          },
+          {
+            "key": "D",
+            "text": "classified"
+          },
+          {
+            "key": "E",
+            "text": "encompassed"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "demanded",
+        "explanationTr": "“Although … only 5 percent” karşıtlığı: işçiler yüzde 20 zam ‘talep etse de’ (demand) şirket yalnızca yüzde 5 önerdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u017-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u017-w03",
+        "targetWord": "absorb",
+        "type": "exam_mini",
+        "question": "Whereas light-coloured roofs reflect sunlight, dark ones ---- it and make buildings hotter.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "abandon"
+          },
+          {
+            "key": "D",
+            "text": "overlook"
+          },
+          {
+            "key": "E",
+            "text": "absorb"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "absorb",
+        "explanationTr": "“Whereas” karşıtlığı: açık renkli çatılar güneş ışığını yansıtırken koyu olanlar onu ‘emer’ (absorb).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

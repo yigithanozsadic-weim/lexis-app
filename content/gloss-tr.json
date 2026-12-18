@@ -311,6 +311,10 @@
   "tr": "ziraat mühendisi, tarım bilimci",
   "ex": "The agronomist tested the soil."
  },
+ "ahead": {
+  "tr": "ileride, önde; önceden",
+  "ex": "We finished the work ahead of time."
+ },
  "aid": {
   "tr": "yardım, destek",
   "ex": "The village depends on foreign aid."
@@ -340,6 +344,10 @@
   "tr": "alarm; endişe, korku",
   "ex": "The news caused alarm among farmers.",
   "sense": "n1"
+ },
+ "album": {
+  "tr": "albüm",
+  "ex": "Her new album sold very well."
  },
  "alcohol": {
   "tr": "alkol",
@@ -423,6 +431,10 @@
  "anger": {
   "tr": "öfke",
   "ex": "She could not hide her anger."
+ },
+ "angry": {
+  "tr": "kızgın, öfkeli",
+  "ex": "He was angry about the delay."
  },
  "animal": {
   "tr": "hayvan",
@@ -581,6 +593,10 @@
   "tr": "dizi, sıra",
   "ex": "An array of solar panels covers the roof."
  },
+ "arrest": {
+  "tr": "tutuklamak",
+  "ex": "The police arrested two men."
+ },
  "arrival": {
   "tr": "varış, geliş",
   "ex": "The arrival of the train was delayed."
@@ -588,6 +604,10 @@
  "arrive": {
   "tr": "varmak, ulaşmak",
   "ex": "We arrived at noon."
+ },
+ "arrow": {
+  "tr": "ok (işareti)",
+  "ex": "Follow the arrows to the car park."
  },
  "art": {
   "tr": "sanat",
@@ -650,6 +670,10 @@
  "attention": {
   "tr": "dikkat",
   "ex": "Please pay attention."
+ },
+ "attitude": {
+  "tr": "tutum, tavır",
+  "ex": "She has a positive attitude to work."
  },
  "attorney": {
   "tr": "avukat",
@@ -1075,6 +1099,10 @@
   "tr": "biraz, parça",
   "ex": "Wait a bit."
  },
+ "black": {
+  "tr": "siyah",
+  "ex": "He wore a black coat."
+ },
  "blame": {
   "tr": "suçlamak",
   "ex": "Don't blame me."
@@ -1161,6 +1189,10 @@
   "tr": "beyin",
   "ex": "The brain uses a lot of energy."
  },
+ "brake": {
+  "tr": "fren",
+  "ex": "Check the brakes before a long trip."
+ },
  "brazil": {
   "tr": "Brezilya",
   "ex": "Brazil is the largest country in South America."
@@ -1206,6 +1238,12 @@
  "brisk": {
   "tr": "canlı, tempolu, hızlı",
   "ex": "We went for a brisk walk after lunch."
+ },
+ "british": {
+  "tr": "İngiliz, Britanya'ya ait",
+  "ex": "He works for a British company.",
+  "def": "relating to Great Britain or its people",
+  "pos": "adj"
  },
  "broad": {
   "tr": "geniş",
@@ -1421,6 +1459,10 @@
   "ex": "Ankara is the capital of Türkiye.",
   "sense": "n3"
  },
+ "captain": {
+  "tr": "yüzbaşı; kaptan",
+  "ex": "The captain gave the order."
+ },
  "capture": {
   "tr": "yansıtmak, ifade etmek; yakalamak",
   "ex": "The photo captures the beauty of the coast."
@@ -1444,6 +1486,10 @@
  "care": {
   "tr": "bakım; özen",
   "ex": "The patient needs special care."
+ },
+ "career": {
+  "tr": "kariyer, meslek hayatı",
+  "ex": "She started her career as a nurse."
  },
  "careful": {
   "tr": "dikkatli",
@@ -1501,6 +1547,10 @@
  "category": {
   "tr": "kategori",
   "ex": "Choose a category."
+ },
+ "cattle": {
+  "tr": "büyükbaş hayvan, sığır",
+  "ex": "The farmer keeps cattle and sheep."
  },
  "cause": {
   "tr": "neden olmak",
@@ -1640,6 +1690,10 @@
  "check": {
   "tr": "kontrol etmek",
   "ex": "Please check your answers before you finish."
+ },
+ "cheese": {
+  "tr": "peynir",
+  "ex": "I'd like a cheese sandwich."
  },
  "chef": {
   "tr": "aşçıbaşı, şef",
@@ -1849,6 +1903,13 @@
   "tr": "kapanma, kapatılma",
   "ex": "The closure of the factory hurt the town.",
   "sense": "n4"
+ },
+ "clothe": null,
+ "clothes": {
+  "tr": "giysi, kıyafet",
+  "ex": "She bought some new clothes.",
+  "def": "things that people wear, such as shirts and trousers",
+  "pos": "noun"
  },
  "clothing": {
   "tr": "giyim, giysi",
@@ -2687,6 +2748,10 @@
   "tr": "şifresini çözmek",
   "ex": "They decoded the old message."
  },
+ "decrease": {
+  "tr": "azalmak; azaltmak",
+  "ex": "The number of visitors decreased last year."
+ },
  "dedicate": {
   "tr": "adamak, ayırmak",
   "ex": "He dedicated his life to science."
@@ -2744,6 +2809,12 @@
  "delegation": {
   "tr": "heyet, delegasyon",
   "ex": "A trade delegation visited Ankara."
+ },
+ "deliver": {
+  "tr": "teslim etmek, ulaştırmak",
+  "ex": "The parcel was delivered this morning.",
+  "def": "to take goods, letters or parcels to a person or place",
+  "pos": "verb"
  },
  "delta": {
   "tr": "delta (ırmak ağzı)",
@@ -2990,6 +3061,10 @@
   "tr": "dijitalleştirme",
   "ex": "The digitization of old books continues."
  },
+ "dioxide": {
+  "tr": "dioksit",
+  "ex": "Cars produce carbon dioxide."
+ },
  "diplomacy": {
   "tr": "diplomasi",
   "ex": "The crisis was solved by diplomacy."
@@ -3167,6 +3242,10 @@
  "diversity": {
   "tr": "çeşitlilik",
   "ex": "The city is famous for its cultural diversity."
+ },
+ "divide": {
+  "tr": "bölmek, ayırmak",
+  "ex": "Divide the cake into eight pieces."
  },
  "doctor": {
   "tr": "doktor",
@@ -3738,6 +3817,11 @@
   "tr": "(yanardağ) püskürme, patlama",
   "ex": "The eruption covered the island in ash."
  },
+ "escape": {
+  "tr": "kaçmak",
+  "ex": "Two prisoners escaped last night.",
+  "sense": "v1"
+ },
  "especially": {
   "tr": "özellikle",
   "ex": "I love fruit, especially apples."
@@ -3948,6 +4032,10 @@
   "tr": "kâşif",
   "ex": "The explorer crossed the desert on foot."
  },
+ "explosion": {
+  "tr": "patlama",
+  "ex": "The explosion broke all the windows."
+ },
  "export": {
   "tr": "ihracat",
   "ex": "Exports rose last year."
@@ -4035,6 +4123,10 @@
  "factory": {
   "tr": "fabrika",
   "ex": "He works in a factory."
+ },
+ "fade": {
+  "tr": "solmak, yavaş yavaş kaybolmak",
+  "ex": "The colours faded in the sun."
  },
  "fail": {
   "tr": "başaramamak, yapmamak",
@@ -4387,6 +4479,11 @@
   "tr": "odaklanmak; odak",
   "ex": "Focus on the main idea."
  },
+ "foggy": {
+  "tr": "sisli",
+  "ex": "It was a cold, foggy morning.",
+  "sense": "a1"
+ },
  "follow-up": {
   "tr": "takip, izleme",
   "ex": "A follow-up study is planned."
@@ -4727,6 +4824,10 @@
   "tr": "gitmek",
   "ex": "We go to school by bus."
  },
+ "goal": {
+  "tr": "hedef, amaç; gol",
+  "ex": "Her goal is to run a marathon."
+ },
  "goggles": {
   "tr": "koruyucu gözlük",
   "ex": "Wear goggles in the lab."
@@ -4781,6 +4882,10 @@
  "grant": {
   "tr": "vermek, tanımak",
   "ex": "The court granted him permission to leave."
+ },
+ "grape": {
+  "tr": "üzüm",
+  "ex": "These grapes are very sweet."
  },
  "greater": {
   "tr": "daha büyük",
@@ -4937,6 +5042,11 @@
  "healthy": {
   "tr": "sağlıklı",
   "ex": "A healthy diet includes fruit and vegetables."
+ },
+ "hearing": {
+  "tr": "işitme (duyusu)",
+  "ex": "Loud music can damage your hearing.",
+  "sense": "n6"
  },
  "heart": {
   "tr": "kalp",
@@ -5313,6 +5423,10 @@
   "tr": "imkânsız",
   "ex": "It is impossible to finish the work today."
  },
+ "impressive": {
+  "tr": "etkileyici",
+  "ex": "The view from the top is impressive."
+ },
  "improve": {
   "tr": "geliştirmek, iyileştirmek",
   "ex": "Practice improves your skills."
@@ -5336,6 +5450,10 @@
  "incidence": {
   "tr": "görülme sıklığı",
   "ex": "The incidence of the disease is rising."
+ },
+ "incident": {
+  "tr": "olay",
+  "ex": "The police are investigating the incident."
  },
  "include": {
   "tr": "içermek",
@@ -5488,6 +5606,10 @@
   "tr": "girişim",
   "ex": "The city launched a green initiative.",
   "sense": "n2"
+ },
+ "injure": {
+  "tr": "yaralamak",
+  "ex": "Three people were injured in the crash."
  },
  "injury": {
   "tr": "yaralanma",
@@ -5828,6 +5950,11 @@
   "tr": "gazeteci",
   "ex": "The journalist wrote about the war."
  },
+ "judge": {
+  "tr": "hâkim, yargıç",
+  "ex": "The judge listened to both sides.",
+  "sense": "n1"
+ },
  "juice": {
   "tr": "meyve suyu",
   "ex": "A glass of orange juice, please."
@@ -6104,6 +6231,10 @@
   "tr": "lezyon, doku hasarı",
   "ex": "The scan showed a small lesion."
  },
+ "lesson": {
+  "tr": "ders",
+  "ex": "We have an English lesson at nine."
+ },
  "let": {
   "tr": "izin vermek",
   "ex": "Let me help you."
@@ -6271,6 +6402,10 @@
   "tr": "Londra",
   "ex": "London is a big city."
  },
+ "loneliness": {
+  "tr": "yalnızlık",
+  "ex": "Many old people suffer from loneliness."
+ },
  "long": {
   "tr": "uzun",
   "ex": "It was a long day."
@@ -6311,6 +6446,10 @@
  "loss": {
   "tr": "kayıp",
   "ex": "The company reported a loss of two million dollars."
+ },
+ "lot": {
+  "tr": "çok, pek çok (a lot of)",
+  "ex": "We have a lot of homework today."
  },
  "loud": {
   "tr": "yüksek sesli",
@@ -6740,6 +6879,10 @@
   "tr": "maden ocağı",
   "ex": "He worked in a coal mine for years."
  },
+ "mineral": {
+  "tr": "mineral",
+  "ex": "Milk is rich in minerals."
+ },
  "minimize": {
   "tr": "en aza indirmek",
   "ex": "We must minimize the risk of fire."
@@ -6813,6 +6956,10 @@
   "tr": "modüler",
   "ex": "They built modular homes."
  },
+ "moment": {
+  "tr": "an",
+  "ex": "Wait a moment, please."
+ },
  "monetary": {
   "tr": "parasal",
   "ex": "Monetary policy affects prices."
@@ -6877,6 +7024,10 @@
   "tr": "motor; hareketle ilgili",
   "ex": "The disease affects motor skills.",
   "sense": "a2"
+ },
+ "motorway": {
+  "tr": "otoyol",
+  "ex": "The motorway was closed after the crash."
  },
  "mountain": {
   "tr": "dağ",
@@ -6970,6 +7121,11 @@
  "natural": {
   "tr": "doğal",
   "ex": "They use natural light."
+ },
+ "naturally": {
+  "tr": "doğal olarak, kendiliğinden",
+  "ex": "This fruit grows naturally in the forest.",
+  "sense": "r2"
  },
  "nature": {
   "tr": "doğa, öz, nitelik",
@@ -7253,6 +7409,10 @@
  "oil": {
   "tr": "petrol, yağ",
   "ex": "The country exports oil."
+ },
+ "oily": {
+  "tr": "yağlı",
+  "ex": "Oily fish is good for the heart."
  },
  "old": {
   "tr": "yaşlı; eski",
@@ -7599,6 +7759,10 @@
   "ex": "A narrow pathway leads to the beach.",
   "sense": "n2"
  },
+ "patience": {
+  "tr": "sabır",
+  "ex": "Teaching young children needs patience."
+ },
  "patient": {
   "tr": "hasta",
   "ex": "The patient recovered."
@@ -7753,6 +7917,10 @@
  "photo": {
   "tr": "fotoğraf",
   "ex": "Take a photo."
+ },
+ "photographer": {
+  "tr": "fotoğrafçı",
+  "ex": "The photographer took a picture of the bride."
  },
  "phrase": {
   "tr": "ifade, söz öbeği",
@@ -8081,6 +8249,10 @@
  "prefrontal": {
   "tr": "prefrontal (beynin ön kısmı)",
   "ex": "The prefrontal cortex controls planning."
+ },
+ "pregnancy": {
+  "tr": "hamilelik",
+  "ex": "She felt tired during her pregnancy."
  },
  "preliminary": {
   "tr": "ön, hazırlık niteliğinde",
@@ -8812,6 +8984,10 @@
   "tr": "ilişki",
   "ex": "Relations between the countries improved."
  },
+ "relationship": {
+  "tr": "ilişki",
+  "ex": "They have a close relationship."
+ },
  "release": {
   "tr": "serbest bırakmak",
   "ex": "They released the bird from the cage."
@@ -8835,6 +9011,11 @@
  "reliant": {
   "tr": "bağımlı",
   "ex": "The country is reliant on imports."
+ },
+ "relief": {
+  "tr": "(ağrı vb.) hafifleme, rahatlama",
+  "ex": "This cream gives quick relief from itching.",
+  "sense": "n9"
  },
  "rely": {
   "tr": "güvenmek, dayanmak",
@@ -9544,6 +9725,10 @@
   "tr": "göndermek",
   "ex": "Send me the file."
  },
+ "senior": {
+  "tr": "kıdemli, üst düzey",
+  "ex": "She is a senior doctor at the hospital."
+ },
  "sense": {
   "tr": "duyu; his",
   "ex": "Dogs have a strong sense of smell.",
@@ -9714,6 +9899,10 @@
   "tr": "omuz",
   "ex": "My shoulder hurts.",
   "sense": "n1"
+ },
+ "shout": {
+  "tr": "bağırmak",
+  "ex": "Please don't shout at me."
  },
  "show": {
   "tr": "göstermek",
@@ -10475,6 +10664,10 @@
   "tr": "ani",
   "ex": "There was a sudden storm."
  },
+ "suddenly": {
+  "tr": "aniden, birden",
+  "ex": "Suddenly the lights went out."
+ },
  "suffer": {
   "tr": "acı çekmek, maruz kalmak",
   "ex": "Many suffer from allergies."
@@ -10685,6 +10878,11 @@
  "tariff": {
   "tr": "gümrük vergisi; tarife",
   "ex": "They raised import tariffs."
+ },
+ "taste": {
+  "tr": "tadı olmak, tadında olmak",
+  "ex": "This soup tastes of garlic.",
+  "sense": "v4"
  },
  "tax": {
   "tr": "vergi",
@@ -10952,6 +11150,10 @@
   "tr": "bugün",
   "ex": "It is hot today."
  },
+ "together": {
+  "tr": "birlikte",
+  "ex": "We went to school together."
+ },
  "tolerance": {
   "tr": "tolerans, hoşgörü; dayanıklılık",
   "ex": "Some plants have high salt tolerance.",
@@ -11001,6 +11203,10 @@
  "tourist": {
   "tr": "turist",
   "ex": "Tourists visit in summer."
+ },
+ "towel": {
+  "tr": "havlu",
+  "ex": "Dry your hands with a towel."
  },
  "town": {
   "tr": "kasaba",
@@ -11830,6 +12036,11 @@
  "whistle-blower": {
   "tr": "muhbir (usulsüzlüğü ifşa eden)",
   "ex": "The whistle-blower leaked documents."
+ },
+ "white": {
+  "tr": "beyaz",
+  "ex": "She wore a white dress.",
+  "sense": "a1"
  },
  "white-collar": {
   "tr": "beyaz yakalı",

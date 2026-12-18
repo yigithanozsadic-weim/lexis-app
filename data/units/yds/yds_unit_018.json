@@ -1,0 +1,2558 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 18,
+  "dayMapping": {
+    "mode10": 18,
+    "mode20": 9,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 18 — Yetiştirme, Gösterge ve Başa Çıkma",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u018-w01",
+      "word": "cultivate",
+      "pos": "verb",
+      "turkish": "(toprağı) işlemek, (bitki) yetiştirmek; (ilişki, beceri) geliştirmek",
+      "synonyms": [
+        "grow",
+        "farm",
+        "develop",
+        "foster"
+      ],
+      "antonyms": [
+        "neglect"
+      ],
+      "collocations": [
+        "cultivate land",
+        "cultivate crops",
+        "cultivate a relationship"
+      ],
+      "examples": [
+        {
+          "en": "Farmers here cultivate rice and tea.",
+          "tr": "Buradaki çiftçiler pirinç ve çay yetiştirir."
+        },
+        {
+          "en": "Only a small part of the land can be cultivated.",
+          "tr": "Arazinin yalnızca küçük bir kısmı işlenebilir."
+        },
+        {
+          "en": "She worked hard to cultivate good relations with her neighbours.",
+          "tr": "Komşularıyla iyi ilişkiler geliştirmek için çok çabaladı."
+        }
+      ],
+      "sourceRegister": "Agriculture / General"
+    },
+    {
+      "id": "yds-u018-w02",
+      "word": "capture",
+      "pos": "verb",
+      "turkish": "yakalamak, ele geçirmek; (ilgi) çekmek; (an, görüntü) yakalamak",
+      "synonyms": [
+        "catch",
+        "seize",
+        "take",
+        "record"
+      ],
+      "antonyms": [
+        "release",
+        "free"
+      ],
+      "collocations": [
+        "capture a city",
+        "capture attention",
+        "capture carbon"
+      ],
+      "examples": [
+        {
+          "en": "The police captured the thief after a long chase.",
+          "tr": "Polis uzun bir kovalamacanın ardından hırsızı yakaladı."
+        },
+        {
+          "en": "The story captured the attention of millions.",
+          "tr": "Hikâye milyonların ilgisini çekti."
+        },
+        {
+          "en": "The photo captures a happy moment.",
+          "tr": "Fotoğraf mutlu bir anı yakalıyor."
+        }
+      ],
+      "sourceRegister": "News / General"
+    },
+    {
+      "id": "yds-u018-w03",
+      "word": "promote",
+      "pos": "verb",
+      "turkish": "desteklemek, teşvik etmek; terfi ettirmek; tanıtmak",
+      "synonyms": [
+        "encourage",
+        "support",
+        "advertise",
+        "upgrade"
+      ],
+      "antonyms": [
+        "hinder",
+        "discourage",
+        "demote"
+      ],
+      "collocations": [
+        "promote health",
+        "be promoted to manager",
+        "promote a product"
+      ],
+      "examples": [
+        {
+          "en": "Exercise promotes good health.",
+          "tr": "Egzersiz sağlığı destekler."
+        },
+        {
+          "en": "She was promoted to manager last year.",
+          "tr": "Geçen yıl müdürlüğe terfi etti."
+        },
+        {
+          "en": "The band is touring to promote its new album.",
+          "tr": "Grup yeni albümünü tanıtmak için turneye çıkıyor."
+        }
+      ],
+      "sourceRegister": "Business / General"
+    },
+    {
+      "id": "yds-u018-w04",
+      "word": "indicate",
+      "pos": "verb",
+      "turkish": "göstermek, işaret etmek, belirtmek",
+      "synonyms": [
+        "show",
+        "suggest",
+        "point to",
+        "signal"
+      ],
+      "antonyms": [
+        "hide",
+        "conceal"
+      ],
+      "collocations": [
+        "research indicates that",
+        "clearly indicate",
+        "indicate a problem"
+      ],
+      "examples": [
+        {
+          "en": "Studies indicate that sleep improves memory.",
+          "tr": "Araştırmalar uykunun hafızayı güçlendirdiğini gösteriyor."
+        },
+        {
+          "en": "A high temperature may indicate an infection.",
+          "tr": "Yüksek ateş bir enfeksiyona işaret edebilir."
+        },
+        {
+          "en": "Please indicate your choice with a tick.",
+          "tr": "Lütfen seçiminizi bir işaretle belirtin."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u018-w05",
+      "word": "deforestation",
+      "pos": "noun",
+      "turkish": "ormansızlaşma, orman tahribatı",
+      "synonyms": [
+        "forest clearance",
+        "logging",
+        "clear-cutting"
+      ],
+      "antonyms": [
+        "reforestation",
+        "afforestation"
+      ],
+      "collocations": [
+        "tropical deforestation",
+        "cause deforestation",
+        "the rate of deforestation"
+      ],
+      "examples": [
+        {
+          "en": "Deforestation destroys the homes of many animals.",
+          "tr": "Ormansızlaşma pek çok hayvanın yaşam alanını yok eder."
+        },
+        {
+          "en": "Farming is the main cause of deforestation in the region.",
+          "tr": "Tarım bölgedeki orman tahribatının ana nedenidir."
+        },
+        {
+          "en": "The rate of deforestation has slowed in recent years.",
+          "tr": "Ormansızlaşmanın hızı son yıllarda yavaşladı."
+        }
+      ],
+      "sourceRegister": "Environment"
+    },
+    {
+      "id": "yds-u018-w06",
+      "word": "aspiration",
+      "pos": "noun",
+      "turkish": "istek, hedef, emel; hayal",
+      "synonyms": [
+        "ambition",
+        "hope",
+        "dream",
+        "goal"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "career aspirations",
+        "political aspirations",
+        "hopes and aspirations"
+      ],
+      "examples": [
+        {
+          "en": "He has aspirations to become a doctor.",
+          "tr": "Doktor olma hedefi var."
+        },
+        {
+          "en": "The survey asked students about their career aspirations.",
+          "tr": "Anket öğrencilere kariyer hedeflerini sordu."
+        },
+        {
+          "en": "The young people shared their hopes and aspirations.",
+          "tr": "Gençler umutlarını ve hayallerini paylaştı."
+        }
+      ],
+      "sourceRegister": "General / Social sciences"
+    },
+    {
+      "id": "yds-u018-w07",
+      "word": "convincing",
+      "pos": "adjective",
+      "turkish": "ikna edici, inandırıcı; (galibiyet) açık ara, kesin",
+      "synonyms": [
+        "persuasive",
+        "credible",
+        "compelling",
+        "plausible"
+      ],
+      "antonyms": [
+        "unconvincing",
+        "weak",
+        "doubtful"
+      ],
+      "collocations": [
+        "convincing evidence",
+        "a convincing argument",
+        "a convincing win"
+      ],
+      "examples": [
+        {
+          "en": "The lawyer made a convincing argument.",
+          "tr": "Avukat ikna edici bir savunma yaptı."
+        },
+        {
+          "en": "There is no convincing evidence that the drug works.",
+          "tr": "İlacın işe yaradığına dair inandırıcı bir kanıt yok."
+        },
+        {
+          "en": "The team won a convincing victory.",
+          "tr": "Takım açık ara bir galibiyet aldı."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    },
+    {
+      "id": "yds-u018-w08",
+      "word": "partial",
+      "pos": "adjective",
+      "turkish": "kısmi, eksik, tam olmayan",
+      "synonyms": [
+        "incomplete",
+        "limited",
+        "part"
+      ],
+      "antonyms": [
+        "complete",
+        "total",
+        "full"
+      ],
+      "collocations": [
+        "partial success",
+        "a partial solution",
+        "partial loss of hearing"
+      ],
+      "examples": [
+        {
+          "en": "The plan was only a partial success.",
+          "tr": "Plan yalnızca kısmen başarılı oldu."
+        },
+        {
+          "en": "The storm caused partial damage to the roof.",
+          "tr": "Fırtına çatıda kısmi hasara yol açtı."
+        },
+        {
+          "en": "The new law is only a partial solution to the problem.",
+          "tr": "Yeni yasa soruna yalnızca kısmi bir çözüm."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u018-w09",
+      "word": "subsequently",
+      "pos": "adverb",
+      "turkish": "daha sonra, sonradan, ardından",
+      "synonyms": [
+        "later",
+        "afterwards",
+        "then"
+      ],
+      "antonyms": [
+        "previously",
+        "earlier",
+        "beforehand"
+      ],
+      "collocations": [
+        "subsequently released",
+        "subsequently confirmed",
+        "was subsequently"
+      ],
+      "examples": [
+        {
+          "en": "He was arrested and subsequently released.",
+          "tr": "Tutuklandı ve daha sonra serbest bırakıldı."
+        },
+        {
+          "en": "The results were subsequently confirmed by other scientists.",
+          "tr": "Sonuçlar daha sonra başka bilim insanları tarafından doğrulandı."
+        },
+        {
+          "en": "She moved to London and subsequently became a teacher.",
+          "tr": "Londra'ya taşındı ve ardından öğretmen oldu."
+        }
+      ],
+      "sourceRegister": "Academic / News"
+    },
+    {
+      "id": "yds-u018-w10",
+      "word": "cope with",
+      "pos": "phrasal verb",
+      "turkish": "başa çıkmak, üstesinden gelmek",
+      "synonyms": [
+        "deal with",
+        "handle",
+        "manage",
+        "get through"
+      ],
+      "antonyms": [
+        "give in to"
+      ],
+      "collocations": [
+        "cope with stress",
+        "cope with pressure",
+        "learn to cope with"
+      ],
+      "examples": [
+        {
+          "en": "She found it hard to cope with the stress of her new job.",
+          "tr": "Yeni işinin stresiyle başa çıkmakta zorlandı."
+        },
+        {
+          "en": "Hospitals are struggling to cope with the number of patients.",
+          "tr": "Hastaneler hasta sayısıyla başa çıkmakta zorlanıyor."
+        },
+        {
+          "en": "Children learn to cope with failure.",
+          "tr": "Çocuklar başarısızlıkla başa çıkmayı öğrenir."
+        }
+      ],
+      "sourceRegister": "General / Psychology"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u018-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "context_cloze",
+        "question": "The man was arrested and ---- released without charge.",
+        "options": [
+          {
+            "key": "A",
+            "text": "conversely"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "predominantly"
+          },
+          {
+            "key": "D",
+            "text": "subsequently"
+          },
+          {
+            "key": "E",
+            "text": "virtually"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "subsequently",
+        "explanationTr": "Adam tutuklandı ve ‘daha sonra’ (subsequently) suçlama olmadan serbest bırakıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "context_cloze",
+        "question": "The police finally ---- the escaped prisoner near the border.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevailed"
+          },
+          {
+            "key": "B",
+            "text": "captured"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "diminished"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "captured",
+        "explanationTr": "Polis kaçan mahkûmu sonunda sınırın yakınında ‘yakaladı’ (capture).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "context_cloze",
+        "question": "The police had no ---- evidence that he was guilty.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convincing"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "convincing",
+        "explanationTr": "Polisin onun suçlu olduğuna dair ‘inandırıcı’ (convincing) bir kanıtı yoktu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "context_cloze",
+        "question": "The singer is travelling around Europe to ---- her new album.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "persist"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "promote"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "promote",
+        "explanationTr": "Şarkıcı yeni albümünü ‘tanıtmak’ (promote) için Avrupa’yı dolaşıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "context_cloze",
+        "question": "The land here is too dry to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "cultivate"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "cultivate",
+        "explanationTr": "Buradaki toprak ‘işlenemeyecek’ (cultivate) kadar kuru.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u018-w06",
+        "targetWord": "aspiration",
+        "type": "context_cloze",
+        "question": "Many young people have ---- to study abroad.",
+        "options": [
+          {
+            "key": "A",
+            "text": "aspirations"
+          },
+          {
+            "key": "B",
+            "text": "deficits"
+          },
+          {
+            "key": "C",
+            "text": "outbreaks"
+          },
+          {
+            "key": "D",
+            "text": "habitats"
+          },
+          {
+            "key": "E",
+            "text": "droughts"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "aspirations",
+        "explanationTr": "Pek çok gencin yurt dışında okuma ‘hedefi’ (aspiration) var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "context_cloze",
+        "question": "Soldiers ---- the city after a three-day battle.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persisted"
+          },
+          {
+            "key": "B",
+            "text": "classified"
+          },
+          {
+            "key": "C",
+            "text": "captured"
+          },
+          {
+            "key": "D",
+            "text": "diminished"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "captured",
+        "explanationTr": "Askerler üç günlük bir savaşın ardından şehri ‘ele geçirdi’ (capture).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "context_cloze",
+        "question": "Planting new trees is one way to reverse the effects of ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "deforestation"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "deforestation",
+        "explanationTr": "Yeni ağaç dikmek ‘ormansızlaşmanın’ (deforestation) etkilerini tersine çevirmenin bir yoludur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "context_cloze",
+        "question": "The team won a ---- victory, scoring five goals.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "convincing"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "convincing",
+        "explanationTr": "Takım beş gol atarak ‘açık ara’ (convincing) bir galibiyet aldı.",
+        "hint": "Burada sıfat bir kanıtın “ikna edici” olması değil, bir galibiyetin “açık ara, kesin” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u018-w10",
+        "targetWord": "cope with",
+        "type": "context_cloze",
+        "question": "Many students find it difficult to ---- exam stress.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "cope with"
+          },
+          {
+            "key": "E",
+            "text": "pick up"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "cope with",
+        "explanationTr": "Pek çok öğrenci sınav stresiyle ‘başa çıkmakta’ (cope with) zorlanıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "context_cloze",
+        "question": "Recent surveys ---- that more people are working from home.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "abandon"
+          },
+          {
+            "key": "D",
+            "text": "prevail"
+          },
+          {
+            "key": "E",
+            "text": "indicate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "indicate",
+        "explanationTr": "Son anketler daha fazla insanın evden çalıştığını ‘gösteriyor’ (indicate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "context_cloze",
+        "question": "Good managers ---- strong relationships with their employees.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "diminish"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "overlook"
+          },
+          {
+            "key": "E",
+            "text": "cultivate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "cultivate",
+        "explanationTr": "İyi yöneticiler çalışanlarıyla güçlü ilişkiler ‘geliştirir’ (cultivate).",
+        "hint": "Burada fiil toprağı “işlemek” değil, bir ilişkiyi “geliştirmek, sürdürmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "context_cloze",
+        "question": "Regular exercise ---- better sleep and lower stress.",
+        "options": [
+          {
+            "key": "A",
+            "text": "promotes"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "abandons"
+          },
+          {
+            "key": "D",
+            "text": "classifies"
+          },
+          {
+            "key": "E",
+            "text": "overlooks"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "promotes",
+        "explanationTr": "Düzenli egzersiz daha iyi uykuyu ve daha az stresi ‘destekler’ (promote).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "context_cloze",
+        "question": "The results were first published in 2019 and were ---- confirmed by two other studies.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "subsequently"
+          },
+          {
+            "key": "C",
+            "text": "virtually"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "subsequently",
+        "explanationTr": "Sonuçlar ilk kez 2019’da yayımlandı ve ‘daha sonra’ (subsequently) iki çalışmayla doğrulandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "context_cloze",
+        "question": "The new medicine brought only ---- relief from the pain.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "partial"
+          },
+          {
+            "key": "C",
+            "text": "cognitive"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "partial",
+        "explanationTr": "Yeni ilaç ağrıyı yalnızca ‘kısmen’ (partial) hafifletti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "context_cloze",
+        "question": "Large-scale ---- is destroying the habitat of the orangutan.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "counterpart"
+          },
+          {
+            "key": "C",
+            "text": "discrepancy"
+          },
+          {
+            "key": "D",
+            "text": "deforestation"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "deforestation",
+        "explanationTr": "Büyük ölçekli ‘ormansızlaşma’ (deforestation) orangutanın yaşam alanını yok ediyor.",
+        "recycledWords": [
+          "habitat"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "context_cloze",
+        "question": "A sudden loss of weight can ---- a serious illness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "persist"
+          },
+          {
+            "key": "C",
+            "text": "indicate"
+          },
+          {
+            "key": "D",
+            "text": "abandon"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "indicate",
+        "explanationTr": "Ani kilo kaybı ciddi bir hastalığa ‘işaret edebilir’ (indicate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "context_cloze",
+        "question": "She studied law but ---- became a famous writer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exclusively"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "invariably"
+          },
+          {
+            "key": "D",
+            "text": "predominantly"
+          },
+          {
+            "key": "E",
+            "text": "subsequently"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "subsequently",
+        "explanationTr": "Hukuk okudu ama ‘sonradan’ (subsequently) ünlü bir yazar oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "context_cloze",
+        "question": "After five years at the company, she was ---- to senior manager.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classified"
+          },
+          {
+            "key": "B",
+            "text": "promoted"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "abandoned"
+          },
+          {
+            "key": "E",
+            "text": "overlooked"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "promoted",
+        "explanationTr": "“Be promoted to” (… -e terfi etmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir şeyi “desteklemek” değil, birini “terfi ettirmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u018-w10",
+        "targetWord": "cope with",
+        "type": "context_cloze",
+        "question": "After the storm, the hospital could not ---- the large number of injured people.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cope with"
+          },
+          {
+            "key": "B",
+            "text": "figure out"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "rule out"
+          },
+          {
+            "key": "E",
+            "text": "stem from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "cope with",
+        "explanationTr": "Fırtınadan sonra hastane çok sayıdaki yaralıyla ‘başa çıkamadı’ (cope with).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "context_cloze",
+        "question": "The earthquake caused ---- damage to the old bridge, but it is still in use.",
+        "options": [
+          {
+            "key": "A",
+            "text": "notorious"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "legitimate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "partial",
+        "explanationTr": "“But it is still in use” ifadesi hasarın ‘kısmi’ (partial) olduğunu gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u018-w06",
+        "targetWord": "aspiration",
+        "type": "context_cloze",
+        "question": "The survey asked teenagers about their career ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodities"
+          },
+          {
+            "key": "B",
+            "text": "droughts"
+          },
+          {
+            "key": "C",
+            "text": "habitats"
+          },
+          {
+            "key": "D",
+            "text": "aspirations"
+          },
+          {
+            "key": "E",
+            "text": "outbreaks"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "aspirations",
+        "explanationTr": "“Career aspirations” (kariyer hedefleri) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "context_cloze",
+        "question": "Most families in the valley ---- vegetables and fruit for their own use.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivate"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "encompass"
+          },
+          {
+            "key": "D",
+            "text": "overlook"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "cultivate",
+        "explanationTr": "Vadideki ailelerin çoğu kendi ihtiyaçları için sebze ve meyve ‘yetiştirir’ (cultivate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "context_cloze",
+        "question": "The advertisement was designed to ---- the attention of young people.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persist"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "capture"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "capture",
+        "explanationTr": "“Capture the attention” (ilgiyi çekmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil birini “yakalamak” değil, ilgi “çekmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "context_cloze",
+        "question": "She gave a very ---- performance as a nurse in the film.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "hazardous"
+          },
+          {
+            "key": "C",
+            "text": "convincing"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "convincing",
+        "explanationTr": "Filmdeki hemşire rolünde çok ‘inandırıcı’ (convincing) bir performans sergiledi.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u018-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "context_cloze",
+        "question": "Early results ---- that the new vaccine is highly effective.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abandon"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "indicate"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "indicate",
+        "explanationTr": "İlk sonuçlar yeni aşının çok etkili olduğunu ‘gösteriyor’ (indicate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "context_cloze",
+        "question": "He suffered a ---- loss of hearing after the explosion.",
+        "options": [
+          {
+            "key": "A",
+            "text": "legitimate"
+          },
+          {
+            "key": "B",
+            "text": "notorious"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "partial",
+        "explanationTr": "Patlamadan sonra ‘kısmi’ (partial) işitme kaybı yaşadı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "context_cloze",
+        "question": "New technologies can ---- carbon dioxide before it enters the atmosphere.",
+        "options": [
+          {
+            "key": "A",
+            "text": "persist"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "capture"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "capture",
+        "explanationTr": "“Capture carbon” (karbonu tutmak, yakalamak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "context_cloze",
+        "question": "The government launched a campaign to ---- healthy eating in schools.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "promote"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "persist"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "promote",
+        "explanationTr": "Hükümet okullarda sağlıklı beslenmeyi ‘teşvik etmek’ (promote) için bir kampanya başlattı.",
+        "recycledWords": [
+          "launch"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "context_cloze",
+        "question": "Rapid ---- has reduced the number of trees that can absorb carbon dioxide.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deforestation"
+          },
+          {
+            "key": "B",
+            "text": "discrepancy"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "incentive"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "deforestation",
+        "explanationTr": "Hızlı ‘ormansızlaşma’ (deforestation) karbondioksit emebilecek ağaçların sayısını azalttı.",
+        "recycledWords": [
+          "absorb"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u018-w10",
+        "targetWord": "cope with",
+        "type": "context_cloze",
+        "question": "Elderly people living alone often have to ---- loneliness.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rule out"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "cope with"
+          },
+          {
+            "key": "D",
+            "text": "pick up"
+          },
+          {
+            "key": "E",
+            "text": "break out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "cope with",
+        "explanationTr": "Yalnız yaşayan yaşlılar çoğu zaman yalnızlıkla ‘başa çıkmak’ (cope with) zorunda kalır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "synonym_context",
+        "question": "In the sentence 'He gave a **convincing** explanation,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "confusing"
+          },
+          {
+            "key": "B",
+            "text": "strange"
+          },
+          {
+            "key": "C",
+            "text": "brief"
+          },
+          {
+            "key": "D",
+            "text": "persuasive"
+          },
+          {
+            "key": "E",
+            "text": "boring"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "persuasive",
+        "explanationTr": "‘Convincing’ (ikna edici) ile ‘persuasive’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "context_cloze",
+        "question": "Tea has been ---- in this region for more than two hundred years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivated"
+          },
+          {
+            "key": "B",
+            "text": "persisted"
+          },
+          {
+            "key": "C",
+            "text": "diminished"
+          },
+          {
+            "key": "D",
+            "text": "prevailed"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "cultivated",
+        "explanationTr": "Bu bölgede iki yüz yılı aşkın süredir çay ‘yetiştiriliyor’ (cultivate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "synonym_context",
+        "question": "In the sentence '**Deforestation** is a major environmental problem,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "the clearing of forests"
+          },
+          {
+            "key": "B",
+            "text": "the planting of trees"
+          },
+          {
+            "key": "C",
+            "text": "the growth of cities"
+          },
+          {
+            "key": "D",
+            "text": "the protection of forests"
+          },
+          {
+            "key": "E",
+            "text": "the pollution of rivers"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "the clearing of forests",
+        "explanationTr": "‘Deforestation’ (ormansızlaşma) ormanların yok edilmesi, temizlenmesi demektir; ‘the planting of trees’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "context_cloze",
+        "question": "He was ---- to captain after only two years in the army.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlooked"
+          },
+          {
+            "key": "B",
+            "text": "promoted"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "abandoned"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "promoted",
+        "explanationTr": "Orduda yalnızca iki yıl sonra yüzbaşılığa ‘terfi etti’ (promote).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "synonym_context",
+        "question": "In the sentence 'The plan was only a **partial** success,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "total"
+          },
+          {
+            "key": "B",
+            "text": "limited"
+          },
+          {
+            "key": "C",
+            "text": "sudden"
+          },
+          {
+            "key": "D",
+            "text": "surprising"
+          },
+          {
+            "key": "E",
+            "text": "complete"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "limited",
+        "explanationTr": "‘Partial’ (kısmi) ile ‘limited’ (sınırlı) eş anlamlıdır; ‘complete’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "synonym_context",
+        "question": "In the sentence 'The army **captured** the town in a single day,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "defended"
+          },
+          {
+            "key": "B",
+            "text": "visited"
+          },
+          {
+            "key": "C",
+            "text": "destroyed"
+          },
+          {
+            "key": "D",
+            "text": "left"
+          },
+          {
+            "key": "E",
+            "text": "seized"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "seized",
+        "explanationTr": "‘Capture’ (ele geçirmek) ile ‘seize’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The data **indicate** a rise in unemployment,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reduce"
+          },
+          {
+            "key": "B",
+            "text": "prevent"
+          },
+          {
+            "key": "C",
+            "text": "hide"
+          },
+          {
+            "key": "D",
+            "text": "cause"
+          },
+          {
+            "key": "E",
+            "text": "show"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "show",
+        "explanationTr": "‘Indicate’ (göstermek) ile ‘show’ eş anlamlıdır; ‘hide’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u018-w06",
+        "targetWord": "aspiration",
+        "type": "context_cloze",
+        "question": "The school tries to support the ---- of all its students, whatever their background.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficits"
+          },
+          {
+            "key": "B",
+            "text": "outbreaks"
+          },
+          {
+            "key": "C",
+            "text": "habitats"
+          },
+          {
+            "key": "D",
+            "text": "aspirations"
+          },
+          {
+            "key": "E",
+            "text": "droughts"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "aspirations",
+        "explanationTr": "Okul geçmişleri ne olursa olsun tüm öğrencilerinin ‘hedeflerini’ (aspiration) desteklemeye çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "synonym_context",
+        "question": "In the sentence 'The book was **subsequently** made into a film,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "previously"
+          },
+          {
+            "key": "B",
+            "text": "later"
+          },
+          {
+            "key": "C",
+            "text": "already"
+          },
+          {
+            "key": "D",
+            "text": "rarely"
+          },
+          {
+            "key": "E",
+            "text": "never"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "later",
+        "explanationTr": "‘Subsequently’ (daha sonra) ile ‘later’ eş anlamlıdır; ‘previously’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "context_cloze",
+        "question": "Cattle farming is one of the main causes of ---- in the Amazon.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "deforestation"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "deforestation",
+        "explanationTr": "Büyükbaş hayvancılık Amazon’daki ‘ormansızlaşmanın’ (deforestation) başlıca nedenlerinden biridir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u018-w10",
+        "targetWord": "cope with",
+        "type": "synonym_context",
+        "question": "In the sentence 'She had to **cope with** a lot of pressure,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "handle"
+          },
+          {
+            "key": "B",
+            "text": "ignore"
+          },
+          {
+            "key": "C",
+            "text": "create"
+          },
+          {
+            "key": "D",
+            "text": "avoid"
+          },
+          {
+            "key": "E",
+            "text": "increase"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "handle",
+        "explanationTr": "‘Cope with’ (başa çıkmak) ile ‘handle’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "context_cloze",
+        "question": "The scientist failed to give a ---- answer to the journalist's question.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "convincing"
+          },
+          {
+            "key": "C",
+            "text": "hazardous"
+          },
+          {
+            "key": "D",
+            "text": "cognitive"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "convincing",
+        "explanationTr": "Bilim insanı gazetecinin sorusuna ‘ikna edici’ (convincing) bir yanıt veremedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "synonym_context",
+        "question": "In the sentence 'The farmers **cultivate** wheat on the hills,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "grow"
+          },
+          {
+            "key": "B",
+            "text": "eat"
+          },
+          {
+            "key": "C",
+            "text": "store"
+          },
+          {
+            "key": "D",
+            "text": "buy"
+          },
+          {
+            "key": "E",
+            "text": "sell"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "grow",
+        "explanationTr": "‘Cultivate’ (yetiştirmek) ile ‘grow’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "context_cloze",
+        "question": "The workers went on a ---- strike, stopping work for two hours each day.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cognitive"
+          },
+          {
+            "key": "B",
+            "text": "partial"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "partial",
+        "explanationTr": "“Stopping work for two hours each day” ifadesi grevin ‘kısmi’ (partial) olduğunu gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "context_cloze",
+        "question": "The company was founded in 1998 and was ---- sold to a larger firm.",
+        "options": [
+          {
+            "key": "A",
+            "text": "virtually"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "subsequently"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "predominantly"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "subsequently",
+        "explanationTr": "Şirket 1998’de kuruldu ve ‘daha sonra’ (subsequently) daha büyük bir firmaya satıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u018-w06",
+        "targetWord": "aspiration",
+        "type": "synonym_context",
+        "question": "In the sentence 'Her **aspiration** is to become a pilot,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "regret"
+          },
+          {
+            "key": "B",
+            "text": "habit"
+          },
+          {
+            "key": "C",
+            "text": "duty"
+          },
+          {
+            "key": "D",
+            "text": "fear"
+          },
+          {
+            "key": "E",
+            "text": "ambition"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "ambition",
+        "explanationTr": "‘Aspiration’ (hedef, emel) ile ‘ambition’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "context_cloze",
+        "question": "The arrow on the map ---- the way to the exit.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abandons"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "classifies"
+          },
+          {
+            "key": "D",
+            "text": "indicates"
+          },
+          {
+            "key": "E",
+            "text": "persists"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "indicates",
+        "explanationTr": "Haritadaki ok çıkışın yolunu ‘gösteriyor’ (indicate).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "context_cloze",
+        "question": "The photographer managed to ---- the exact moment when the bird caught the fish.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "capture"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "capture",
+        "explanationTr": "Fotoğrafçı kuşun balığı yakaladığı anı tam olarak ‘yakalamayı’ (capture) başardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "synonym_context",
+        "question": "In the sentence 'Fresh fruit **promotes** good health,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "measures"
+          },
+          {
+            "key": "B",
+            "text": "ignores"
+          },
+          {
+            "key": "C",
+            "text": "hides"
+          },
+          {
+            "key": "D",
+            "text": "damages"
+          },
+          {
+            "key": "E",
+            "text": "encourages"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "encourages",
+        "explanationTr": "‘Promote’ (desteklemek) ile ‘encourage’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u018-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u018-w05",
+        "targetWord": "deforestation",
+        "type": "exam_mini",
+        "question": "Although many countries have promised to protect their forests, ---- continues at an alarming rate.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevalence"
+          },
+          {
+            "key": "B",
+            "text": "deforestation"
+          },
+          {
+            "key": "C",
+            "text": "counterpart"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "incentive"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "deforestation",
+        "explanationTr": "“Although” karşıtlığı: pek çok ülke ormanlarını korumaya söz verse de ‘ormansızlaşma’ (deforestation) endişe verici bir hızla sürüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u018-w03",
+        "targetWord": "promote",
+        "type": "exam_mini",
+        "question": "Whereas some foods increase the risk of heart disease, others ---- a healthy heart.",
+        "options": [
+          {
+            "key": "A",
+            "text": "overlook"
+          },
+          {
+            "key": "B",
+            "text": "classify"
+          },
+          {
+            "key": "C",
+            "text": "promote"
+          },
+          {
+            "key": "D",
+            "text": "abandon"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "promote",
+        "explanationTr": "“Whereas” karşıtlığı: bazı yiyecekler kalp hastalığı riskini artırırken diğerleri sağlıklı bir kalbi ‘destekler’ (promote).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u018-w08",
+        "targetWord": "partial",
+        "type": "exam_mini",
+        "question": "Although the project was only a ---- success, it taught the team many valuable lessons.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "cognitive"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "partial"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "partial",
+        "explanationTr": "“Although … only” karşıtlığı: proje yalnızca ‘kısmen’ (partial) başarılı olsa da ekibe değerli dersler verdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u018-w01",
+        "targetWord": "cultivate",
+        "type": "exam_mini",
+        "question": "Although the soil in the region is poor, farmers have managed to ---- olives and grapes for centuries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivate"
+          },
+          {
+            "key": "B",
+            "text": "prevail"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "persist"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "cultivate",
+        "explanationTr": "“Although … poor” karşıtlığı: toprak verimsiz olsa da çiftçiler yüzyıllardır zeytin ve üzüm ‘yetiştirmeyi’ (cultivate) başardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u018-w02",
+        "targetWord": "capture",
+        "type": "exam_mini",
+        "question": "Although the thieves escaped from the bank, the police ---- them a few hours later at the airport.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "prevailed"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "persisted"
+          },
+          {
+            "key": "E",
+            "text": "captured"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "captured",
+        "explanationTr": "“Although … escaped” karşıtlığı: hırsızlar bankadan kaçsa da polis onları birkaç saat sonra havalimanında ‘yakaladı’ (capture).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u018-w10",
+        "targetWord": "cope with",
+        "type": "exam_mini",
+        "question": "Although the city's hospitals are modern, they could not ---- the sudden increase in patients during the pandemic.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "give up"
+          },
+          {
+            "key": "C",
+            "text": "cope with"
+          },
+          {
+            "key": "D",
+            "text": "break out"
+          },
+          {
+            "key": "E",
+            "text": "dispense with"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "cope with",
+        "explanationTr": "“Although … modern” karşıtlığı: hastaneler modern olsa da salgında hasta sayısındaki ani artışla ‘başa çıkamadı’ (cope with).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u018-w04",
+        "targetWord": "indicate",
+        "type": "exam_mini",
+        "question": "Although the company claims that sales are rising, its own figures ---- a sharp decline.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prevail"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "persist"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "indicate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "indicate",
+        "explanationTr": "“Although” karşıtlığı: şirket satışların arttığını söylese de kendi rakamları keskin bir düşüş ‘gösteriyor’ (indicate).",
+        "recycledWords": [
+          "decline"
+        ],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u018-w09",
+        "targetWord": "subsequently",
+        "type": "exam_mini",
+        "question": "Although the drug was approved in 2010, it was ---- withdrawn because of serious side effects.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "subsequently"
+          },
+          {
+            "key": "C",
+            "text": "invariably"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "subsequently",
+        "explanationTr": "“Although” karşıtlığı: ilaç 2010’da onaylansa da ‘daha sonra’ (subsequently) ciddi yan etkileri nedeniyle piyasadan çekildi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u018-w06",
+        "targetWord": "aspiration",
+        "type": "exam_mini",
+        "question": "Although he came from a poor family, he never gave up his ---- to become an engineer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "aspiration"
+          },
+          {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
+            "key": "C",
+            "text": "outbreak"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "aspiration",
+        "explanationTr": "“Although” karşıtlığı: yoksul bir aileden gelse de mühendis olma ‘hedefinden’ (aspiration) hiç vazgeçmedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u018-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u018-w07",
+        "targetWord": "convincing",
+        "type": "exam_mini",
+        "question": "Although the lawyer's argument sounded impressive, the judge did not find it ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "convincing"
+          },
+          {
+            "key": "E",
+            "text": "hazardous"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "convincing",
+        "explanationTr": "“Although … impressive” karşıtlığı: savunma etkileyici görünse de hâkim onu ‘ikna edici’ (convincing) bulmadı.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}
