@@ -1,0 +1,2542 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 22,
+  "dayMapping": {
+    "mode10": 22,
+    "mode20": 11,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 22 — Yararlanma, Uyum ve İtiraz",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u022-w01",
+      "word": "exploit",
+      "pos": "verb",
+      "turkish": "sömürmek, istismar etmek; (kaynak, fırsat) yararlanmak, işletmek",
+      "synonyms": [
+        "take advantage of",
+        "abuse",
+        "use",
+        "utilize"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "exploit workers",
+        "exploit natural resources",
+        "exploit an opportunity"
+      ],
+      "examples": [
+        {
+          "en": "Some companies exploit their workers.",
+          "tr": "Bazı şirketler işçilerini sömürüyor."
+        },
+        {
+          "en": "The country exploits its oil reserves.",
+          "tr": "Ülke petrol rezervlerini işletiyor."
+        },
+        {
+          "en": "She exploited every opportunity to learn.",
+          "tr": "Öğrenmek için her fırsatı değerlendirdi."
+        }
+      ],
+      "sourceRegister": "Economics / Social sciences"
+    },
+    {
+      "id": "yds-u022-w02",
+      "word": "adjust",
+      "pos": "verb",
+      "turkish": "ayarlamak, düzenlemek; (yeni duruma) uyum sağlamak, alışmak",
+      "synonyms": [
+        "adapt",
+        "modify",
+        "alter",
+        "regulate"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "adjust to",
+        "adjust the temperature",
+        "adjust the seat"
+      ],
+      "examples": [
+        {
+          "en": "You can adjust the height of the chair.",
+          "tr": "Sandalyenin yüksekliğini ayarlayabilirsin."
+        },
+        {
+          "en": "It took me a few weeks to adjust to my new job.",
+          "tr": "Yeni işime alışmam birkaç hafta sürdü."
+        },
+        {
+          "en": "Adjust the temperature if the room is too hot.",
+          "tr": "Oda çok sıcaksa sıcaklığı ayarla."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u022-w03",
+      "word": "heal",
+      "pos": "verb",
+      "turkish": "iyileşmek, iyileştirmek; (yara) kapanmak; (anlaşmazlık) gidermek",
+      "synonyms": [
+        "cure",
+        "recover",
+        "mend"
+      ],
+      "antonyms": [
+        "hurt",
+        "injure",
+        "worsen"
+      ],
+      "collocations": [
+        "heal quickly",
+        "heal a wound",
+        "heal divisions"
+      ],
+      "examples": [
+        {
+          "en": "The cut healed quickly.",
+          "tr": "Kesik çabuk iyileşti."
+        },
+        {
+          "en": "It takes six weeks for a broken bone to heal.",
+          "tr": "Kırık bir kemiğin iyileşmesi altı hafta sürer."
+        },
+        {
+          "en": "Time heals all wounds.",
+          "tr": "Zaman bütün yaraları iyileştirir."
+        }
+      ],
+      "sourceRegister": "Medicine / General"
+    },
+    {
+      "id": "yds-u022-w04",
+      "word": "confront",
+      "pos": "verb",
+      "turkish": "yüzleşmek, karşı karşıya gelmek; (sorunu) ele almak, göğüslemek",
+      "synonyms": [
+        "face",
+        "tackle",
+        "challenge"
+      ],
+      "antonyms": [
+        "avoid",
+        "evade"
+      ],
+      "collocations": [
+        "confront a problem",
+        "confront your fears",
+        "be confronted with"
+      ],
+      "examples": [
+        {
+          "en": "She finally confronted her fears.",
+          "tr": "Sonunda korkularıyla yüzleşti."
+        },
+        {
+          "en": "The police confronted the thief.",
+          "tr": "Polis hırsızla karşı karşıya geldi."
+        },
+        {
+          "en": "We must confront the problem of poverty.",
+          "tr": "Yoksulluk sorununu ele almalıyız."
+        }
+      ],
+      "sourceRegister": "General / Psychology"
+    },
+    {
+      "id": "yds-u022-w05",
+      "word": "objection",
+      "pos": "noun",
+      "turkish": "itiraz, karşı çıkma",
+      "synonyms": [
+        "protest",
+        "complaint",
+        "opposition"
+      ],
+      "antonyms": [
+        "approval",
+        "agreement",
+        "support"
+      ],
+      "collocations": [
+        "raise an objection",
+        "have no objection to",
+        "strong objections"
+      ],
+      "examples": [
+        {
+          "en": "Several members raised objections to the plan.",
+          "tr": "Birkaç üye plana itiraz etti."
+        },
+        {
+          "en": "I have no objection to the idea.",
+          "tr": "Bu fikre bir itirazım yok."
+        },
+        {
+          "en": "Despite strong objections, the road was built.",
+          "tr": "Güçlü itirazlara rağmen yol yapıldı."
+        }
+      ],
+      "sourceRegister": "Law / General"
+    },
+    {
+      "id": "yds-u022-w06",
+      "word": "means",
+      "pos": "noun",
+      "turkish": "araç, yol, yöntem; (maddi) imkân, para",
+      "synonyms": [
+        "method",
+        "way",
+        "medium",
+        "resources"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "a means of transport",
+        "by means of",
+        "the means to do something"
+      ],
+      "examples": [
+        {
+          "en": "The bicycle is a cheap means of transport.",
+          "tr": "Bisiklet ucuz bir ulaşım aracıdır."
+        },
+        {
+          "en": "Email is the main means of communication in the office.",
+          "tr": "E-posta ofisteki başlıca iletişim aracıdır."
+        },
+        {
+          "en": "The data was collected by means of a survey.",
+          "tr": "Veriler bir anket aracılığıyla toplandı."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    },
+    {
+      "id": "yds-u022-w07",
+      "word": "joint",
+      "pos": "adjective",
+      "turkish": "ortak, birlikte yapılan",
+      "synonyms": [
+        "shared",
+        "common",
+        "mutual",
+        "combined"
+      ],
+      "antonyms": [
+        "individual",
+        "separate"
+      ],
+      "collocations": [
+        "a joint account",
+        "a joint effort",
+        "a joint statement"
+      ],
+      "examples": [
+        {
+          "en": "They have a joint bank account.",
+          "tr": "Ortak bir banka hesapları var."
+        },
+        {
+          "en": "The report was a joint effort.",
+          "tr": "Rapor ortak bir çalışmaydı."
+        },
+        {
+          "en": "The two companies started a joint project.",
+          "tr": "İki şirket ortak bir projeye başladı."
+        }
+      ],
+      "sourceRegister": "Business / Politics"
+    },
+    {
+      "id": "yds-u022-w08",
+      "word": "remarkable",
+      "pos": "adjective",
+      "turkish": "dikkate değer, olağanüstü, şaşırtıcı",
+      "synonyms": [
+        "extraordinary",
+        "notable",
+        "outstanding",
+        "striking"
+      ],
+      "antonyms": [
+        "ordinary",
+        "unremarkable"
+      ],
+      "collocations": [
+        "a remarkable recovery",
+        "remarkable progress",
+        "it is remarkable that"
+      ],
+      "examples": [
+        {
+          "en": "She made a remarkable recovery.",
+          "tr": "Olağanüstü bir iyileşme gösterdi."
+        },
+        {
+          "en": "The city has changed in remarkable ways.",
+          "tr": "Şehir dikkate değer biçimde değişti."
+        },
+        {
+          "en": "It is remarkable that nobody was hurt.",
+          "tr": "Kimsenin yaralanmaması şaşırtıcı."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u022-w09",
+      "word": "consequently",
+      "pos": "adverb",
+      "turkish": "sonuç olarak, bu nedenle, dolayısıyla",
+      "synonyms": [
+        "therefore",
+        "as a result",
+        "thus",
+        "hence"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "and consequently",
+        "consequently, …",
+        "was consequently"
+      ],
+      "examples": [
+        {
+          "en": "He didn't study and consequently failed the exam.",
+          "tr": "Çalışmadı ve sonuç olarak sınavı geçemedi."
+        },
+        {
+          "en": "The roads were icy; consequently, many schools closed.",
+          "tr": "Yollar buzluydu; bu nedenle pek çok okul kapandı."
+        },
+        {
+          "en": "Prices rose, and consequently sales fell.",
+          "tr": "Fiyatlar arttı ve dolayısıyla satışlar düştü."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u022-w10",
+      "word": "turn down",
+      "pos": "phrasal verb",
+      "turkish": "reddetmek, geri çevirmek; (ses, ısı) kısmak",
+      "synonyms": [
+        "reject",
+        "refuse",
+        "decline",
+        "lower"
+      ],
+      "antonyms": [
+        "accept",
+        "turn up"
+      ],
+      "collocations": [
+        "turn down an offer",
+        "turn down a request",
+        "turn down the music"
+      ],
+      "examples": [
+        {
+          "en": "She turned down the job offer.",
+          "tr": "İş teklifini geri çevirdi."
+        },
+        {
+          "en": "They turned down our request for more time.",
+          "tr": "Ek süre talebimizi reddettiler."
+        },
+        {
+          "en": "Could you turn down the music, please?",
+          "tr": "Müziğin sesini kısar mısın lütfen?"
+        }
+      ],
+      "sourceRegister": "General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u022-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "context_cloze",
+        "question": "The country plans to ---- its large reserves of natural gas.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exploit"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "distract"
+          },
+          {
+            "key": "D",
+            "text": "assign"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "exploit",
+        "explanationTr": "Ülke büyük doğal gaz rezervlerini ‘işletmeyi’ (exploit) planlıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "context_cloze",
+        "question": "The couple opened a ---- bank account after they got married.",
+        "options": [
+          {
+            "key": "A",
+            "text": "partial"
+          },
+          {
+            "key": "B",
+            "text": "fatal"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "joint"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "joint",
+        "explanationTr": "“Joint account” (ortak hesap) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "context_cloze",
+        "question": "The two leaders hoped to ---- the divisions between their countries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "heal"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "assign"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "heal",
+        "explanationTr": "İki lider ülkeleri arasındaki ayrılıkları ‘gidermeyi’ (heal) umuyordu.",
+        "hint": "Burada fiil bir yarayı “iyileştirmek” değil, bir anlaşmazlığı “gidermek, onarmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "context_cloze",
+        "question": "You can ---- the height of the seat to make it more comfortable.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "adjust"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "classify"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "adjust",
+        "explanationTr": "Daha rahat olması için koltuğun yüksekliğini ‘ayarlayabilirsin’ (adjust).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "context_cloze",
+        "question": "The information was collected by ---- of an online survey.",
+        "options": [
+          {
+            "key": "A",
+            "text": "means"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "means",
+        "explanationTr": "“By means of” (… aracılığıyla) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "context_cloze",
+        "question": "The roads were covered in ice; ----, many schools were closed.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consequently"
+          },
+          {
+            "key": "B",
+            "text": "exclusively"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "predominantly"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "consequently",
+        "explanationTr": "Yollar buzla kaplıydı; ‘bu nedenle’ (consequently) pek çok okul kapatıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "context_cloze",
+        "question": "If nobody has any ----, we will start the meeting now.",
+        "options": [
+          {
+            "key": "A",
+            "text": "droughts"
+          },
+          {
+            "key": "B",
+            "text": "objections"
+          },
+          {
+            "key": "C",
+            "text": "deficits"
+          },
+          {
+            "key": "D",
+            "text": "commodities"
+          },
+          {
+            "key": "E",
+            "text": "illusions"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "objections",
+        "explanationTr": "Kimsenin ‘itirazı’ (objection) yoksa toplantıya şimdi başlayacağız.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "context_cloze",
+        "question": "It is ---- that nobody was injured in such a serious accident.",
+        "options": [
+          {
+            "key": "A",
+            "text": "arbitrary"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "remarkable"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "remarkable",
+        "explanationTr": "Bu kadar ciddi bir kazada kimsenin yaralanmaması ‘şaşırtıcı’ (remarkable).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "context_cloze",
+        "question": "The team ---- the weaknesses of their opponents and won easily.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "abolished"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "exploited"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "exploited",
+        "explanationTr": "Takım rakiplerinin zayıflıklarından ‘yararlandı’ (exploit) ve kolayca kazandı.",
+        "hint": "Burada fiil insanları “sömürmek” değil, bir zayıflıktan ya da fırsattan “yararlanmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "context_cloze",
+        "question": "For many people in the village, the bicycle is the only ---- of transport.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficit"
+          },
+          {
+            "key": "B",
+            "text": "means"
+          },
+          {
+            "key": "C",
+            "text": "commodity"
+          },
+          {
+            "key": "D",
+            "text": "habitat"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "means",
+        "explanationTr": "“Means of transport” (ulaşım aracı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "context_cloze",
+        "question": "The wound took several weeks to ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assign"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "heal"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "heal",
+        "explanationTr": "Yaranın ‘iyileşmesi’ (heal) birkaç hafta sürdü.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "context_cloze",
+        "question": "Could you ---- the music? I am trying to sleep.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figure out"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "break out"
+          },
+          {
+            "key": "D",
+            "text": "pick up"
+          },
+          {
+            "key": "E",
+            "text": "turn down"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "turn down",
+        "explanationTr": "Müziğin sesini ‘kısar mısın’ (turn down)? Uyumaya çalışıyorum.",
+        "hint": "Burada phrasal verb bir teklifi “reddetmek” değil, sesi “kısmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "context_cloze",
+        "question": "Security guards ---- the man as he tried to leave the shop.",
+        "options": [
+          {
+            "key": "A",
+            "text": "confronted"
+          },
+          {
+            "key": "B",
+            "text": "abolished"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "cultivated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "confronted",
+        "explanationTr": "Güvenlik görevlileri mağazadan çıkmaya çalışan adamın ‘karşısına dikildi’ (confront).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "context_cloze",
+        "question": "The two universities are working on a ---- research project.",
+        "options": [
+          {
+            "key": "A",
+            "text": "partial"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "fatal"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "joint"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "joint",
+        "explanationTr": "İki üniversite ‘ortak’ (joint) bir araştırma projesi üzerinde çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "context_cloze",
+        "question": "It took the children a few months to ---- to their new school.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "adjust"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "adjust",
+        "explanationTr": "“Adjust to” (… -e alışmak, uyum sağlamak) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir şeyi “ayarlamak” değil, yeni bir duruma “uyum sağlamak, alışmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "context_cloze",
+        "question": "Local residents raised strong ---- to the new airport.",
+        "options": [
+          {
+            "key": "A",
+            "text": "deficits"
+          },
+          {
+            "key": "B",
+            "text": "commodities"
+          },
+          {
+            "key": "C",
+            "text": "droughts"
+          },
+          {
+            "key": "D",
+            "text": "ancestors"
+          },
+          {
+            "key": "E",
+            "text": "objections"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "objections",
+        "explanationTr": "“Raise objections” (itiraz etmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "context_cloze",
+        "question": "The patient made a ---- recovery and left the hospital after only three days.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "notorious"
+          },
+          {
+            "key": "D",
+            "text": "remarkable"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "remarkable",
+        "explanationTr": "Hasta ‘olağanüstü’ (remarkable) bir iyileşme gösterdi ve yalnızca üç gün sonra taburcu oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "context_cloze",
+        "question": "Doctors say that his broken leg has ---- completely.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "assigned"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "healed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "healed",
+        "explanationTr": "Doktorlar kırık bacağının tamamen ‘iyileştiğini’ (heal) söylüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "context_cloze",
+        "question": "She ---- the job offer because the salary was too low.",
+        "options": [
+          {
+            "key": "A",
+            "text": "picked up"
+          },
+          {
+            "key": "B",
+            "text": "stemmed from"
+          },
+          {
+            "key": "C",
+            "text": "turned down"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "broke out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "turned down",
+        "explanationTr": "Maaş çok düşük olduğu için iş teklifini ‘geri çevirdi’ (turn down).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "context_cloze",
+        "question": "He did not study for the exam and ---- failed it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "conversely"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "consequently"
+          },
+          {
+            "key": "E",
+            "text": "exclusively"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "consequently",
+        "explanationTr": "Sınava çalışmadı ve ‘sonuç olarak’ (consequently) kaldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "context_cloze",
+        "question": "Some factory owners ---- children by making them work long hours for very little money.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "exploit"
+          },
+          {
+            "key": "D",
+            "text": "infect"
+          },
+          {
+            "key": "E",
+            "text": "assign"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exploit",
+        "explanationTr": "Bazı fabrika sahipleri çocukları çok az paraya uzun saatler çalıştırarak ‘sömürüyor’ (exploit).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "context_cloze",
+        "question": "Many families do not have the ---- to pay for private education.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "ancestor"
+          },
+          {
+            "key": "C",
+            "text": "means"
+          },
+          {
+            "key": "D",
+            "text": "drought"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "means",
+        "explanationTr": "Pek çok ailenin özel eğitim için ödeme yapacak ‘maddi imkânı’ (means) yok.",
+        "hint": "Burada isim bir “yol, araç” değil, “maddi imkân, para” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "context_cloze",
+        "question": "The report was the result of a ---- effort by several organisations.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "joint"
+          },
+          {
+            "key": "C",
+            "text": "fatal"
+          },
+          {
+            "key": "D",
+            "text": "distinct"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "joint",
+        "explanationTr": "Rapor birkaç kuruluşun ‘ortak’ (joint) çabasının ürünüydü.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "context_cloze",
+        "question": "She finally found the courage to ---- her fears.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "assign"
+          },
+          {
+            "key": "D",
+            "text": "confront"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "confront",
+        "explanationTr": "Sonunda korkularıyla ‘yüzleşme’ (confront) cesaretini buldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "context_cloze",
+        "question": "The thermostat automatically ---- the temperature in the room.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classifies"
+          },
+          {
+            "key": "B",
+            "text": "abolishes"
+          },
+          {
+            "key": "C",
+            "text": "adjusts"
+          },
+          {
+            "key": "D",
+            "text": "infects"
+          },
+          {
+            "key": "E",
+            "text": "inherits"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "adjusts",
+        "explanationTr": "Termostat odadaki sıcaklığı otomatik olarak ‘ayarlar’ (adjust).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u022-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "context_cloze",
+        "question": "When he was ---- with the evidence, he admitted everything.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classified"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "confronted"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "cultivated"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "confronted",
+        "explanationTr": "“Be confronted with” (… ile yüzleştirilmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "context_cloze",
+        "question": "Scientists have made ---- progress in the fight against cancer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "remarkable"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "arbitrary"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "remarkable",
+        "explanationTr": "Bilim insanları kanserle mücadelede ‘olağanüstü’ (remarkable) ilerleme kaydetti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "context_cloze",
+        "question": "It is too hot in here; can you ---- the heating?",
+        "options": [
+          {
+            "key": "A",
+            "text": "break out"
+          },
+          {
+            "key": "B",
+            "text": "stem from"
+          },
+          {
+            "key": "C",
+            "text": "figure out"
+          },
+          {
+            "key": "D",
+            "text": "pick up"
+          },
+          {
+            "key": "E",
+            "text": "turn down"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "turn down",
+        "explanationTr": "Burası çok sıcak; kaloriferi ‘kısabilir misin’ (turn down)?",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "context_cloze",
+        "question": "Despite many ----, the council approved the new building.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ancestors"
+          },
+          {
+            "key": "B",
+            "text": "deficits"
+          },
+          {
+            "key": "C",
+            "text": "objections"
+          },
+          {
+            "key": "D",
+            "text": "droughts"
+          },
+          {
+            "key": "E",
+            "text": "commodities"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "objections",
+        "explanationTr": "Pek çok ‘itiraza’ (objection) rağmen belediye yeni binayı onayladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "synonym_context",
+        "question": "In the sentence 'It rained all day; **consequently**, the match was cancelled,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "meanwhile"
+          },
+          {
+            "key": "B",
+            "text": "in contrast"
+          },
+          {
+            "key": "C",
+            "text": "for example"
+          },
+          {
+            "key": "D",
+            "text": "however"
+          },
+          {
+            "key": "E",
+            "text": "as a result"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "as a result",
+        "explanationTr": "‘Consequently’ (sonuç olarak) ile ‘as a result’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "synonym_context",
+        "question": "In the sentence 'The company **exploited** its workers,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "paid"
+          },
+          {
+            "key": "B",
+            "text": "protected"
+          },
+          {
+            "key": "C",
+            "text": "hired"
+          },
+          {
+            "key": "D",
+            "text": "took advantage of"
+          },
+          {
+            "key": "E",
+            "text": "trained"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "took advantage of",
+        "explanationTr": "‘Exploit’ (sömürmek) ile ‘take advantage of’ (istismar etmek) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "synonym_context",
+        "question": "In the sentence 'Her memory is **remarkable**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "extraordinary"
+          },
+          {
+            "key": "B",
+            "text": "weak"
+          },
+          {
+            "key": "C",
+            "text": "short"
+          },
+          {
+            "key": "D",
+            "text": "normal"
+          },
+          {
+            "key": "E",
+            "text": "poor"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "extraordinary",
+        "explanationTr": "‘Remarkable’ (olağanüstü) ile ‘extraordinary’ eş anlamlıdır; ‘normal’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "synonym_context",
+        "question": "In the sentence 'The wound **healed** slowly,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "got better"
+          },
+          {
+            "key": "B",
+            "text": "bled"
+          },
+          {
+            "key": "C",
+            "text": "opened"
+          },
+          {
+            "key": "D",
+            "text": "hurt"
+          },
+          {
+            "key": "E",
+            "text": "got worse"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "got better",
+        "explanationTr": "‘Heal’ (iyileşmek) ile ‘get better’ eş anlamlıdır; ‘get worse’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "context_cloze",
+        "question": "Your eyes need a few minutes to ---- to the dark.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "adjust"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "adjust",
+        "explanationTr": "Gözlerinin karanlığa ‘alışması’ (adjust) birkaç dakika sürer.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "context_cloze",
+        "question": "The government must ---- the problem of rising unemployment.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "cultivate"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "confront"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "confront",
+        "explanationTr": "Hükümet artan işsizlik sorununu ‘ele almalı’ (confront).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "context_cloze",
+        "question": "Music can be a powerful ---- of expressing feelings.",
+        "options": [
+          {
+            "key": "A",
+            "text": "means"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "means",
+        "explanationTr": "Müzik duyguları ifade etmenin güçlü bir ‘yolu’ (means) olabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "context_cloze",
+        "question": "The two countries issued a ---- statement after the meeting.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fatal"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "joint"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "joint",
+        "explanationTr": "İki ülke toplantıdan sonra ‘ortak’ (joint) bir açıklama yaptı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "context_cloze",
+        "question": "The factory closed, and ---- hundreds of people lost their jobs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "approximately"
+          },
+          {
+            "key": "B",
+            "text": "predominantly"
+          },
+          {
+            "key": "C",
+            "text": "consequently"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "conversely"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "consequently",
+        "explanationTr": "Fabrika kapandı ve ‘sonuç olarak’ (consequently) yüzlerce kişi işini kaybetti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "context_cloze",
+        "question": "My parents had no ---- to my plan to study abroad.",
+        "options": [
+          {
+            "key": "A",
+            "text": "drought"
+          },
+          {
+            "key": "B",
+            "text": "objection"
+          },
+          {
+            "key": "C",
+            "text": "illusion"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "deficit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "objection",
+        "explanationTr": "“Have no objection to” (… -e itirazı olmamak) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "synonym_context",
+        "question": "In the sentence 'He **turned down** the invitation,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "enjoyed"
+          },
+          {
+            "key": "B",
+            "text": "wrote"
+          },
+          {
+            "key": "C",
+            "text": "refused"
+          },
+          {
+            "key": "D",
+            "text": "accepted"
+          },
+          {
+            "key": "E",
+            "text": "sent"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "refused",
+        "explanationTr": "‘Turn down’ (geri çevirmek) ile ‘refuse’ eş anlamlıdır; ‘accept’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "context_cloze",
+        "question": "Criminals often ---- the fears of elderly people to steal their money.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "exploit"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "assign"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "exploit",
+        "explanationTr": "Suçlular yaşlıların paralarını çalmak için sık sık korkularını ‘istismar eder’ (exploit).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "synonym_context",
+        "question": "In the sentence 'You must **confront** your problems,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "face"
+          },
+          {
+            "key": "B",
+            "text": "create"
+          },
+          {
+            "key": "C",
+            "text": "hide"
+          },
+          {
+            "key": "D",
+            "text": "forget"
+          },
+          {
+            "key": "E",
+            "text": "avoid"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "face",
+        "explanationTr": "‘Confront’ (yüzleşmek) ile ‘face’ eş anlamlıdır; ‘avoid’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "synonym_context",
+        "question": "In the sentence 'There were no **objections** to the plan,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reasons"
+          },
+          {
+            "key": "B",
+            "text": "costs"
+          },
+          {
+            "key": "C",
+            "text": "results"
+          },
+          {
+            "key": "D",
+            "text": "changes"
+          },
+          {
+            "key": "E",
+            "text": "protests"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "protests",
+        "explanationTr": "‘Objection’ (itiraz) ile ‘protest’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "context_cloze",
+        "question": "The building is ---- for its unusual shape.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "arbitrary"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "remarkable"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "remarkable",
+        "explanationTr": "Bina alışılmadık şekliyle ‘dikkat çekicidir’ (remarkable).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "context_cloze",
+        "question": "The company invested heavily in new technology; ----, its profits rose.",
+        "options": [
+          {
+            "key": "A",
+            "text": "predominantly"
+          },
+          {
+            "key": "B",
+            "text": "consequently"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "exclusively"
+          },
+          {
+            "key": "E",
+            "text": "approximately"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "consequently",
+        "explanationTr": "Şirket yeni teknolojiye büyük yatırım yaptı; ‘bu nedenle’ (consequently) kârı arttı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "synonym_context",
+        "question": "In the sentence 'It was a **joint** decision,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "wrong"
+          },
+          {
+            "key": "B",
+            "text": "sudden"
+          },
+          {
+            "key": "C",
+            "text": "final"
+          },
+          {
+            "key": "D",
+            "text": "private"
+          },
+          {
+            "key": "E",
+            "text": "shared"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "shared",
+        "explanationTr": "‘Joint’ (ortak) ile ‘shared’ eş anlamlıdır; ‘private’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "context_cloze",
+        "question": "The bank ---- his request for a loan.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stemmed from"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "figured out"
+          },
+          {
+            "key": "D",
+            "text": "turned down"
+          },
+          {
+            "key": "E",
+            "text": "picked up"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "turned down",
+        "explanationTr": "Banka kredi talebini ‘reddetti’ (turn down).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "synonym_context",
+        "question": "In the sentence 'The internet is a **means** of communication,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cost"
+          },
+          {
+            "key": "B",
+            "text": "lack"
+          },
+          {
+            "key": "C",
+            "text": "danger"
+          },
+          {
+            "key": "D",
+            "text": "result"
+          },
+          {
+            "key": "E",
+            "text": "way"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "way",
+        "explanationTr": "‘Means’ (araç, yol) ile ‘way’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "synonym_context",
+        "question": "In the sentence 'Please **adjust** the volume,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "change"
+          },
+          {
+            "key": "B",
+            "text": "sell"
+          },
+          {
+            "key": "C",
+            "text": "check"
+          },
+          {
+            "key": "D",
+            "text": "ignore"
+          },
+          {
+            "key": "E",
+            "text": "record"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "change",
+        "explanationTr": "‘Adjust’ (ayarlamak) burada ‘change’ (değiştirmek) ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "context_cloze",
+        "question": "This cream helps cuts and burns to ---- faster.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assign"
+          },
+          {
+            "key": "B",
+            "text": "heal"
+          },
+          {
+            "key": "C",
+            "text": "classify"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "heal",
+        "explanationTr": "Bu krem kesik ve yanıkların daha hızlı ‘iyileşmesine’ (heal) yardım eder.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u022-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u022-w04",
+        "targetWord": "confront",
+        "type": "exam_mini",
+        "question": "Although he usually avoids arguments, he decided to ---- his boss about the unfair treatment.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classify"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "confront"
+          },
+          {
+            "key": "E",
+            "text": "cultivate"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "confront",
+        "explanationTr": "“Although … avoids arguments” karşıtlığı: tartışmadan kaçsa da haksız muamele konusunda patronuyla ‘yüzleşmeye’ (confront) karar verdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u022-w02",
+        "targetWord": "adjust",
+        "type": "exam_mini",
+        "question": "Although moving to a new country was difficult at first, she ---- quickly to her new life.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "classified"
+          },
+          {
+            "key": "D",
+            "text": "adjusted"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "adjusted",
+        "explanationTr": "“Although … difficult at first” karşıtlığı: başta zor olsa da yeni hayatına çabuk ‘alıştı’ (adjust).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u022-w06",
+        "targetWord": "means",
+        "type": "exam_mini",
+        "question": "Although cars are the most popular ---- of transport, trains are much safer.",
+        "options": [
+          {
+            "key": "A",
+            "text": "drought"
+          },
+          {
+            "key": "B",
+            "text": "means"
+          },
+          {
+            "key": "C",
+            "text": "consensus"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "habitat"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "means",
+        "explanationTr": "“Although” karşıtlığı: arabalar en yaygın ulaşım ‘aracı’ (means) olsa da trenler çok daha güvenli.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u022-w05",
+        "targetWord": "objection",
+        "type": "exam_mini",
+        "question": "Although there were several ---- to the proposal, the committee accepted it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "objections"
+          },
+          {
+            "key": "B",
+            "text": "droughts"
+          },
+          {
+            "key": "C",
+            "text": "ancestors"
+          },
+          {
+            "key": "D",
+            "text": "deficits"
+          },
+          {
+            "key": "E",
+            "text": "commodities"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "objections",
+        "explanationTr": "“Although … accepted” karşıtlığı: öneriye birkaç ‘itiraz’ (objection) olsa da komisyon onu kabul etti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u022-w08",
+        "targetWord": "remarkable",
+        "type": "exam_mini",
+        "question": "Although she started learning English only two years ago, her progress has been ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "remarkable"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "arbitrary"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "remarkable",
+        "explanationTr": "“Although … only two years ago” karşıtlığı: İngilizceye iki yıl önce başlasa da ilerlemesi ‘olağanüstü’ (remarkable).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u022-w09",
+        "targetWord": "consequently",
+        "type": "exam_mini",
+        "question": "Although the team trained hard, several key players were injured; ----, they lost the final.",
+        "options": [
+          {
+            "key": "A",
+            "text": "exclusively"
+          },
+          {
+            "key": "B",
+            "text": "predominantly"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "consequently"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "consequently",
+        "explanationTr": "Takım çok çalışsa da birkaç önemli oyuncu sakatlandı; ‘bu nedenle’ (consequently) finali kaybettiler.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u022-w07",
+        "targetWord": "joint",
+        "type": "exam_mini",
+        "question": "Although the book was a ---- project, most of the writing was done by one author.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joint"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "fatal"
+          },
+          {
+            "key": "D",
+            "text": "partial"
+          },
+          {
+            "key": "E",
+            "text": "notorious"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "joint",
+        "explanationTr": "“Although … one author” karşıtlığı: kitap ‘ortak’ (joint) bir proje olsa da yazının çoğunu tek bir yazar yaptı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u022-w10",
+        "targetWord": "turn down",
+        "type": "exam_mini",
+        "question": "Although the offer was very generous, he ---- it because he did not want to move abroad.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stemmed from"
+          },
+          {
+            "key": "B",
+            "text": "figured out"
+          },
+          {
+            "key": "C",
+            "text": "picked up"
+          },
+          {
+            "key": "D",
+            "text": "broke out"
+          },
+          {
+            "key": "E",
+            "text": "turned down"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "turned down",
+        "explanationTr": "“Although … very generous” karşıtlığı: teklif çok cömert olsa da yurt dışına taşınmak istemediği için ‘geri çevirdi’ (turn down).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u022-w03",
+        "targetWord": "heal",
+        "type": "exam_mini",
+        "question": "Although the injury was serious, it ---- without any need for surgery.",
+        "options": [
+          {
+            "key": "A",
+            "text": "classified"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "healed"
+          },
+          {
+            "key": "D",
+            "text": "assigned"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "healed",
+        "explanationTr": "“Although … serious” karşıtlığı: yaralanma ciddi olsa da ameliyata gerek kalmadan ‘iyileşti’ (heal).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u022-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u022-w01",
+        "targetWord": "exploit",
+        "type": "exam_mini",
+        "question": "Although the country has huge oil reserves, it has not yet been able to ---- them.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "assign"
+          },
+          {
+            "key": "C",
+            "text": "exploit"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "classify"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "exploit",
+        "explanationTr": "“Although … not yet” karşıtlığı: ülkenin büyük petrol rezervleri olsa da henüz onları ‘işletemedi’ (exploit).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

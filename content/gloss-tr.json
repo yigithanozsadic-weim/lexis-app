@@ -753,6 +753,11 @@
   "tr": "otomatikleştirmek",
   "ex": "The factory automated its packaging."
  },
+ "automatically": {
+  "tr": "otomatik olarak, kendiliğinden",
+  "ex": "The door opens automatically.",
+  "sense": "r2"
+ },
  "automation": {
   "tr": "otomasyon",
   "ex": "Automation has changed many jobs."
@@ -1215,6 +1220,10 @@
  "borrow": {
   "tr": "ödünç almak",
   "ex": "Can I borrow your pen?"
+ },
+ "boss": {
+  "tr": "patron",
+  "ex": "My boss gave me a day off."
  },
  "botanist": {
   "tr": "botanikçi",
@@ -2512,6 +2521,10 @@
   "tr": "çift",
   "ex": "The couple married last summer."
  },
+ "courage": {
+  "tr": "cesaret",
+  "ex": "It takes courage to say no."
+ },
  "course": {
   "tr": "ders, kurs",
   "ex": "She took an online course."
@@ -2532,6 +2545,11 @@
  "craft": {
   "tr": "zanaat, el sanatı",
   "ex": "Pottery is an ancient craft."
+ },
+ "cream": {
+  "tr": "krem",
+  "ex": "Put some cream on your hands.",
+  "sense": "n3"
  },
  "create": {
   "tr": "yaratmak, oluşturmak",
@@ -2564,6 +2582,12 @@
  "crime": {
   "tr": "suç",
   "ex": "Crime has fallen in the city centre."
+ },
+ "criminal": {
+  "tr": "suçlu",
+  "ex": "The criminal was sent to prison.",
+  "def": "a person who has committed a crime",
+  "pos": "noun"
  },
  "crisis": {
   "tr": "kriz, bunalım",
@@ -3319,6 +3343,11 @@
  "divide": {
   "tr": "bölmek, ayırmak",
   "ex": "Divide the cake into eight pieces."
+ },
+ "division": {
+  "tr": "ayrılık, bölünme, anlaşmazlık",
+  "ex": "The issue caused deep divisions in the party.",
+  "sense": "n5"
  },
  "divorce": {
   "tr": "boşanma",
@@ -5034,6 +5063,10 @@
   "tr": "büyüme",
   "ex": "Economic growth slowed."
  },
+ "guard": {
+  "tr": "bekçi, muhafız, güvenlik görevlisi",
+  "ex": "A guard stood at the gate."
+ },
  "guidance": {
   "tr": "rehberlik, yol gösterme",
   "ex": "Students need guidance when choosing a career."
@@ -5158,6 +5191,7 @@
   "tr": "duymak",
   "ex": "Can you hear the music?"
  },
+ "heard": "hear",
  "hearing": {
   "tr": "işitme (duyusu)",
   "ex": "Loud music can damage your hearing.",
@@ -5188,6 +5222,10 @@
  "hectare": {
   "tr": "hektar",
   "ex": "The farm covers fifty hectares."
+ },
+ "height": {
+  "tr": "yükseklik, boy",
+  "ex": "What is the height of the tower?"
  },
  "heighten": {
   "tr": "artırmak, yoğunlaştırmak",
@@ -6787,6 +6825,10 @@
   "tr": "evlilik",
   "ex": "Their marriage lasted fifty years."
  },
+ "marry": {
+  "tr": "evlenmek",
+  "ex": "They married last year."
+ },
  "mars": {
   "tr": "Mars (gezegen)",
   "ex": "Mars is a red planet."
@@ -7650,6 +7692,10 @@
  "opinion": {
   "tr": "görüş, fikir",
   "ex": "In my opinion, he's right."
+ },
+ "opponent": {
+  "tr": "rakip",
+  "ex": "He beat his opponent easily."
  },
  "opposite": {
   "tr": "karşı, zıt",
@@ -9354,6 +9400,10 @@
   "tr": "cumhuriyet",
   "ex": "Türkiye is a republic."
  },
+ "request": {
+  "tr": "talep, istek",
+  "ex": "We received your request yesterday."
+ },
  "require": {
   "tr": "gerektirmek",
   "ex": "The job requires patience."
@@ -9887,6 +9937,10 @@
  "seasonal": {
   "tr": "mevsimlik",
   "ex": "They do seasonal work."
+ },
+ "seat": {
+  "tr": "koltuk, oturak",
+  "ex": "Please take a seat."
  },
  "seatbelt": {
   "tr": "emniyet kemeri",
@@ -10677,6 +10731,10 @@
   "tr": "istikrarlı şekilde",
   "ex": "Prices rose steadily."
  },
+ "steal": {
+  "tr": "çalmak",
+  "ex": "Someone stole my bike."
+ },
  "steel": {
   "tr": "çelik",
   "ex": "The bridge is made of steel."
@@ -11322,6 +11380,10 @@
   "tr": "termometre",
   "ex": "The thermometer shows 30 degrees."
  },
+ "thermostat": {
+  "tr": "termostat",
+  "ex": "Set the thermostat to 20 degrees."
+ },
  "thick": {
   "tr": "kalın; yoğun",
   "ex": "Thick smoke filled the room."
@@ -11930,6 +11992,10 @@
   "tr": "tedavi edilmemiş; arıtılmamış",
   "ex": "Untreated water spreads disease."
  },
+ "unusual": {
+  "tr": "alışılmadık, olağan dışı",
+  "ex": "It is unusual to see snow here."
+ },
  "unverified": {
   "tr": "doğrulanmamış",
   "ex": "The reports are unverified."
@@ -12212,6 +12278,11 @@
  "wall": {
   "tr": "duvar",
   "ex": "There is a clock on the wall."
+ },
+ "want": {
+  "tr": "istemek",
+  "ex": "I want a cup of tea.",
+  "sense": "v1"
  },
  "war": {
   "tr": "savaş",
@@ -12569,6 +12640,5 @@
  "zone": {
   "tr": "bölge",
   "ex": "It is a seismic zone."
- },
- "heard": "hear"
+ }
 }
