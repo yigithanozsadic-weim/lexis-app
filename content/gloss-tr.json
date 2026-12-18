@@ -585,6 +585,16 @@
   "tr": "kurak, çorak",
   "ex": "Few plants grow in arid regions."
  },
+ "arm": {
+  "tr": "kol",
+  "ex": "She broke her arm."
+ },
+ "armed": {
+  "tr": "silahlı",
+  "ex": "Armed police guarded the building.",
+  "def": "carrying or using weapons",
+  "pos": "adj"
+ },
  "army": {
   "tr": "ordu",
   "ex": "He joined the army at eighteen."
@@ -662,6 +672,11 @@
   "tr": "atmosfer; ortam, hava",
   "ex": "The meeting had a friendly atmosphere.",
   "sense": "n1"
+ },
+ "attack": {
+  "tr": "saldırı",
+  "ex": "The attack killed ten people.",
+  "sense": "n5"
  },
  "attempt": {
   "tr": "girişim, deneme",
@@ -1046,6 +1061,10 @@
   "tr": "büyük",
   "ex": "They live in a big house."
  },
+ "bigger": {
+  "tr": "daha büyük",
+  "ex": "We need a bigger car."
+ },
  "bilingual": {
   "tr": "iki dilli",
   "ex": "She is bilingual in Turkish and English."
@@ -1102,6 +1121,12 @@
  "bit": {
   "tr": "biraz, parça",
   "ex": "Wait a bit."
+ },
+ "bite": {
+  "tr": "ısırık, sokma",
+  "ex": "A dog bite can be dangerous.",
+  "def": "a wound made by teeth, e.g. of an animal or insect",
+  "pos": "noun"
  },
  "black": {
   "tr": "siyah",
@@ -1222,6 +1247,10 @@
  "breathe": {
   "tr": "nefes almak",
   "ex": "It is hard to breathe in polluted air."
+ },
+ "brewery": {
+  "tr": "bira fabrikası",
+  "ex": "The town has an old brewery."
  },
  "bribery": {
   "tr": "rüşvet",
@@ -3116,6 +3145,10 @@
   "tr": "müdür, yönetici",
   "ex": "The director of the company resigned."
  },
+ "dirty": {
+  "tr": "kirli",
+  "ex": "Don't drink dirty water."
+ },
  "disability": {
   "tr": "engellilik",
   "ex": "The building is accessible to people with disabilities."
@@ -4937,6 +4970,10 @@
   "tr": "üzüm",
   "ex": "These grapes are very sweet."
  },
+ "great": {
+  "tr": "büyük; harika",
+  "ex": "It was a great success."
+ },
  "greater": {
   "tr": "daha büyük",
   "ex": "The risk is greater now."
@@ -5072,6 +5109,12 @@
   "ex": "Long-haul flights are tiring.",
   "def": "(long-haul) covering a long distance",
   "pos": "adj"
+ },
+ "head": {
+  "tr": "(okul) müdür; baş, başkan",
+  "ex": "The head teacher spoke to the parents.",
+  "def": "the person in charge of a school or organization",
+  "pos": "noun"
  },
  "headache": {
   "tr": "baş ağrısı",
@@ -5962,6 +6005,11 @@
   "tr": "izotopik",
   "ex": "Isotopic analysis dated the bones."
  },
+ "issue": {
+  "tr": "yayımlamak, (açıklama) yapmak",
+  "ex": "The police issued a warning.",
+  "sense": "v1"
+ },
  "istanbul": {
   "tr": "İstanbul",
   "ex": "İstanbul links Europe and Asia."
@@ -6063,6 +6111,10 @@
  "kill": {
   "tr": "öldürmek",
   "ex": "The flood killed thousands."
+ },
+ "killer": {
+  "tr": "katil",
+  "ex": "The killer was caught last night."
  },
  "kilogram": {
   "tr": "kilogram",
@@ -6538,6 +6590,10 @@
   "tr": "bagaj",
   "ex": "My luggage is lost."
  },
+ "lunch": {
+  "tr": "öğle yemeği",
+  "ex": "Let's have lunch together."
+ },
  "lung": {
   "tr": "akciğer",
   "ex": "Smoking causes lung disease."
@@ -6558,6 +6614,10 @@
  "machine": {
   "tr": "makine",
   "ex": "The machine is broken."
+ },
+ "madrid": {
+  "tr": "Madrid",
+  "ex": "Madrid is the capital of Spain."
  },
  "magazine": {
   "tr": "dergi",
@@ -6696,6 +6756,10 @@
  "marsh": {
   "tr": "bataklık",
   "ex": "Birds nest in the marsh."
+ },
+ "mask": {
+  "tr": "maske",
+  "ex": "Doctors wear masks during operations."
  },
  "mass": {
   "tr": "kütle",
@@ -7761,6 +7825,10 @@
  "paper": {
   "tr": "kâğıt; makale",
   "ex": "Write it on paper."
+ },
+ "parasite": {
+  "tr": "parazit, asalak",
+  "ex": "Some parasites live in the gut."
  },
  "parent": {
   "tr": "ebeveyn",
@@ -8867,6 +8935,10 @@
   "tr": "okuma",
   "ex": "Reading improves vocabulary."
  },
+ "ready": {
+  "tr": "hazır",
+  "ex": "Dinner is ready."
+ },
  "reagent": {
   "tr": "ayıraç, reaktif",
   "ex": "The lab ran out of reagents."
@@ -9499,6 +9571,10 @@
  "road": {
   "tr": "yol",
   "ex": "The road is closed."
+ },
+ "robot": {
+  "tr": "robot",
+  "ex": "Robots work in many factories."
  },
  "role": {
   "tr": "rol",
@@ -10202,6 +10278,10 @@
   "tr": "sorunsuz şekilde",
   "ex": "Everything went smoothly."
  },
+ "snake": {
+  "tr": "yılan",
+  "ex": "Some snakes are dangerous."
+ },
  "snow": {
   "tr": "kar",
   "ex": "Snow fell all night."
@@ -10809,6 +10889,10 @@
   "tr": "güneş",
   "ex": "The sun is hot."
  },
+ "sunday": {
+  "tr": "pazar (günü)",
+  "ex": "The shop is closed on Sunday."
+ },
  "sunken": {
   "tr": "batık",
   "ex": "Divers explored the sunken ship."
@@ -11108,6 +11192,10 @@
   "tr": "arazi",
   "ex": "The terrain is rough."
  },
+ "terrorist": {
+  "tr": "terörist",
+  "ex": "The terrorists were arrested."
+ },
  "test": {
   "tr": "test, sınav",
   "ex": "He passed the test."
@@ -11296,6 +11384,11 @@
  "topic": {
   "tr": "konu",
   "ex": "Choose a topic."
+ },
+ "torture": {
+  "tr": "işkence",
+  "ex": "Torture is against international law.",
+  "sense": "n5"
  },
  "total": {
   "tr": "toplam",
@@ -11566,9 +11659,19 @@
   "tr": "her yerde bulunan",
   "ex": "Phones are ubiquitous."
  },
+ "un": {
+  "tr": "BM, Birleşmiş Milletler",
+  "ex": "The UN sent aid to the region.",
+  "def": "(the UN) the United Nations, an organization of most countries of the world",
+  "pos": "noun"
+ },
  "unable": {
   "tr": "yapamayan",
   "ex": "He was unable to come."
+ },
+ "unacceptable": {
+  "tr": "kabul edilemez",
+  "ex": "This behaviour is unacceptable."
  },
  "unaffected": {
   "tr": "etkilenmemiş",
@@ -12334,6 +12437,10 @@
  "yellow": {
   "tr": "sarı",
   "ex": "The leaves turned yellow."
+ },
+ "yesterday": {
+  "tr": "dün",
+  "ex": "I saw her yesterday."
  },
  "yield": {
   "tr": "sağlamak, vermek; verim",
