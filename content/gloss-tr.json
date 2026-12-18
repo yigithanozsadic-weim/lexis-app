@@ -617,6 +617,10 @@
   "tr": "yapay",
   "ex": "The drink contains no artificial colours."
  },
+ "artist": {
+  "tr": "sanatçı",
+  "ex": "The artist painted the sea."
+ },
  "ash": {
   "tr": "kül",
   "ex": "The volcano covered the town in ash."
@@ -1193,6 +1197,10 @@
   "tr": "fren",
   "ex": "Check the brakes before a long trip."
  },
+ "branch": {
+  "tr": "şube; dal",
+  "ex": "The bank has a branch in our town."
+ },
  "brazil": {
   "tr": "Brezilya",
   "ex": "Brazil is the largest country in South America."
@@ -1324,6 +1332,10 @@
   "ex": "Long hours lead to burnout.",
   "def": "physical and mental exhaustion caused by long-term stress at work",
   "pos": "noun"
+ },
+ "burst": {
+  "tr": "patlamak",
+  "ex": "The balloon burst with a loud bang."
  },
  "bury": {
   "tr": "gömmek",
@@ -1722,6 +1734,10 @@
  "childhood": {
   "tr": "çocukluk",
   "ex": "He had a happy childhood."
+ },
+ "chimpanzee": {
+  "tr": "şempanze",
+  "ex": "Chimpanzees live in African forests."
  },
  "china": {
   "tr": "Çin",
@@ -2522,6 +2538,12 @@
   "tr": "eleştirel",
   "ex": "The report is highly critical of the police."
  },
+ "criticise": {
+  "tr": "eleştirmek",
+  "ex": "Many people criticised the new plan.",
+  "def": "to say what you think is bad or wrong about someone or something",
+  "pos": "verb"
+ },
  "criticize": {
   "tr": "eleştirmek",
   "ex": "The plan was criticized by local people."
@@ -3061,6 +3083,10 @@
   "tr": "dijitalleştirme",
   "ex": "The digitization of old books continues."
  },
+ "dinosaur": {
+  "tr": "dinozor",
+  "ex": "Dinosaurs lived millions of years ago."
+ },
  "dioxide": {
   "tr": "dioksit",
   "ex": "Cars produce carbon dioxide."
@@ -3247,6 +3273,11 @@
   "tr": "bölmek, ayırmak",
   "ex": "Divide the cake into eight pieces."
  },
+ "divorce": {
+  "tr": "boşanma",
+  "ex": "Their divorce was very painful.",
+  "sense": "n1"
+ },
  "doctor": {
   "tr": "doktor",
   "ex": "The doctor saw ten patients."
@@ -3329,6 +3360,12 @@
   "tr": "çıkarmak (sonuç); çizmek",
   "ex": "They drew a clear conclusion.",
   "sense": "v4"
+ },
+ "drawing": {
+  "tr": "kura çekme",
+  "ex": "The winner was chosen by drawing.",
+  "def": "(drawing names) choosing names or numbers at random, e.g. from a hat",
+  "pos": "noun"
  },
  "dredge": {
   "tr": "tarama (kanal, liman)",
@@ -4421,6 +4458,11 @@
   "tr": "bilgi kartı",
   "ex": "She studies with flashcards."
  },
+ "flat": {
+  "tr": "düz, yassı",
+  "ex": "The land here is flat.",
+  "sense": "a1"
+ },
  "flavor": {
   "tr": "tat, lezzet",
   "ex": "The soup has a rich flavor.",
@@ -4531,6 +4573,10 @@
   "tr": "orman",
   "ex": "They walked in the forest."
  },
+ "forever": {
+  "tr": "sonsuza dek, ebediyen",
+  "ex": "Nothing lasts forever."
+ },
  "forge": {
   "tr": "sahtesini yapmak",
   "ex": "He forged a passport.",
@@ -4633,6 +4679,10 @@
  "freshwater": {
   "tr": "tatlı su",
   "ex": "Freshwater is scarce here."
+ },
+ "friday": {
+  "tr": "cuma",
+  "ex": "We have a test on Friday."
  },
  "fridge": {
   "tr": "buzdolabı",
@@ -5013,6 +5063,10 @@
   "tr": "hasat, ürün",
   "ex": "This year's harvest was poor."
  },
+ "hat": {
+  "tr": "şapka",
+  "ex": "He wore a black hat."
+ },
  "haul": {
   "tr": "uzun mesafeli (sefer)",
   "ex": "Long-haul flights are tiring.",
@@ -5197,6 +5251,10 @@
   "tr": "ev sahibi",
   "ex": "Homeowners pay property tax."
  },
+ "homework": {
+  "tr": "ev ödevi",
+  "ex": "Have you finished your homework?"
+ },
  "honey": {
   "tr": "bal",
   "ex": "Bees make honey."
@@ -5208,6 +5266,10 @@
  "hormone": {
   "tr": "hormon",
   "ex": "Stress hormones affect sleep."
+ },
+ "horse": {
+  "tr": "at",
+  "ex": "She rides her horse every day."
  },
  "hospital": {
   "tr": "hastane",
@@ -5863,6 +5925,10 @@
   "ex": "The job involves a lot of travel.",
   "sense": "v3"
  },
+ "ireland": {
+  "tr": "İrlanda",
+  "ex": "She was born in Ireland."
+ },
  "iron": {
   "tr": "demir",
   "ex": "The bridge is made of iron."
@@ -6497,6 +6563,10 @@
   "tr": "dergi",
   "ex": "I read a magazine."
  },
+ "magician": {
+  "tr": "sihirbaz",
+  "ex": "The magician made the coin disappear."
+ },
  "magma": {
   "tr": "magma",
   "ex": "Magma rises inside the volcano."
@@ -6905,6 +6975,10 @@
   "tr": "dakika",
   "ex": "Wait a minute."
  },
+ "mirror": {
+  "tr": "ayna",
+  "ex": "She looked at herself in the mirror."
+ },
  "mislead": {
   "tr": "yanıltmak",
   "ex": "The ad misled customers."
@@ -7098,6 +7172,11 @@
   "tr": "miyopi",
   "ex": "Myopia is rising among children."
  },
+ "name": {
+  "tr": "ad, isim",
+  "ex": "Write your name at the top.",
+  "sense": "n1"
+ },
  "narrow": {
   "tr": "dar",
   "ex": "The road is narrow."
@@ -7258,6 +7337,10 @@
  "noise": {
   "tr": "gürültü, ses",
   "ex": "The noise from the street kept me awake."
+ },
+ "noisy": {
+  "tr": "gürültülü",
+  "ex": "The street is very noisy at night."
  },
  "north": {
   "tr": "kuzey",
@@ -7960,6 +8043,11 @@
   "tr": "çam",
   "ex": "Pine forests cover the hills."
  },
+ "pipe": {
+  "tr": "boru",
+  "ex": "A water pipe burst in the kitchen.",
+  "sense": "n2"
+ },
  "pipeline": {
   "tr": "boru hattı",
   "ex": "A gas pipeline crosses the country.",
@@ -8163,6 +8251,11 @@
   "tr": "portföy",
   "ex": "He has a large investment portfolio.",
   "sense": "n3"
+ },
+ "position": {
+  "tr": "(takımda) mevki, pozisyon",
+  "ex": "What position does he play?",
+  "sense": "n9"
  },
  "positively": {
   "tr": "olumlu şekilde",
@@ -8597,6 +8690,10 @@
  "punctual": {
   "tr": "dakik",
   "ex": "She is always punctual."
+ },
+ "punishment": {
+  "tr": "ceza",
+  "ex": "The punishment was too harsh."
  },
  "purchase": {
   "tr": "satın alma",
@@ -9871,6 +9968,10 @@
   "tr": "gemi",
   "ex": "The ship sailed at dawn."
  },
+ "shirt": {
+  "tr": "gömlek",
+  "ex": "He wore a white shirt."
+ },
  "shock": {
   "tr": "şok",
   "ex": "The news was a shock."
@@ -10879,6 +10980,10 @@
   "tr": "gümrük vergisi; tarife",
   "ex": "They raised import tariffs."
  },
+ "task": {
+  "tr": "görev, iş",
+  "ex": "Cleaning the house is a big task."
+ },
  "taste": {
   "tr": "tadı olmak, tadında olmak",
   "ex": "This soup tastes of garlic.",
@@ -10989,6 +11094,10 @@
   "tr": "gerginlik",
   "ex": "Tension grew between the two countries.",
   "sense": "n5"
+ },
+ "tent": {
+  "tr": "çadır",
+  "ex": "We slept in a tent by the lake."
  },
  "term": {
   "tr": "dönem, vade; terim",
@@ -11347,6 +11456,10 @@
   "ex": "The drug is in clinical trials.",
   "sense": "n3"
  },
+ "trick": {
+  "tr": "numara, hile",
+  "ex": "The magician showed us a card trick."
+ },
  "trigger": {
   "tr": "tetiklemek",
   "ex": "The news triggered panic."
@@ -11412,6 +11525,10 @@
   "tr": "personel değişim oranı; ciro",
   "ex": "Staff turnover is high.",
   "sense": "n1"
+ },
+ "tutor": {
+  "tr": "özel öğretmen, danışman öğretmen",
+  "ex": "She has a maths tutor."
  },
  "twelve": {
   "tr": "on iki",
@@ -11666,6 +11783,10 @@
   "tr": "kullanılmış",
   "ex": "He bought a used car."
  },
+ "useless": {
+  "tr": "işe yaramaz, yararsız",
+  "ex": "This old phone is useless."
+ },
  "user": {
   "tr": "kullanıcı",
   "ex": "Users complained."
@@ -11888,6 +12009,10 @@
  "walk": {
   "tr": "yürümek; yürüyüş",
   "ex": "Let's go for a walk."
+ },
+ "wall": {
+  "tr": "duvar",
+  "ex": "There is a clock on the wall."
  },
  "war": {
   "tr": "savaş",
@@ -12176,6 +12301,11 @@
  "worst": {
   "tr": "en kötü",
   "ex": "It was the worst day."
+ },
+ "worth": {
+  "tr": "değerinde",
+  "ex": "The house is worth a lot of money.",
+  "sense": "a2"
  },
  "wound": {
   "tr": "yara",
