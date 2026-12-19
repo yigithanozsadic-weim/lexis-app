@@ -1,0 +1,2552 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 23,
+  "dayMapping": {
+    "mode10": 23,
+    "mode20": 12,
+    "mode20Part": 1
+  },
+  "title": "YDS Ünite 23 — Tanım, İnkâr ve Önyargı",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u023-w01",
+      "word": "define",
+      "pos": "verb",
+      "turkish": "tanımlamak; belirlemek, sınırlarını çizmek",
+      "synonyms": [
+        "describe",
+        "explain",
+        "specify",
+        "determine"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "define a term",
+        "clearly defined",
+        "define the problem"
+      ],
+      "examples": [
+        {
+          "en": "Dictionaries define the meaning of words.",
+          "tr": "Sözlükler kelimelerin anlamını tanımlar."
+        },
+        {
+          "en": "It is hard to define happiness.",
+          "tr": "Mutluluğu tanımlamak zor."
+        },
+        {
+          "en": "The contract clearly defines our duties.",
+          "tr": "Sözleşme görevlerimizi açıkça belirliyor."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u023-w02",
+      "word": "maintain",
+      "pos": "verb",
+      "turkish": "sürdürmek, korumak; bakımını yapmak; ileri sürmek",
+      "synonyms": [
+        "keep",
+        "preserve",
+        "sustain",
+        "claim"
+      ],
+      "antonyms": [
+        "neglect",
+        "abandon"
+      ],
+      "collocations": [
+        "maintain contact",
+        "maintain a building",
+        "maintain that"
+      ],
+      "examples": [
+        {
+          "en": "It is important to maintain good relations with neighbours.",
+          "tr": "Komşularla iyi ilişkiler sürdürmek önemlidir."
+        },
+        {
+          "en": "The city spends a lot to maintain its roads.",
+          "tr": "Şehir yollarının bakımı için çok para harcıyor."
+        },
+        {
+          "en": "He maintains that he is innocent.",
+          "tr": "Masum olduğunu ileri sürüyor."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u023-w03",
+      "word": "deny",
+      "pos": "verb",
+      "turkish": "inkâr etmek, yalanlamak; (hak, fırsat) vermemek, esirgemek",
+      "synonyms": [
+        "reject",
+        "refuse",
+        "dispute",
+        "contradict"
+      ],
+      "antonyms": [
+        "admit",
+        "confirm",
+        "acknowledge"
+      ],
+      "collocations": [
+        "deny an accusation",
+        "strongly deny",
+        "be denied access"
+      ],
+      "examples": [
+        {
+          "en": "He denied stealing the money.",
+          "tr": "Parayı çaldığını inkâr etti."
+        },
+        {
+          "en": "The minister denied the reports.",
+          "tr": "Bakan haberleri yalanladı."
+        },
+        {
+          "en": "Nobody should be denied an education.",
+          "tr": "Kimse eğitimden mahrum bırakılmamalı."
+        }
+      ],
+      "sourceRegister": "News / Law"
+    },
+    {
+      "id": "yds-u023-w04",
+      "word": "obtain",
+      "pos": "verb",
+      "turkish": "elde etmek, edinmek, almak",
+      "synonyms": [
+        "get",
+        "acquire",
+        "gain",
+        "secure"
+      ],
+      "antonyms": [
+        "lose"
+      ],
+      "collocations": [
+        "obtain permission",
+        "obtain information",
+        "obtain a visa"
+      ],
+      "examples": [
+        {
+          "en": "You must obtain a visa before you travel.",
+          "tr": "Seyahat etmeden önce vize almalısın."
+        },
+        {
+          "en": "Further information can be obtained from our website.",
+          "tr": "Daha fazla bilgi web sitemizden edinilebilir."
+        },
+        {
+          "en": "The journalist obtained secret documents.",
+          "tr": "Gazeteci gizli belgeler elde etti."
+        }
+      ],
+      "sourceRegister": "Formal / Academic"
+    },
+    {
+      "id": "yds-u023-w05",
+      "word": "corruption",
+      "pos": "noun",
+      "turkish": "yolsuzluk, rüşvetçilik; bozulma",
+      "synonyms": [
+        "bribery",
+        "dishonesty",
+        "fraud"
+      ],
+      "antonyms": [
+        "honesty",
+        "integrity"
+      ],
+      "collocations": [
+        "fight corruption",
+        "political corruption",
+        "be accused of corruption"
+      ],
+      "examples": [
+        {
+          "en": "The mayor was arrested for corruption.",
+          "tr": "Belediye başkanı yolsuzluktan tutuklandı."
+        },
+        {
+          "en": "Corruption slows economic growth.",
+          "tr": "Yolsuzluk ekonomik büyümeyi yavaşlatır."
+        },
+        {
+          "en": "The new government promised to fight corruption.",
+          "tr": "Yeni hükümet yolsuzlukla mücadele sözü verdi."
+        }
+      ],
+      "sourceRegister": "Politics / News"
+    },
+    {
+      "id": "yds-u023-w06",
+      "word": "prejudice",
+      "pos": "noun",
+      "turkish": "önyargı",
+      "synonyms": [
+        "bias",
+        "discrimination",
+        "intolerance"
+      ],
+      "antonyms": [
+        "tolerance",
+        "fairness"
+      ],
+      "collocations": [
+        "racial prejudice",
+        "prejudice against",
+        "overcome prejudice"
+      ],
+      "examples": [
+        {
+          "en": "There is still prejudice against older workers.",
+          "tr": "Yaşlı çalışanlara karşı hâlâ önyargı var."
+        },
+        {
+          "en": "Education can help to reduce prejudice.",
+          "tr": "Eğitim önyargıyı azaltmaya yardımcı olabilir."
+        },
+        {
+          "en": "She faced prejudice because of her accent.",
+          "tr": "Aksanı yüzünden önyargıyla karşılaştı."
+        }
+      ],
+      "sourceRegister": "Social sciences"
+    },
+    {
+      "id": "yds-u023-w07",
+      "word": "considerable",
+      "pos": "adjective",
+      "turkish": "hatırı sayılır, önemli ölçüde, epey",
+      "synonyms": [
+        "significant",
+        "substantial",
+        "large",
+        "sizeable"
+      ],
+      "antonyms": [
+        "small",
+        "slight",
+        "negligible"
+      ],
+      "collocations": [
+        "considerable damage",
+        "a considerable amount",
+        "considerable support"
+      ],
+      "examples": [
+        {
+          "en": "The storm caused considerable damage.",
+          "tr": "Fırtına önemli ölçüde hasara yol açtı."
+        },
+        {
+          "en": "She spent a considerable amount of money on the house.",
+          "tr": "Eve hatırı sayılır miktarda para harcadı."
+        },
+        {
+          "en": "The plan has considerable support.",
+          "tr": "Plan epey destek görüyor."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    },
+    {
+      "id": "yds-u023-w08",
+      "word": "prominent",
+      "pos": "adjective",
+      "turkish": "önde gelen, tanınmış; belirgin, göze çarpan",
+      "synonyms": [
+        "famous",
+        "leading",
+        "well-known",
+        "noticeable"
+      ],
+      "antonyms": [
+        "unknown",
+        "minor",
+        "obscure"
+      ],
+      "collocations": [
+        "a prominent scientist",
+        "a prominent role",
+        "a prominent position"
+      ],
+      "examples": [
+        {
+          "en": "She is a prominent scientist.",
+          "tr": "Tanınmış bir bilim insanı."
+        },
+        {
+          "en": "Several prominent politicians attended the funeral.",
+          "tr": "Önde gelen birkaç politikacı cenazeye katıldı."
+        },
+        {
+          "en": "The church stands in a prominent position in the square.",
+          "tr": "Kilise meydanda göze çarpan bir yerde duruyor."
+        }
+      ],
+      "sourceRegister": "News / General"
+    },
+    {
+      "id": "yds-u023-w09",
+      "word": "widely",
+      "pos": "adverb",
+      "turkish": "yaygın olarak, geniş çapta",
+      "synonyms": [
+        "commonly",
+        "broadly",
+        "generally",
+        "extensively"
+      ],
+      "antonyms": [
+        "rarely",
+        "narrowly"
+      ],
+      "collocations": [
+        "widely used",
+        "widely believed",
+        "widely available"
+      ],
+      "examples": [
+        {
+          "en": "English is widely spoken in India.",
+          "tr": "Hindistan'da İngilizce yaygın olarak konuşulur."
+        },
+        {
+          "en": "The drug is widely used to treat pain.",
+          "tr": "İlaç ağrı tedavisinde yaygın biçimde kullanılır."
+        },
+        {
+          "en": "It is widely believed that exercise improves mood.",
+          "tr": "Egzersizin ruh halini iyileştirdiğine yaygın olarak inanılır."
+        }
+      ],
+      "sourceRegister": "Academic / General"
+    },
+    {
+      "id": "yds-u023-w10",
+      "word": "carry on",
+      "pos": "phrasal verb",
+      "turkish": "devam etmek, sürdürmek",
+      "synonyms": [
+        "continue",
+        "keep on",
+        "go on"
+      ],
+      "antonyms": [
+        "stop",
+        "give up"
+      ],
+      "collocations": [
+        "carry on working",
+        "carry on with",
+        "carry on as normal"
+      ],
+      "examples": [
+        {
+          "en": "Carry on with your work.",
+          "tr": "İşine devam et."
+        },
+        {
+          "en": "Despite the rain, they carried on playing.",
+          "tr": "Yağmura rağmen oynamaya devam ettiler."
+        },
+        {
+          "en": "We can't carry on like this.",
+          "tr": "Böyle devam edemeyiz."
+        }
+      ],
+      "sourceRegister": "General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u023-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "context_cloze",
+        "question": "The storm caused ---- damage to buildings along the coast.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "arbitrary"
+          },
+          {
+            "key": "C",
+            "text": "considerable"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "considerable",
+        "explanationTr": "Fırtına kıyıdaki binalarda ‘önemli ölçüde’ (considerable) hasara yol açtı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "context_cloze",
+        "question": "It is difficult to ---- exactly what intelligence is.",
+        "options": [
+          {
+            "key": "A",
+            "text": "define"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "cultivate"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "define",
+        "explanationTr": "Zekânın tam olarak ne olduğunu ‘tanımlamak’ (define) zordur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "context_cloze",
+        "question": "No child should be ---- the chance to go to school.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolished"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "denied"
+          },
+          {
+            "key": "E",
+            "text": "infected"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "denied",
+        "explanationTr": "Hiçbir çocuk okula gitme fırsatından ‘mahrum bırakılmamalı’ (deny).",
+        "hint": "Burada fiil bir iddiayı “inkâr etmek” değil, birine bir hakkı “vermemek, esirgemek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "context_cloze",
+        "question": "The old castle occupies a ---- position on top of the hill.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prominent"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "joint"
+          },
+          {
+            "key": "E",
+            "text": "fatal"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "prominent",
+        "explanationTr": "Eski kale tepenin üstünde ‘göze çarpan’ (prominent) bir yerde duruyor.",
+        "hint": "Burada sıfat bir kişinin “tanınmış” olması değil, bir yerin “göze çarpan, belirgin” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "context_cloze",
+        "question": "The city does not have enough money to ---- its old bridges.",
+        "options": [
+          {
+            "key": "A",
+            "text": "assign"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "maintain"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "maintain",
+        "explanationTr": "Şehrin eski köprülerinin ‘bakımını yapmaya’ (maintain) yetecek parası yok.",
+        "hint": "Burada fiil bir ilişkiyi “sürdürmek” değil, bir yapının “bakımını yapmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "context_cloze",
+        "question": "English is ---- spoken in many parts of Africa.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accurately"
+          },
+          {
+            "key": "B",
+            "text": "widely"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "consequently"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "widely",
+        "explanationTr": "Afrika’nın pek çok yerinde İngilizce ‘yaygın olarak’ (widely) konuşulur.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "context_cloze",
+        "question": "The mayor was arrested on charges of ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convenience"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "corruption"
+          },
+          {
+            "key": "D",
+            "text": "evolution"
+          },
+          {
+            "key": "E",
+            "text": "affection"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "corruption",
+        "explanationTr": "Belediye başkanı ‘yolsuzluk’ (corruption) suçlamasıyla tutuklandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "context_cloze",
+        "question": "She is one of the most ---- scientists in the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "intensive"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "prominent"
+          },
+          {
+            "key": "D",
+            "text": "arbitrary"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "prominent",
+        "explanationTr": "Ülkenin en ‘tanınmış’ (prominent) bilim insanlarından biri.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "context_cloze",
+        "question": "Despite the evidence, he still ---- that he is innocent.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolishes"
+          },
+          {
+            "key": "B",
+            "text": "infects"
+          },
+          {
+            "key": "C",
+            "text": "distracts"
+          },
+          {
+            "key": "D",
+            "text": "inherits"
+          },
+          {
+            "key": "E",
+            "text": "maintains"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "maintains",
+        "explanationTr": "“Maintain that” (… olduğunu ileri sürmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir şeyi “sürdürmek” değil, bir görüşü “ileri sürmek, savunmak” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "context_cloze",
+        "question": "He ---- taking the money, but the cameras showed him doing it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "denied"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "denied",
+        "explanationTr": "“But the cameras showed” ifadesi parayı aldığını ‘inkâr ettiğini’ (deny) gösterir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "context_cloze",
+        "question": "She has spent a ---- amount of time on this project.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mature"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "considerable"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "considerable",
+        "explanationTr": "Bu projeye ‘hatırı sayılır’ (considerable) miktarda zaman harcadı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "context_cloze",
+        "question": "Before starting the project, the team ---- its goals clearly.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "defined"
+          },
+          {
+            "key": "C",
+            "text": "distracted"
+          },
+          {
+            "key": "D",
+            "text": "inherited"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "defined",
+        "explanationTr": "Projeye başlamadan önce ekip hedeflerini açıkça ‘belirledi’ (define).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "context_cloze",
+        "question": "Foreign students must ---- a visa before they arrive.",
+        "options": [
+          {
+            "key": "A",
+            "text": "obtain"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "obtain",
+        "explanationTr": "Yabancı öğrenciler gelmeden önce vize ‘almalı’ (obtain).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "context_cloze",
+        "question": "Education can help to reduce racial ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "convenience"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "prejudice"
+          },
+          {
+            "key": "E",
+            "text": "affection"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "prejudice",
+        "explanationTr": "“Racial prejudice” (ırksal önyargı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u023-w10",
+        "targetWord": "carry on",
+        "type": "context_cloze",
+        "question": "Despite the rain, the players ---- with the match.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carried on"
+          },
+          {
+            "key": "B",
+            "text": "ruled out"
+          },
+          {
+            "key": "C",
+            "text": "figured out"
+          },
+          {
+            "key": "D",
+            "text": "broke out"
+          },
+          {
+            "key": "E",
+            "text": "stemmed from"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "carried on",
+        "explanationTr": "Yağmura rağmen oyuncular maça ‘devam etti’ (carry on).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "context_cloze",
+        "question": "It is ---- believed that the new law will reduce crime.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accurately"
+          },
+          {
+            "key": "B",
+            "text": "widely"
+          },
+          {
+            "key": "C",
+            "text": "approximately"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "consequently"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "widely",
+        "explanationTr": "“It is widely believed that” (… olduğuna yaygın olarak inanılır) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "context_cloze",
+        "question": "The new plan has ---- support among teachers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fatal"
+          },
+          {
+            "key": "B",
+            "text": "distinct"
+          },
+          {
+            "key": "C",
+            "text": "mature"
+          },
+          {
+            "key": "D",
+            "text": "considerable"
+          },
+          {
+            "key": "E",
+            "text": "arbitrary"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "considerable",
+        "explanationTr": "Yeni plan öğretmenler arasında ‘epey’ (considerable) destek görüyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "context_cloze",
+        "question": "The reporter ---- secret documents from a government employee.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "distracted"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "obtained"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "obtained",
+        "explanationTr": "Muhabir bir devlet memurundan gizli belgeler ‘elde etti’ (obtain).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "context_cloze",
+        "question": "It is important to ---- good relations with your neighbours.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "distract"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "maintain"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "maintain",
+        "explanationTr": "Komşularınla iyi ilişkiler ‘sürdürmek’ (maintain) önemlidir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u023-w10",
+        "targetWord": "carry on",
+        "type": "context_cloze",
+        "question": "If you ---- working so hard, you will make yourself ill.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rule out"
+          },
+          {
+            "key": "B",
+            "text": "carry on"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "figure out"
+          },
+          {
+            "key": "E",
+            "text": "break out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "carry on",
+        "explanationTr": "Bu kadar çok çalışmaya ‘devam edersen’ (carry on) kendini hasta edeceksin.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "context_cloze",
+        "question": "Several ---- politicians attended the ceremony.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "intensive"
+          },
+          {
+            "key": "C",
+            "text": "arbitrary"
+          },
+          {
+            "key": "D",
+            "text": "prominent"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "prominent",
+        "explanationTr": "Törene ‘önde gelen’ (prominent) birkaç politikacı katıldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "context_cloze",
+        "question": "The politician ---- all the accusations against him.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivated"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "expanded"
+          },
+          {
+            "key": "D",
+            "text": "infected"
+          },
+          {
+            "key": "E",
+            "text": "denied"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "denied",
+        "explanationTr": "Politikacı kendisine yöneltilen bütün suçlamaları ‘reddetti’ (deny).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "context_cloze",
+        "question": "The dictionary ---- \"democracy\" as government by the people.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infects"
+          },
+          {
+            "key": "B",
+            "text": "inherits"
+          },
+          {
+            "key": "C",
+            "text": "defines"
+          },
+          {
+            "key": "D",
+            "text": "cultivates"
+          },
+          {
+            "key": "E",
+            "text": "abolishes"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "defines",
+        "explanationTr": "Sözlük “demokrasi”yi halkın yönetimi olarak ‘tanımlıyor’ (define).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "context_cloze",
+        "question": "Some employers still have a ---- against older workers.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prejudice"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "prejudice",
+        "explanationTr": "“Prejudice against” (… -e karşı önyargı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "context_cloze",
+        "question": "Many people believe that ---- is the main obstacle to economic growth in the country.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "corruption"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "affection"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "corruption",
+        "explanationTr": "Pek çok kişi ülkedeki ekonomik büyümenin önündeki asıl engelin ‘yolsuzluk’ (corruption) olduğuna inanıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u023-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "synonym_context",
+        "question": "In the sentence 'The report exposed **corruption** in the police,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "dishonesty"
+          },
+          {
+            "key": "B",
+            "text": "training"
+          },
+          {
+            "key": "C",
+            "text": "bravery"
+          },
+          {
+            "key": "D",
+            "text": "kindness"
+          },
+          {
+            "key": "E",
+            "text": "efficiency"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "dishonesty",
+        "explanationTr": "‘Corruption’ (yolsuzluk) ile ‘dishonesty’ (sahtekârlık) eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "context_cloze",
+        "question": "You can ---- more information from our website.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "distract"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "obtain"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "obtain",
+        "explanationTr": "Web sitemizden daha fazla bilgi ‘edinebilirsiniz’ (obtain).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "context_cloze",
+        "question": "The film shows how ---- can divide a community.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "affection"
+          },
+          {
+            "key": "E",
+            "text": "prejudice"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "prejudice",
+        "explanationTr": "Film ‘önyargının’ (prejudice) bir topluluğu nasıl bölebileceğini gösteriyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "synonym_context",
+        "question": "In the sentence 'This method is **widely** used,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "rarely"
+          },
+          {
+            "key": "B",
+            "text": "wrongly"
+          },
+          {
+            "key": "C",
+            "text": "commonly"
+          },
+          {
+            "key": "D",
+            "text": "secretly"
+          },
+          {
+            "key": "E",
+            "text": "recently"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "commonly",
+        "explanationTr": "‘Widely’ (yaygın olarak) ile ‘commonly’ eş anlamlıdır; ‘rarely’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "context_cloze",
+        "question": "The law does not clearly ---- what counts as a \"small business\".",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivate"
+          },
+          {
+            "key": "B",
+            "text": "define"
+          },
+          {
+            "key": "C",
+            "text": "infect"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "define",
+        "explanationTr": "Yasa neyin “küçük işletme” sayılacağını açıkça ‘tanımlamıyor’ (define).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "synonym_context",
+        "question": "In the sentence 'She **obtained** a scholarship,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "offered"
+          },
+          {
+            "key": "B",
+            "text": "lost"
+          },
+          {
+            "key": "C",
+            "text": "got"
+          },
+          {
+            "key": "D",
+            "text": "wanted"
+          },
+          {
+            "key": "E",
+            "text": "refused"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "got",
+        "explanationTr": "‘Obtain’ (elde etmek) ile ‘get’ eş anlamlıdır; ‘lose’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "synonym_context",
+        "question": "In the sentence 'He **denied** the rumours,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "spread"
+          },
+          {
+            "key": "B",
+            "text": "heard"
+          },
+          {
+            "key": "C",
+            "text": "confirmed"
+          },
+          {
+            "key": "D",
+            "text": "rejected"
+          },
+          {
+            "key": "E",
+            "text": "started"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "rejected",
+        "explanationTr": "‘Deny’ (yalanlamak) burada ‘reject’ ile eş anlamlıdır; ‘confirm’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "context_cloze",
+        "question": "Several officials were accused of ---- and lost their jobs.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "corruption"
+          },
+          {
+            "key": "C",
+            "text": "affection"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "convenience"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "corruption",
+        "explanationTr": "Birkaç yetkili ‘yolsuzlukla’ (corruption) suçlandı ve işini kaybetti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u023-w10",
+        "targetWord": "carry on",
+        "type": "context_cloze",
+        "question": "The teacher asked the students to ---- reading while she answered the phone.",
+        "options": [
+          {
+            "key": "A",
+            "text": "figure out"
+          },
+          {
+            "key": "B",
+            "text": "rule out"
+          },
+          {
+            "key": "C",
+            "text": "stem from"
+          },
+          {
+            "key": "D",
+            "text": "carry on"
+          },
+          {
+            "key": "E",
+            "text": "break out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "carry on",
+        "explanationTr": "Öğretmen telefona bakarken öğrencilerden okumaya ‘devam etmelerini’ (carry on) istedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "context_cloze",
+        "question": "People with disabilities often face ---- when they look for work.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "affection"
+          },
+          {
+            "key": "C",
+            "text": "prejudice"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "evolution"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "prejudice",
+        "explanationTr": "Engelli insanlar iş ararken çoğu zaman ‘önyargıyla’ (prejudice) karşılaşır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "context_cloze",
+        "question": "Her books have been ---- translated into other languages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consequently"
+          },
+          {
+            "key": "B",
+            "text": "invariably"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "approximately"
+          },
+          {
+            "key": "E",
+            "text": "widely"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "widely",
+        "explanationTr": "Kitapları başka dillere ‘geniş çapta’ (widely) çevrildi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "synonym_context",
+        "question": "In the sentence 'They **maintained** contact for years,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "broke"
+          },
+          {
+            "key": "B",
+            "text": "refused"
+          },
+          {
+            "key": "C",
+            "text": "lost"
+          },
+          {
+            "key": "D",
+            "text": "avoided"
+          },
+          {
+            "key": "E",
+            "text": "kept"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "kept",
+        "explanationTr": "‘Maintain’ (sürdürmek) ile ‘keep’ eş anlamlıdır; ‘lose’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "synonym_context",
+        "question": "In the sentence 'He is a **prominent** lawyer,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "well-known"
+          },
+          {
+            "key": "B",
+            "text": "retired"
+          },
+          {
+            "key": "C",
+            "text": "junior"
+          },
+          {
+            "key": "D",
+            "text": "young"
+          },
+          {
+            "key": "E",
+            "text": "foreign"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "well-known",
+        "explanationTr": "‘Prominent’ (tanınmış) ile ‘well-known’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "synonym_context",
+        "question": "In the sentence 'Please **define** the term clearly,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ignore"
+          },
+          {
+            "key": "B",
+            "text": "repeat"
+          },
+          {
+            "key": "C",
+            "text": "spell"
+          },
+          {
+            "key": "D",
+            "text": "forget"
+          },
+          {
+            "key": "E",
+            "text": "explain"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "explain",
+        "explanationTr": "‘Define’ (tanımlamak) burada ‘explain’ (açıklamak) ile eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "context_cloze",
+        "question": "The new road will save drivers a ---- amount of time.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "considerable"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "considerable",
+        "explanationTr": "Yeni yol sürücülere ‘epey’ (considerable) zaman kazandıracak.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "context_cloze",
+        "question": "Regular exercise helps you ---- a healthy weight.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "abolish"
+          },
+          {
+            "key": "D",
+            "text": "maintain"
+          },
+          {
+            "key": "E",
+            "text": "distract"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "maintain",
+        "explanationTr": "Düzenli egzersiz sağlıklı bir kiloyu ‘korumana’ (maintain) yardım eder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "synonym_context",
+        "question": "In the sentence 'He was the victim of **prejudice**,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "bias"
+          },
+          {
+            "key": "B",
+            "text": "luck"
+          },
+          {
+            "key": "C",
+            "text": "success"
+          },
+          {
+            "key": "D",
+            "text": "illness"
+          },
+          {
+            "key": "E",
+            "text": "kindness"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "bias",
+        "explanationTr": "‘Prejudice’ (önyargı) ile ‘bias’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u023-w10",
+        "targetWord": "carry on",
+        "type": "synonym_context",
+        "question": "In the sentence 'Please **carry on** with your work,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "check"
+          },
+          {
+            "key": "B",
+            "text": "continue"
+          },
+          {
+            "key": "C",
+            "text": "start"
+          },
+          {
+            "key": "D",
+            "text": "stop"
+          },
+          {
+            "key": "E",
+            "text": "finish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "continue",
+        "explanationTr": "‘Carry on’ (devam etmek) ile ‘continue’ eş anlamlıdır; ‘stop’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "context_cloze",
+        "question": "Researchers ---- permission from all the patients before the study.",
+        "options": [
+          {
+            "key": "A",
+            "text": "distracted"
+          },
+          {
+            "key": "B",
+            "text": "obtained"
+          },
+          {
+            "key": "C",
+            "text": "abolished"
+          },
+          {
+            "key": "D",
+            "text": "infected"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "obtained",
+        "explanationTr": "Araştırmacılar çalışmadan önce tüm hastalardan izin ‘aldı’ (obtain).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "context_cloze",
+        "question": "The new government promised to fight ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "evolution"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "affection"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "corruption"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "corruption",
+        "explanationTr": "Yeni hükümet ‘yolsuzlukla’ (corruption) mücadele sözü verdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "context_cloze",
+        "question": "The newspaper interviewed a ---- member of the opposition party.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joint"
+          },
+          {
+            "key": "B",
+            "text": "fatal"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "prominent"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "prominent",
+        "explanationTr": "Gazete muhalefet partisinin ‘önde gelen’ (prominent) bir üyesiyle röportaj yaptı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "synonym_context",
+        "question": "In the sentence 'The project cost a **considerable** sum,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "large"
+          },
+          {
+            "key": "B",
+            "text": "small"
+          },
+          {
+            "key": "C",
+            "text": "monthly"
+          },
+          {
+            "key": "D",
+            "text": "fixed"
+          },
+          {
+            "key": "E",
+            "text": "secret"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "large",
+        "explanationTr": "‘Considerable’ (hatırı sayılır) ile ‘large’ eş anlamlıdır; ‘small’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "context_cloze",
+        "question": "This medicine is ---- available in pharmacies.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consequently"
+          },
+          {
+            "key": "B",
+            "text": "approximately"
+          },
+          {
+            "key": "C",
+            "text": "widely"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "accurately"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "widely",
+        "explanationTr": "Bu ilaç eczanelerde ‘yaygın olarak’ (widely) bulunuyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "context_cloze",
+        "question": "The company ---- that its products had caused any harm.",
+        "options": [
+          {
+            "key": "A",
+            "text": "denied"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "expanded"
+          },
+          {
+            "key": "E",
+            "text": "infected"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "denied",
+        "explanationTr": "Şirket ürünlerinin herhangi bir zarara yol açtığını ‘inkâr etti’ (deny).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "context_cloze",
+        "question": "A word can be ---- in several different ways.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "defined"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "infected"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "defined",
+        "explanationTr": "Bir kelime birkaç farklı şekilde ‘tanımlanabilir’ (define).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u023-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u023-w07",
+        "targetWord": "considerable",
+        "type": "exam_mini",
+        "question": "Although the repairs cost a ---- amount of money, the house is still not safe.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "considerable"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "reluctant"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "considerable",
+        "explanationTr": "“Although … still not safe” karşıtlığı: onarımlar ‘hatırı sayılır’ (considerable) paraya mal olsa da ev hâlâ güvenli değil.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u023-w10",
+        "targetWord": "carry on",
+        "type": "exam_mini",
+        "question": "Although she was very tired, she ---- working until midnight.",
+        "options": [
+          {
+            "key": "A",
+            "text": "ruled out"
+          },
+          {
+            "key": "B",
+            "text": "stemmed from"
+          },
+          {
+            "key": "C",
+            "text": "broke out"
+          },
+          {
+            "key": "D",
+            "text": "figured out"
+          },
+          {
+            "key": "E",
+            "text": "carried on"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "carried on",
+        "explanationTr": "“Although … very tired” karşıtlığı: çok yorgun olsa da gece yarısına kadar çalışmaya ‘devam etti’ (carry on).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u023-w03",
+        "targetWord": "deny",
+        "type": "exam_mini",
+        "question": "Although the minister ---- the reports, documents later proved that they were true.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "expanded"
+          },
+          {
+            "key": "D",
+            "text": "cultivated"
+          },
+          {
+            "key": "E",
+            "text": "denied"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "denied",
+        "explanationTr": "“Although … proved true” karşıtlığı: bakan haberleri ‘yalanlasa da’ (deny) belgeler doğru olduklarını kanıtladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u023-w08",
+        "targetWord": "prominent",
+        "type": "exam_mini",
+        "question": "Although he was once a ---- politician, few people remember his name today.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joint"
+          },
+          {
+            "key": "B",
+            "text": "prominent"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "fatal"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "prominent",
+        "explanationTr": "“Although … few people remember” karşıtlığı: bir zamanlar ‘önde gelen’ (prominent) bir politikacı olsa da bugün adını hatırlayan az.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u023-w05",
+        "targetWord": "corruption",
+        "type": "exam_mini",
+        "question": "Although the president promised to end ----, several of his ministers were later arrested for taking bribes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "consensus"
+          },
+          {
+            "key": "B",
+            "text": "affection"
+          },
+          {
+            "key": "C",
+            "text": "evolution"
+          },
+          {
+            "key": "D",
+            "text": "corruption"
+          },
+          {
+            "key": "E",
+            "text": "convenience"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "corruption",
+        "explanationTr": "“Although … arrested for taking bribes” karşıtlığı: başkan ‘yolsuzluğa’ (corruption) son verme sözü verse de bakanları rüşvetten tutuklandı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u023-w09",
+        "targetWord": "widely",
+        "type": "exam_mini",
+        "question": "Although the theory is ---- accepted, a few scientists still question it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "widely"
+          },
+          {
+            "key": "B",
+            "text": "approximately"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "consequently"
+          },
+          {
+            "key": "E",
+            "text": "accurately"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "widely",
+        "explanationTr": "“Although … a few still question” karşıtlığı: teori ‘yaygın olarak’ (widely) kabul görse de birkaç bilim insanı hâlâ sorguluyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u023-w04",
+        "targetWord": "obtain",
+        "type": "exam_mini",
+        "question": "Although it is difficult to ---- a work permit, thousands of people apply every year.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "obtain"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "abolish"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "obtain",
+        "explanationTr": "“Although … difficult” karşıtlığı: çalışma izni ‘almak’ (obtain) zor olsa da her yıl binlerce kişi başvuruyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u023-w02",
+        "targetWord": "maintain",
+        "type": "exam_mini",
+        "question": "Although the business faced serious problems, it managed to ---- its high standards.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "abolish"
+          },
+          {
+            "key": "C",
+            "text": "distract"
+          },
+          {
+            "key": "D",
+            "text": "maintain"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "maintain",
+        "explanationTr": "“Although … serious problems” karşıtlığı: işletme ciddi sorunlar yaşasa da yüksek standartlarını ‘korumayı’ (maintain) başardı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u023-w06",
+        "targetWord": "prejudice",
+        "type": "exam_mini",
+        "question": "Although laws against discrimination exist, ---- against immigrants is still common.",
+        "options": [
+          {
+            "key": "A",
+            "text": "prejudice"
+          },
+          {
+            "key": "B",
+            "text": "affection"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "evolution"
+          },
+          {
+            "key": "E",
+            "text": "consensus"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "prejudice",
+        "explanationTr": "“Although … still common” karşıtlığı: ayrımcılığa karşı yasalar olsa da göçmenlere karşı ‘önyargı’ (prejudice) hâlâ yaygın.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u023-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u023-w01",
+        "targetWord": "define",
+        "type": "exam_mini",
+        "question": "Although the word \"poverty\" is used every day, experts find it difficult to ---- precisely.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infect"
+          },
+          {
+            "key": "B",
+            "text": "abolish"
+          },
+          {
+            "key": "C",
+            "text": "define"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "cultivate"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "define",
+        "explanationTr": "“Although … every day” karşıtlığı: kelime her gün kullanılsa da uzmanlar onu tam olarak ‘tanımlamakta’ (define) zorlanıyor.",
+        "recycledWords": [
+          "precisely"
+        ],
+        "previewWords": []
+      }
+    ]
+  }
+}

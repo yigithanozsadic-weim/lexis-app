@@ -89,6 +89,10 @@
   "tr": "doğruluk, kesinlik",
   "ex": "The accuracy of the new test is very high."
  },
+ "accusation": {
+  "tr": "suçlama",
+  "ex": "He denied the accusation."
+ },
  "accuse": {
   "tr": "suçlamak",
   "ex": "She was accused of lying."
@@ -1271,6 +1275,10 @@
   "tr": "bira fabrikası",
   "ex": "The town has an old brewery."
  },
+ "bribe": {
+  "tr": "rüşvet",
+  "ex": "The official accepted a bribe."
+ },
  "bribery": {
   "tr": "rüşvet",
   "ex": "He was jailed for bribery."
@@ -1587,6 +1595,12 @@
   "tr": "vaka, durum",
   "ex": "There were ten new cases of the disease."
  },
+ "castle": {
+  "tr": "kale, şato",
+  "ex": "The castle was built in the 12th century.",
+  "def": "a large strong building built in the past to protect people from attack",
+  "pos": "noun"
+ },
  "cat": {
   "tr": "kedi",
   "ex": "The cat is asleep."
@@ -1714,6 +1728,10 @@
  "challenging": {
   "tr": "zorlayıcı, zorlu",
   "ex": "Teaching young children is a challenging job."
+ },
+ "chance": {
+  "tr": "şans, fırsat, olasılık",
+  "ex": "This is your last chance."
  },
  "change": {
   "tr": "değişim; değiştirmek",
@@ -1908,6 +1926,10 @@
   "tr": "izin, onay; temizleme",
   "ex": "They got clearance to land.",
   "sense": "n3"
+ },
+ "clearly": {
+  "tr": "açıkça, net bir şekilde",
+  "ex": "Please speak clearly."
  },
  "client": {
   "tr": "müşteri, danışan",
@@ -2328,6 +2350,10 @@
   "tr": "tüketici",
   "ex": "Consumers are spending less this year."
  },
+ "contact": {
+  "tr": "iletişim, temas",
+  "ex": "We lost contact after school."
+ },
  "contactless": {
   "tr": "temassız",
   "ex": "Contactless payment is fast.",
@@ -2508,6 +2534,12 @@
  "council": {
   "tr": "konsey, meclis",
   "ex": "The city council met today."
+ },
+ "count": {
+  "tr": "sayılmak, … olarak kabul edilmek",
+  "ex": "Does a tomato count as a fruit?",
+  "def": "(count as) to be considered as something",
+  "pos": "verb"
  },
  "countless": {
   "tr": "sayısız",
@@ -2908,6 +2940,10 @@
  "demand": {
   "tr": "talep, istek",
   "ex": "Workers repeated their demand for higher pay."
+ },
+ "democracy": {
+  "tr": "demokrasi",
+  "ex": "Democracy means rule by the people."
  },
  "demographic": {
   "tr": "demografik, nüfusla ilgili",
@@ -3744,6 +3780,10 @@
  "employee": {
   "tr": "çalışan, işçi",
   "ex": "The company has two hundred employees."
+ },
+ "employer": {
+  "tr": "işveren",
+  "ex": "My employer pays me every month."
  },
  "employment": {
   "tr": "istihdam, iş",
@@ -5138,6 +5178,10 @@
   "tr": "donanım",
   "ex": "The computer hardware needs to be replaced.",
   "sense": "n3"
+ },
+ "harm": {
+  "tr": "zarar",
+  "ex": "The storm did little harm."
  },
  "harsh": {
   "tr": "sert, katı",
@@ -6867,6 +6911,10 @@
   "ex": "Dark matter is invisible.",
   "sense": "n3"
  },
+ "mayor": {
+  "tr": "belediye başkanı",
+  "ex": "The mayor opened the new park."
+ },
  "meal": {
   "tr": "öğün, yemek",
   "ex": "We had a light meal before the flight."
@@ -7047,6 +7095,10 @@
  "middle": {
   "tr": "orta",
   "ex": "The Middle Ages lasted a thousand years."
+ },
+ "midnight": {
+  "tr": "gece yarısı",
+  "ex": "The party ended at midnight."
  },
  "migraine": {
   "tr": "migren",
@@ -7597,6 +7649,12 @@
   "tr": "meslek, iş",
   "ex": "Please write your name and occupation."
  },
+ "occupy": {
+  "tr": "(bir yer) kaplamak, işgal etmek; bulunmak",
+  "ex": "The museum occupies an old palace.",
+  "def": "to be in or fill a place or position",
+  "pos": "verb"
+ },
  "occur": {
   "tr": "meydana gelmek, olmak",
   "ex": "The accident occurred at night."
@@ -8146,6 +8204,12 @@
  "pharmacology": {
   "tr": "farmakoloji",
   "ex": "She studies pharmacology."
+ },
+ "pharmacy": {
+  "tr": "eczane",
+  "ex": "The pharmacy is open until 10 p.m.",
+  "def": "a shop where medicines are sold",
+  "pos": "noun"
  },
  "phase": {
   "tr": "aşama, evre",
@@ -8935,6 +8999,10 @@
   "ex": "He won the race.",
   "sense": "n2"
  },
+ "racial": {
+  "tr": "ırksal, ırka dayalı",
+  "ex": "Racial discrimination is illegal."
+ },
  "radar": {
   "tr": "radar",
   "ex": "The plane disappeared from radar."
@@ -9308,6 +9376,10 @@
   "tr": "dikkat çekici biçimde",
   "ex": "The two cities are remarkably similar."
  },
+ "remember": {
+  "tr": "hatırlamak",
+  "ex": "I can't remember his name."
+ },
  "remind": {
   "tr": "hatırlatmak",
   "ex": "Remind me to call her."
@@ -9379,6 +9451,10 @@
  "report": {
   "tr": "bildirmek; rapor",
   "ex": "They reported the crime."
+ },
+ "reporter": {
+  "tr": "muhabir",
+  "ex": "The reporter asked a difficult question."
  },
  "repository": {
   "tr": "depo, arşiv",
@@ -9896,6 +9972,10 @@
  "scholarly": {
   "tr": "akademik, bilimsel",
   "ex": "It is a scholarly book."
+ },
+ "scholarship": {
+  "tr": "burs",
+  "ex": "She won a scholarship to study abroad."
  },
  "school": {
   "tr": "okul",
@@ -11631,6 +11711,10 @@
   "tr": "geçiş",
   "ex": "The transition to clean energy is slow."
  },
+ "translate": {
+  "tr": "çevirmek, tercüme etmek",
+  "ex": "Can you translate this letter?"
+ },
  "translation": {
   "tr": "çeviri",
   "ex": "The translation is good."
@@ -12188,6 +12272,10 @@
   "tr": "virüs",
   "ex": "The virus spread quickly."
  },
+ "visa": {
+  "tr": "vize",
+  "ex": "You need a visa to visit the country."
+ },
  "visibility": {
   "tr": "görünürlük",
   "ex": "Fog reduced visibility."
@@ -12640,5 +12728,6 @@
  "zone": {
   "tr": "bölge",
   "ex": "It is a seismic zone."
- }
+ },
+ "starting": "start"
 }
