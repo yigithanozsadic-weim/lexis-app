@@ -382,19 +382,19 @@
           },
           {
             "key": "B",
-            "text": "infect"
+            "text": "assume"
           },
           {
             "key": "C",
-            "text": "distract"
+            "text": "confront"
           },
           {
             "key": "D",
-            "text": "assign"
+            "text": "heal"
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "adjust"
           }
         ],
         "correctIndex": 0,
@@ -414,15 +414,15 @@
         "options": [
           {
             "key": "A",
-            "text": "partial"
+            "text": "controversial"
           },
           {
             "key": "B",
-            "text": "fatal"
+            "text": "remarkable"
           },
           {
             "key": "C",
-            "text": "notorious"
+            "text": "complicated"
           },
           {
             "key": "D",
@@ -430,7 +430,7 @@
           },
           {
             "key": "E",
-            "text": "reluctant"
+            "text": "fatal"
           }
         ],
         "correctIndex": 3,
@@ -454,19 +454,19 @@
           },
           {
             "key": "B",
-            "text": "infect"
+            "text": "assert"
           },
           {
             "key": "C",
-            "text": "inherit"
-          },
-          {
-            "key": "D",
             "text": "assign"
           },
           {
+            "key": "D",
+            "text": "exploit"
+          },
+          {
             "key": "E",
-            "text": "classify"
+            "text": "adjust"
           }
         ],
         "correctIndex": 0,
@@ -487,7 +487,7 @@
         "options": [
           {
             "key": "A",
-            "text": "abolish"
+            "text": "combat"
           },
           {
             "key": "B",
@@ -495,15 +495,15 @@
           },
           {
             "key": "C",
-            "text": "infect"
+            "text": "heal"
           },
           {
             "key": "D",
-            "text": "classify"
+            "text": "confront"
           },
           {
             "key": "E",
-            "text": "inherit"
+            "text": "exploit"
           }
         ],
         "correctIndex": 1,
@@ -527,19 +527,19 @@
           },
           {
             "key": "B",
-            "text": "consensus"
+            "text": "conflict"
           },
           {
             "key": "C",
-            "text": "drought"
+            "text": "objection"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "evolution"
           },
           {
             "key": "E",
-            "text": "deficit"
+            "text": "affection"
           }
         ],
         "correctIndex": 0,
@@ -563,19 +563,19 @@
           },
           {
             "key": "B",
-            "text": "exclusively"
+            "text": "precisely"
           },
           {
             "key": "C",
-            "text": "approximately"
+            "text": "thoroughly"
           },
           {
             "key": "D",
-            "text": "predominantly"
+            "text": "approximately"
           },
           {
             "key": "E",
-            "text": "conversely"
+            "text": "remarkably"
           }
         ],
         "correctIndex": 0,
@@ -595,7 +595,7 @@
         "options": [
           {
             "key": "A",
-            "text": "droughts"
+            "text": "ancestors"
           },
           {
             "key": "B",
@@ -603,15 +603,15 @@
           },
           {
             "key": "C",
-            "text": "deficits"
+            "text": "illusions"
           },
           {
             "key": "D",
-            "text": "commodities"
+            "text": "aspirations"
           },
           {
             "key": "E",
-            "text": "illusions"
+            "text": "defects"
           }
         ],
         "correctIndex": 1,
@@ -635,11 +635,11 @@
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "intensive"
           },
           {
             "key": "C",
-            "text": "reluctant"
+            "text": "joint"
           },
           {
             "key": "D",
@@ -647,7 +647,7 @@
           },
           {
             "key": "E",
-            "text": "mutual"
+            "text": "elaborate"
           }
         ],
         "correctIndex": 3,
@@ -667,7 +667,7 @@
         "options": [
           {
             "key": "A",
-            "text": "infected"
+            "text": "confronted"
           },
           {
             "key": "B",
@@ -675,11 +675,11 @@
           },
           {
             "key": "C",
-            "text": "classified"
+            "text": "healed"
           },
           {
             "key": "D",
-            "text": "inherited"
+            "text": "adjusted"
           },
           {
             "key": "E",
@@ -704,7 +704,7 @@
         "options": [
           {
             "key": "A",
-            "text": "deficit"
+            "text": "convenience"
           },
           {
             "key": "B",
@@ -712,15 +712,15 @@
           },
           {
             "key": "C",
-            "text": "commodity"
+            "text": "objective"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "deforestation"
           },
           {
             "key": "E",
-            "text": "drought"
+            "text": "objection"
           }
         ],
         "correctIndex": 1,
@@ -740,11 +740,11 @@
         "options": [
           {
             "key": "A",
-            "text": "assign"
+            "text": "confront"
           },
           {
             "key": "B",
-            "text": "inherit"
+            "text": "exploit"
           },
           {
             "key": "C",
@@ -752,11 +752,11 @@
           },
           {
             "key": "D",
-            "text": "abolish"
+            "text": "condemn"
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "adjust"
           }
         ],
         "correctIndex": 2,
@@ -776,19 +776,19 @@
         "options": [
           {
             "key": "A",
-            "text": "figure out"
+            "text": "set up"
           },
           {
             "key": "B",
-            "text": "stem from"
+            "text": "take over"
           },
           {
             "key": "C",
-            "text": "break out"
+            "text": "put off"
           },
           {
             "key": "D",
-            "text": "pick up"
+            "text": "cope with"
           },
           {
             "key": "E",
@@ -817,19 +817,19 @@
           },
           {
             "key": "B",
-            "text": "abolished"
+            "text": "clarified"
           },
           {
             "key": "C",
-            "text": "classified"
+            "text": "adjusted"
           },
           {
             "key": "D",
-            "text": "inherited"
+            "text": "exploited"
           },
           {
             "key": "E",
-            "text": "cultivated"
+            "text": "healed"
           }
         ],
         "correctIndex": 0,
@@ -849,11 +849,11 @@
         "options": [
           {
             "key": "A",
-            "text": "partial"
+            "text": "convincing"
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "prone"
           },
           {
             "key": "C",
@@ -861,7 +861,7 @@
           },
           {
             "key": "D",
-            "text": "reluctant"
+            "text": "partial"
           },
           {
             "key": "E",
@@ -885,7 +885,7 @@
         "options": [
           {
             "key": "A",
-            "text": "abolish"
+            "text": "infect"
           },
           {
             "key": "B",
@@ -893,15 +893,15 @@
           },
           {
             "key": "C",
-            "text": "infect"
+            "text": "exploit"
           },
           {
             "key": "D",
-            "text": "inherit"
+            "text": "confront"
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "heal"
           }
         ],
         "correctIndex": 1,
@@ -922,19 +922,19 @@
         "options": [
           {
             "key": "A",
-            "text": "deficits"
+            "text": "patterns"
           },
           {
             "key": "B",
-            "text": "commodities"
-          },
-          {
-            "key": "C",
             "text": "droughts"
           },
           {
+            "key": "C",
+            "text": "remedies"
+          },
+          {
             "key": "D",
-            "text": "ancestors"
+            "text": "conflicts"
           },
           {
             "key": "E",
@@ -958,15 +958,15 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "joint"
           },
           {
             "key": "B",
-            "text": "mutual"
+            "text": "mature"
           },
           {
             "key": "C",
-            "text": "notorious"
+            "text": "chronic"
           },
           {
             "key": "D",
@@ -974,7 +974,7 @@
           },
           {
             "key": "E",
-            "text": "fragile"
+            "text": "prone"
           }
         ],
         "correctIndex": 3,
@@ -994,19 +994,19 @@
         "options": [
           {
             "key": "A",
-            "text": "inherited"
+            "text": "adjusted"
           },
           {
             "key": "B",
-            "text": "assigned"
+            "text": "exploited"
           },
           {
             "key": "C",
-            "text": "classified"
+            "text": "confronted"
           },
           {
             "key": "D",
-            "text": "abolished"
+            "text": "disrupted"
           },
           {
             "key": "E",
@@ -1030,11 +1030,11 @@
         "options": [
           {
             "key": "A",
-            "text": "picked up"
+            "text": "pointed out"
           },
           {
             "key": "B",
-            "text": "stemmed from"
+            "text": "called for"
           },
           {
             "key": "C",
@@ -1042,11 +1042,11 @@
           },
           {
             "key": "D",
-            "text": "figured out"
+            "text": "contributed to"
           },
           {
             "key": "E",
-            "text": "broke out"
+            "text": "brought about"
           }
         ],
         "correctIndex": 2,
@@ -1066,15 +1066,15 @@
         "options": [
           {
             "key": "A",
-            "text": "predominantly"
+            "text": "approximately"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "remarkably"
           },
           {
             "key": "C",
-            "text": "approximately"
+            "text": "accurately"
           },
           {
             "key": "D",
@@ -1082,7 +1082,7 @@
           },
           {
             "key": "E",
-            "text": "exclusively"
+            "text": "gradually"
           }
         ],
         "correctIndex": 3,
@@ -1102,11 +1102,11 @@
         "options": [
           {
             "key": "A",
-            "text": "classify"
+            "text": "adjust"
           },
           {
             "key": "B",
-            "text": "inherit"
+            "text": "confront"
           },
           {
             "key": "C",
@@ -1114,11 +1114,11 @@
           },
           {
             "key": "D",
-            "text": "infect"
+            "text": "assign"
           },
           {
             "key": "E",
-            "text": "assign"
+            "text": "heal"
           }
         ],
         "correctIndex": 2,
@@ -1138,11 +1138,11 @@
         "options": [
           {
             "key": "A",
-            "text": "consensus"
+            "text": "proportion"
           },
           {
             "key": "B",
-            "text": "ancestor"
+            "text": "assumption"
           },
           {
             "key": "C",
@@ -1150,11 +1150,11 @@
           },
           {
             "key": "D",
-            "text": "drought"
+            "text": "catastrophe"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "objection"
           }
         ],
         "correctIndex": 2,
@@ -1175,7 +1175,7 @@
         "options": [
           {
             "key": "A",
-            "text": "fragile"
+            "text": "compelling"
           },
           {
             "key": "B",
@@ -1183,15 +1183,15 @@
           },
           {
             "key": "C",
-            "text": "fatal"
+            "text": "prone"
           },
           {
             "key": "D",
-            "text": "distinct"
+            "text": "fatal"
           },
           {
             "key": "E",
-            "text": "notorious"
+            "text": "chronic"
           }
         ],
         "correctIndex": 1,
@@ -1211,15 +1211,15 @@
         "options": [
           {
             "key": "A",
-            "text": "inherit"
+            "text": "exploit"
           },
           {
             "key": "B",
-            "text": "infect"
+            "text": "expand"
           },
           {
             "key": "C",
-            "text": "assign"
+            "text": "adjust"
           },
           {
             "key": "D",
@@ -1227,7 +1227,7 @@
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "heal"
           }
         ],
         "correctIndex": 3,
@@ -1247,11 +1247,11 @@
         "options": [
           {
             "key": "A",
-            "text": "classifies"
+            "text": "heals"
           },
           {
             "key": "B",
-            "text": "abolishes"
+            "text": "distracts"
           },
           {
             "key": "C",
@@ -1259,11 +1259,11 @@
           },
           {
             "key": "D",
-            "text": "infects"
+            "text": "confronts"
           },
           {
             "key": "E",
-            "text": "inherits"
+            "text": "exploits"
           }
         ],
         "correctIndex": 2,
@@ -1285,11 +1285,11 @@
         "options": [
           {
             "key": "A",
-            "text": "classified"
+            "text": "adjusted"
           },
           {
             "key": "B",
-            "text": "infected"
+            "text": "enforced"
           },
           {
             "key": "C",
@@ -1297,11 +1297,11 @@
           },
           {
             "key": "D",
-            "text": "inherited"
+            "text": "exploited"
           },
           {
             "key": "E",
-            "text": "cultivated"
+            "text": "healed"
           }
         ],
         "correctIndex": 2,
@@ -1321,11 +1321,11 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "joint"
           },
           {
             "key": "B",
-            "text": "mutual"
+            "text": "accessible"
           },
           {
             "key": "C",
@@ -1333,11 +1333,11 @@
           },
           {
             "key": "D",
-            "text": "fragile"
+            "text": "intense"
           },
           {
             "key": "E",
-            "text": "arbitrary"
+            "text": "prone"
           }
         ],
         "correctIndex": 2,
@@ -1357,19 +1357,19 @@
         "options": [
           {
             "key": "A",
-            "text": "break out"
+            "text": "put off"
           },
           {
             "key": "B",
-            "text": "stem from"
+            "text": "take over"
           },
           {
             "key": "C",
-            "text": "figure out"
+            "text": "set up"
           },
           {
             "key": "D",
-            "text": "pick up"
+            "text": "cope with"
           },
           {
             "key": "E",
@@ -1393,11 +1393,11 @@
         "options": [
           {
             "key": "A",
-            "text": "ancestors"
+            "text": "objectives"
           },
           {
             "key": "B",
-            "text": "deficits"
+            "text": "ancestors"
           },
           {
             "key": "C",
@@ -1405,11 +1405,11 @@
           },
           {
             "key": "D",
-            "text": "droughts"
+            "text": "illusions"
           },
           {
             "key": "E",
-            "text": "commodities"
+            "text": "aspirations"
           }
         ],
         "correctIndex": 2,
@@ -1573,7 +1573,7 @@
         "options": [
           {
             "key": "A",
-            "text": "inherit"
+            "text": "heal"
           },
           {
             "key": "B",
@@ -1581,15 +1581,15 @@
           },
           {
             "key": "C",
-            "text": "classify"
+            "text": "exploit"
           },
           {
             "key": "D",
-            "text": "abolish"
+            "text": "promote"
           },
           {
             "key": "E",
-            "text": "infect"
+            "text": "confront"
           }
         ],
         "correctIndex": 1,
@@ -1609,15 +1609,15 @@
         "options": [
           {
             "key": "A",
-            "text": "infect"
-          },
-          {
-            "key": "B",
             "text": "cultivate"
           },
           {
+            "key": "B",
+            "text": "heal"
+          },
+          {
             "key": "C",
-            "text": "inherit"
+            "text": "adjust"
           },
           {
             "key": "D",
@@ -1625,7 +1625,7 @@
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "exploit"
           }
         ],
         "correctIndex": 3,
@@ -1649,19 +1649,19 @@
           },
           {
             "key": "B",
-            "text": "deficit"
+            "text": "affection"
           },
           {
             "key": "C",
-            "text": "drought"
+            "text": "objection"
           },
           {
             "key": "D",
-            "text": "consensus"
+            "text": "convenience"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "evolution"
           }
         ],
         "correctIndex": 0,
@@ -1681,15 +1681,15 @@
         "options": [
           {
             "key": "A",
-            "text": "fatal"
+            "text": "prone"
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "complicated"
           },
           {
             "key": "C",
-            "text": "partial"
+            "text": "fatal"
           },
           {
             "key": "D",
@@ -1697,7 +1697,7 @@
           },
           {
             "key": "E",
-            "text": "notorious"
+            "text": "partial"
           }
         ],
         "correctIndex": 3,
@@ -1721,7 +1721,7 @@
           },
           {
             "key": "B",
-            "text": "predominantly"
+            "text": "precisely"
           },
           {
             "key": "C",
@@ -1733,7 +1733,7 @@
           },
           {
             "key": "E",
-            "text": "conversely"
+            "text": "remarkably"
           }
         ],
         "correctIndex": 2,
@@ -1753,7 +1753,7 @@
         "options": [
           {
             "key": "A",
-            "text": "drought"
+            "text": "deforestation"
           },
           {
             "key": "B",
@@ -1761,15 +1761,15 @@
           },
           {
             "key": "C",
-            "text": "illusion"
+            "text": "proportion"
           },
           {
             "key": "D",
-            "text": "commodity"
+            "text": "defect"
           },
           {
             "key": "E",
-            "text": "deficit"
+            "text": "means"
           }
         ],
         "correctIndex": 1,
@@ -1825,7 +1825,7 @@
         "options": [
           {
             "key": "A",
-            "text": "classify"
+            "text": "heal"
           },
           {
             "key": "B",
@@ -1833,15 +1833,15 @@
           },
           {
             "key": "C",
-            "text": "abolish"
+            "text": "capture"
           },
           {
             "key": "D",
-            "text": "assign"
+            "text": "adjust"
           },
           {
             "key": "E",
-            "text": "inherit"
+            "text": "confront"
           }
         ],
         "correctIndex": 1,
@@ -1933,7 +1933,7 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "joint"
           },
           {
             "key": "B",
@@ -1941,7 +1941,7 @@
           },
           {
             "key": "C",
-            "text": "mutual"
+            "text": "elaborate"
           },
           {
             "key": "D",
@@ -1949,7 +1949,7 @@
           },
           {
             "key": "E",
-            "text": "fragile"
+            "text": "intensive"
           }
         ],
         "correctIndex": 3,
@@ -1969,7 +1969,7 @@
         "options": [
           {
             "key": "A",
-            "text": "predominantly"
+            "text": "exclusively"
           },
           {
             "key": "B",
@@ -1977,15 +1977,15 @@
           },
           {
             "key": "C",
-            "text": "conversely"
+            "text": "remarkably"
           },
           {
             "key": "D",
-            "text": "exclusively"
+            "text": "thoroughly"
           },
           {
             "key": "E",
-            "text": "approximately"
+            "text": "precisely"
           }
         ],
         "correctIndex": 1,
@@ -2041,15 +2041,15 @@
         "options": [
           {
             "key": "A",
-            "text": "stemmed from"
+            "text": "called for"
           },
           {
             "key": "B",
-            "text": "broke out"
+            "text": "brought about"
           },
           {
             "key": "C",
-            "text": "figured out"
+            "text": "contributed to"
           },
           {
             "key": "D",
@@ -2057,7 +2057,7 @@
           },
           {
             "key": "E",
-            "text": "picked up"
+            "text": "pointed out"
           }
         ],
         "correctIndex": 3,
@@ -2149,7 +2149,7 @@
         "options": [
           {
             "key": "A",
-            "text": "assign"
+            "text": "confront"
           },
           {
             "key": "B",
@@ -2157,15 +2157,15 @@
           },
           {
             "key": "C",
-            "text": "classify"
+            "text": "adjust"
           },
           {
             "key": "D",
-            "text": "inherit"
+            "text": "exploit"
           },
           {
             "key": "E",
-            "text": "abolish"
+            "text": "indicate"
           }
         ],
         "correctIndex": 1,
@@ -2187,15 +2187,15 @@
         "options": [
           {
             "key": "A",
-            "text": "classify"
+            "text": "exploit"
           },
           {
             "key": "B",
-            "text": "inherit"
+            "text": "heal"
           },
           {
             "key": "C",
-            "text": "infect"
+            "text": "demand"
           },
           {
             "key": "D",
@@ -2203,7 +2203,7 @@
           },
           {
             "key": "E",
-            "text": "cultivate"
+            "text": "adjust"
           }
         ],
         "correctIndex": 3,
@@ -2223,15 +2223,15 @@
         "options": [
           {
             "key": "A",
-            "text": "infected"
+            "text": "confronted"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "exploited"
           },
           {
             "key": "C",
-            "text": "classified"
+            "text": "healed"
           },
           {
             "key": "D",
@@ -2239,7 +2239,7 @@
           },
           {
             "key": "E",
-            "text": "abolished"
+            "text": "absorbed"
           }
         ],
         "correctIndex": 3,
@@ -2259,7 +2259,7 @@
         "options": [
           {
             "key": "A",
-            "text": "drought"
+            "text": "objection"
           },
           {
             "key": "B",
@@ -2267,15 +2267,15 @@
           },
           {
             "key": "C",
-            "text": "consensus"
+            "text": "drought"
           },
           {
             "key": "D",
-            "text": "deficit"
+            "text": "pattern"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "remedy"
           }
         ],
         "correctIndex": 1,
@@ -2299,19 +2299,19 @@
           },
           {
             "key": "B",
-            "text": "droughts"
-          },
-          {
-            "key": "C",
             "text": "ancestors"
           },
           {
+            "key": "C",
+            "text": "aspirations"
+          },
+          {
             "key": "D",
-            "text": "deficits"
+            "text": "conflicts"
           },
           {
             "key": "E",
-            "text": "commodities"
+            "text": "illusions"
           }
         ],
         "correctIndex": 0,
@@ -2331,7 +2331,7 @@
         "options": [
           {
             "key": "A",
-            "text": "mutual"
+            "text": "distinct"
           },
           {
             "key": "B",
@@ -2339,15 +2339,15 @@
           },
           {
             "key": "C",
-            "text": "reluctant"
+            "text": "joint"
           },
           {
             "key": "D",
-            "text": "fragile"
+            "text": "mature"
           },
           {
             "key": "E",
-            "text": "arbitrary"
+            "text": "accessible"
           }
         ],
         "correctIndex": 1,
@@ -2367,19 +2367,19 @@
         "options": [
           {
             "key": "A",
-            "text": "exclusively"
+            "text": "accurately"
           },
           {
             "key": "B",
-            "text": "predominantly"
+            "text": "gradually"
           },
           {
             "key": "C",
-            "text": "approximately"
+            "text": "rapidly"
           },
           {
             "key": "D",
-            "text": "conversely"
+            "text": "remarkably"
           },
           {
             "key": "E",
@@ -2407,19 +2407,19 @@
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "prone"
           },
           {
             "key": "C",
-            "text": "fatal"
+            "text": "remarkable"
           },
           {
             "key": "D",
-            "text": "partial"
+            "text": "chronic"
           },
           {
             "key": "E",
-            "text": "notorious"
+            "text": "compelling"
           }
         ],
         "correctIndex": 0,
@@ -2435,23 +2435,23 @@
         "targetWordId": "yds-u022-w10",
         "targetWord": "turn down",
         "type": "exam_mini",
-        "question": "Although the offer was very generous, he ---- it because he did not want to move abroad.",
+        "question": "Although the offer was very generous, he ---- the job because he did not want to move abroad.",
         "options": [
           {
             "key": "A",
-            "text": "stemmed from"
+            "text": "took over"
           },
           {
             "key": "B",
-            "text": "figured out"
+            "text": "set up"
           },
           {
             "key": "C",
-            "text": "picked up"
+            "text": "coped with"
           },
           {
             "key": "D",
-            "text": "broke out"
+            "text": "put off"
           },
           {
             "key": "E",
@@ -2475,11 +2475,11 @@
         "options": [
           {
             "key": "A",
-            "text": "classified"
+            "text": "exploited"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "confronted"
           },
           {
             "key": "C",
@@ -2487,11 +2487,11 @@
           },
           {
             "key": "D",
-            "text": "assigned"
+            "text": "adjusted"
           },
           {
             "key": "E",
-            "text": "abolished"
+            "text": "occurred"
           }
         ],
         "correctIndex": 2,
@@ -2511,11 +2511,11 @@
         "options": [
           {
             "key": "A",
-            "text": "infect"
+            "text": "halt"
           },
           {
             "key": "B",
-            "text": "assign"
+            "text": "confront"
           },
           {
             "key": "C",
@@ -2523,11 +2523,11 @@
           },
           {
             "key": "D",
-            "text": "inherit"
+            "text": "heal"
           },
           {
             "key": "E",
-            "text": "classify"
+            "text": "adjust"
           }
         ],
         "correctIndex": 2,

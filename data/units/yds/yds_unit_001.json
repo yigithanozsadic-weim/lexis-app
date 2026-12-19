@@ -380,11 +380,11 @@
         "targetWord": "prevalence",
         "stem": "Linguistic corpora reveal the growing ---- of English loanwords in contemporary scientific publications worldwide.",
         "options": {
-          "A": "confinement",
-          "B": "omission",
+          "A": "discrepancy",
+          "B": "confinement",
           "C": "prevalence",
-          "D": "withdrawal",
-          "E": "fragility"
+          "D": "omission",
+          "E": "withdrawal"
         },
         "answer": "C",
         "explanation": "Bilimsel yayınlarda İngilizce alıntı kelimelerin artan 'yaygınlığı' (prevalence) vurgulanmaktadır."
@@ -397,11 +397,11 @@
         "targetWord": "discrepancy",
         "stem": "A glaring ---- between statutory wage laws and actual factory payrolls prompted an immediate labor inspection.",
         "options": {
-          "A": "consensus",
-          "B": "resemblance",
-          "C": "equilibrium",
+          "A": "prevalence",
+          "B": "consensus",
+          "C": "resemblance",
           "D": "discrepancy",
-          "E": "attachment"
+          "E": "equilibrium"
         },
         "answer": "D",
         "explanation": "Yasal ücret kanunları ile fiili fabrika bordroları arasındaki 'çelişki / fark' için discrepancy kullanılır."
@@ -414,11 +414,11 @@
         "targetWord": "substantiate",
         "stem": "The defense attorney argued that the prosecution had failed to ---- the allegation with any forensic evidence.",
         "options": {
-          "A": "alleviate",
-          "B": "divert",
-          "C": "imitate",
+          "A": "mitigate",
+          "B": "deteriorate",
+          "C": "alleviate",
           "D": "substantiate",
-          "E": "dismiss"
+          "E": "divert"
         },
         "answer": "D",
         "explanation": "Adli kanıtla bir iddiayı 'temellendirmek / kanıtlamak' anlamında substantiate kullanılır."
@@ -431,11 +431,11 @@
         "targetWord": "mitigate",
         "stem": "Targeted subsidies for low-income households were enacted to ---- the short-term shock of rising energy tariffs.",
         "options": {
-          "A": "impose",
-          "B": "escalate",
+          "A": "deteriorate",
+          "B": "substantiate",
           "C": "mitigate",
-          "D": "inflict",
-          "E": "compel"
+          "D": "impose",
+          "E": "escalate"
         },
         "answer": "C",
         "explanation": "Enerji tarifelerindeki artışın şokunu 'yumuşatmak / hafifletmek' anlamında mitigate doğru seçimdir."
@@ -448,11 +448,11 @@
         "targetWord": "deteriorate",
         "stem": "Trade negotiations were suspended after regional security conditions began to ---- along the northern corridor.",
         "options": {
-          "A": "mediate",
-          "B": "enhance",
-          "C": "assemble",
+          "A": "substantiate",
+          "B": "mitigate",
+          "C": "mediate",
           "D": "deteriorate",
-          "E": "fortify"
+          "E": "enhance"
         },
         "answer": "D",
         "explanation": "Bölgesel güvenlik koşullarının 'kötüleşmeye' (deteriorate) başlamasıyla ticaret görüşmeleri askıya alınmıştır."
@@ -465,11 +465,11 @@
         "targetWord": "detrimental",
         "stem": "Policy analysts warn that abrupt cuts to early childhood literacy funding could have ---- consequences for long-term educational equity.",
         "options": {
-          "A": "benign",
-          "B": "rewarding",
+          "A": "ambiguous",
+          "B": "benign",
           "C": "detrimental",
-          "D": "amiable",
-          "E": "feasible"
+          "D": "rewarding",
+          "E": "amiable"
         },
         "answer": "C",
         "explanation": "Erken çocukluk fonlarının ani kesilmesinin eğitim eşitliği üzerinde 'zararlı / olumsuz' (detrimental) sonuçları olur."
@@ -482,10 +482,10 @@
         "targetWord": "mitigate",
         "stem": "Urban planners increasingly incorporate permeable pavements and green roofs to ---- the severity of flash floods during heavy rainfall.",
         "options": {
-          "A": "provoke",
-          "B": "instigate",
-          "C": "accelerate",
-          "D": "aggravate",
+          "A": "deteriorate",
+          "B": "substantiate",
+          "C": "provoke",
+          "D": "instigate",
           "E": "mitigate"
         },
         "answer": "E",
@@ -499,10 +499,10 @@
         "targetWord": "substantially",
         "stem": "Advances in battery chemistry have lowered the manufacturing cost of electric vehicles ---- over the last ten years.",
         "options": {
-          "A": "reluctantly",
-          "B": "vaguely",
-          "C": "marginally",
-          "D": "narrowly",
+          "A": "inevitably",
+          "B": "reluctantly",
+          "C": "vaguely",
+          "D": "marginally",
           "E": "substantially"
         },
         "answer": "E",
@@ -516,11 +516,11 @@
         "targetWord": "inevitably",
         "stem": "Removing trade barriers across a continent ---- exposes domestic industries to heightened competition from abroad.",
         "options": {
-          "A": "accidentally",
+          "A": "reluctantly",
           "B": "inevitably",
-          "C": "negligibly",
-          "D": "mildly",
-          "E": "secretly"
+          "C": "accidentally",
+          "D": "negligibly",
+          "E": "mildly"
         },
         "answer": "B",
         "explanation": "Ticaret engellerinin kaldırılması yerli sanayiyi 'kaçınılmaz olarak' (inevitably) dış rekabete açar."
@@ -533,10 +533,10 @@
         "targetWord": "ambiguous",
         "stem": "The central bank's statement on future interest rate hikes was intentionally ----, leaving financial markets uncertain about the timeline.",
         "options": {
-          "A": "decisive",
-          "B": "precise",
-          "C": "tangible",
-          "D": "rigid",
+          "A": "detrimental",
+          "B": "decisive",
+          "C": "precise",
+          "D": "tangible",
           "E": "ambiguous"
         },
         "answer": "E",
@@ -550,11 +550,11 @@
         "targetWord": "discrepancy",
         "stem": "Climate modelers spent months investigating the ---- between satellite temperature measurements and surface weather station readings.",
         "options": {
-          "A": "solidarity",
+          "A": "prevalence",
           "B": "discrepancy",
-          "C": "hospitality",
-          "D": "fertility",
-          "E": "obedience"
+          "C": "solidarity",
+          "D": "hospitality",
+          "E": "fertility"
         },
         "answer": "B",
         "explanation": "Uydu ölçümleri ile yer istasyonu verileri arasındaki 'tutarsızlık / uyuşmazlık' discrepancy ile ifade edilir."
@@ -585,10 +585,10 @@
         "stem": "Neurologists observed that patients' motor coordination tended to ---- whenever the prescribed medication schedule was interrupted.",
         "options": {
           "A": "deteriorate",
-          "B": "prevail",
-          "C": "coincide",
-          "D": "emerge",
-          "E": "reconcile"
+          "B": "substantiate",
+          "C": "mitigate",
+          "D": "prevail",
+          "E": "coincide"
         },
         "answer": "A",
         "explanation": "İlaç düzeni aksadığında motor koordinasyonun 'kötüleşme' (deteriorate) eğilimi gösterdiği ifade edilmektedir."
@@ -601,11 +601,11 @@
         "targetWord": "prevalence",
         "stem": "Educational psychologists have documented a marked rise in the ---- of sleep deprivation among high school adolescents.",
         "options": {
-          "A": "scarcity",
+          "A": "discrepancy",
           "B": "prevalence",
-          "C": "departure",
-          "D": "abolition",
-          "E": "recession"
+          "C": "scarcity",
+          "D": "departure",
+          "E": "abolition"
         },
         "answer": "B",
         "explanation": "Uyku yoksunluğunun ergenler arasındaki 'yaygınlığında / görülme sıklığında' (prevalence) belirgin bir artış kaydedilmiştir."
@@ -618,10 +618,10 @@
         "targetWord": "substantiate",
         "stem": "In peer-reviewed journals, authors are required to provide raw datasets so that independent reviewers can ---- their statistical claims.",
         "options": {
-          "A": "conceal",
-          "B": "relinquish",
-          "C": "postpone",
-          "D": "fabricate",
+          "A": "mitigate",
+          "B": "deteriorate",
+          "C": "conceal",
+          "D": "relinquish",
           "E": "substantiate"
         },
         "answer": "E",
@@ -635,11 +635,11 @@
         "targetWord": "deteriorate",
         "stem": "If archival manuscripts are stored in humid basements without climate control, the paper fibers will ---- within a few decades.",
         "options": {
-          "A": "flourish",
-          "B": "cultivate",
-          "C": "prosper",
+          "A": "substantiate",
+          "B": "mitigate",
+          "C": "flourish",
           "D": "deteriorate",
-          "E": "stabilize"
+          "E": "cultivate"
         },
         "answer": "D",
         "explanation": "Nemli bodrumlarda tutulan el yazmalarının kağıt lifleri zamanla 'bozulur / kötüleşir' (deteriorate)."
@@ -652,10 +652,10 @@
         "targetWord": "discrepancy",
         "stem": "The replication study uncovered a substantial ---- between the self-reported survey answers and participants' observed online behavior.",
         "options": {
-          "A": "endurance",
-          "B": "admiration",
-          "C": "affinity",
-          "D": "permanence",
+          "A": "prevalence",
+          "B": "endurance",
+          "C": "admiration",
+          "D": "affinity",
           "E": "discrepancy"
         },
         "answer": "E",
@@ -670,10 +670,10 @@
         "stem": "Excessive reliance on chemical fertilizers can prove ---- to soil microbial diversity over consecutive harvest seasons.",
         "options": {
           "A": "detrimental",
-          "B": "conducive",
-          "C": "complimentary",
-          "D": "lucrative",
-          "E": "hospitable"
+          "B": "ambiguous",
+          "C": "conducive",
+          "D": "complimentary",
+          "E": "lucrative"
         },
         "answer": "A",
         "explanation": "Kimyasal gübrelere aşırı bağımlılık toprak biyoçeşitliliği açısından 'zararlı' (detrimental) olabilir. 'Detrimental to' kalıbı YDS'de çok sık gelir."
@@ -686,11 +686,11 @@
         "targetWord": "substantiate",
         "stem": "Archaeological excavations at the Bronze Age harbor finally yielded ceramic inscriptions that ---- earlier textual accounts of long-distance trade.",
         "options": {
-          "A": "undermine",
+          "A": "deteriorate",
           "B": "substantiate",
-          "C": "contradict",
-          "D": "neglect",
-          "E": "suspend"
+          "C": "mitigate",
+          "D": "undermine",
+          "E": "contradict"
         },
         "answer": "B",
         "explanation": "Kazılarda bulunan yazıtlar önceki yazılı kayıtları 'kanıtlamış / doğrulamıştır' (substantiate)."
@@ -703,11 +703,11 @@
         "targetWord": "ambiguous",
         "stem": "Survey designers avoid ---- phrasing in questionnaires because respondents may interpret the same item in contradictory ways.",
         "options": {
-          "A": "transparent",
+          "A": "detrimental",
           "B": "ambiguous",
-          "C": "explicit",
-          "D": "unanimous",
-          "E": "meticulous"
+          "C": "transparent",
+          "D": "explicit",
+          "E": "unanimous"
         },
         "answer": "B",
         "explanation": "Anketlerde katılımcıların farklı yorumlamasını önlemek için 'muğlak / belirsiz' (ambiguous) ifadelerden kaçınılır."
@@ -737,11 +737,11 @@
         "targetWord": "substantially",
         "stem": "Students who practiced spaced retrieval outperformed the control group ---- on delayed retention tests administered six weeks later.",
         "options": {
-          "A": "timidly",
+          "A": "inevitably",
           "B": "substantially",
-          "C": "loosely",
-          "D": "scarcely",
-          "E": "passively"
+          "C": "timidly",
+          "D": "loosely",
+          "E": "scarcely"
         },
         "answer": "B",
         "explanation": "Aralıklı hatırlama çalışan öğrencilerin kontrol grubundan 'önemli ölçüde' (substantially) daha iyi performans gösterdiği vurgulanmaktadır."
@@ -754,11 +754,11 @@
         "targetWord": "prevalence",
         "stem": "Public health campaigns emphasizing salt reduction aim to curb the ---- of hypertension in aging urban populations.",
         "options": {
-          "A": "proximity",
-          "B": "hesitation",
+          "A": "discrepancy",
+          "B": "proximity",
           "C": "prevalence",
-          "D": "exemption",
-          "E": "conformity"
+          "D": "hesitation",
+          "E": "exemption"
         },
         "answer": "C",
         "explanation": "Hipertansiyonun 'yaygınlığını' (prevalence) dizginlemek anlamında doğru isimdir."
@@ -772,10 +772,10 @@
         "stem": "When aquifers are pumped faster than rainfall can replenish them, regional water tables ---- drop to unsustainable depths.",
         "options": {
           "A": "inevitably",
-          "B": "tentatively",
-          "C": "arbitrarily",
-          "D": "occasionally",
-          "E": "optionally"
+          "B": "reluctantly",
+          "C": "tentatively",
+          "D": "arbitrarily",
+          "E": "occasionally"
         },
         "answer": "A",
         "explanation": "Yeraltı suları yenilenme hızından daha hızlı çekildiğinde su seviyesinin düşmesi 'kaçınılmaz olarak' (inevitably) gerçekleşir."
@@ -788,11 +788,11 @@
         "targetWord": "mitigate",
         "stem": "Diversifying agricultural crops helps smallholder farmers ---- the financial losses caused by unpredictable drought cycles.",
         "options": {
-          "A": "amplify",
-          "B": "exaggerate",
+          "A": "deteriorate",
+          "B": "substantiate",
           "C": "mitigate",
-          "D": "trigger",
-          "E": "compile"
+          "D": "amplify",
+          "E": "exaggerate"
         },
         "answer": "C",
         "explanation": "Ürün çeşitlendirmesi, kuraklığın yol açtığı mali kayıpları 'azaltmaya / hafifletmeye' (mitigate) yardımcı olur."
@@ -841,11 +841,11 @@
         "targetWord": "inevitably",
         "stem": "Any major technological transition ---- displaces certain legacy occupations even as it creates demand for new skill sets.",
         "options": {
-          "A": "improbably",
-          "B": "trivially",
+          "A": "vaguely",
+          "B": "improbably",
           "C": "inevitably",
-          "D": "reluctantly",
-          "E": "vaguely"
+          "D": "trivially",
+          "E": "reluctantly"
         },
         "answer": "C",
         "explanation": "Büyük teknolojik dönüşümlerin eski meslekleri 'kaçınılmaz olarak' (inevitably) dönüştürdüğü anlatılır."
@@ -875,11 +875,11 @@
         "targetWord": "substantially",
         "stem": "Although the two historical empires shared similar tax structures, their provincial governance models differed ---- in practice.",
         "options": {
-          "A": "scarcely",
-          "B": "narrowly",
+          "A": "inevitably",
+          "B": "scarcely",
           "C": "substantially",
-          "D": "slightly",
-          "E": "superficially"
+          "D": "narrowly",
+          "E": "slightly"
         },
         "answer": "C",
         "explanation": "'Although' zıtlığıyla benzerliklere rağmen pratikte 'önemli ölçüde' (substantially) farklılaştıkları belirtilmektedir."
@@ -909,11 +909,11 @@
         "targetWord": "discrepancy",
         "stem": "Educational researchers sought to determine why such a persistent ---- exists between urban and rural secondary school graduation rates.",
         "options": {
-          "A": "loyalty",
+          "A": "prevalence",
           "B": "discrepancy",
-          "C": "maturity",
-          "D": "gratitude",
-          "E": "harmony"
+          "C": "loyalty",
+          "D": "maturity",
+          "E": "gratitude"
         },
         "answer": "B",
         "explanation": "Kentsel ve kırsal mezuniyet oranları arasındaki kalıcı 'farklılık / tutarsızlık' için discrepancy uygundur."
@@ -994,10 +994,10 @@
         "targetWord": "mitigate",
         "stem": "Ergonomic workstation redesigns and mandatory micro-breaks can significantly ---- the incidence of repetitive strain injuries among office staff.",
         "options": {
-          "A": "aggravate",
-          "B": "sustain",
-          "C": "provoke",
-          "D": "induce",
+          "A": "deteriorate",
+          "B": "substantiate",
+          "C": "aggravate",
+          "D": "sustain",
           "E": "mitigate"
         },
         "answer": "E",
@@ -1011,11 +1011,11 @@
         "targetWord": "ambiguous",
         "stem": "Legal scholars criticized the draft statute for relying on ---- definitions that could invite arbitrary enforcement.",
         "options": {
-          "A": "lucid",
+          "A": "detrimental",
           "B": "ambiguous",
-          "C": "unmistakable",
-          "D": "rigorous",
-          "E": "concrete"
+          "C": "lucid",
+          "D": "unmistakable",
+          "E": "rigorous"
         },
         "answer": "B",
         "explanation": "Keyfi uygulamalara yol açabilecek 'muğlak / net olmayan' (ambiguous) tanımlar eleştirilmektedir."
@@ -1045,10 +1045,10 @@
         "targetWord": "detrimental",
         "stem": "Marine biologists confirmed that rising ocean acidity is profoundly ---- to calcifying organisms such as corals and shellfish.",
         "options": {
-          "A": "indifferent",
-          "B": "hospitable",
-          "C": "advantageous",
-          "D": "redundant",
+          "A": "ambiguous",
+          "B": "indifferent",
+          "C": "hospitable",
+          "D": "advantageous",
           "E": "detrimental"
         },
         "answer": "E",
@@ -1080,10 +1080,10 @@
         "stem": "Chronic underinvestment in preventative maintenance ---- leads to far higher emergency repair expenditures in the long run.",
         "options": {
           "A": "inevitably",
-          "B": "optionally",
-          "C": "incidentally",
-          "D": "barely",
-          "E": "cautiously"
+          "B": "substantially",
+          "C": "optionally",
+          "D": "incidentally",
+          "E": "barely"
         },
         "answer": "A",
         "explanation": "Önleyici bakıma yetersiz yatırım uzun vadede 'kaçınılmaz olarak' (inevitably) daha yüksek onarım giderine yol açar."
@@ -1096,11 +1096,11 @@
         "targetWord": "substantiate",
         "stem": "Before granting regulatory approval, the agency demanded multi-center lab reports to ---- the manufacturer's durability figures.",
         "options": {
-          "A": "undermine",
-          "B": "abandon",
+          "A": "deteriorate",
+          "B": "mitigate",
           "C": "substantiate",
-          "D": "suppress",
-          "E": "impede"
+          "D": "undermine",
+          "E": "abandon"
         },
         "answer": "C",
         "explanation": "Üreticinin dayanıklılık verilerini 'doğrulamak / kanıtlamak' için substantiate kullanılır."
@@ -1130,11 +1130,11 @@
         "targetWord": "prevalence",
         "stem": "Improved sanitation and mass vaccination programs dramatically lowered the ---- of waterborne infections in rural provinces.",
         "options": {
-          "A": "aspiration",
-          "B": "discretion",
+          "A": "discrepancy",
+          "B": "aspiration",
           "C": "prevalence",
-          "D": "legitimacy",
-          "E": "coherence"
+          "D": "discretion",
+          "E": "legitimacy"
         },
         "answer": "C",
         "explanation": "Su kaynaklı enfeksiyonların 'yaygınlığını / görülme sıklığını' düşürmek anlamında prevalence seçilir."
@@ -1147,11 +1147,11 @@
         "targetWord": "substantially",
         "stem": "Integrating AI-assisted triage tools cut emergency room waiting times ---- without compromising diagnostic accuracy.",
         "options": {
-          "A": "hesitantly",
+          "A": "inevitably",
           "B": "substantially",
-          "C": "ambiguously",
-          "D": "rarely",
-          "E": "negligibly"
+          "C": "hesitantly",
+          "D": "ambiguously",
+          "E": "rarely"
         },
         "answer": "B",
         "explanation": "Bekleme sürelerini 'büyük oranda / önemli ölçüde' (substantially) azalttığı ifade edilmektedir."
@@ -1181,11 +1181,11 @@
         "targetWord": "detrimental",
         "stem": "Excessive micromanagement in research laboratories often proves ---- to team morale and creative problem-solving.",
         "options": {
-          "A": "coherent",
-          "B": "lucrative",
-          "C": "constructive",
+          "A": "ambiguous",
+          "B": "coherent",
+          "C": "lucrative",
           "D": "detrimental",
-          "E": "attainable"
+          "E": "constructive"
         },
         "answer": "D",
         "explanation": "Aşırı mikro yönetimin ekip morali üzerinde 'yıpratıcı / zararlı' (detrimental) etki yarattığı anlatılmaktadır."
@@ -1198,10 +1198,10 @@
         "targetWord": "ambiguous",
         "stem": "When diagnostic imaging yields ---- results, clinicians typically order a follow-up biopsy to reach a definitive verdict.",
         "options": {
-          "A": "conclusive",
-          "B": "unanimous",
-          "C": "explicit",
-          "D": "identical",
+          "A": "detrimental",
+          "B": "conclusive",
+          "C": "unanimous",
+          "D": "explicit",
           "E": "ambiguous"
         },
         "answer": "E",
@@ -1215,11 +1215,11 @@
         "targetWord": "deteriorate",
         "stem": "Prolonged economic sanctions caused public infrastructure and municipal power grids to ---- at an alarming pace.",
         "options": {
-          "A": "innovate",
-          "B": "bolster",
-          "C": "integrate",
+          "A": "substantiate",
+          "B": "mitigate",
+          "C": "innovate",
           "D": "deteriorate",
-          "E": "rectify"
+          "E": "bolster"
         },
         "answer": "D",
         "explanation": "Altyapı ve elektrik şebekelerinin endişe verici bir hızla 'bozulması / kötüleşmesi' deteriorate ile anlatılır."
@@ -1234,11 +1234,11 @@
         "targetWord": "substantially",
         "stem": "Replacing incandescent streetlamps with adaptive LED arrays cut municipal nighttime electricity demand ---- while improving pedestrian visibility.",
         "options": {
-          "A": "marginally",
-          "B": "ambiguously",
+          "A": "inevitably",
+          "B": "marginally",
           "C": "substantially",
-          "D": "sparsely",
-          "E": "faintly"
+          "D": "ambiguously",
+          "E": "sparsely"
         },
         "answer": "C",
         "explanation": "LED dönüşümünün elektrik talebini 'önemli ölçüde' (substantially) düşürdüğü anlatılmaktadır."
@@ -1251,11 +1251,11 @@
         "targetWord": "detrimental",
         "stem": "While moderate competition can spur institutional efficiency, predatory pricing strategies are widely regarded as ---- to long-term market innovation.",
         "options": {
-          "A": "indispensable",
-          "B": "conducive",
-          "C": "imperative",
+          "A": "ambiguous",
+          "B": "indispensable",
+          "C": "conducive",
           "D": "detrimental",
-          "E": "compatible"
+          "E": "imperative"
         },
         "answer": "D",
         "explanation": "'While' zıtlığıyla yıkıcı fiyatlandırmanın piyasa inovasyonuna 'zararlı' (detrimental) olduğu belirtilmektedir."
@@ -1268,11 +1268,11 @@
         "targetWord": "mitigate",
         "stem": "Because sovereign debt crises often spill across borders, multilateral lenders coordinate liquidity packages to ---- systemic contagion.",
         "options": {
-          "A": "proliferate",
-          "B": "exacerbate",
+          "A": "substantiate",
+          "B": "deteriorate",
           "C": "mitigate",
-          "D": "instigate",
-          "E": "precipitate"
+          "D": "proliferate",
+          "E": "exacerbate"
         },
         "answer": "C",
         "explanation": "Çok taraflı kredi kuruluşları sistematik bulaşma riskini 'hafifletmek / azaltmak' (mitigate) için likidite paketleri koordine eder."
@@ -1285,11 +1285,11 @@
         "targetWord": "prevalence",
         "stem": "Cross-national meta-analyses indicate that the ---- of workplace burnout correlates strongly with chronic understaffing in public hospitals.",
         "options": {
-          "A": "abolition",
-          "B": "defiance",
+          "A": "discrepancy",
+          "B": "abolition",
           "C": "prevalence",
-          "D": "alleviation",
-          "E": "concession"
+          "D": "defiance",
+          "E": "alleviation"
         },
         "answer": "C",
         "explanation": "Tükenmişliğin 'yaygınlığı / görülme sıklığı' (prevalence) ile yetersiz personel sayısı arasındaki korelasyon vurgulanmaktadır."
@@ -1302,11 +1302,11 @@
         "targetWord": "substantiate",
         "stem": "Although the paleo-anthropologist's migration hypothesis attracted wide media attention, isotopic tooth analyses failed to ---- her proposed timeline.",
         "options": {
-          "A": "confiscate",
+          "A": "deteriorate",
           "B": "substantiate",
-          "C": "aggravate",
-          "D": "jeopardize",
-          "E": "obstruct"
+          "C": "mitigate",
+          "D": "confiscate",
+          "E": "aggravate"
         },
         "answer": "B",
         "explanation": "'Although' zıtlığı gereği medya ilgisine rağmen izotop analizleri önerilen kronolojiyi 'kanıtlayamamıştır / doğrulayamamıştır' (substantiate)."
@@ -1319,11 +1319,11 @@
         "targetWord": "inevitably",
         "stem": "Concentrating global semiconductor fabrication in a single seismic zone ---- heightens supply-chain vulnerability during geopolitical or natural shocks.",
         "options": {
-          "A": "negligibly",
+          "A": "reluctantly",
           "B": "inevitably",
-          "C": "tentatively",
-          "D": "avoidably",
-          "E": "reluctantly"
+          "C": "negligibly",
+          "D": "tentatively",
+          "E": "avoidably"
         },
         "answer": "B",
         "explanation": "Yarı iletken üretiminin tek bir deprem bölgesinde toplanması tedarik zinciri kırılganlığını 'kaçınılmaz olarak' (inevitably) artırır."
@@ -1337,7 +1337,7 @@
         "stem": "Neither rising fuel prices nor seasonal weather anomalies could fully ---- the abrupt collapse in transatlantic freight volumes last quarter.",
         "options": {
           "A": "account for",
-          "B": "do away with",
+          "B": "ward off",
           "C": "put up with",
           "D": "fall back on",
           "E": "cut down on"
@@ -1354,10 +1354,10 @@
         "stem": "Diplomatic communiqués frequently employ ---- language so that rival delegations can claim domestic political victories without formally conceding ground.",
         "options": {
           "A": "ambiguous",
-          "B": "unequivocal",
-          "C": "explicit",
-          "D": "stringent",
-          "E": "lucid"
+          "B": "detrimental",
+          "C": "unequivocal",
+          "D": "explicit",
+          "E": "stringent"
         },
         "answer": "A",
         "explanation": "Her iki tarafın da farklı yorumlayabilmesi için diplomatik bildirilerde 'muğlak / çok anlamlı' (ambiguous) dil kullanılır."
@@ -1370,10 +1370,10 @@
         "targetWord": "discrepancy",
         "stem": "Unless the statistical office resolves the ---- between census population estimates and voter registration rolls, election observers will question the turnout figures.",
         "options": {
-          "A": "resemblance",
-          "B": "adherence",
-          "C": "uniformity",
-          "D": "solidarity",
+          "A": "prevalence",
+          "B": "resemblance",
+          "C": "adherence",
+          "D": "uniformity",
           "E": "discrepancy"
         },
         "answer": "E",
@@ -1387,11 +1387,11 @@
         "targetWord": "deteriorate",
         "stem": "Long-term ecological monitoring revealed that coral reef biodiversity continued to ---- even after local commercial fishing was banned.",
         "options": {
-          "A": "culminate",
-          "B": "thrive",
+          "A": "substantiate",
+          "B": "mitigate",
           "C": "deteriorate",
-          "D": "rejuvenate",
-          "E": "consolidate"
+          "D": "culminate",
+          "E": "thrive"
         },
         "answer": "C",
         "explanation": "'Even after' zıtlık yapısına göre balıkçılık yasaklansa bile biyoçeşitlilik 'kötüleşmeye' (deteriorate) devam etmiştir."

@@ -393,7 +393,7 @@
         "options": [
           {
             "key": "A",
-            "text": "regulated"
+            "text": "exceeded"
           },
           {
             "key": "B",
@@ -401,15 +401,15 @@
           },
           {
             "key": "C",
-            "text": "substantiated"
+            "text": "flourished"
           },
           {
             "key": "D",
-            "text": "allocated"
+            "text": "relieved"
           },
           {
             "key": "E",
-            "text": "diagnosed"
+            "text": "constituted"
           }
         ],
         "correctIndex": 1,
@@ -430,19 +430,19 @@
         "options": [
           {
             "key": "A",
-            "text": "habitat"
-          },
-          {
-            "key": "B",
             "text": "counterpart"
           },
           {
+            "key": "B",
+            "text": "habitat"
+          },
+          {
             "key": "C",
-            "text": "consensus"
+            "text": "deficit"
           },
           {
             "key": "D",
-            "text": "incentive"
+            "text": "collaboration"
           },
           {
             "key": "E",
@@ -466,15 +466,15 @@
         "options": [
           {
             "key": "A",
-            "text": "substantiated"
+            "text": "conducted"
           },
           {
             "key": "B",
-            "text": "prohibited"
+            "text": "devastated"
           },
           {
             "key": "C",
-            "text": "diagnosed"
+            "text": "flourished"
           },
           {
             "key": "D",
@@ -482,7 +482,7 @@
           },
           {
             "key": "E",
-            "text": "conveyed"
+            "text": "relieved"
           }
         ],
         "correctIndex": 3,
@@ -506,19 +506,19 @@
           },
           {
             "key": "B",
-            "text": "diagnosed"
+            "text": "exceeded"
           },
           {
             "key": "C",
-            "text": "conveyed"
+            "text": "flourished"
           },
           {
             "key": "D",
-            "text": "substantiated"
+            "text": "endured"
           },
           {
             "key": "E",
-            "text": "regulated"
+            "text": "devastated"
           }
         ],
         "correctIndex": 0,
@@ -543,19 +543,19 @@
           },
           {
             "key": "B",
-            "text": "convey"
+            "text": "exceed"
           },
           {
             "key": "C",
-            "text": "allocate"
+            "text": "perceive"
           },
           {
             "key": "D",
-            "text": "prohibit"
+            "text": "devastate"
           },
           {
             "key": "E",
-            "text": "diagnose"
+            "text": "relieve"
           }
         ],
         "correctIndex": 0,
@@ -611,7 +611,7 @@
         "options": [
           {
             "key": "A",
-            "text": "conveys"
+            "text": "devastates"
           },
           {
             "key": "B",
@@ -619,15 +619,15 @@
           },
           {
             "key": "C",
-            "text": "substantiates"
+            "text": "evolves"
           },
           {
             "key": "D",
-            "text": "diagnoses"
+            "text": "relieves"
           },
           {
             "key": "E",
-            "text": "regulates"
+            "text": "flourishes"
           }
         ],
         "correctIndex": 1,
@@ -647,7 +647,7 @@
         "options": [
           {
             "key": "A",
-            "text": "prohibit"
+            "text": "exceed"
           },
           {
             "key": "B",
@@ -655,15 +655,15 @@
           },
           {
             "key": "C",
-            "text": "substantiate"
+            "text": "devastate"
           },
           {
             "key": "D",
-            "text": "allocate"
+            "text": "flourish"
           },
           {
             "key": "E",
-            "text": "convey"
+            "text": "regulate"
           }
         ],
         "correctIndex": 1,
@@ -683,19 +683,19 @@
         "options": [
           {
             "key": "A",
-            "text": "diagnose"
+            "text": "flourish"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "relieve"
           },
           {
             "key": "C",
-            "text": "regulate"
+            "text": "decline"
           },
           {
             "key": "D",
-            "text": "convey"
+            "text": "exceed"
           },
           {
             "key": "E",
@@ -719,11 +719,11 @@
         "options": [
           {
             "key": "A",
-            "text": "habitat"
+            "text": "emission"
           },
           {
             "key": "B",
-            "text": "consensus"
+            "text": "deficit"
           },
           {
             "key": "C",
@@ -731,11 +731,11 @@
           },
           {
             "key": "D",
-            "text": "collaboration"
+            "text": "disorder"
           },
           {
             "key": "E",
-            "text": "incentive"
+            "text": "controversy"
           }
         ],
         "correctIndex": 2,
@@ -755,7 +755,7 @@
         "options": [
           {
             "key": "A",
-            "text": "conversely"
+            "text": "notably"
           },
           {
             "key": "B",
@@ -763,15 +763,15 @@
           },
           {
             "key": "C",
-            "text": "notably"
+            "text": "extensively"
           },
           {
             "key": "D",
-            "text": "predominantly"
+            "text": "relatively"
           },
           {
             "key": "E",
-            "text": "ambiguously"
+            "text": "primarily"
           }
         ],
         "correctIndex": 1,
@@ -795,19 +795,19 @@
           },
           {
             "key": "B",
-            "text": "relied on"
+            "text": "led to"
           },
           {
             "key": "C",
-            "text": "figured out"
+            "text": "relied on"
           },
           {
             "key": "D",
-            "text": "ruled out"
+            "text": "figured out"
           },
           {
             "key": "E",
-            "text": "dispensed with"
+            "text": "made up"
           }
         ],
         "correctIndex": 0,
@@ -827,11 +827,11 @@
         "options": [
           {
             "key": "A",
-            "text": "beneficial"
+            "text": "consistent"
           },
           {
             "key": "B",
-            "text": "adequate"
+            "text": "cognitive"
           },
           {
             "key": "C",
@@ -839,11 +839,11 @@
           },
           {
             "key": "D",
-            "text": "consistent"
+            "text": "fragile"
           },
           {
             "key": "E",
-            "text": "cognitive"
+            "text": "legitimate"
           }
         ],
         "correctIndex": 2,
@@ -863,11 +863,11 @@
         "options": [
           {
             "key": "A",
-            "text": "collaboration"
+            "text": "impact"
           },
           {
             "key": "B",
-            "text": "habitat"
+            "text": "recession"
           },
           {
             "key": "C",
@@ -875,11 +875,11 @@
           },
           {
             "key": "D",
-            "text": "counterpart"
+            "text": "innovation"
           },
           {
             "key": "E",
-            "text": "consensus"
+            "text": "consequence"
           }
         ],
         "correctIndex": 2,
@@ -903,19 +903,19 @@
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "relieve"
           },
           {
             "key": "C",
-            "text": "convey"
+            "text": "exceed"
           },
           {
             "key": "D",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "E",
-            "text": "allocate"
+            "text": "prohibit"
           }
         ],
         "correctIndex": 0,
@@ -935,19 +935,19 @@
         "options": [
           {
             "key": "A",
-            "text": "prohibited"
+            "text": "flourished"
           },
           {
             "key": "B",
-            "text": "regulated"
+            "text": "assessed"
           },
           {
             "key": "C",
-            "text": "conveyed"
+            "text": "relieved"
           },
           {
             "key": "D",
-            "text": "diagnosed"
+            "text": "devastated"
           },
           {
             "key": "E",
@@ -971,11 +971,11 @@
         "options": [
           {
             "key": "A",
-            "text": "counterpart"
+            "text": "consensus"
           },
           {
             "key": "B",
-            "text": "consensus"
+            "text": "deficit"
           },
           {
             "key": "C",
@@ -983,11 +983,11 @@
           },
           {
             "key": "D",
-            "text": "collaboration"
+            "text": "intervention"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "expenditure"
           }
         ],
         "correctIndex": 2,
@@ -1007,15 +1007,15 @@
         "options": [
           {
             "key": "A",
-            "text": "relied on"
+            "text": "stemmed from"
           },
           {
             "key": "B",
-            "text": "ruled out"
+            "text": "dispensed with"
           },
           {
             "key": "C",
-            "text": "stemmed from"
+            "text": "ruled out"
           },
           {
             "key": "D",
@@ -1023,7 +1023,7 @@
           },
           {
             "key": "E",
-            "text": "figured out"
+            "text": "carried out"
           }
         ],
         "correctIndex": 3,
@@ -1043,11 +1043,11 @@
         "options": [
           {
             "key": "A",
-            "text": "prohibit"
+            "text": "diagnose"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "exceed"
           },
           {
             "key": "C",
@@ -1055,11 +1055,11 @@
           },
           {
             "key": "D",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "E",
-            "text": "convey"
+            "text": "flourish"
           }
         ],
         "correctIndex": 2,
@@ -1079,15 +1079,15 @@
         "options": [
           {
             "key": "A",
-            "text": "beneficial"
+            "text": "hazardous"
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "beneficial"
           },
           {
             "key": "C",
-            "text": "cognitive"
+            "text": "adequate"
           },
           {
             "key": "D",
@@ -1095,7 +1095,7 @@
           },
           {
             "key": "E",
-            "text": "adequate"
+            "text": "legitimate"
           }
         ],
         "correctIndex": 3,
@@ -1115,19 +1115,19 @@
         "options": [
           {
             "key": "A",
-            "text": "incentive"
+            "text": "implication"
           },
           {
             "key": "B",
-            "text": "consensus"
+            "text": "incentive"
           },
           {
             "key": "C",
-            "text": "counterpart"
+            "text": "constraint"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "recession"
           },
           {
             "key": "E",
@@ -1155,19 +1155,19 @@
           },
           {
             "key": "B",
-            "text": "hazardous"
+            "text": "reluctant"
           },
           {
             "key": "C",
-            "text": "cognitive"
+            "text": "adverse"
           },
           {
             "key": "D",
-            "text": "fragile"
+            "text": "notorious"
           },
           {
             "key": "E",
-            "text": "consistent"
+            "text": "mutual"
           }
         ],
         "correctIndex": 0,
@@ -1187,7 +1187,7 @@
         "options": [
           {
             "key": "A",
-            "text": "notably"
+            "text": "invariably"
           },
           {
             "key": "B",
@@ -1195,7 +1195,7 @@
           },
           {
             "key": "C",
-            "text": "relatively"
+            "text": "deliberately"
           },
           {
             "key": "D",
@@ -1203,7 +1203,7 @@
           },
           {
             "key": "E",
-            "text": "ambiguously"
+            "text": "exclusively"
           }
         ],
         "correctIndex": 1,
@@ -1223,15 +1223,15 @@
         "options": [
           {
             "key": "A",
-            "text": "prohibited"
+            "text": "devastated"
           },
           {
             "key": "B",
-            "text": "substantiated"
+            "text": "exceeded"
           },
           {
             "key": "C",
-            "text": "diagnosed"
+            "text": "relieved"
           },
           {
             "key": "D",
@@ -1239,7 +1239,7 @@
           },
           {
             "key": "E",
-            "text": "conveyed"
+            "text": "altered"
           }
         ],
         "correctIndex": 3,
@@ -1259,15 +1259,15 @@
         "options": [
           {
             "key": "A",
-            "text": "allocated"
+            "text": "altered"
           },
           {
             "key": "B",
-            "text": "conveyed"
+            "text": "flourished"
           },
           {
             "key": "C",
-            "text": "regulated"
+            "text": "exceeded"
           },
           {
             "key": "D",
@@ -1275,7 +1275,7 @@
           },
           {
             "key": "E",
-            "text": "substantiated"
+            "text": "relieved"
           }
         ],
         "correctIndex": 3,
@@ -1297,7 +1297,7 @@
         "options": [
           {
             "key": "A",
-            "text": "counterpart"
+            "text": "collaboration"
           },
           {
             "key": "B",
@@ -1305,15 +1305,15 @@
           },
           {
             "key": "C",
-            "text": "consensus"
+            "text": "counterpart"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "recession"
           },
           {
             "key": "E",
-            "text": "collaboration"
+            "text": "habitat"
           }
         ],
         "correctIndex": 1,
@@ -1369,15 +1369,15 @@
         "options": [
           {
             "key": "A",
-            "text": "rule out"
+            "text": "rely on"
           },
           {
             "key": "B",
-            "text": "stem from"
+            "text": "make up"
           },
           {
             "key": "C",
-            "text": "rely on"
+            "text": "lead to"
           },
           {
             "key": "D",
@@ -1442,7 +1442,7 @@
         "options": [
           {
             "key": "A",
-            "text": "adequate"
+            "text": "legitimate"
           },
           {
             "key": "B",
@@ -1450,15 +1450,15 @@
           },
           {
             "key": "C",
-            "text": "legitimate"
+            "text": "profound"
           },
           {
             "key": "D",
-            "text": "cognitive"
+            "text": "excessive"
           },
           {
             "key": "E",
-            "text": "beneficial"
+            "text": "feasible"
           }
         ],
         "correctIndex": 1,
@@ -1478,19 +1478,19 @@
         "options": [
           {
             "key": "A",
-            "text": "regulated"
+            "text": "exceeded"
           },
           {
             "key": "B",
-            "text": "diagnosed"
+            "text": "conveyed"
           },
           {
             "key": "C",
-            "text": "substantiated"
+            "text": "relieved"
           },
           {
             "key": "D",
-            "text": "conveyed"
+            "text": "flourished"
           },
           {
             "key": "E",
@@ -1554,19 +1554,19 @@
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "indispensable"
           },
           {
             "key": "C",
-            "text": "mutual"
+            "text": "unprecedented"
           },
           {
             "key": "D",
-            "text": "cognitive"
+            "text": "stringent"
           },
           {
             "key": "E",
-            "text": "fragile"
+            "text": "notorious"
           }
         ],
         "correctIndex": 0,
@@ -1622,11 +1622,11 @@
         "options": [
           {
             "key": "A",
-            "text": "regulate"
+            "text": "boost"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "devastate"
           },
           {
             "key": "C",
@@ -1634,11 +1634,11 @@
           },
           {
             "key": "D",
-            "text": "convey"
+            "text": "relieve"
           },
           {
             "key": "E",
-            "text": "diagnose"
+            "text": "flourish"
           }
         ],
         "correctIndex": 2,
@@ -1658,11 +1658,11 @@
         "options": [
           {
             "key": "A",
-            "text": "figure out"
+            "text": "carry out"
           },
           {
             "key": "B",
-            "text": "dispense with"
+            "text": "stem from"
           },
           {
             "key": "C",
@@ -1670,11 +1670,11 @@
           },
           {
             "key": "D",
-            "text": "rule out"
+            "text": "dispense with"
           },
           {
             "key": "E",
-            "text": "rely on"
+            "text": "rule out"
           }
         ],
         "correctIndex": 2,
@@ -1766,11 +1766,11 @@
         "options": [
           {
             "key": "A",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "B",
-            "text": "prohibit"
+            "text": "exceed"
           },
           {
             "key": "C",
@@ -1778,11 +1778,11 @@
           },
           {
             "key": "D",
-            "text": "substantiate"
+            "text": "flourish"
           },
           {
             "key": "E",
-            "text": "convey"
+            "text": "neglect"
           }
         ],
         "correctIndex": 2,
@@ -1802,15 +1802,15 @@
         "options": [
           {
             "key": "A",
-            "text": "ambiguously"
+            "text": "virtually"
           },
           {
             "key": "B",
-            "text": "notably"
+            "text": "conversely"
           },
           {
             "key": "C",
-            "text": "conversely"
+            "text": "predominantly"
           },
           {
             "key": "D",
@@ -1818,7 +1818,7 @@
           },
           {
             "key": "E",
-            "text": "predominantly"
+            "text": "notably"
           }
         ],
         "correctIndex": 3,
@@ -1838,19 +1838,19 @@
         "options": [
           {
             "key": "A",
-            "text": "substantiate"
+            "text": "enable"
           },
           {
             "key": "B",
-            "text": "prohibit"
+            "text": "exceed"
           },
           {
             "key": "C",
-            "text": "convey"
+            "text": "devastate"
           },
           {
             "key": "D",
-            "text": "diagnose"
+            "text": "relieve"
           },
           {
             "key": "E",
@@ -1878,19 +1878,19 @@
           },
           {
             "key": "B",
-            "text": "fragile"
+            "text": "notorious"
           },
           {
             "key": "C",
-            "text": "cognitive"
+            "text": "plausible"
           },
           {
             "key": "D",
-            "text": "reluctant"
+            "text": "fragile"
           },
           {
             "key": "E",
-            "text": "mutual"
+            "text": "cognitive"
           }
         ],
         "correctIndex": 0,
@@ -1910,11 +1910,11 @@
         "options": [
           {
             "key": "A",
-            "text": "ambiguously"
+            "text": "extensively"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "primarily"
           },
           {
             "key": "C",
@@ -1922,11 +1922,11 @@
           },
           {
             "key": "D",
-            "text": "relatively"
+            "text": "conversely"
           },
           {
             "key": "E",
-            "text": "notably"
+            "text": "relatively"
           }
         ],
         "correctIndex": 2,
@@ -2058,19 +2058,19 @@
           },
           {
             "key": "B",
-            "text": "beneficial"
+            "text": "fragile"
           },
           {
             "key": "C",
-            "text": "adequate"
+            "text": "legitimate"
           },
           {
             "key": "D",
-            "text": "cognitive"
+            "text": "adequate"
           },
           {
             "key": "E",
-            "text": "consistent"
+            "text": "beneficial"
           }
         ],
         "correctIndex": 0,
@@ -2090,15 +2090,15 @@
         "options": [
           {
             "key": "A",
-            "text": "incentive"
+            "text": "disorder"
           },
           {
             "key": "B",
-            "text": "consensus"
+            "text": "emission"
           },
           {
             "key": "C",
-            "text": "habitat"
+            "text": "recession"
           },
           {
             "key": "D",
@@ -2106,7 +2106,7 @@
           },
           {
             "key": "E",
-            "text": "counterpart"
+            "text": "controversy"
           }
         ],
         "correctIndex": 3,
@@ -2206,19 +2206,19 @@
           },
           {
             "key": "B",
-            "text": "allocated"
+            "text": "eliminated"
           },
           {
             "key": "C",
-            "text": "regulated"
+            "text": "exceeded"
           },
           {
             "key": "D",
-            "text": "conveyed"
+            "text": "flourished"
           },
           {
             "key": "E",
-            "text": "substantiated"
+            "text": "relieved"
           }
         ],
         "correctIndex": 0,
@@ -2238,15 +2238,15 @@
         "options": [
           {
             "key": "A",
-            "text": "cognitive"
+            "text": "adverse"
           },
           {
             "key": "B",
-            "text": "consistent"
+            "text": "reluctant"
           },
           {
             "key": "C",
-            "text": "adequate"
+            "text": "legitimate"
           },
           {
             "key": "D",
@@ -2254,7 +2254,7 @@
           },
           {
             "key": "E",
-            "text": "beneficial"
+            "text": "hazardous"
           }
         ],
         "correctIndex": 3,
@@ -2274,15 +2274,15 @@
         "options": [
           {
             "key": "A",
-            "text": "relied on"
+            "text": "led to"
           },
           {
             "key": "B",
-            "text": "dispensed with"
+            "text": "made up"
           },
           {
             "key": "C",
-            "text": "ruled out"
+            "text": "relied on"
           },
           {
             "key": "D",
@@ -2310,19 +2310,19 @@
         "options": [
           {
             "key": "A",
-            "text": "habitat"
+            "text": "deficiency"
           },
           {
             "key": "B",
-            "text": "collaboration"
+            "text": "impact"
           },
           {
             "key": "C",
-            "text": "consensus"
+            "text": "deficit"
           },
           {
             "key": "D",
-            "text": "counterpart"
+            "text": "consequence"
           },
           {
             "key": "E",
@@ -2350,19 +2350,19 @@
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "exceed"
           },
           {
             "key": "C",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "D",
-            "text": "convey"
+            "text": "devise"
           },
           {
             "key": "E",
-            "text": "perceive"
+            "text": "flourish"
           }
         ],
         "correctIndex": 0,
@@ -2382,7 +2382,7 @@
         "options": [
           {
             "key": "A",
-            "text": "consensus"
+            "text": "innovation"
           },
           {
             "key": "B",
@@ -2390,15 +2390,15 @@
           },
           {
             "key": "C",
-            "text": "counterpart"
+            "text": "expenditure"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "recession"
           },
           {
             "key": "E",
-            "text": "collaboration"
+            "text": "consensus"
           }
         ],
         "correctIndex": 1,
@@ -2418,11 +2418,11 @@
         "options": [
           {
             "key": "A",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "relieve"
           },
           {
             "key": "C",
@@ -2430,11 +2430,11 @@
           },
           {
             "key": "D",
-            "text": "allocate"
+            "text": "evaluate"
           },
           {
             "key": "E",
-            "text": "convey"
+            "text": "exceed"
           }
         ],
         "correctIndex": 2,
@@ -2454,15 +2454,15 @@
         "options": [
           {
             "key": "A",
-            "text": "fragile"
+            "text": "notorious"
           },
           {
             "key": "B",
-            "text": "cognitive"
+            "text": "excessive"
           },
           {
             "key": "C",
-            "text": "reluctant"
+            "text": "mutual"
           },
           {
             "key": "D",
@@ -2470,7 +2470,7 @@
           },
           {
             "key": "E",
-            "text": "mutual"
+            "text": "profound"
           }
         ],
         "correctIndex": 3,
@@ -2490,11 +2490,11 @@
         "options": [
           {
             "key": "A",
-            "text": "predominantly"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "exclusively"
           },
           {
             "key": "C",
@@ -2502,11 +2502,11 @@
           },
           {
             "key": "D",
-            "text": "ambiguously"
+            "text": "invariably"
           },
           {
             "key": "E",
-            "text": "notably"
+            "text": "predominantly"
           }
         ],
         "correctIndex": 2,
@@ -2526,7 +2526,7 @@
         "options": [
           {
             "key": "A",
-            "text": "diagnose"
+            "text": "devastate"
           },
           {
             "key": "B",
@@ -2534,15 +2534,15 @@
           },
           {
             "key": "C",
-            "text": "convey"
+            "text": "flourish"
           },
           {
             "key": "D",
-            "text": "perceive"
+            "text": "accelerate"
           },
           {
             "key": "E",
-            "text": "substantiate"
+            "text": "relieve"
           }
         ],
         "correctIndex": 1,

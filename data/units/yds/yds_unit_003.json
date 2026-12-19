@@ -405,19 +405,19 @@
           },
           {
             "key": "B",
-            "text": "bolster"
+            "text": "exacerbate"
           },
           {
             "key": "C",
-            "text": "elevate"
+            "text": "allocate"
           },
           {
             "key": "D",
-            "text": "foster"
+            "text": "deteriorate"
           },
           {
             "key": "E",
-            "text": "corroborate"
+            "text": "eradicate"
           }
         ],
         "correctIndex": 0,
@@ -446,19 +446,19 @@
           },
           {
             "key": "B",
-            "text": "abundance"
+            "text": "incentive"
           },
           {
             "key": "C",
-            "text": "prevalence"
+            "text": "deficiency"
           },
           {
             "key": "D",
-            "text": "admiration"
+            "text": "implication"
           },
           {
             "key": "E",
-            "text": "solidarity"
+            "text": "prevalence"
           }
         ],
         "correctIndex": 0,
@@ -478,7 +478,7 @@
         "options": [
           {
             "key": "A",
-            "text": "moderate"
+            "text": "undermine"
           },
           {
             "key": "B",
@@ -486,15 +486,15 @@
           },
           {
             "key": "C",
-            "text": "curb"
+            "text": "allocate"
           },
           {
             "key": "D",
-            "text": "validate"
+            "text": "hamper"
           },
           {
             "key": "E",
-            "text": "conserve"
+            "text": "mitigate"
           }
         ],
         "correctIndex": 1,
@@ -517,15 +517,15 @@
         "options": [
           {
             "key": "A",
-            "text": "exemption"
+            "text": "constraint"
           },
           {
             "key": "B",
-            "text": "implication"
+            "text": "discrepancy"
           },
           {
             "key": "C",
-            "text": "recession"
+            "text": "implication"
           },
           {
             "key": "D",
@@ -533,7 +533,7 @@
           },
           {
             "key": "E",
-            "text": "abolition"
+            "text": "deficiency"
           }
         ],
         "correctIndex": 3,
@@ -557,19 +557,19 @@
           },
           {
             "key": "B",
-            "text": "omit"
+            "text": "exacerbate"
           },
           {
             "key": "C",
-            "text": "jeopardize"
+            "text": "undermine"
           },
           {
             "key": "D",
-            "text": "refute"
+            "text": "substantiate"
           },
           {
             "key": "E",
-            "text": "hamper"
+            "text": "deteriorate"
           }
         ],
         "correctIndex": 0,
@@ -593,19 +593,19 @@
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "predominantly"
           },
           {
             "key": "C",
-            "text": "faintly"
+            "text": "stringently"
           },
           {
             "key": "D",
-            "text": "scarcely"
+            "text": "virtually"
           },
           {
             "key": "E",
-            "text": "inadvertently"
+            "text": "conversely"
           }
         ],
         "correctIndex": 0,
@@ -625,15 +625,15 @@
         "options": [
           {
             "key": "A",
-            "text": "implication"
+            "text": "incentive"
           },
           {
             "key": "B",
-            "text": "proficiency"
+            "text": "discrepancy"
           },
           {
             "key": "C",
-            "text": "consensus"
+            "text": "prevalence"
           },
           {
             "key": "D",
@@ -641,7 +641,7 @@
           },
           {
             "key": "E",
-            "text": "incentive"
+            "text": "implication"
           }
         ],
         "correctIndex": 3,
@@ -663,11 +663,11 @@
         "options": [
           {
             "key": "A",
-            "text": "trivial"
+            "text": "unprecedented"
           },
           {
             "key": "B",
-            "text": "lax"
+            "text": "plausible"
           },
           {
             "key": "C",
@@ -675,11 +675,11 @@
           },
           {
             "key": "D",
-            "text": "erratic"
+            "text": "indispensable"
           },
           {
             "key": "E",
-            "text": "fragile"
+            "text": "ambiguous"
           }
         ],
         "correctIndex": 2,
@@ -699,7 +699,7 @@
         "options": [
           {
             "key": "A",
-            "text": "bring about"
+            "text": "stem from"
           },
           {
             "key": "B",
@@ -707,11 +707,11 @@
           },
           {
             "key": "C",
-            "text": "stem from"
+            "text": "account for"
           },
           {
             "key": "D",
-            "text": "account for"
+            "text": "bring about"
           },
           {
             "key": "E",
@@ -735,11 +735,11 @@
         "options": [
           {
             "key": "A",
-            "text": "negligibly"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "stringently"
           },
           {
             "key": "C",
@@ -747,11 +747,11 @@
           },
           {
             "key": "D",
-            "text": "scarcely"
+            "text": "substantially"
           },
           {
             "key": "E",
-            "text": "vaguely"
+            "text": "inevitably"
           }
         ],
         "correctIndex": 2,
@@ -771,19 +771,19 @@
         "options": [
           {
             "key": "A",
-            "text": "scarce"
+            "text": "stringent"
           },
           {
             "key": "B",
-            "text": "redundant"
+            "text": "detrimental"
           },
           {
             "key": "C",
-            "text": "tenuous"
+            "text": "plausible"
           },
           {
             "key": "D",
-            "text": "detrimental"
+            "text": "indispensable"
           },
           {
             "key": "E",
@@ -807,7 +807,7 @@
         "options": [
           {
             "key": "A",
-            "text": "stabilize"
+            "text": "allocate"
           },
           {
             "key": "B",
@@ -815,15 +815,15 @@
           },
           {
             "key": "C",
-            "text": "rectify"
+            "text": "undermine"
           },
           {
             "key": "D",
-            "text": "substantiate"
+            "text": "eradicate"
           },
           {
             "key": "E",
-            "text": "alleviate"
+            "text": "hamper"
           }
         ],
         "correctIndex": 1,
@@ -849,19 +849,19 @@
           },
           {
             "key": "B",
-            "text": "deteriorate"
+            "text": "undermine"
           },
           {
             "key": "C",
-            "text": "abolish"
+            "text": "exacerbate"
           },
           {
             "key": "D",
-            "text": "suspend"
+            "text": "jeopardize"
           },
           {
             "key": "E",
-            "text": "confiscate"
+            "text": "deteriorate"
           }
         ],
         "correctIndex": 0,
@@ -883,7 +883,7 @@
         "options": [
           {
             "key": "A",
-            "text": "safeguard"
+            "text": "exacerbate"
           },
           {
             "key": "B",
@@ -891,15 +891,15 @@
           },
           {
             "key": "C",
-            "text": "verify"
+            "text": "allocate"
           },
           {
             "key": "D",
-            "text": "cultivate"
+            "text": "mitigate"
           },
           {
             "key": "E",
-            "text": "reinforce"
+            "text": "substantiate"
           }
         ],
         "correctIndex": 1,
@@ -921,15 +921,15 @@
         "options": [
           {
             "key": "A",
-            "text": "hesitation"
+            "text": "constraint"
           },
           {
             "key": "B",
-            "text": "deprivation"
+            "text": "deficiency"
           },
           {
             "key": "C",
-            "text": "constraint"
+            "text": "discrepancy"
           },
           {
             "key": "D",
@@ -957,15 +957,15 @@
         "options": [
           {
             "key": "A",
-            "text": "reconcile"
+            "text": "allocate"
           },
           {
             "key": "B",
-            "text": "eradicate"
+            "text": "undermine"
           },
           {
             "key": "C",
-            "text": "soothe"
+            "text": "jeopardize"
           },
           {
             "key": "D",
@@ -973,7 +973,7 @@
           },
           {
             "key": "E",
-            "text": "facilitate"
+            "text": "hamper"
           }
         ],
         "correctIndex": 3,
@@ -1001,19 +1001,19 @@
           },
           {
             "key": "B",
-            "text": "triumph"
+            "text": "incentive"
           },
           {
             "key": "C",
-            "text": "surplus"
+            "text": "triumph"
           },
           {
             "key": "D",
-            "text": "privilege"
+            "text": "surplus"
           },
           {
             "key": "E",
-            "text": "incentive"
+            "text": "privilege"
           }
         ],
         "correctIndex": 0,
@@ -1033,7 +1033,7 @@
         "options": [
           {
             "key": "A",
-            "text": "comply with"
+            "text": "stem from"
           },
           {
             "key": "B",
@@ -1041,15 +1041,15 @@
           },
           {
             "key": "C",
-            "text": "dispense with"
+            "text": "account for"
           },
           {
             "key": "D",
-            "text": "give rise to"
+            "text": "comply with"
           },
           {
             "key": "E",
-            "text": "fall back on"
+            "text": "dispense with"
           }
         ],
         "correctIndex": 1,
@@ -1071,19 +1071,19 @@
         "options": [
           {
             "key": "A",
-            "text": "narrowly"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "barely"
+            "text": "stringently"
           },
           {
             "key": "C",
-            "text": "ambiguously"
+            "text": "virtually"
           },
           {
             "key": "D",
-            "text": "reluctantly"
+            "text": "conversely"
           },
           {
             "key": "E",
@@ -1143,15 +1143,15 @@
         "options": [
           {
             "key": "A",
-            "text": "distort"
+            "text": "undermine"
           },
           {
             "key": "B",
-            "text": "deplete"
+            "text": "exacerbate"
           },
           {
             "key": "C",
-            "text": "relinquish"
+            "text": "eradicate"
           },
           {
             "key": "D",
@@ -1159,7 +1159,7 @@
           },
           {
             "key": "E",
-            "text": "impede"
+            "text": "substantiate"
           }
         ],
         "correctIndex": 3,
@@ -1182,19 +1182,19 @@
         "options": [
           {
             "key": "A",
-            "text": "accidentally"
+            "text": "predominantly"
           },
           {
             "key": "B",
-            "text": "virtually"
+            "text": "stringently"
           },
           {
             "key": "C",
-            "text": "inevitably"
+            "text": "substantially"
           },
           {
             "key": "D",
-            "text": "substantially"
+            "text": "inevitably"
           },
           {
             "key": "E",
@@ -1222,19 +1222,19 @@
           },
           {
             "key": "B",
-            "text": "restore"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "fortify"
+            "text": "exacerbate"
           },
           {
             "key": "D",
-            "text": "stimulate"
+            "text": "deteriorate"
           },
           {
             "key": "E",
-            "text": "augment"
+            "text": "mitigate"
           }
         ],
         "correctIndex": 0,
@@ -1254,15 +1254,15 @@
         "options": [
           {
             "key": "A",
-            "text": "prohibition"
+            "text": "constraint"
           },
           {
             "key": "B",
-            "text": "deterrent"
+            "text": "prohibition"
           },
           {
             "key": "C",
-            "text": "deficiency"
+            "text": "deterrent"
           },
           {
             "key": "D",
@@ -1270,7 +1270,7 @@
           },
           {
             "key": "E",
-            "text": "discrepancy"
+            "text": "deficiency"
           }
         ],
         "correctIndex": 3,
@@ -1290,7 +1290,7 @@
         "options": [
           {
             "key": "A",
-            "text": "arbitrary"
+            "text": "unprecedented"
           },
           {
             "key": "B",
@@ -1298,11 +1298,11 @@
           },
           {
             "key": "C",
-            "text": "lenient"
+            "text": "detrimental"
           },
           {
             "key": "D",
-            "text": "superficial"
+            "text": "plausible"
           },
           {
             "key": "E",
@@ -1330,15 +1330,15 @@
         "options": [
           {
             "key": "A",
-            "text": "casual"
+            "text": "unprecedented"
           },
           {
             "key": "B",
-            "text": "negligible"
+            "text": "indispensable"
           },
           {
             "key": "C",
-            "text": "obscure"
+            "text": "ambiguous"
           },
           {
             "key": "D",
@@ -1346,7 +1346,7 @@
           },
           {
             "key": "E",
-            "text": "flexible"
+            "text": "detrimental"
           }
         ],
         "correctIndex": 3,
@@ -1370,19 +1370,19 @@
           },
           {
             "key": "B",
-            "text": "account for"
+            "text": "stem from"
           },
           {
             "key": "C",
-            "text": "lead to"
+            "text": "account for"
           },
           {
             "key": "D",
-            "text": "bring about"
+            "text": "lead to"
           },
           {
             "key": "E",
-            "text": "stem from"
+            "text": "bring about"
           }
         ],
         "correctIndex": 0,
@@ -1402,7 +1402,7 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctantly"
+            "text": "deliberately"
           },
           {
             "key": "B",
@@ -1410,15 +1410,15 @@
           },
           {
             "key": "C",
-            "text": "ambiguously"
+            "text": "stringently"
           },
           {
             "key": "D",
-            "text": "negligibly"
+            "text": "virtually"
           },
           {
             "key": "E",
-            "text": "loosely"
+            "text": "conversely"
           }
         ],
         "correctIndex": 1,
@@ -1474,19 +1474,19 @@
         "options": [
           {
             "key": "A",
-            "text": "trivial"
+            "text": "stringent"
           },
           {
             "key": "B",
-            "text": "ambiguous"
+            "text": "trivial"
           },
           {
             "key": "C",
-            "text": "deficient"
+            "text": "ambiguous"
           },
           {
             "key": "D",
-            "text": "routine"
+            "text": "deficient"
           },
           {
             "key": "E",
@@ -1510,15 +1510,15 @@
         "options": [
           {
             "key": "A",
-            "text": "lax"
+            "text": "unprecedented"
           },
           {
             "key": "B",
-            "text": "mild"
+            "text": "lax"
           },
           {
             "key": "C",
-            "text": "vague"
+            "text": "mild"
           },
           {
             "key": "D",
@@ -1526,7 +1526,7 @@
           },
           {
             "key": "E",
-            "text": "plausible"
+            "text": "vague"
           }
         ],
         "correctIndex": 3,
@@ -1762,15 +1762,15 @@
         "options": [
           {
             "key": "A",
-            "text": "vaguely"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "inevitably"
+            "text": "stringently"
           },
           {
             "key": "C",
-            "text": "hardly"
+            "text": "substantially"
           },
           {
             "key": "D",
@@ -1778,7 +1778,7 @@
           },
           {
             "key": "E",
-            "text": "rarely"
+            "text": "inevitably"
           }
         ],
         "correctIndex": 3,
@@ -1838,19 +1838,19 @@
           },
           {
             "key": "B",
-            "text": "accidentally"
+            "text": "predominantly"
           },
           {
             "key": "C",
-            "text": "marginally"
+            "text": "stringently"
           },
           {
             "key": "D",
-            "text": "hesitantly"
+            "text": "accidentally"
           },
           {
             "key": "E",
-            "text": "vaguely"
+            "text": "marginally"
           }
         ],
         "correctIndex": 0,
@@ -1870,7 +1870,7 @@
         "options": [
           {
             "key": "A",
-            "text": "alleviate"
+            "text": "undermine"
           },
           {
             "key": "B",
@@ -1878,15 +1878,15 @@
           },
           {
             "key": "C",
-            "text": "validate"
+            "text": "allocate"
           },
           {
             "key": "D",
-            "text": "curb"
+            "text": "alleviate"
           },
           {
             "key": "E",
-            "text": "eradicate"
+            "text": "validate"
           }
         ],
         "correctIndex": 1,
@@ -1908,15 +1908,15 @@
         "options": [
           {
             "key": "A",
-            "text": "prevalence"
+            "text": "constraint"
           },
           {
             "key": "B",
-            "text": "deficiency"
+            "text": "prevalence"
           },
           {
             "key": "C",
-            "text": "constraint"
+            "text": "deficiency"
           },
           {
             "key": "D",
@@ -2018,19 +2018,19 @@
         "options": [
           {
             "key": "A",
-            "text": "scarcely"
+            "text": "predominantly"
           },
           {
             "key": "B",
-            "text": "conversely"
+            "text": "stringently"
           },
           {
             "key": "C",
-            "text": "barely"
+            "text": "scarcely"
           },
           {
             "key": "D",
-            "text": "unintentionally"
+            "text": "conversely"
           },
           {
             "key": "E",
@@ -2054,7 +2054,7 @@
         "options": [
           {
             "key": "A",
-            "text": "suppress"
+            "text": "exacerbate"
           },
           {
             "key": "B",
@@ -2062,11 +2062,11 @@
           },
           {
             "key": "C",
-            "text": "contradict"
+            "text": "suppress"
           },
           {
             "key": "D",
-            "text": "deplete"
+            "text": "contradict"
           },
           {
             "key": "E",
@@ -2096,19 +2096,19 @@
           },
           {
             "key": "B",
-            "text": "promote"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "accelerate"
+            "text": "exacerbate"
           },
           {
             "key": "D",
-            "text": "strengthen"
+            "text": "promote"
           },
           {
             "key": "E",
-            "text": "validate"
+            "text": "accelerate"
           }
         ],
         "correctIndex": 0,
@@ -2132,19 +2132,19 @@
           },
           {
             "key": "B",
-            "text": "detrimental"
+            "text": "stringent"
           },
           {
             "key": "C",
-            "text": "tenuous"
+            "text": "detrimental"
           },
           {
             "key": "D",
-            "text": "obsolete"
+            "text": "tenuous"
           },
           {
             "key": "E",
-            "text": "erroneous"
+            "text": "obsolete"
           }
         ],
         "correctIndex": 0,
@@ -2164,11 +2164,11 @@
         "options": [
           {
             "key": "A",
-            "text": "remedy"
+            "text": "incentive"
           },
           {
             "key": "B",
-            "text": "incentive"
+            "text": "remedy"
           },
           {
             "key": "C",
@@ -2282,15 +2282,15 @@
         "options": [
           {
             "key": "A",
-            "text": "jeopardize"
+            "text": "exacerbate"
           },
           {
             "key": "B",
-            "text": "hamper"
+            "text": "undermine"
           },
           {
             "key": "C",
-            "text": "refute"
+            "text": "jeopardize"
           },
           {
             "key": "D",
@@ -2298,7 +2298,7 @@
           },
           {
             "key": "E",
-            "text": "relinquish"
+            "text": "hamper"
           }
         ],
         "correctIndex": 3,
@@ -2320,19 +2320,19 @@
         "options": [
           {
             "key": "A",
-            "text": "lenient"
+            "text": "unprecedented"
           },
           {
             "key": "B",
-            "text": "trivial"
+            "text": "lenient"
           },
           {
             "key": "C",
-            "text": "ambiguous"
+            "text": "trivial"
           },
           {
             "key": "D",
-            "text": "arbitrary"
+            "text": "ambiguous"
           },
           {
             "key": "E",
@@ -2360,11 +2360,11 @@
         "options": [
           {
             "key": "A",
-            "text": "scarcely"
+            "text": "deliberately"
           },
           {
             "key": "B",
-            "text": "narrowly"
+            "text": "stringently"
           },
           {
             "key": "C",
@@ -2372,11 +2372,11 @@
           },
           {
             "key": "D",
-            "text": "virtually"
+            "text": "scarcely"
           },
           {
             "key": "E",
-            "text": "reluctantly"
+            "text": "narrowly"
           }
         ],
         "correctIndex": 2,
@@ -2396,11 +2396,11 @@
         "options": [
           {
             "key": "A",
-            "text": "inadvertently"
+            "text": "predominantly"
           },
           {
             "key": "B",
-            "text": "inevitably"
+            "text": "stringently"
           },
           {
             "key": "C",
@@ -2408,11 +2408,11 @@
           },
           {
             "key": "D",
-            "text": "substantially"
+            "text": "inadvertently"
           },
           {
             "key": "E",
-            "text": "marginally"
+            "text": "inevitably"
           }
         ],
         "correctIndex": 2,
@@ -2432,19 +2432,19 @@
         "options": [
           {
             "key": "A",
-            "text": "validate"
+            "text": "exacerbate"
           },
           {
             "key": "B",
-            "text": "corroborate"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "bolster"
+            "text": "validate"
           },
           {
             "key": "D",
-            "text": "foster"
+            "text": "corroborate"
           },
           {
             "key": "E",
@@ -2476,19 +2476,19 @@
           },
           {
             "key": "B",
-            "text": "breakthrough"
+            "text": "incentive"
           },
           {
             "key": "C",
-            "text": "consensus"
+            "text": "breakthrough"
           },
           {
             "key": "D",
-            "text": "prevalence"
+            "text": "consensus"
           },
           {
             "key": "E",
-            "text": "incentive"
+            "text": "prevalence"
           }
         ],
         "correctIndex": 0,
@@ -2546,15 +2546,15 @@
         "options": [
           {
             "key": "A",
-            "text": "curb"
+            "text": "undermine"
           },
           {
             "key": "B",
-            "text": "substantiate"
+            "text": "allocate"
           },
           {
             "key": "C",
-            "text": "alleviate"
+            "text": "curb"
           },
           {
             "key": "D",
@@ -2562,7 +2562,7 @@
           },
           {
             "key": "E",
-            "text": "eradicate"
+            "text": "substantiate"
           }
         ],
         "correctIndex": 3,

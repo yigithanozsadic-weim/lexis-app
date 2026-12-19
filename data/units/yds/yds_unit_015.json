@@ -390,11 +390,11 @@
         "options": [
           {
             "key": "A",
-            "text": "prevailed"
+            "text": "posed"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "influenced"
           },
           {
             "key": "C",
@@ -402,11 +402,11 @@
           },
           {
             "key": "D",
-            "text": "persisted"
+            "text": "attributed"
           },
           {
             "key": "E",
-            "text": "emerged"
+            "text": "anticipated"
           }
         ],
         "correctIndex": 2,
@@ -426,7 +426,7 @@
         "options": [
           {
             "key": "A",
-            "text": "diminished"
+            "text": "implemented"
           },
           {
             "key": "B",
@@ -434,15 +434,15 @@
           },
           {
             "key": "C",
-            "text": "prevailed"
+            "text": "launched"
           },
           {
             "key": "D",
-            "text": "persisted"
+            "text": "attributed"
           },
           {
             "key": "E",
-            "text": "inherited"
+            "text": "influenced"
           }
         ],
         "correctIndex": 1,
@@ -463,11 +463,11 @@
         "options": [
           {
             "key": "A",
-            "text": "persisted"
+            "text": "posed"
           },
           {
             "key": "B",
-            "text": "emerged"
+            "text": "influenced"
           },
           {
             "key": "C",
@@ -475,11 +475,11 @@
           },
           {
             "key": "D",
-            "text": "diminished"
+            "text": "abandoned"
           },
           {
             "key": "E",
-            "text": "inherited"
+            "text": "launched"
           }
         ],
         "correctIndex": 2,
@@ -500,15 +500,15 @@
         "options": [
           {
             "key": "A",
-            "text": "counterparts"
+            "text": "intervals"
           },
           {
             "key": "B",
-            "text": "outbreaks"
+            "text": "droughts"
           },
           {
             "key": "C",
-            "text": "habitats"
+            "text": "outbreaks"
           },
           {
             "key": "D",
@@ -516,7 +516,7 @@
           },
           {
             "key": "E",
-            "text": "intervals"
+            "text": "commodities"
           }
         ],
         "correctIndex": 3,
@@ -536,7 +536,7 @@
         "options": [
           {
             "key": "A",
-            "text": "persisted"
+            "text": "launched"
           },
           {
             "key": "B",
@@ -544,15 +544,15 @@
           },
           {
             "key": "C",
-            "text": "classified"
+            "text": "attributed"
           },
           {
             "key": "D",
-            "text": "inherited"
+            "text": "posed"
           },
           {
             "key": "E",
-            "text": "prevailed"
+            "text": "acknowledged"
           }
         ],
         "correctIndex": 1,
@@ -572,7 +572,7 @@
         "options": [
           {
             "key": "A",
-            "text": "virtually"
+            "text": "precisely"
           },
           {
             "key": "B",
@@ -580,15 +580,15 @@
           },
           {
             "key": "C",
-            "text": "precisely"
+            "text": "permanently"
           },
           {
             "key": "D",
-            "text": "conversely"
+            "text": "potentially"
           },
           {
             "key": "E",
-            "text": "deliberately"
+            "text": "initially"
           }
         ],
         "correctIndex": 1,
@@ -608,15 +608,15 @@
         "options": [
           {
             "key": "A",
-            "text": "ambiguous"
+            "text": "harmful"
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "intense"
           },
           {
             "key": "C",
-            "text": "fragile"
+            "text": "chronic"
           },
           {
             "key": "D",
@@ -624,7 +624,7 @@
           },
           {
             "key": "E",
-            "text": "cognitive"
+            "text": "compelling"
           }
         ],
         "correctIndex": 3,
@@ -648,11 +648,11 @@
           },
           {
             "key": "B",
-            "text": "broke out"
+            "text": "pointed out"
           },
           {
             "key": "C",
-            "text": "stemmed from"
+            "text": "gave up"
           },
           {
             "key": "D",
@@ -660,7 +660,7 @@
           },
           {
             "key": "E",
-            "text": "dispensed with"
+            "text": "dealt with"
           }
         ],
         "correctIndex": 3,
@@ -684,19 +684,19 @@
           },
           {
             "key": "B",
-            "text": "inherits"
+            "text": "influences"
           },
           {
             "key": "C",
-            "text": "emerges"
+            "text": "diminishes"
           },
           {
             "key": "D",
-            "text": "persists"
+            "text": "poses"
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "attributes"
           }
         ],
         "correctIndex": 0,
@@ -716,19 +716,19 @@
         "options": [
           {
             "key": "A",
-            "text": "prevail"
+            "text": "attribute"
           },
           {
             "key": "B",
-            "text": "classify"
+            "text": "encompass"
           },
           {
             "key": "C",
-            "text": "inherit"
+            "text": "launch"
           },
           {
             "key": "D",
-            "text": "persist"
+            "text": "influence"
           },
           {
             "key": "E",
@@ -756,11 +756,11 @@
           },
           {
             "key": "B",
-            "text": "legitimate"
+            "text": "enormous"
           },
           {
             "key": "C",
-            "text": "notable"
+            "text": "delicate"
           },
           {
             "key": "D",
@@ -768,7 +768,7 @@
           },
           {
             "key": "E",
-            "text": "reluctant"
+            "text": "distinctive"
           }
         ],
         "correctIndex": 3,
@@ -788,7 +788,7 @@
         "options": [
           {
             "key": "A",
-            "text": "inherit"
+            "text": "attribute"
           },
           {
             "key": "B",
@@ -796,15 +796,15 @@
           },
           {
             "key": "C",
-            "text": "classify"
+            "text": "ensure"
           },
           {
             "key": "D",
-            "text": "prevail"
+            "text": "pose"
           },
           {
             "key": "E",
-            "text": "persist"
+            "text": "launch"
           }
         ],
         "correctIndex": 1,
@@ -824,11 +824,11 @@
         "options": [
           {
             "key": "A",
-            "text": "counterpart"
+            "text": "conservation"
           },
           {
             "key": "B",
-            "text": "deficit"
+            "text": "interval"
           },
           {
             "key": "C",
@@ -836,11 +836,11 @@
           },
           {
             "key": "D",
-            "text": "commodity"
+            "text": "remedy"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "assumption"
           }
         ],
         "correctIndex": 2,
@@ -864,19 +864,19 @@
           },
           {
             "key": "B",
-            "text": "habitat"
+            "text": "exploitation"
           },
           {
             "key": "C",
-            "text": "outbreak"
+            "text": "drought"
           },
           {
             "key": "D",
-            "text": "interval"
+            "text": "consumption"
           },
           {
             "key": "E",
-            "text": "counterpart"
+            "text": "deficit"
           }
         ],
         "correctIndex": 0,
@@ -904,15 +904,15 @@
           },
           {
             "key": "C",
-            "text": "prevail"
+            "text": "influence"
           },
           {
             "key": "D",
-            "text": "persist"
+            "text": "pose"
           },
           {
             "key": "E",
-            "text": "inherit"
+            "text": "launch"
           }
         ],
         "correctIndex": 0,
@@ -932,11 +932,11 @@
         "options": [
           {
             "key": "A",
-            "text": "dispense with"
+            "text": "point out"
           },
           {
             "key": "B",
-            "text": "pick up"
+            "text": "rely on"
           },
           {
             "key": "C",
@@ -944,7 +944,7 @@
           },
           {
             "key": "D",
-            "text": "give up"
+            "text": "figure out"
           },
           {
             "key": "E",
@@ -968,19 +968,19 @@
         "options": [
           {
             "key": "A",
-            "text": "emerges"
+            "text": "initiates"
           },
           {
             "key": "B",
-            "text": "inherits"
+            "text": "attributes"
           },
           {
             "key": "C",
-            "text": "prevails"
+            "text": "influences"
           },
           {
             "key": "D",
-            "text": "persists"
+            "text": "launches"
           },
           {
             "key": "E",
@@ -1004,11 +1004,11 @@
         "options": [
           {
             "key": "A",
-            "text": "commodity"
+            "text": "counterpart"
           },
           {
             "key": "B",
-            "text": "interval"
+            "text": "recession"
           },
           {
             "key": "C",
@@ -1016,11 +1016,11 @@
           },
           {
             "key": "D",
-            "text": "counterpart"
+            "text": "collaboration"
           },
           {
             "key": "E",
-            "text": "outbreak"
+            "text": "remedy"
           }
         ],
         "correctIndex": 2,
@@ -1040,19 +1040,19 @@
         "options": [
           {
             "key": "A",
-            "text": "virtually"
+            "text": "primarily"
           },
           {
             "key": "B",
-            "text": "notably"
+            "text": "extensively"
           },
           {
             "key": "C",
-            "text": "precisely"
+            "text": "notably"
           },
           {
             "key": "D",
-            "text": "conversely"
+            "text": "eventually"
           },
           {
             "key": "E",
@@ -1076,19 +1076,19 @@
         "options": [
           {
             "key": "A",
-            "text": "inherited"
+            "text": "launched"
           },
           {
             "key": "B",
-            "text": "persisted"
+            "text": "influenced"
           },
           {
             "key": "C",
-            "text": "prevailed"
+            "text": "posed"
           },
           {
             "key": "D",
-            "text": "emerged"
+            "text": "manipulated"
           },
           {
             "key": "E",
@@ -1112,7 +1112,7 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "enormous"
           },
           {
             "key": "B",
@@ -1120,15 +1120,15 @@
           },
           {
             "key": "C",
-            "text": "ambiguous"
-          },
-          {
-            "key": "D",
             "text": "notable"
           },
           {
+            "key": "D",
+            "text": "notorious"
+          },
+          {
             "key": "E",
-            "text": "legitimate"
+            "text": "diverse"
           }
         ],
         "correctIndex": 1,
@@ -1148,19 +1148,19 @@
         "options": [
           {
             "key": "A",
-            "text": "persists"
+            "text": "attributes"
           },
           {
             "key": "B",
-            "text": "prevails"
+            "text": "launches"
           },
           {
             "key": "C",
-            "text": "emerges"
+            "text": "persists"
           },
           {
             "key": "D",
-            "text": "inherits"
+            "text": "poses"
           },
           {
             "key": "E",
@@ -1188,7 +1188,7 @@
           },
           {
             "key": "B",
-            "text": "counterpart"
+            "text": "emission"
           },
           {
             "key": "C",
@@ -1196,11 +1196,11 @@
           },
           {
             "key": "D",
-            "text": "deficit"
+            "text": "disorder"
           },
           {
             "key": "E",
-            "text": "commodity"
+            "text": "drought"
           }
         ],
         "correctIndex": 0,
@@ -1224,19 +1224,19 @@
           },
           {
             "key": "B",
-            "text": "ambiguous"
+            "text": "cognitive"
           },
           {
             "key": "C",
-            "text": "reluctant"
+            "text": "intense"
           },
           {
             "key": "D",
-            "text": "legitimate"
+            "text": "consistent"
           },
           {
             "key": "E",
-            "text": "cognitive"
+            "text": "legitimate"
           }
         ],
         "correctIndex": 0,
@@ -1256,15 +1256,15 @@
         "options": [
           {
             "key": "A",
-            "text": "classified"
+            "text": "prevailed"
           },
           {
             "key": "B",
-            "text": "inherited"
+            "text": "influenced"
           },
           {
             "key": "C",
-            "text": "diminished"
+            "text": "attributed"
           },
           {
             "key": "D",
@@ -1272,7 +1272,7 @@
           },
           {
             "key": "E",
-            "text": "persisted"
+            "text": "posed"
           }
         ],
         "correctIndex": 3,
@@ -1331,15 +1331,15 @@
         "options": [
           {
             "key": "A",
-            "text": "commodity"
+            "text": "controversy"
           },
           {
             "key": "B",
-            "text": "outbreak"
+            "text": "remedy"
           },
           {
             "key": "C",
-            "text": "habitat"
+            "text": "interval"
           },
           {
             "key": "D",
@@ -1347,7 +1347,7 @@
           },
           {
             "key": "E",
-            "text": "interval"
+            "text": "assumption"
           }
         ],
         "correctIndex": 3,
@@ -1443,19 +1443,19 @@
           },
           {
             "key": "B",
-            "text": "cognitive"
+            "text": "fragile"
           },
           {
             "key": "C",
-            "text": "legitimate"
+            "text": "adequate"
           },
           {
             "key": "D",
-            "text": "reluctant"
+            "text": "chronic"
           },
           {
             "key": "E",
-            "text": "fragile"
+            "text": "beneficial"
           }
         ],
         "correctIndex": 0,
@@ -1479,19 +1479,19 @@
           },
           {
             "key": "B",
-            "text": "deficit"
+            "text": "commodity"
           },
           {
             "key": "C",
-            "text": "counterpart"
+            "text": "conservation"
           },
           {
             "key": "D",
-            "text": "habitat"
+            "text": "consumption"
           },
           {
             "key": "E",
-            "text": "commodity"
+            "text": "drought"
           }
         ],
         "correctIndex": 0,
@@ -1511,19 +1511,19 @@
         "options": [
           {
             "key": "A",
-            "text": "deliberately"
-          },
-          {
-            "key": "B",
             "text": "precisely"
           },
           {
+            "key": "B",
+            "text": "permanently"
+          },
+          {
             "key": "C",
-            "text": "conversely"
+            "text": "potentially"
           },
           {
             "key": "D",
-            "text": "virtually"
+            "text": "initially"
           },
           {
             "key": "E",
@@ -1623,19 +1623,19 @@
           },
           {
             "key": "B",
-            "text": "emerges"
+            "text": "classifies"
           },
           {
             "key": "C",
-            "text": "persists"
+            "text": "poses"
           },
           {
             "key": "D",
-            "text": "inherits"
+            "text": "launches"
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "attributes"
           }
         ],
         "correctIndex": 0,
@@ -1655,15 +1655,15 @@
         "options": [
           {
             "key": "A",
-            "text": "persists"
+            "text": "launches"
           },
           {
             "key": "B",
-            "text": "inherits"
+            "text": "influences"
           },
           {
             "key": "C",
-            "text": "emerges"
+            "text": "establishes"
           },
           {
             "key": "D",
@@ -1671,7 +1671,7 @@
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "poses"
           }
         ],
         "correctIndex": 3,
@@ -1691,7 +1691,7 @@
         "options": [
           {
             "key": "A",
-            "text": "break out"
+            "text": "deal with"
           },
           {
             "key": "B",
@@ -1699,15 +1699,15 @@
           },
           {
             "key": "C",
-            "text": "dispense with"
+            "text": "pick up"
           },
           {
             "key": "D",
-            "text": "stem from"
+            "text": "give up"
           },
           {
             "key": "E",
-            "text": "figure out"
+            "text": "break out"
           }
         ],
         "correctIndex": 1,
@@ -1727,19 +1727,19 @@
         "options": [
           {
             "key": "A",
-            "text": "cognitive"
+            "text": "hazardous"
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "intense"
           },
           {
             "key": "C",
-            "text": "ambiguous"
+            "text": "compelling"
           },
           {
             "key": "D",
-            "text": "fragile"
+            "text": "chronic"
           },
           {
             "key": "E",
@@ -1871,11 +1871,11 @@
         "options": [
           {
             "key": "A",
-            "text": "diverse"
+            "text": "cognitive"
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "enormous"
           },
           {
             "key": "C",
@@ -1883,11 +1883,11 @@
           },
           {
             "key": "D",
-            "text": "cognitive"
+            "text": "harmful"
           },
           {
             "key": "E",
-            "text": "notable"
+            "text": "distinctive"
           }
         ],
         "correctIndex": 2,
@@ -1943,7 +1943,7 @@
         "options": [
           {
             "key": "A",
-            "text": "interval"
+            "text": "remedy"
           },
           {
             "key": "B",
@@ -1951,15 +1951,15 @@
           },
           {
             "key": "C",
-            "text": "counterpart"
+            "text": "interval"
           },
           {
             "key": "D",
-            "text": "commodity"
+            "text": "outbreak"
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "exploitation"
           }
         ],
         "correctIndex": 1,
@@ -2019,11 +2019,11 @@
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "intense"
           },
           {
             "key": "C",
-            "text": "legitimate"
+            "text": "diverse"
           },
           {
             "key": "D",
@@ -2031,7 +2031,7 @@
           },
           {
             "key": "E",
-            "text": "ambiguous"
+            "text": "notorious"
           }
         ],
         "correctIndex": 0,
@@ -2051,11 +2051,11 @@
         "options": [
           {
             "key": "A",
-            "text": "prevail"
+            "text": "attribute"
           },
           {
             "key": "B",
-            "text": "inherit"
+            "text": "pose"
           },
           {
             "key": "C",
@@ -2063,11 +2063,11 @@
           },
           {
             "key": "D",
-            "text": "emerge"
+            "text": "inherit"
           },
           {
             "key": "E",
-            "text": "persist"
+            "text": "influence"
           }
         ],
         "correctIndex": 2,
@@ -2087,19 +2087,19 @@
         "options": [
           {
             "key": "A",
-            "text": "emerge"
+            "text": "overlook"
           },
           {
             "key": "B",
-            "text": "persist"
+            "text": "launch"
           },
           {
             "key": "C",
-            "text": "inherit"
+            "text": "influence"
           },
           {
             "key": "D",
-            "text": "prevail"
+            "text": "attribute"
           },
           {
             "key": "E",
@@ -2124,11 +2124,11 @@
         "options": [
           {
             "key": "A",
-            "text": "precisely"
+            "text": "conversely"
           },
           {
             "key": "B",
-            "text": "virtually"
+            "text": "primarily"
           },
           {
             "key": "C",
@@ -2136,11 +2136,11 @@
           },
           {
             "key": "D",
-            "text": "conversely"
+            "text": "precisely"
           },
           {
             "key": "E",
-            "text": "deliberately"
+            "text": "extensively"
           }
         ],
         "correctIndex": 2,
@@ -2160,11 +2160,11 @@
         "options": [
           {
             "key": "A",
-            "text": "picks up"
+            "text": "deals with"
           },
           {
             "key": "B",
-            "text": "dispenses with"
+            "text": "points out"
           },
           {
             "key": "C",
@@ -2172,11 +2172,11 @@
           },
           {
             "key": "D",
-            "text": "breaks out"
+            "text": "figures out"
           },
           {
             "key": "E",
-            "text": "stems from"
+            "text": "relies on"
           }
         ],
         "correctIndex": 2,
@@ -2198,15 +2198,15 @@
         "options": [
           {
             "key": "A",
-            "text": "persisted"
+            "text": "launched"
           },
           {
             "key": "B",
-            "text": "prevailed"
+            "text": "influenced"
           },
           {
             "key": "C",
-            "text": "inherited"
+            "text": "posed"
           },
           {
             "key": "D",
@@ -2214,7 +2214,7 @@
           },
           {
             "key": "E",
-            "text": "emerged"
+            "text": "relieved"
           }
         ],
         "correctIndex": 3,
@@ -2234,7 +2234,7 @@
         "options": [
           {
             "key": "A",
-            "text": "break out"
+            "text": "give up"
           },
           {
             "key": "B",
@@ -2242,15 +2242,15 @@
           },
           {
             "key": "C",
-            "text": "pick up"
-          },
-          {
-            "key": "D",
             "text": "figure out"
           },
           {
+            "key": "D",
+            "text": "break out"
+          },
+          {
             "key": "E",
-            "text": "dispense with"
+            "text": "pick up"
           }
         ],
         "correctIndex": 1,
@@ -2274,19 +2274,19 @@
           },
           {
             "key": "B",
-            "text": "deliberately"
+            "text": "initially"
           },
           {
             "key": "C",
-            "text": "precisely"
+            "text": "permanently"
           },
           {
             "key": "D",
-            "text": "virtually"
+            "text": "precisely"
           },
           {
             "key": "E",
-            "text": "conversely"
+            "text": "potentially"
           }
         ],
         "correctIndex": 0,
@@ -2306,15 +2306,15 @@
         "options": [
           {
             "key": "A",
-            "text": "inherited"
+            "text": "influenced"
           },
           {
             "key": "B",
-            "text": "diminished"
+            "text": "devastated"
           },
           {
             "key": "C",
-            "text": "prevailed"
+            "text": "posed"
           },
           {
             "key": "D",
@@ -2322,7 +2322,7 @@
           },
           {
             "key": "E",
-            "text": "persisted"
+            "text": "attributed"
           }
         ],
         "correctIndex": 3,
@@ -2342,19 +2342,19 @@
         "options": [
           {
             "key": "A",
-            "text": "habitat"
+            "text": "deficit"
           },
           {
             "key": "B",
-            "text": "outbreak"
+            "text": "drought"
           },
           {
             "key": "C",
-            "text": "counterpart"
+            "text": "collaboration"
           },
           {
             "key": "D",
-            "text": "interval"
+            "text": "recession"
           },
           {
             "key": "E",
@@ -2384,19 +2384,19 @@
           },
           {
             "key": "B",
-            "text": "inherits"
+            "text": "launches"
           },
           {
             "key": "C",
-            "text": "emerges"
+            "text": "flourishes"
           },
           {
             "key": "D",
-            "text": "persists"
+            "text": "attributes"
           },
           {
             "key": "E",
-            "text": "prevails"
+            "text": "poses"
           }
         ],
         "correctIndex": 0,
@@ -2416,19 +2416,19 @@
         "options": [
           {
             "key": "A",
-            "text": "reluctant"
+            "text": "enormous"
           },
           {
             "key": "B",
-            "text": "legitimate"
+            "text": "massive"
           },
           {
             "key": "C",
-            "text": "diverse"
+            "text": "legitimate"
           },
           {
             "key": "D",
-            "text": "notable"
+            "text": "cognitive"
           },
           {
             "key": "E",
@@ -2452,11 +2452,11 @@
         "options": [
           {
             "key": "A",
-            "text": "cognitive"
+            "text": "consistent"
           },
           {
             "key": "B",
-            "text": "reluctant"
+            "text": "intense"
           },
           {
             "key": "C",
@@ -2464,11 +2464,11 @@
           },
           {
             "key": "D",
-            "text": "ambiguous"
+            "text": "adequate"
           },
           {
             "key": "E",
-            "text": "legitimate"
+            "text": "fragile"
           }
         ],
         "correctIndex": 2,
@@ -2488,7 +2488,7 @@
         "options": [
           {
             "key": "A",
-            "text": "commodity"
+            "text": "remedy"
           },
           {
             "key": "B",
@@ -2496,7 +2496,7 @@
           },
           {
             "key": "C",
-            "text": "deficit"
+            "text": "habitat"
           },
           {
             "key": "D",
@@ -2504,7 +2504,7 @@
           },
           {
             "key": "E",
-            "text": "habitat"
+            "text": "emission"
           }
         ],
         "correctIndex": 1,
@@ -2524,11 +2524,11 @@
         "options": [
           {
             "key": "A",
-            "text": "persists"
+            "text": "influences"
           },
           {
             "key": "B",
-            "text": "prevails"
+            "text": "launches"
           },
           {
             "key": "C",
@@ -2536,11 +2536,11 @@
           },
           {
             "key": "D",
-            "text": "emerges"
+            "text": "exceeds"
           },
           {
             "key": "E",
-            "text": "inherits"
+            "text": "attributes"
           }
         ],
         "correctIndex": 2,

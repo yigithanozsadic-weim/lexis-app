@@ -380,11 +380,11 @@
         "targetWord": "jeopardize",
         "stem": "Ecologists warn that unregulated groundwater extraction may ---- the survival of migratory bird wetlands.",
         "options": {
-          "A": "enrich",
-          "B": "fortify",
-          "C": "stabilize",
+          "A": "eradicate",
+          "B": "deteriorate",
+          "C": "mitigate",
           "D": "jeopardize",
-          "E": "conserve"
+          "E": "substantiate"
         },
         "answer": "D",
         "explanation": "Kontrolsüz yeraltı suyu çekimi sulak alanların hayatta kalmasını 'riske sokabilir / tehlikeye atabilir' (jeopardize)."
@@ -397,10 +397,10 @@
         "targetWord": "implication",
         "stem": "The discovery of liquid water beneath an icy moon's crust has an extraordinary ---- for the search for extraterrestrial microbial life.",
         "options": {
-          "A": "exhaustion",
-          "B": "interruption",
-          "C": "prohibition",
-          "D": "hesitation",
+          "A": "deficiency",
+          "B": "discrepancy",
+          "C": "prevalence",
+          "D": "exhaustion",
           "E": "implication"
         },
         "answer": "E",
@@ -414,11 +414,11 @@
         "targetWord": "deficiency",
         "stem": "Botanists diagnosed the yellowing of orchard leaves as a classic symptom of magnesium ---- in acidic soils.",
         "options": {
-          "A": "enlargement",
-          "B": "expansion",
+          "A": "implication",
+          "B": "discrepancy",
           "C": "deficiency",
-          "D": "saturation",
-          "E": "accumulation"
+          "D": "prevalence",
+          "E": "enlargement"
         },
         "answer": "C",
         "explanation": "Asidik topraklarda magnezyum 'eksikliği' (deficiency) yaprak sararmasına yol açar."
@@ -431,11 +431,11 @@
         "targetWord": "hamper",
         "stem": "Outdated broadband infrastructure in rural municipalities continues to ---- the adoption of remote telehealth consultations.",
         "options": {
-          "A": "cultivate",
-          "B": "accelerate",
-          "C": "empower",
+          "A": "mitigate",
+          "B": "eradicate",
+          "C": "deteriorate",
           "D": "hamper",
-          "E": "generate"
+          "E": "substantiate"
         },
         "answer": "D",
         "explanation": "Eski genişbant altyapısı uzaktan sağlık hizmetlerinin benimsenmesini 'güçleştirmekte / aksatmaktadır' (hamper)."
@@ -448,11 +448,11 @@
         "targetWord": "eradicate",
         "stem": "Agricultural agencies released sterile male insects across the valley in an effort to ---- the invasive pest population without toxic sprays.",
         "options": {
-          "A": "nurture",
+          "A": "jeopardize",
           "B": "eradicate",
-          "C": "accumulate",
-          "D": "cultivate",
-          "E": "allocate"
+          "C": "substantiate",
+          "D": "mitigate",
+          "E": "deteriorate"
         },
         "answer": "B",
         "explanation": "İstilacı zararlı popülasyonunun 'kökünü kazımak / tamamen yok etmek' anlamında eradicate doğru fiildir."
@@ -466,10 +466,10 @@
         "stem": "Historians argue that the fiscal crisis of the late seventeenth century did not ---- a single poor harvest, but from decades of costly warfare.",
         "options": {
           "A": "stem from",
-          "B": "take over",
-          "C": "carry out",
-          "D": "set up",
-          "E": "call off"
+          "B": "account for",
+          "C": "take over",
+          "D": "carry out",
+          "E": "set up"
         },
         "answer": "A",
         "explanation": "Krizin tek bir kötü hasattan değil uzun savaşlardan 'kaynaklandığı' (stem from) belirtilmektedir."
@@ -482,11 +482,11 @@
         "targetWord": "implication",
         "stem": "Every methodological choice in longitudinal survey design carries a direct ---- for how broadly the findings can be generalized.",
         "options": {
-          "A": "recession",
+          "A": "deficiency",
           "B": "implication",
-          "C": "complaint",
-          "D": "commodity",
-          "E": "departure"
+          "C": "discrepancy",
+          "D": "prevalence",
+          "E": "recession"
         },
         "answer": "B",
         "explanation": "Araştırma tasarımındaki her metodolojik seçimin bulguların genellenebilirliği üzerinde doğrudan bir 'etkisi / sonucu' (implication) vardır."
@@ -499,11 +499,11 @@
         "targetWord": "hamper",
         "stem": "Dense volcanic ash clouds continued to ---- rescue helicopter operations across the archipelago for three consecutive days.",
         "options": {
-          "A": "simplify",
-          "B": "stimulate",
+          "A": "deteriorate",
+          "B": "eradicate",
           "C": "hamper",
-          "D": "promote",
-          "E": "expedite"
+          "D": "substantiate",
+          "E": "mitigate"
         },
         "answer": "C",
         "explanation": "Yoğun volkanik kül bulutları kurtarma helikopterlerinin operasyonlarını 'engellemiş / aksatmıştır' (hamper)."
@@ -517,10 +517,10 @@
         "stem": "Pharmacologists verified that the proposed cellular pathway was biologically ---- before investing in animal models.",
         "options": {
           "A": "plausible",
-          "B": "illiterate",
-          "C": "barren",
-          "D": "arrogant",
-          "E": "fraudulent"
+          "B": "indispensable",
+          "C": "ambiguous",
+          "D": "detrimental",
+          "E": "illiterate"
         },
         "answer": "A",
         "explanation": "Biyolojik olarak 'makul / olası' (biologically plausible) bilimsel makalelerde sık geçen bir eşdizimdir."
@@ -533,10 +533,10 @@
         "targetWord": "virtually",
         "stem": "Despite originating on opposite sides of the continent, the two medieval trade ledgers proved to be ---- identical in accounting structure.",
         "options": {
-          "A": "narrowly",
-          "B": "vaguely",
-          "C": "barely",
-          "D": "reluctantly",
+          "A": "conversely",
+          "B": "bitterly",
+          "C": "inevitably",
+          "D": "narrowly",
           "E": "virtually"
         },
         "answer": "E",
@@ -550,11 +550,11 @@
         "targetWord": "jeopardize",
         "stem": "Leaking confidential diplomatic cables during delicate ceasefire talks can ---- months of painstaking mediation.",
         "options": {
-          "A": "alleviate",
+          "A": "substantiate",
           "B": "jeopardize",
-          "C": "safeguard",
-          "D": "reinforce",
-          "E": "validate"
+          "C": "eradicate",
+          "D": "deteriorate",
+          "E": "alleviate"
         },
         "answer": "B",
         "explanation": "Gizli diplomatik belgelerin sızdırılması arabuluculuk çabalarını 'tehlikeye atabilir' (jeopardize)."
@@ -568,10 +568,10 @@
         "stem": "Pediatricians routinely screen infants for iron ---- because untreated low levels can impair early neural development.",
         "options": {
           "A": "deficiency",
-          "B": "prosperity",
-          "C": "excess",
-          "D": "abundance",
-          "E": "surplus"
+          "B": "implication",
+          "C": "prosperity",
+          "D": "excess",
+          "E": "abundance"
         },
         "answer": "A",
         "explanation": "Bebeklerde demir 'eksikliği / yetersizliği' (deficiency) taraması yapıldığı belirtilmektedir."
@@ -584,11 +584,11 @@
         "targetWord": "conversely",
         "stem": "High soil salinity suppresses root water uptake in most cereal crops; ----, halophyte plants thrive in coastal salt marshes.",
         "options": {
-          "A": "moreover",
-          "B": "likewise",
-          "C": "similarly",
+          "A": "virtually",
+          "B": "substantially",
+          "C": "inevitably",
           "D": "conversely",
-          "E": "consequently"
+          "E": "moreover"
         },
         "answer": "D",
         "explanation": "İki zıt durumun karşıtlığını kurmak için 'aksine / tersine' (conversely) bağlaç zarfı kullanılır."
@@ -618,11 +618,11 @@
         "targetWord": "eradicate",
         "stem": "Strict anti-bribery audits and transparent procurement portals were introduced to ---- systemic corruption within municipal agencies.",
         "options": {
-          "A": "sustain",
-          "B": "provoke",
+          "A": "hamper",
+          "B": "jeopardize",
           "C": "eradicate",
-          "D": "compile",
-          "E": "foster"
+          "D": "sustain",
+          "E": "provoke"
         },
         "answer": "C",
         "explanation": "Sistematik yolsuzluğun 'kökünü kazımak' (eradicate) hedeflenmektedir."
@@ -635,11 +635,11 @@
         "targetWord": "conversely",
         "stem": "Students who skim digital texts rapidly often struggle with deep comprehension; ----, learners who annotate printed passages retain complex arguments better.",
         "options": {
-          "A": "therefore",
-          "B": "additionally",
+          "A": "virtually",
+          "B": "inevitably",
           "C": "conversely",
-          "D": "similarly",
-          "E": "accordingly"
+          "D": "substantially",
+          "E": "therefore"
         },
         "answer": "C",
         "explanation": "Hızlı göz gezdirenler ile not alarak okuyanlar arasında tam karşıtlık kurulduğu için conversely uygundur."
@@ -653,10 +653,10 @@
         "stem": "Skipping mandatory phase-three clinical trials would seriously ---- patient safety and erode public trust in regulatory agencies.",
         "options": {
           "A": "jeopardize",
-          "B": "facilitate",
-          "C": "bolster",
-          "D": "guarantee",
-          "E": "reconcile"
+          "B": "mitigate",
+          "C": "eradicate",
+          "D": "facilitate",
+          "E": "bolster"
         },
         "answer": "A",
         "explanation": "Faz-3 deneylerini atlamak hasta güvenliğini ciddi biçimde 'tehlikeye atar' (jeopardize)."
@@ -669,11 +669,11 @@
         "targetWord": "plausible",
         "stem": "Although several competing theories exist regarding the collapse of the Bronze Age cities, prolonged multi-year drought remains the most ---- explanation.",
         "options": {
-          "A": "hostile",
-          "B": "negligent",
+          "A": "indispensable",
+          "B": "ambiguous",
           "C": "plausible",
-          "D": "obsolete",
-          "E": "absurd"
+          "D": "detrimental",
+          "E": "hostile"
         },
         "answer": "C",
         "explanation": "En 'makul / akla yatkın' (plausible) açıklama anlamında doğru sıfattır."
@@ -686,11 +686,11 @@
         "targetWord": "hamper",
         "stem": "Strict export controls on laboratory reagents began to ---- collaborative biomedical research between partner universities.",
         "options": {
-          "A": "encourage",
-          "B": "advance",
-          "C": "streamline",
+          "A": "eradicate",
+          "B": "substantiate",
+          "C": "encourage",
           "D": "hamper",
-          "E": "endorse"
+          "E": "advance"
         },
         "answer": "D",
         "explanation": "İhracat kısıtlamalarının ortak biyomedikal araştırmaları 'engellediği / aksattığı' (hamper) anlatılmaktadır."
@@ -703,11 +703,11 @@
         "targetWord": "implication",
         "stem": "Economists debated the long-term ---- of rapid workplace automation for entry-level white-collar employment.",
         "options": {
-          "A": "excavation",
+          "A": "deficiency",
           "B": "implication",
-          "C": "detention",
-          "D": "confiscation",
-          "E": "allusion"
+          "C": "excavation",
+          "D": "detention",
+          "E": "confiscation"
         },
         "answer": "B",
         "explanation": "Otomasyonun beyaz yakalı istihdamı üzerindeki uzun vadeli 'olası sonucu / etkisi' (implication) tartışılmaktadır."
@@ -720,10 +720,10 @@
         "targetWord": "deficiency",
         "stem": "An independent engineering panel attributed the bridge collapse to a structural ---- in the original steel gusset plates.",
         "options": {
-          "A": "triumph",
-          "B": "solidarity",
-          "C": "incentive",
-          "D": "privilege",
+          "A": "implication",
+          "B": "triumph",
+          "C": "solidarity",
+          "D": "incentive",
           "E": "deficiency"
         },
         "answer": "E",
@@ -737,11 +737,11 @@
         "targetWord": "stem from",
         "stem": "Clinical trials suggest that many chronic tension headaches ---- prolonged ergonomic strain in the neck and upper shoulders.",
         "options": {
-          "A": "give rise to",
-          "B": "result in",
-          "C": "lead to",
+          "A": "account for",
+          "B": "give rise to",
+          "C": "result in",
           "D": "stem from",
-          "E": "bring about"
+          "E": "lead to"
         },
         "answer": "D",
         "explanation": "Baş ağrılarının sebebini göstermek için '-den kaynaklanmak' (stem from) gerekir; diğer şıklar sebep→sonuç yönünde ters çalışır."
@@ -755,10 +755,10 @@
         "stem": "After the desalination pipeline was completed, seasonal drinking-water rationing was ---- eliminated across the arid province.",
         "options": {
           "A": "virtually",
-          "B": "bitterly",
-          "C": "loosely",
-          "D": "harshly",
-          "E": "scarcely"
+          "B": "conversely",
+          "C": "bitterly",
+          "D": "loosely",
+          "E": "harshly"
         },
         "answer": "A",
         "explanation": "Su kısıtlamasının 'neredeyse / fiilen' (virtually) ortadan kaldırıldığı ifade edilmektedir."
@@ -771,11 +771,11 @@
         "targetWord": "eradicate",
         "stem": "Decades of universal primary schooling helped the republic ---- adult illiteracy even in its most remote mountain villages.",
         "options": {
-          "A": "amplify",
-          "B": "perpetuate",
+          "A": "jeopardize",
+          "B": "hamper",
           "C": "eradicate",
-          "D": "endorse",
-          "E": "initiate"
+          "D": "amplify",
+          "E": "perpetuate"
         },
         "answer": "C",
         "explanation": "Yetişkin okuryazarlık eksikliğini 'ortadan kaldırmak / yok etmek' için eradicate kullanılır."
@@ -788,11 +788,11 @@
         "targetWord": "indispensable",
         "stem": "Pollinating insects are ---- to global food security, as more than seventy percent of leading agricultural crops depend on them.",
         "options": {
-          "A": "optional",
-          "B": "redundant",
-          "C": "trivial",
+          "A": "plausible",
+          "B": "detrimental",
+          "C": "ambiguous",
           "D": "indispensable",
-          "E": "superfluous"
+          "E": "optional"
         },
         "answer": "D",
         "explanation": "Küresel gıda güvenliği için 'vazgeçilmez / elzem' (indispensable) anlamı bağlama tam oturur."
@@ -808,10 +808,10 @@
         "stem": "Given the newly discovered letters, literary historians now consider it ---- that the two poets exchanged drafts anonymously.",
         "options": {
           "A": "plausible",
-          "B": "irrelevant",
-          "C": "erratic",
-          "D": "trivial",
-          "E": "barren"
+          "B": "indispensable",
+          "C": "irrelevant",
+          "D": "erratic",
+          "E": "trivial"
         },
         "answer": "A",
         "explanation": "Yeni bulunan mektuplar ışığında iki şairin taslak alışverişi yapmış olması \"makul / akla yatkın\" (plausible) görülmektedir."
@@ -841,11 +841,11 @@
         "targetWord": "conversely",
         "stem": "Warm ocean currents keep northwestern Europe's winters relatively mild; ----, regions at similar latitudes in eastern Canada endure frigid temperatures.",
         "options": {
-          "A": "likewise",
+          "A": "virtually",
           "B": "conversely",
-          "C": "furthermore",
-          "D": "therefore",
-          "E": "hence"
+          "C": "likewise",
+          "D": "furthermore",
+          "E": "therefore"
         },
         "answer": "B",
         "explanation": "Benzer enlemlerdeki iki bölgenin zıt iklim özellikleri 'conversely' ile bağlanır."
@@ -858,11 +858,11 @@
         "targetWord": "indispensable",
         "stem": "Bilingual field interpreters proved ---- during the ethnographic interviews conducted in isolated highland settlements.",
         "options": {
-          "A": "negligible",
-          "B": "redundant",
+          "A": "plausible",
+          "B": "negligible",
           "C": "indispensable",
-          "D": "ambiguous",
-          "E": "detrimental"
+          "D": "redundant",
+          "E": "ambiguous"
         },
         "answer": "C",
         "explanation": "Saha görüşmelerinde iki dilli tercümanların 'vazgeçilmez' (indispensable) olduğu belirtilmektedir."
@@ -875,9 +875,9 @@
         "targetWord": "stem from",
         "stem": "Geopolitical tensions in the river basin largely ---- competing demands for hydroelectric power and downstream agricultural irrigation.",
         "options": {
-          "A": "turn down",
-          "B": "make up for",
-          "C": "account for",
+          "A": "account for",
+          "B": "turn down",
+          "C": "make up for",
           "D": "stem from",
           "E": "lead to"
         },
@@ -892,10 +892,10 @@
         "targetWord": "deficiency",
         "stem": "Accreditation inspectors cited a serious ---- in laboratory ventilation systems before renewing the university's safety permit.",
         "options": {
-          "A": "proficiency",
-          "B": "consensus",
-          "C": "incentive",
-          "D": "milestone",
+          "A": "implication",
+          "B": "proficiency",
+          "C": "consensus",
+          "D": "incentive",
           "E": "deficiency"
         },
         "answer": "E",
@@ -960,11 +960,11 @@
         "targetWord": "hamper",
         "stem": "Lack of standardized data-sharing protocols across municipal hospitals can ---- rapid epidemiological tracking during an outbreak.",
         "options": {
-          "A": "resolve",
-          "B": "reinforce",
+          "A": "mitigate",
+          "B": "eradicate",
           "C": "hamper",
-          "D": "verify",
-          "E": "promote"
+          "D": "resolve",
+          "E": "reinforce"
         },
         "answer": "C",
         "explanation": "Salgın sırasında hızlı takibi 'aksatabilir / güçleştirebilir' (hamper)."
@@ -977,11 +977,11 @@
         "targetWord": "implication",
         "stem": "Neuroscientists emphasized the clinical ---- of discovering that adult hippocampal neurogenesis responds positively to aerobic exercise.",
         "options": {
-          "A": "deprivation",
-          "B": "indifference",
-          "C": "extinction",
+          "A": "deficiency",
+          "B": "deprivation",
+          "C": "indifference",
           "D": "implication",
-          "E": "confiscation"
+          "E": "extinction"
         },
         "answer": "D",
         "explanation": "Bu keşfin klinik 'sonucu / anlamı / etkisi' (implication) vurgulanmaktadır."
@@ -1028,10 +1028,10 @@
         "targetWord": "virtually",
         "stem": "Deep-sea hydrothermal vents support thriving ecosystems in environments that receive ---- no sunlight at all.",
         "options": {
-          "A": "bitterly",
-          "B": "vividly",
-          "C": "harshly",
-          "D": "excessively",
+          "A": "conversely",
+          "B": "bitterly",
+          "C": "vividly",
+          "D": "harshly",
           "E": "virtually"
         },
         "answer": "E",
@@ -1045,11 +1045,11 @@
         "targetWord": "eradicate",
         "stem": "Invasive lionfish reproduce so prolifically in Caribbean waters that marine authorities concede it is nearly impossible to ---- them completely.",
         "options": {
-          "A": "inherit",
-          "B": "accommodate",
-          "C": "simulate",
+          "A": "hamper",
+          "B": "jeopardize",
+          "C": "inherit",
           "D": "eradicate",
-          "E": "validate"
+          "E": "accommodate"
         },
         "answer": "D",
         "explanation": "İstilacı türleri tamamen 'yok etmek / kökünü kazımak' (eradicate) neredeyse imkansızdır."
@@ -1063,10 +1063,10 @@
         "stem": "Reliable cold-chain refrigeration is ---- for distributing temperature-sensitive mRNA vaccines to tropical clinics.",
         "options": {
           "A": "indispensable",
-          "B": "obsolete",
-          "C": "arbitrary",
-          "D": "expendable",
-          "E": "scarce"
+          "B": "plausible",
+          "C": "obsolete",
+          "D": "arbitrary",
+          "E": "expendable"
         },
         "answer": "A",
         "explanation": "Aşıların bozulmadan dağıtılması için soğuk zincir 'olmazsa olmaz / vazgeçilmezdir' (indispensable)."
@@ -1079,11 +1079,11 @@
         "targetWord": "virtually",
         "stem": "Because the medieval cipher lacked a surviving key, cryptographers considered the manuscript ---- impossible to decode until machine learning intervened.",
         "options": {
-          "A": "cautiously",
-          "B": "mildly",
-          "C": "rarely",
+          "A": "conversely",
+          "B": "cautiously",
+          "C": "mildly",
           "D": "virtually",
-          "E": "loosely"
+          "E": "rarely"
         },
         "answer": "D",
         "explanation": "'Virtually impossible' (neredeyse imkansız) kalıbı sınavlarda sıkça sorulur."
@@ -1096,10 +1096,10 @@
         "targetWord": "plausible",
         "stem": "Climate scenarios modeled by the intergovernmental panel outline several ---- pathways for limiting global warming below two degrees.",
         "options": {
-          "A": "absurd",
-          "B": "negligent",
-          "C": "futile",
-          "D": "hostile",
+          "A": "indispensable",
+          "B": "absurd",
+          "C": "negligent",
+          "D": "futile",
           "E": "plausible"
         },
         "answer": "E",
@@ -1164,11 +1164,11 @@
         "targetWord": "jeopardize",
         "stem": "Falsifying even a single laboratory chart can permanently ---- a scientist's academic credibility and institutional funding.",
         "options": {
-          "A": "subsidize",
+          "A": "eradicate",
           "B": "jeopardize",
-          "C": "enhance",
-          "D": "justify",
-          "E": "fortify"
+          "C": "mitigate",
+          "D": "subsidize",
+          "E": "enhance"
         },
         "answer": "B",
         "explanation": "Akademik saygınlığı ve fonları kalıcı olarak 'tehlikeye atmak' anlamında jeopardize doğru seçimdir."
@@ -1216,10 +1216,10 @@
         "stem": "High-trust organizations delegate decisions smoothly to frontline teams; ----, low-trust bureaucracies rely on slow multi-layered approvals.",
         "options": {
           "A": "conversely",
-          "B": "subsequently",
-          "C": "similarly",
-          "D": "accordingly",
-          "E": "moreover"
+          "B": "virtually",
+          "C": "subsequently",
+          "D": "similarly",
+          "E": "accordingly"
         },
         "answer": "A",
         "explanation": "Yüksek güven ve düşük güven kültürlerinin zıtlığını göstermek için conversely kullanılır."
@@ -1235,10 +1235,10 @@
         "stem": "Countries that diversify their export baskets tend to weather commodity shocks smoothly; ----, economies reliant on a single raw material suffer sharp fiscal contractions.",
         "options": {
           "A": "conversely",
-          "B": "similarly",
-          "C": "likewise",
-          "D": "consequently",
-          "E": "furthermore"
+          "B": "virtually",
+          "C": "similarly",
+          "D": "likewise",
+          "E": "consequently"
         },
         "answer": "A",
         "explanation": "İhracatını çeşitlendiren ülkeler ile tek hammaddeye bağımlı ülkeler arasında keskin karşıtlık 'conversely' ile kurulur."
@@ -1252,10 +1252,10 @@
         "stem": "Longitudinal cohort studies confirm that prolonged vitamin B12 ---- can manifest as reversible peripheral neuropathy if diagnosed early.",
         "options": {
           "A": "deficiency",
-          "B": "surplus",
-          "C": "prevalence",
-          "D": "abundance",
-          "E": "legitimacy"
+          "B": "implication",
+          "C": "surplus",
+          "D": "prevalence",
+          "E": "abundance"
         },
         "answer": "A",
         "explanation": "Uzun süreli B12 vitamini 'eksikliği' (deficiency) nöropatiye yol açabilir."
@@ -1268,11 +1268,11 @@
         "targetWord": "eradicate",
         "stem": "Despite decades of targeted antimicrobial research, hospital authorities have struggled to completely ---- drug-resistant bacterial strains from intensive care units.",
         "options": {
-          "A": "accommodate",
-          "B": "cultivate",
+          "A": "hamper",
+          "B": "jeopardize",
           "C": "eradicate",
-          "D": "proliferate",
-          "E": "substantiate"
+          "D": "accommodate",
+          "E": "cultivate"
         },
         "answer": "C",
         "explanation": "'Despite' zıtlığına rağmen dirençli bakteri suşlarının kökünü tamamen 'kazımakta / yok etmekte' (eradicate) zorlanılmıştır."
@@ -1302,11 +1302,11 @@
         "targetWord": "jeopardize",
         "stem": "Analysts cautioned that politicizing independent statistical bureaus would ---- investor confidence and distort sovereign credit ratings.",
         "options": {
-          "A": "alleviate",
-          "B": "safeguard",
-          "C": "bolster",
+          "A": "eradicate",
+          "B": "mitigate",
+          "C": "alleviate",
           "D": "jeopardize",
-          "E": "corroborate"
+          "E": "safeguard"
         },
         "answer": "D",
         "explanation": "İstatistik kurumlarının siyasallaşması yatırımcı güvenini 'tehlikeye atar' (jeopardize)."
@@ -1320,10 +1320,10 @@
         "stem": "Although the coastal highway was rebuilt swiftly after the landslide, persistent regulatory disputes continued to ---- regional port expansion.",
         "options": {
           "A": "hamper",
-          "B": "expedite",
-          "C": "fortify",
-          "D": "stimulate",
-          "E": "facilitate"
+          "B": "mitigate",
+          "C": "eradicate",
+          "D": "expedite",
+          "E": "fortify"
         },
         "answer": "A",
         "explanation": "Süregelen mevzuat anlaşmazlıkları liman genişlemesini 'aksatmaya / engellemeye' (hamper) devam etmiştir."
@@ -1337,10 +1337,10 @@
         "stem": "Because the alpine glacier receded faster than projected, several historic mountaineering trails have become ---- impassable during late summer.",
         "options": {
           "A": "virtually",
-          "B": "reluctantly",
-          "C": "vaguely",
-          "D": "narrowly",
-          "E": "scarcely"
+          "B": "conversely",
+          "C": "reluctantly",
+          "D": "vaguely",
+          "E": "narrowly"
         },
         "answer": "A",
         "explanation": "Dağcılık parkurlarının yaz sonunda 'neredeyse / fiilen' (virtually) geçilmez hale geldiği belirtilmektedir."
@@ -1371,10 +1371,10 @@
         "stem": "Far from being a luxury, early phonetic screening has proven ---- in identifying reading disabilities before students fall permanently behind.",
         "options": {
           "A": "indispensable",
-          "B": "superfluous",
-          "C": "ambiguous",
-          "D": "dispensable",
-          "E": "detrimental"
+          "B": "plausible",
+          "C": "superfluous",
+          "D": "ambiguous",
+          "E": "dispensable"
         },
         "answer": "A",
         "explanation": "'Far from being a luxury' (lüks olmaktan uzak) ipucu, taramanın 'vazgeçilmez / elzem' (indispensable) olduğunu gösterir."
@@ -1388,10 +1388,10 @@
         "stem": "Beyond its immediate medical utility, whole-genome sequencing raises a profound ethical ---- regarding genetic discrimination by insurers.",
         "options": {
           "A": "implication",
-          "B": "excavation",
-          "C": "discrepancy",
-          "D": "abolition",
-          "E": "deprivation"
+          "B": "deficiency",
+          "C": "excavation",
+          "D": "discrepancy",
+          "E": "abolition"
         },
         "answer": "A",
         "explanation": "Sigortacılar açısından genetik ayrımcılığa dair derin bir etik 'sonuç / etki' (implication) doğurmaktadır."
