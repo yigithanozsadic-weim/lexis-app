@@ -1,0 +1,2538 @@
+{
+  "schemaVersion": "2.0",
+  "exam": "YDS",
+  "unitNumber": 24,
+  "dayMapping": {
+    "mode10": 24,
+    "mode20": 12,
+    "mode20Part": 2
+  },
+  "title": "YDS Ünite 24 — Ret, Müzakere ve Yük",
+  "level": "C1-C2",
+  "wordCount": 10,
+  "examplesPerWord": 3,
+  "testStructure": {
+    "test1": 25,
+    "test2": 25,
+    "test3": 10,
+    "total": 60
+  },
+  "words": [
+    {
+      "id": "yds-u024-w01",
+      "word": "refuse",
+      "pos": "verb",
+      "turkish": "reddetmek, kabul etmemek; … -mekten kaçınmak",
+      "synonyms": [
+        "decline",
+        "reject",
+        "turn down"
+      ],
+      "antonyms": [
+        "accept",
+        "agree"
+      ],
+      "collocations": [
+        "refuse to answer",
+        "refuse an offer",
+        "flatly refuse"
+      ],
+      "examples": [
+        {
+          "en": "He refused to answer my question.",
+          "tr": "Soruma cevap vermeyi reddetti."
+        },
+        {
+          "en": "She refused the job offer.",
+          "tr": "İş teklifini kabul etmedi."
+        },
+        {
+          "en": "The bank refused him a loan.",
+          "tr": "Banka ona kredi vermedi."
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u024-w02",
+      "word": "negotiate",
+      "pos": "verb",
+      "turkish": "müzakere etmek, pazarlık etmek",
+      "synonyms": [
+        "bargain",
+        "discuss",
+        "deal"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "negotiate a deal",
+        "negotiate with",
+        "negotiate a price"
+      ],
+      "examples": [
+        {
+          "en": "The two countries are negotiating a new trade deal.",
+          "tr": "İki ülke yeni bir ticaret anlaşmasını müzakere ediyor."
+        },
+        {
+          "en": "You can sometimes negotiate the price of a car.",
+          "tr": "Bazen bir arabanın fiyatı için pazarlık yapabilirsin."
+        },
+        {
+          "en": "The union negotiated with the managers for a week.",
+          "tr": "Sendika bir hafta yöneticilerle görüştü."
+        }
+      ],
+      "sourceRegister": "Business / Politics"
+    },
+    {
+      "id": "yds-u024-w03",
+      "word": "encounter",
+      "pos": "verb",
+      "turkish": "karşılaşmak, rastlamak",
+      "synonyms": [
+        "meet",
+        "face",
+        "come across",
+        "experience"
+      ],
+      "antonyms": [
+        "avoid"
+      ],
+      "collocations": [
+        "encounter problems",
+        "encounter difficulties",
+        "encounter resistance"
+      ],
+      "examples": [
+        {
+          "en": "We encountered many problems during the trip.",
+          "tr": "Yolculuk sırasında birçok sorunla karşılaştık."
+        },
+        {
+          "en": "I first encountered him at a conference.",
+          "tr": "Onunla ilk kez bir konferansta karşılaştım."
+        },
+        {
+          "en": "New students often encounter difficulties.",
+          "tr": "Yeni öğrenciler sık sık güçlüklerle karşılaşır."
+        }
+      ],
+      "sourceRegister": "Formal / General"
+    },
+    {
+      "id": "yds-u024-w04",
+      "word": "propose",
+      "pos": "verb",
+      "turkish": "önermek, teklif etmek; evlenme teklif etmek",
+      "synonyms": [
+        "suggest",
+        "recommend",
+        "put forward"
+      ],
+      "antonyms": [
+        "reject",
+        "oppose"
+      ],
+      "collocations": [
+        "propose a plan",
+        "propose a change",
+        "propose to someone"
+      ],
+      "examples": [
+        {
+          "en": "The minister proposed a new tax.",
+          "tr": "Bakan yeni bir vergi önerdi."
+        },
+        {
+          "en": "I propose that we meet again next week.",
+          "tr": "Gelecek hafta yeniden görüşmemizi öneriyorum."
+        },
+        {
+          "en": "He proposed to her on her birthday.",
+          "tr": "Doğum gününde ona evlenme teklif etti."
+        }
+      ],
+      "sourceRegister": "Formal / General"
+    },
+    {
+      "id": "yds-u024-w05",
+      "word": "burden",
+      "pos": "noun",
+      "turkish": "yük, külfet",
+      "synonyms": [
+        "load",
+        "weight",
+        "responsibility",
+        "strain"
+      ],
+      "antonyms": [
+        "relief"
+      ],
+      "collocations": [
+        "a heavy burden",
+        "a financial burden",
+        "a burden on"
+      ],
+      "examples": [
+        {
+          "en": "I don't want to be a burden to my children.",
+          "tr": "Çocuklarıma yük olmak istemiyorum."
+        },
+        {
+          "en": "High taxes are a heavy burden on small businesses.",
+          "tr": "Yüksek vergiler küçük işletmeler için ağır bir yük."
+        },
+        {
+          "en": "The donkey carried a heavy burden.",
+          "tr": "Eşek ağır bir yük taşıdı."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u024-w06",
+      "word": "concept",
+      "pos": "noun",
+      "turkish": "kavram, fikir",
+      "synonyms": [
+        "idea",
+        "notion",
+        "theory",
+        "principle"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "a basic concept",
+        "the concept of",
+        "understand a concept"
+      ],
+      "examples": [
+        {
+          "en": "The concept of time is hard to explain.",
+          "tr": "Zaman kavramını açıklamak zordur."
+        },
+        {
+          "en": "Children learn basic maths concepts at school.",
+          "tr": "Çocuklar okulda temel matematik kavramlarını öğrenir."
+        },
+        {
+          "en": "The idea is simple in concept.",
+          "tr": "Fikir kavram olarak basit."
+        }
+      ],
+      "sourceRegister": "Academic"
+    },
+    {
+      "id": "yds-u024-w07",
+      "word": "hostile",
+      "pos": "adjective",
+      "turkish": "düşmanca, saldırgan; elverişsiz, olumsuz",
+      "synonyms": [
+        "unfriendly",
+        "aggressive",
+        "opposed",
+        "harsh"
+      ],
+      "antonyms": [
+        "friendly",
+        "welcoming"
+      ],
+      "collocations": [
+        "a hostile reaction",
+        "hostile to",
+        "a hostile environment"
+      ],
+      "examples": [
+        {
+          "en": "The crowd was hostile to the speaker.",
+          "tr": "Kalabalık konuşmacıya karşı düşmancaydı."
+        },
+        {
+          "en": "He gave me a hostile look.",
+          "tr": "Bana düşmanca bir bakış attı."
+        },
+        {
+          "en": "Few plants can grow in such a hostile environment.",
+          "tr": "Böyle elverişsiz bir ortamda çok az bitki yetişebilir."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u024-w08",
+      "word": "permanent",
+      "pos": "adjective",
+      "turkish": "kalıcı, sürekli",
+      "synonyms": [
+        "lasting",
+        "constant",
+        "stable",
+        "enduring"
+      ],
+      "antonyms": [
+        "temporary",
+        "brief"
+      ],
+      "collocations": [
+        "a permanent job",
+        "permanent damage",
+        "a permanent address"
+      ],
+      "examples": [
+        {
+          "en": "She is looking for a permanent job.",
+          "tr": "Kalıcı bir iş arıyor."
+        },
+        {
+          "en": "The accident caused permanent damage to his eyes.",
+          "tr": "Kaza gözlerinde kalıcı hasara yol açtı."
+        },
+        {
+          "en": "Is this a permanent change or only for the summer?",
+          "tr": "Bu kalıcı bir değişiklik mi, yoksa sadece yaz için mi?"
+        }
+      ],
+      "sourceRegister": "General"
+    },
+    {
+      "id": "yds-u024-w09",
+      "word": "frequently",
+      "pos": "adverb",
+      "turkish": "sık sık, çoğu zaman",
+      "synonyms": [
+        "often",
+        "regularly",
+        "repeatedly",
+        "commonly"
+      ],
+      "antonyms": [
+        "rarely",
+        "seldom"
+      ],
+      "collocations": [
+        "frequently asked questions",
+        "frequently used",
+        "occur frequently"
+      ],
+      "examples": [
+        {
+          "en": "He frequently travels to Germany for work.",
+          "tr": "İş için sık sık Almanya'ya gider."
+        },
+        {
+          "en": "This word is frequently used in newspapers.",
+          "tr": "Bu kelime gazetelerde sıkça kullanılır."
+        },
+        {
+          "en": "Accidents frequently happen on this road.",
+          "tr": "Bu yolda sık sık kaza olur."
+        }
+      ],
+      "sourceRegister": "General / Academic"
+    },
+    {
+      "id": "yds-u024-w10",
+      "word": "come up with",
+      "pos": "phrasal verb",
+      "turkish": "(fikir, çözüm) bulmak, ortaya atmak",
+      "synonyms": [
+        "think of",
+        "devise",
+        "suggest",
+        "invent"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "come up with an idea",
+        "come up with a solution",
+        "come up with a plan"
+      ],
+      "examples": [
+        {
+          "en": "She came up with a great idea.",
+          "tr": "Harika bir fikir buldu."
+        },
+        {
+          "en": "We need to come up with a solution quickly.",
+          "tr": "Hızla bir çözüm bulmamız gerekiyor."
+        },
+        {
+          "en": "Who came up with this name?",
+          "tr": "Bu ismi kim buldu?"
+        }
+      ],
+      "sourceRegister": "General"
+    }
+  ],
+  "tests": {
+    "test1": [
+      {
+        "id": "yds-u024-s1-q17",
+        "stage": 1,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "context_cloze",
+        "question": "Some villagers were ---- to the idea of building a new factory.",
+        "options": [
+          {
+            "key": "A",
+            "text": "partial"
+          },
+          {
+            "key": "B",
+            "text": "hostile"
+          },
+          {
+            "key": "C",
+            "text": "mature"
+          },
+          {
+            "key": "D",
+            "text": "fragile"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "hostile",
+        "explanationTr": "“Hostile to” (… -e karşı olumsuz, karşı) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q21",
+        "stage": 1,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "context_cloze",
+        "question": "The museum has a ---- collection of modern art.",
+        "options": [
+          {
+            "key": "A",
+            "text": "reluctant"
+          },
+          {
+            "key": "B",
+            "text": "joint"
+          },
+          {
+            "key": "C",
+            "text": "fatal"
+          },
+          {
+            "key": "D",
+            "text": "mutual"
+          },
+          {
+            "key": "E",
+            "text": "permanent"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "permanent",
+        "explanationTr": "Müzenin modern sanat alanında ‘sürekli’ (permanent) bir koleksiyonu var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q03",
+        "stage": 1,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "context_cloze",
+        "question": "The bank ---- to give the company another loan.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "cultivated"
+          },
+          {
+            "key": "D",
+            "text": "refused"
+          },
+          {
+            "key": "E",
+            "text": "expanded"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "refused",
+        "explanationTr": "Banka şirkete bir kredi daha vermeyi ‘reddetti’ (refuse).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q09",
+        "stage": 1,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "context_cloze",
+        "question": "The government has ---- a new law to protect forests.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "abolished"
+          },
+          {
+            "key": "C",
+            "text": "infected"
+          },
+          {
+            "key": "D",
+            "text": "distracted"
+          },
+          {
+            "key": "E",
+            "text": "proposed"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "proposed",
+        "explanationTr": "Hükümet ormanları korumak için yeni bir yasa ‘önerdi’ (propose).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q04",
+        "stage": 1,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "context_cloze",
+        "question": "The two countries are trying to ---- a new trade agreement.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "negotiate"
+          },
+          {
+            "key": "D",
+            "text": "infect"
+          },
+          {
+            "key": "E",
+            "text": "distract"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "negotiate",
+        "explanationTr": "İki ülke yeni bir ticaret anlaşmasını ‘müzakere etmeye’ (negotiate) çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q22",
+        "stage": 1,
+        "targetWordId": "yds-u024-w09",
+        "targetWord": "frequently",
+        "type": "context_cloze",
+        "question": "This bus is late so ---- that many people have stopped using it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "approximately"
+          },
+          {
+            "key": "B",
+            "text": "frequently"
+          },
+          {
+            "key": "C",
+            "text": "thoroughly"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "consequently"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "frequently",
+        "explanationTr": "“So … that” yapısı: otobüs o kadar ‘sık’ (frequently) geç kalıyor ki birçok kişi kullanmayı bıraktı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q01",
+        "stage": 1,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "context_cloze",
+        "question": "He ---- to answer any questions from the journalists.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "refused"
+          },
+          {
+            "key": "C",
+            "text": "infected"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "cultivated"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "refused",
+        "explanationTr": "Gazetecilerin hiçbir sorusuna cevap vermeyi ‘reddetti’ (refuse).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q20",
+        "stage": 1,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "context_cloze",
+        "question": "Looking directly at the sun can cause ---- damage to your eyes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "permanent"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "fragile"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "joint"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "permanent",
+        "explanationTr": "Doğrudan güneşe bakmak gözlerde ‘kalıcı’ (permanent) hasara yol açabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q08",
+        "stage": 1,
+        "targetWordId": "yds-u024-w03",
+        "targetWord": "encounter",
+        "type": "context_cloze",
+        "question": "Students who study abroad often ---- problems with the language.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivate"
+          },
+          {
+            "key": "B",
+            "text": "encounter"
+          },
+          {
+            "key": "C",
+            "text": "inherit"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "distract"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "encounter",
+        "explanationTr": "Yurt dışında okuyan öğrenciler dille ilgili sorunlarla sık sık ‘karşılaşır’ (encounter).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q24",
+        "stage": 1,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "context_cloze",
+        "question": "The engineers ---- a cheaper way to produce the batteries.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carried on"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "ruled out"
+          },
+          {
+            "key": "D",
+            "text": "came up with"
+          },
+          {
+            "key": "E",
+            "text": "stemmed from"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "came up with",
+        "explanationTr": "Mühendisler pilleri üretmenin daha ucuz bir yolunu ‘buldu’ (come up with).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q12",
+        "stage": 1,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "context_cloze",
+        "question": "Elderly people often worry about becoming a ---- to their families.",
+        "options": [
+          {
+            "key": "A",
+            "text": "burden"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "deficit"
+          },
+          {
+            "key": "D",
+            "text": "commodity"
+          },
+          {
+            "key": "E",
+            "text": "convenience"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "burden",
+        "explanationTr": "Yaşlılar çoğu zaman ailelerine ‘yük’ (burden) olmaktan endişe eder.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q05",
+        "stage": 1,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "context_cloze",
+        "question": "The workers' union ---- with the managers for higher wages.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "negotiated"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "distracted"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "negotiated",
+        "explanationTr": "“Negotiate with” (… ile müzakere etmek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q10",
+        "stage": 1,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "context_cloze",
+        "question": "I ---- that we postpone the meeting until Friday.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "inherit"
+          },
+          {
+            "key": "C",
+            "text": "distract"
+          },
+          {
+            "key": "D",
+            "text": "propose"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "propose",
+        "explanationTr": "“Propose that” (… -mesini önermek) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q16",
+        "stage": 1,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "context_cloze",
+        "question": "The minister received a ---- reaction from the angry crowd.",
+        "options": [
+          {
+            "key": "A",
+            "text": "hostile"
+          },
+          {
+            "key": "B",
+            "text": "partial"
+          },
+          {
+            "key": "C",
+            "text": "mutual"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "hostile",
+        "explanationTr": "Bakan öfkeli kalabalıktan ‘düşmanca’ (hostile) bir tepki aldı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q14",
+        "stage": 1,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "context_cloze",
+        "question": "The ---- of democracy first developed in ancient Greece.",
+        "options": [
+          {
+            "key": "A",
+            "text": "concept"
+          },
+          {
+            "key": "B",
+            "text": "drought"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "burden"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "concept",
+        "explanationTr": "Demokrasi ‘kavramı’ (concept) ilk kez Antik Yunan’da gelişti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q02",
+        "stage": 1,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "context_cloze",
+        "question": "She was offered a job in London, but she ---- it.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "distracted"
+          },
+          {
+            "key": "C",
+            "text": "infected"
+          },
+          {
+            "key": "D",
+            "text": "refused"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "refused",
+        "explanationTr": "“But” karşıtlığı: kendisine iş teklif edildi ama o teklifi ‘kabul etmedi’ (refuse).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q13",
+        "stage": 1,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "context_cloze",
+        "question": "Rising energy prices have placed a heavy ---- on poor families.",
+        "options": [
+          {
+            "key": "A",
+            "text": "affection"
+          },
+          {
+            "key": "B",
+            "text": "evolution"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "consensus"
+          },
+          {
+            "key": "E",
+            "text": "burden"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "burden",
+        "explanationTr": "Artan enerji fiyatları yoksul ailelere ağır bir ‘yük’ (burden) bindirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q25",
+        "stage": 1,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "context_cloze",
+        "question": "We have one week to ---- a plan for the new campaign.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "carry on"
+          },
+          {
+            "key": "C",
+            "text": "come up with"
+          },
+          {
+            "key": "D",
+            "text": "break out"
+          },
+          {
+            "key": "E",
+            "text": "rule out"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "come up with",
+        "explanationTr": "Yeni kampanya için bir plan ‘bulmak’ (come up with) için bir haftamız var.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q23",
+        "stage": 1,
+        "targetWordId": "yds-u024-w09",
+        "targetWord": "frequently",
+        "type": "context_cloze",
+        "question": "The website has a page of ---- asked questions.",
+        "options": [
+          {
+            "key": "A",
+            "text": "thoroughly"
+          },
+          {
+            "key": "B",
+            "text": "frequently"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "consequently"
+          },
+          {
+            "key": "E",
+            "text": "approximately"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "frequently",
+        "explanationTr": "“Frequently asked questions” (sıkça sorulan sorular) kalıbı kullanılmıştır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q07",
+        "stage": 1,
+        "targetWordId": "yds-u024-w03",
+        "targetWord": "encounter",
+        "type": "context_cloze",
+        "question": "The climbers ---- strong winds near the top of the mountain.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "abolished"
+          },
+          {
+            "key": "D",
+            "text": "encountered"
+          },
+          {
+            "key": "E",
+            "text": "distracted"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "encountered",
+        "explanationTr": "Dağcılar zirveye yakın yerde kuvvetli rüzgârlarla ‘karşılaştı’ (encounter).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q15",
+        "stage": 1,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "context_cloze",
+        "question": "Young children find it difficult to understand the ---- of time.",
+        "options": [
+          {
+            "key": "A",
+            "text": "concept"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "burden"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "concept",
+        "explanationTr": "Küçük çocuklar zaman ‘kavramını’ (concept) anlamakta zorlanır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q11",
+        "stage": 1,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "context_cloze",
+        "question": "He ---- to her during a dinner in Paris.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherited"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "proposed"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "cultivated"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "proposed",
+        "explanationTr": "“Propose to someone” (birine evlenme teklif etmek) kalıbı kullanılmıştır.",
+        "hint": "Burada fiil bir plan “önermek” değil, birine “evlenme teklif etmek” anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q19",
+        "stage": 1,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "context_cloze",
+        "question": "After working as a temporary teacher for two years, she finally got a ---- job.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "mature"
+          },
+          {
+            "key": "D",
+            "text": "reluctant"
+          },
+          {
+            "key": "E",
+            "text": "permanent"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "permanent",
+        "explanationTr": "“Temporary” (geçici) ile karşıtlık: sonunda ‘kalıcı’ (permanent) bir iş buldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q18",
+        "stage": 1,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "context_cloze",
+        "question": "Very few animals can survive in the ---- conditions of the desert.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joint"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "hostile"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "partial"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "hostile",
+        "explanationTr": "Çok az hayvan çölün ‘elverişsiz’ (hostile) koşullarında yaşayabilir.",
+        "hint": "Burada sıfat bir kişinin “düşmanca” tavrı değil, bir ortamın “elverişsiz, zorlu” olması anlamında.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s1-q06",
+        "stage": 1,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "context_cloze",
+        "question": "In some markets, customers are expected to ---- the price.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "cultivate"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "negotiate"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "negotiate",
+        "explanationTr": "Bazı pazarlarda müşterilerin fiyat için ‘pazarlık etmesi’ (negotiate) beklenir.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test2": [
+      {
+        "id": "yds-u024-s2-q10",
+        "stage": 2,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "synonym_context",
+        "question": "In the sentence 'The debt became a **burden** for the family,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joy"
+          },
+          {
+            "key": "B",
+            "text": "chance"
+          },
+          {
+            "key": "C",
+            "text": "gift"
+          },
+          {
+            "key": "D",
+            "text": "load"
+          },
+          {
+            "key": "E",
+            "text": "reward"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "load",
+        "explanationTr": "‘Burden’ (yük) ile ‘load’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q25",
+        "stage": 2,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "context_cloze",
+        "question": "Scientists are trying to ---- new ways to recycle plastic.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stem from"
+          },
+          {
+            "key": "B",
+            "text": "break out"
+          },
+          {
+            "key": "C",
+            "text": "rule out"
+          },
+          {
+            "key": "D",
+            "text": "carry on"
+          },
+          {
+            "key": "E",
+            "text": "come up with"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "come up with",
+        "explanationTr": "Bilim insanları plastiği geri dönüştürmenin yeni yollarını ‘bulmaya’ (come up with) çalışıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q04",
+        "stage": 2,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "context_cloze",
+        "question": "The government refuses to ---- with terrorists.",
+        "options": [
+          {
+            "key": "A",
+            "text": "inherit"
+          },
+          {
+            "key": "B",
+            "text": "negotiate"
+          },
+          {
+            "key": "C",
+            "text": "distract"
+          },
+          {
+            "key": "D",
+            "text": "abolish"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "negotiate",
+        "explanationTr": "Hükümet teröristlerle ‘müzakere etmeyi’ (negotiate) reddediyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q20",
+        "stage": 2,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "context_cloze",
+        "question": "The disease can leave ---- marks on the skin.",
+        "options": [
+          {
+            "key": "A",
+            "text": "joint"
+          },
+          {
+            "key": "B",
+            "text": "reluctant"
+          },
+          {
+            "key": "C",
+            "text": "permanent"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "permanent",
+        "explanationTr": "Hastalık ciltte ‘kalıcı’ (permanent) izler bırakabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q13",
+        "stage": 2,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "synonym_context",
+        "question": "In the sentence 'The **concept** is easy to understand,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "price"
+          },
+          {
+            "key": "B",
+            "text": "building"
+          },
+          {
+            "key": "C",
+            "text": "machine"
+          },
+          {
+            "key": "D",
+            "text": "road"
+          },
+          {
+            "key": "E",
+            "text": "idea"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "idea",
+        "explanationTr": "‘Concept’ (kavram) ile ‘idea’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q16",
+        "stage": 2,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "synonym_context",
+        "question": "In the sentence 'The neighbours were **hostile** to us,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "grateful"
+          },
+          {
+            "key": "B",
+            "text": "kind"
+          },
+          {
+            "key": "C",
+            "text": "polite"
+          },
+          {
+            "key": "D",
+            "text": "helpful"
+          },
+          {
+            "key": "E",
+            "text": "unfriendly"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "unfriendly",
+        "explanationTr": "‘Hostile’ (düşmanca) ile ‘unfriendly’ eş anlamlıdır; ‘kind’ zıt yöndedir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q18",
+        "stage": 2,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "synonym_context",
+        "question": "In the sentence 'This is a **permanent** solution,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "partial"
+          },
+          {
+            "key": "B",
+            "text": "cheap"
+          },
+          {
+            "key": "C",
+            "text": "lasting"
+          },
+          {
+            "key": "D",
+            "text": "quick"
+          },
+          {
+            "key": "E",
+            "text": "temporary"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "lasting",
+        "explanationTr": "‘Permanent’ (kalıcı) ile ‘lasting’ eş anlamlıdır; ‘temporary’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q11",
+        "stage": 2,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "context_cloze",
+        "question": "The new tax will be a ---- on small businesses.",
+        "options": [
+          {
+            "key": "A",
+            "text": "commodity"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "burden"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "burden",
+        "explanationTr": "Yeni vergi küçük işletmeler için bir ‘yük’ (burden) olacak.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q14",
+        "stage": 2,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "context_cloze",
+        "question": "Gravity is a basic ---- in physics.",
+        "options": [
+          {
+            "key": "A",
+            "text": "burden"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "concept"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "concept",
+        "explanationTr": "Yerçekimi fizikte temel bir ‘kavramdır’ (concept).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q21",
+        "stage": 2,
+        "targetWordId": "yds-u024-w09",
+        "targetWord": "frequently",
+        "type": "synonym_context",
+        "question": "In the sentence 'He **frequently** visits his parents,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "often"
+          },
+          {
+            "key": "B",
+            "text": "secretly"
+          },
+          {
+            "key": "C",
+            "text": "once"
+          },
+          {
+            "key": "D",
+            "text": "never"
+          },
+          {
+            "key": "E",
+            "text": "rarely"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "often",
+        "explanationTr": "‘Frequently’ (sık sık) ile ‘often’ eş anlamlıdır; ‘rarely’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q03",
+        "stage": 2,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "synonym_context",
+        "question": "In the sentence 'They **negotiated** a better salary,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "spent"
+          },
+          {
+            "key": "B",
+            "text": "refused"
+          },
+          {
+            "key": "C",
+            "text": "forgot"
+          },
+          {
+            "key": "D",
+            "text": "lost"
+          },
+          {
+            "key": "E",
+            "text": "bargained for"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "bargained for",
+        "explanationTr": "‘Negotiate’ (pazarlık etmek) ile ‘bargain for’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q07",
+        "stage": 2,
+        "targetWordId": "yds-u024-w03",
+        "targetWord": "encounter",
+        "type": "context_cloze",
+        "question": "This is the strangest animal I have ever ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolished"
+          },
+          {
+            "key": "B",
+            "text": "inherited"
+          },
+          {
+            "key": "C",
+            "text": "encountered"
+          },
+          {
+            "key": "D",
+            "text": "cultivated"
+          },
+          {
+            "key": "E",
+            "text": "distracted"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "encountered",
+        "explanationTr": "Bu, şimdiye kadar ‘karşılaştığım’ (encounter) en tuhaf hayvan.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q23",
+        "stage": 2,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "synonym_context",
+        "question": "In the sentence 'She **came up with** a clever answer,' the bold phrase can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "refused"
+          },
+          {
+            "key": "B",
+            "text": "thought of"
+          },
+          {
+            "key": "C",
+            "text": "copied"
+          },
+          {
+            "key": "D",
+            "text": "lost"
+          },
+          {
+            "key": "E",
+            "text": "forgot"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "thought of",
+        "explanationTr": "‘Come up with’ (bulmak) ile ‘think of’ eş anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q08",
+        "stage": 2,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "synonym_context",
+        "question": "In the sentence 'She **proposed** a new plan,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "delayed"
+          },
+          {
+            "key": "B",
+            "text": "forgot"
+          },
+          {
+            "key": "C",
+            "text": "hid"
+          },
+          {
+            "key": "D",
+            "text": "suggested"
+          },
+          {
+            "key": "E",
+            "text": "rejected"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "suggested",
+        "explanationTr": "‘Propose’ (önermek) ile ‘suggest’ eş anlamlıdır; ‘reject’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q02",
+        "stage": 2,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "context_cloze",
+        "question": "The prisoner ---- to eat as a protest.",
+        "options": [
+          {
+            "key": "A",
+            "text": "refused"
+          },
+          {
+            "key": "B",
+            "text": "infected"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "abolished"
+          },
+          {
+            "key": "E",
+            "text": "cultivated"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "refused",
+        "explanationTr": "Mahkûm protesto olarak yemek yemeyi ‘reddetti’ (refuse).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q05",
+        "stage": 2,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "context_cloze",
+        "question": "It took the lawyers three months to ---- the contract.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivate"
+          },
+          {
+            "key": "B",
+            "text": "distract"
+          },
+          {
+            "key": "C",
+            "text": "negotiate"
+          },
+          {
+            "key": "D",
+            "text": "inherit"
+          },
+          {
+            "key": "E",
+            "text": "infect"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "negotiate",
+        "explanationTr": "Avukatların sözleşmeyi ‘müzakere etmesi’ (negotiate) üç ay sürdü.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q06",
+        "stage": 2,
+        "targetWordId": "yds-u024-w03",
+        "targetWord": "encounter",
+        "type": "synonym_context",
+        "question": "In the sentence 'We **encountered** some difficulties,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "solved"
+          },
+          {
+            "key": "B",
+            "text": "ignored"
+          },
+          {
+            "key": "C",
+            "text": "caused"
+          },
+          {
+            "key": "D",
+            "text": "faced"
+          },
+          {
+            "key": "E",
+            "text": "avoided"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "faced",
+        "explanationTr": "‘Encounter’ (karşılaşmak) ile ‘face’ eş anlamlıdır; ‘avoid’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q24",
+        "stage": 2,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "context_cloze",
+        "question": "The children ---- a funny name for their new dog.",
+        "options": [
+          {
+            "key": "A",
+            "text": "carried on"
+          },
+          {
+            "key": "B",
+            "text": "broke out"
+          },
+          {
+            "key": "C",
+            "text": "stemmed from"
+          },
+          {
+            "key": "D",
+            "text": "came up with"
+          },
+          {
+            "key": "E",
+            "text": "ruled out"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "came up with",
+        "explanationTr": "Çocuklar yeni köpekleri için komik bir isim ‘buldu’ (come up with).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q12",
+        "stage": 2,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "context_cloze",
+        "question": "Caring for a sick parent can be a great ---- for young people.",
+        "options": [
+          {
+            "key": "A",
+            "text": "burden"
+          },
+          {
+            "key": "B",
+            "text": "consensus"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "evolution"
+          },
+          {
+            "key": "E",
+            "text": "affection"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "burden",
+        "explanationTr": "Hasta bir ebeveyne bakmak gençler için büyük bir ‘yük’ (burden) olabilir.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q01",
+        "stage": 2,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "synonym_context",
+        "question": "In the sentence 'She **refused** the invitation,' the bold word can best be replaced by ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "accepted"
+          },
+          {
+            "key": "B",
+            "text": "declined"
+          },
+          {
+            "key": "C",
+            "text": "wrote"
+          },
+          {
+            "key": "D",
+            "text": "read"
+          },
+          {
+            "key": "E",
+            "text": "sent"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "declined",
+        "explanationTr": "‘Refuse’ (reddetmek) ile ‘decline’ eş anlamlıdır; ‘accept’ zıt anlamlıdır.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q15",
+        "stage": 2,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "context_cloze",
+        "question": "The company introduced a completely new ---- in hotel design.",
+        "options": [
+          {
+            "key": "A",
+            "text": "convenience"
+          },
+          {
+            "key": "B",
+            "text": "concept"
+          },
+          {
+            "key": "C",
+            "text": "burden"
+          },
+          {
+            "key": "D",
+            "text": "deficit"
+          },
+          {
+            "key": "E",
+            "text": "drought"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "concept",
+        "explanationTr": "Şirket otel tasarımında tamamen yeni bir ‘anlayış’ (concept) getirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q09",
+        "stage": 2,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "context_cloze",
+        "question": "The committee ---- several changes to the school timetable.",
+        "options": [
+          {
+            "key": "A",
+            "text": "proposed"
+          },
+          {
+            "key": "B",
+            "text": "abolished"
+          },
+          {
+            "key": "C",
+            "text": "distracted"
+          },
+          {
+            "key": "D",
+            "text": "infected"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "proposed",
+        "explanationTr": "Komite okul ders programında birkaç değişiklik ‘önerdi’ (propose).",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q22",
+        "stage": 2,
+        "targetWordId": "yds-u024-w09",
+        "targetWord": "frequently",
+        "type": "context_cloze",
+        "question": "Headaches are ---- caused by stress and lack of sleep.",
+        "options": [
+          {
+            "key": "A",
+            "text": "frequently"
+          },
+          {
+            "key": "B",
+            "text": "thoroughly"
+          },
+          {
+            "key": "C",
+            "text": "consequently"
+          },
+          {
+            "key": "D",
+            "text": "conversely"
+          },
+          {
+            "key": "E",
+            "text": "approximately"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "frequently",
+        "explanationTr": "Baş ağrılarına ‘çoğu zaman’ (frequently) stres ve uykusuzluk yol açar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q17",
+        "stage": 2,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "context_cloze",
+        "question": "The two groups have been ---- to each other for many years.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "hostile"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "mutual"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "hostile",
+        "explanationTr": "İki grup yıllardır birbirine ‘düşmanca’ (hostile) davranıyor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s2-q19",
+        "stage": 2,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "context_cloze",
+        "question": "Please write your ---- address on the form.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "mature"
+          },
+          {
+            "key": "C",
+            "text": "reluctant"
+          },
+          {
+            "key": "D",
+            "text": "permanent"
+          },
+          {
+            "key": "E",
+            "text": "fragile"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "permanent",
+        "explanationTr": "Lütfen forma ‘sürekli’ (permanent) adresinizi yazın.",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ],
+    "test3": [
+      {
+        "id": "yds-u024-s3-q04",
+        "stage": 3,
+        "targetWordId": "yds-u024-w04",
+        "targetWord": "propose",
+        "type": "exam_mini",
+        "question": "Although the mayor ---- a new bus line, the city council rejected the idea.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "abolished"
+          },
+          {
+            "key": "C",
+            "text": "distracted"
+          },
+          {
+            "key": "D",
+            "text": "proposed"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "proposed",
+        "explanationTr": "“Although … rejected” karşıtlığı: belediye başkanı yeni bir otobüs hattı ‘önerse de’ (propose) meclis fikri reddetti.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q07",
+        "stage": 3,
+        "targetWordId": "yds-u024-w07",
+        "targetWord": "hostile",
+        "type": "exam_mini",
+        "question": "Although the audience was ---- at first, they began to applaud by the end of the speech.",
+        "options": [
+          {
+            "key": "A",
+            "text": "fragile"
+          },
+          {
+            "key": "B",
+            "text": "mutual"
+          },
+          {
+            "key": "C",
+            "text": "partial"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "hostile"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "hostile",
+        "explanationTr": "“Although … began to applaud” karşıtlığı: dinleyiciler başta ‘düşmanca’ (hostile) olsa da konuşmanın sonunda alkışlamaya başladı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q06",
+        "stage": 3,
+        "targetWordId": "yds-u024-w06",
+        "targetWord": "concept",
+        "type": "exam_mini",
+        "question": "Although the ---- behind the invention is simple, building it is very difficult.",
+        "options": [
+          {
+            "key": "A",
+            "text": "drought"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "convenience"
+          },
+          {
+            "key": "D",
+            "text": "burden"
+          },
+          {
+            "key": "E",
+            "text": "concept"
+          }
+        ],
+        "correctIndex": 4,
+        "correctKey": "E",
+        "correctAnswer": "concept",
+        "explanationTr": "“Although … simple / very difficult” karşıtlığı: buluşun arkasındaki ‘fikir’ (concept) basit olsa da onu yapmak çok zor.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q03",
+        "stage": 3,
+        "targetWordId": "yds-u024-w03",
+        "targetWord": "encounter",
+        "type": "exam_mini",
+        "question": "Although the team ---- many difficulties, they finished the project on time.",
+        "options": [
+          {
+            "key": "A",
+            "text": "cultivated"
+          },
+          {
+            "key": "B",
+            "text": "encountered"
+          },
+          {
+            "key": "C",
+            "text": "inherited"
+          },
+          {
+            "key": "D",
+            "text": "distracted"
+          },
+          {
+            "key": "E",
+            "text": "abolished"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "encountered",
+        "explanationTr": "“Although … finished on time” karşıtlığı: ekip birçok güçlükle ‘karşılaşsa da’ (encounter) projeyi zamanında bitirdi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q02",
+        "stage": 3,
+        "targetWordId": "yds-u024-w02",
+        "targetWord": "negotiate",
+        "type": "exam_mini",
+        "question": "Although both sides agreed to ----, they could not reach an agreement.",
+        "options": [
+          {
+            "key": "A",
+            "text": "abolish"
+          },
+          {
+            "key": "B",
+            "text": "infect"
+          },
+          {
+            "key": "C",
+            "text": "negotiate"
+          },
+          {
+            "key": "D",
+            "text": "distract"
+          },
+          {
+            "key": "E",
+            "text": "inherit"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "negotiate",
+        "explanationTr": "“Although … could not reach an agreement” karşıtlığı: iki taraf ‘müzakere etmeyi’ (negotiate) kabul etse de anlaşmaya varamadı.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q05",
+        "stage": 3,
+        "targetWordId": "yds-u024-w05",
+        "targetWord": "burden",
+        "type": "exam_mini",
+        "question": "Although looking after her grandmother was a ----, she never complained.",
+        "options": [
+          {
+            "key": "A",
+            "text": "burden"
+          },
+          {
+            "key": "B",
+            "text": "deficit"
+          },
+          {
+            "key": "C",
+            "text": "drought"
+          },
+          {
+            "key": "D",
+            "text": "convenience"
+          },
+          {
+            "key": "E",
+            "text": "commodity"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "burden",
+        "explanationTr": "“Although … never complained” karşıtlığı: büyükannesine bakmak bir ‘yük’ (burden) olsa da hiç şikâyet etmedi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q08",
+        "stage": 3,
+        "targetWordId": "yds-u024-w08",
+        "targetWord": "permanent",
+        "type": "exam_mini",
+        "question": "Although the government said the tax was temporary, it soon became ----.",
+        "options": [
+          {
+            "key": "A",
+            "text": "mutual"
+          },
+          {
+            "key": "B",
+            "text": "fragile"
+          },
+          {
+            "key": "C",
+            "text": "permanent"
+          },
+          {
+            "key": "D",
+            "text": "mature"
+          },
+          {
+            "key": "E",
+            "text": "arbitrary"
+          }
+        ],
+        "correctIndex": 2,
+        "correctKey": "C",
+        "correctAnswer": "permanent",
+        "explanationTr": "“Although … temporary” karşıtlığı: hükümet verginin geçici olduğunu söylese de vergi kısa sürede ‘kalıcı’ (permanent) oldu.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q10",
+        "stage": 3,
+        "targetWordId": "yds-u024-w10",
+        "targetWord": "come up with",
+        "type": "exam_mini",
+        "question": "Although the students ---- many interesting ideas, none of them was practical.",
+        "options": [
+          {
+            "key": "A",
+            "text": "stemmed from"
+          },
+          {
+            "key": "B",
+            "text": "came up with"
+          },
+          {
+            "key": "C",
+            "text": "ruled out"
+          },
+          {
+            "key": "D",
+            "text": "carried on"
+          },
+          {
+            "key": "E",
+            "text": "broke out"
+          }
+        ],
+        "correctIndex": 1,
+        "correctKey": "B",
+        "correctAnswer": "came up with",
+        "explanationTr": "“Although … none was practical” karşıtlığı: öğrenciler birçok ilginç fikir ‘bulsa da’ (come up with) hiçbiri uygulanabilir değildi.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q09",
+        "stage": 3,
+        "targetWordId": "yds-u024-w09",
+        "targetWord": "frequently",
+        "type": "exam_mini",
+        "question": "Although he ---- promises to help, he rarely does anything.",
+        "options": [
+          {
+            "key": "A",
+            "text": "frequently"
+          },
+          {
+            "key": "B",
+            "text": "approximately"
+          },
+          {
+            "key": "C",
+            "text": "conversely"
+          },
+          {
+            "key": "D",
+            "text": "consequently"
+          },
+          {
+            "key": "E",
+            "text": "thoroughly"
+          }
+        ],
+        "correctIndex": 0,
+        "correctKey": "A",
+        "correctAnswer": "frequently",
+        "explanationTr": "“Although … rarely” karşıtlığı: ‘sık sık’ (frequently) yardım sözü verse de nadiren bir şey yapar.",
+        "recycledWords": [],
+        "previewWords": []
+      },
+      {
+        "id": "yds-u024-s3-q01",
+        "stage": 3,
+        "targetWordId": "yds-u024-w01",
+        "targetWord": "refuse",
+        "type": "exam_mini",
+        "question": "Although the company offered him a higher salary, he ---- to stay.",
+        "options": [
+          {
+            "key": "A",
+            "text": "infected"
+          },
+          {
+            "key": "B",
+            "text": "cultivated"
+          },
+          {
+            "key": "C",
+            "text": "abolished"
+          },
+          {
+            "key": "D",
+            "text": "refused"
+          },
+          {
+            "key": "E",
+            "text": "inherited"
+          }
+        ],
+        "correctIndex": 3,
+        "correctKey": "D",
+        "correctAnswer": "refused",
+        "explanationTr": "“Although … higher salary” karşıtlığı: şirket daha yüksek maaş teklif etse de kalmayı ‘reddetti’ (refuse).",
+        "recycledWords": [],
+        "previewWords": []
+      }
+    ]
+  }
+}

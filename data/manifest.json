@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2026.12.19-1",
+  "contentVersion": "2026.12.19-2",
   "exams": {
     "YDS": {
       "mode": "units",
@@ -28,7 +28,8 @@
         { "unit": 20, "file": "units/yds/yds_unit_020.json", "title": "YDS Ünite 20 — Çatışma, Bulaşma ve Devralma" },
         { "unit": 21, "file": "units/yds/yds_unit_021.json", "title": "YDS Ünite 21 — Mücadele, Varsayım ve Evrim" },
         { "unit": 22, "file": "units/yds/yds_unit_022.json", "title": "YDS Ünite 22 — Yararlanma, Uyum ve İtiraz" },
-        { "unit": 23, "file": "units/yds/yds_unit_023.json", "title": "YDS Ünite 23 — Tanım, İnkâr ve Önyargı" }
+        { "unit": 23, "file": "units/yds/yds_unit_023.json", "title": "YDS Ünite 23 — Tanım, İnkâr ve Önyargı" },
+        { "unit": 24, "file": "units/yds/yds_unit_024.json", "title": "YDS Ünite 24 — Ret, Müzakere ve Yük" }
       ],
       "reviews": [
         { "type": "weekly", "index": 1, "file": "reviews/yds/yds_weekly_review_demo_u001_u004.json", "title": "YDS Haftalık Genel Tekrar & Kontrol Testleri (Ünite 1–4 Demo)" }

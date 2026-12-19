@@ -171,6 +171,12 @@
   "tr": "eklemek",
   "ex": "Add some salt to the soup."
  },
+ "address": {
+  "tr": "adres",
+  "ex": "Write your address on the envelope.",
+  "def": "the number of the building and the name of the street and town where someone lives",
+  "pos": "noun"
+ },
  "adjustment": {
   "tr": "uyum, ayarlama",
   "ex": "Moving to a new country requires some adjustment."
@@ -499,6 +505,10 @@
   "tr": "görünmek, ortaya çıkmak",
   "ex": "The problem appears to be serious."
  },
+ "applaud": {
+  "tr": "alkışlamak",
+  "ex": "The audience applauded loudly."
+ },
  "apple": {
   "tr": "elma",
   "ex": "She ate an apple."
@@ -718,6 +728,10 @@
  "attractive": {
   "tr": "çekici, cazip",
   "ex": "The city is an attractive place to live."
+ },
+ "audience": {
+  "tr": "seyirci, dinleyici kitlesi",
+  "ex": "The audience laughed at the joke."
  },
  "audio": {
   "tr": "ses (kaydı)",
@@ -1930,6 +1944,12 @@
  "clearly": {
   "tr": "açıkça, net bir şekilde",
   "ex": "Please speak clearly."
+ },
+ "clever": {
+  "tr": "zeki, akıllıca",
+  "ex": "She is a very clever student.",
+  "def": "quick to learn and understand; intelligent",
+  "pos": "adj"
  },
  "client": {
   "tr": "müşteri, danışan",
@@ -3185,6 +3205,10 @@
  "digitization": {
   "tr": "dijitalleştirme",
   "ex": "The digitization of old books continues."
+ },
+ "dinner": {
+  "tr": "akşam yemeği",
+  "ex": "We had dinner at seven."
  },
  "dinosaur": {
   "tr": "dinozor",
@@ -4850,6 +4874,10 @@
   "tr": "finansman, fon",
   "ex": "The school needs more funding."
  },
+ "funny": {
+  "tr": "komik, eğlenceli",
+  "ex": "He told a funny story."
+ },
  "furniture": {
   "tr": "mobilya",
   "ex": "We bought new furniture."
@@ -5053,6 +5081,10 @@
   "tr": "üzüm",
   "ex": "These grapes are very sweet."
  },
+ "gravity": {
+  "tr": "yerçekimi",
+  "ex": "Gravity keeps us on the ground."
+ },
  "great": {
   "tr": "büyük; harika",
   "ex": "It was a great success."
@@ -5064,6 +5096,10 @@
  "greatly": {
   "tr": "büyük ölçüde",
   "ex": "Her health has greatly improved."
+ },
+ "greece": {
+  "tr": "Yunanistan",
+  "ex": "Athens is the capital of Greece."
  },
  "green": {
   "tr": "yeşil",
@@ -8243,6 +8279,10 @@
   "tr": "hekim, doktor",
   "ex": "Consult your physician before taking the medicine."
  },
+ "physics": {
+  "tr": "fizik",
+  "ex": "She studies physics at university."
+ },
  "physiotherapist": {
   "tr": "fizyoterapist",
   "ex": "The physiotherapist treated his knee."
@@ -9195,6 +9235,12 @@
  "recur": {
   "tr": "tekrarlamak, yinelemek",
   "ex": "The problem may recur."
+ },
+ "recycle": {
+  "tr": "geri dönüştürmek",
+  "ex": "We recycle paper and glass.",
+  "def": "to treat used materials so that they can be used again",
+  "pos": "verb"
  },
  "recycling": {
   "tr": "geri dönüşüm",
@@ -10769,6 +10815,7 @@
   "def": "(start-up) a newly created company",
   "pos": "noun"
  },
+ "starting": "start",
  "startup": {
   "tr": "girişim şirketi",
   "ex": "She founded a tech startup.",
@@ -11382,6 +11429,10 @@
   "tr": "tapınak",
   "ex": "They visited an old temple."
  },
+ "temporary": {
+  "tr": "geçici",
+  "ex": "This is only a temporary job."
+ },
  "ten": {
   "tr": "on",
   "ex": "I have ten books."
@@ -11549,6 +11600,10 @@
  "timely": {
   "tr": "zamanında",
   "ex": "They received timely help."
+ },
+ "timetable": {
+  "tr": "ders programı, tarife",
+  "ex": "Check the train timetable."
  },
  "tiny": {
   "tr": "minicik",
@@ -12728,6 +12783,5 @@
  "zone": {
   "tr": "bölge",
   "ex": "It is a seismic zone."
- },
- "starting": "start"
+ }
 }
