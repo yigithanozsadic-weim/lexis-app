@@ -1,0 +1,44 @@
+/* Lexis App — telefon düzeni. Yalnız APK'da yüklenir (masaüstü styles.css'e dokunmaz). */
+html, body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+body { padding-top: env(safe-area-inset-top); }
+@media (max-width: 820px) {
+  .layout { display: block; height: auto; min-height: 100vh; }
+  /* Kenar çubuğu → alt gezinme çubuğu */
+  .sidebar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; height: auto; overflow: visible;
+    flex-direction: row; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); gap: 0;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+  }
+  .sidebar .brand, .side-spacer, .side-goal, .side-foot { display: none; }
+  .nav { display: flex; flex-direction: row; width: 100%; gap: 2px; }
+  .nav-item { flex: 1; flex-direction: column; gap: 3px; padding: 7px 2px; font-size: 10.5px; text-align: center; justify-content: center; position: relative; min-width: 0; }
+  .nav-item span:not(.nav-count) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  /* Masaüstündeki soldaki dikey seçili-sayfa çizgisi: alt menüde seçili sekmenin üstünde yatay çizgi */
+  .nav-item.active::before { left: 24%; right: 24%; top: -6px; bottom: auto; width: auto; height: 3px; border-radius: 0 0 3px 3px; }
+  .nav-count { position: absolute; top: 2px; right: 8px; margin: 0; font-size: 10px; padding: 0 5px; }
+  .update-slot:not(:empty) { position: fixed; top: calc(10px + env(safe-area-inset-top)); right: 10px; z-index: 41; }
+  .content { overflow: visible; padding: 18px 14px calc(84px + env(safe-area-inset-bottom)); }
+  .page-head { flex-direction: column; align-items: stretch; }
+  .page-head h1 { font-size: 23px; }
+  .home-top, .home-bottom, .grid-2, .grid-3, .test-layout, .exam-options { grid-template-columns: 1fr; }
+  .tiles, .score-row, .flow { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 22px 18px; }
+  .hero h2 { font-size: 22px; }
+  .card { padding: 18px; }
+  .flashcard { padding: 26px 20px; min-height: 0; }
+  .fc-head { flex-direction: column; }
+  .fc-word { font-size: 32px; }
+  .fc-meaning { font-size: 18px; }
+  .q-text { font-size: 17px; }
+  .settings-row { flex-direction: column; align-items: stretch; gap: 10px; }
+  .seg { width: 100%; }
+  .seg button { flex: 1; padding: 8px 6px; }
+  .modal { width: calc(100vw - 24px); max-width: none; }
+  .activation-wrap { display: block; padding: 16px; }
+  .exam-card, .activation-card { width: 100%; padding: 24px 18px; }
+  .goal-card { flex-direction: column; align-items: stretch; gap: 12px; }
+  .gloss-pop { width: calc(100vw - 24px) !important; left: 12px !important; max-width: 340px; }
+}
+
+/* Anahtar kutusu: yazılan harfler büyük görünür (gönderilirken de büyütülür). */
+#key { text-transform: uppercase; }

@@ -1,0 +1,26 @@
+/* Lexis App — iPhone web uygulamasına özel stiller (yalnız web derlemesinde yüklenir). */
+html, body { -webkit-text-size-adjust: 100%; }
+body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+input, textarea, select { font-size: 16px; } /* iOS'ta odaklanınca sayfanın büyümesini önler */
+
+.pwa-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.pwa-btns .btn { flex: 1; white-space: nowrap; }
+.pwa-code { width: 100%; box-sizing: border-box; font-family: ui-monospace, Menlo, monospace; font-size: 13px; word-break: break-all; resize: vertical; margin: 4px 0 12px; }
+#web-modal-root .modal-backdrop { z-index: 1000; }
+
+/* Ana ekrana ekleme yönlendirmesi */
+body.pwa-guide-open { overflow: hidden; }
+.pwa-install {
+  position: fixed; inset: 0; z-index: 900; overflow-y: auto;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: calc(24px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));
+  background: var(--bg, #f4f5fb);
+}
+.pwa-install-card { width: 100%; max-width: 440px; padding: 26px 20px; text-align: left; }
+.pwa-install-icon { width: 72px; height: 72px; border-radius: 16px; display: block; margin: 0 auto 12px; }
+.pwa-install h2 { text-align: center; margin: 0 0 6px; font-size: 22px; }
+.pwa-install .muted { text-align: center; margin: 0 0 16px; }
+.pwa-steps { margin: 0 0 14px; padding-left: 22px; line-height: 1.55; }
+.pwa-steps li { margin-bottom: 8px; }
+.pwa-share { width: 15px; height: 18px; vertical-align: -3px; margin-left: 3px; color: #1a7cf2; }
+.pwa-note { font-size: 13.5px; opacity: .8; margin: 0; }
