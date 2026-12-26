@@ -5,7 +5,6 @@ input, textarea, select { font-size: 16px; } /* iOS'ta odaklanınca sayfanın b�
 
 .pwa-btns { display: flex; gap: 8px; flex-wrap: wrap; }
 .pwa-btns .btn { flex: 1; white-space: nowrap; }
-.pwa-code { width: 100%; box-sizing: border-box; font-family: ui-monospace, Menlo, monospace; font-size: 13px; word-break: break-all; resize: vertical; margin: 4px 0 12px; }
 #web-modal-root .modal-backdrop { z-index: 1000; }
 
 /* Ana ekrana ekleme yönlendirmesi */

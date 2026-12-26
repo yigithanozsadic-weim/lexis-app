@@ -27,7 +27,7 @@
     view: 'home',
     update: { phase: 'idle' },
     reviewQ: {}, // küratörlü tekrar soruları: 'weekly-1' -> { tests, qmap } | null (dosya yok -> dinamik)
-    ui: { activating: false, actMsg: null, actOk: false, keyDraft: '', examDraft: null, resultFilter: 'all', hardIndex: 0, reviewFilter: 'all', wordsFilter: 'all' }
+    ui: { activating: false, actMsg: null, actOk: false, keyDraft: '', examDraft: null, resultFilter: 'all', hardIndex: 0, reviewFilter: 'all', wordsFilter: 'all', freeScope: 'all', freeSize: 10 }
   };
 
   // ---------- Yardımcılar ----------
@@ -270,6 +270,8 @@
     const prefix = exam.toLowerCase() + '-';
     S.progress.hardWords.forEach((id) => { const u = unitOfWordId(id); if (u && id.startsWith(prefix)) need.add(u); });
     const pending = Study.pendingReview(S.data, S.progress, S.dailyGoal);
+    const free = Study.freeState(st).session;
+    if (free) free.units.forEach((n) => need.add(n)); // yarım kalan serbest test
     let scope = null;
     if (pending) {
       scope = st.reviewSession ? { units: st.reviewSession.units, missed: [] } : Study.reviewScope(st, pending.fromDay, pending.toDay);
@@ -392,6 +394,7 @@
           <div class="next-bar">
             <button class="btn btn-primary btn-lg" data-action="confirm-exam" ${d ? '' : 'disabled'}>Devam Et</button>
           </div>
+          ${window.Transfer ? '<p class="muted small exam-transfer">Başka bir cihazda çalışıyor musun? <button class="link-btn" data-action="tr-import">İlerlemeni kodla yükle</button></p>' : ''}
         </div>
       </div>`;
   }
@@ -458,7 +461,7 @@
         <aside class="sidebar">
           ${brand()}
           <nav class="nav">${nav.map(([id, ic, label, count]) => `
-            <button class="nav-item ${S.view === id ? 'active' : ''}" data-action="nav" data-view="${id}">
+            <button class="nav-item ${S.view === id || (S.view === 'free' && id === 'home') ? 'active' : ''}" data-action="nav" data-view="${id}">
               ${icon(ic, 'nav-icon')}<span>${label}</span>
               ${count ? `<span class="nav-count">${count}</span>` : ''}
             </button>`).join('')}</nav>
@@ -543,6 +546,7 @@
       solved += s.total || 0;
       if (k === 'test1' || k === 'test2') { pctSum += s.percent || 0; pctN++; }
     }));
+    solved += Study.freeState(st).solved;
     const studied = hist.reduce((n, h) => n + (h.wordCount || S.dailyGoal), 0);
     const cfg = S.data.words.exams[S.progress.exam] || {};
     const available = unitMode()
@@ -632,6 +636,7 @@
       <div class="tiles">${tiles.map(([ic, tone, v, label]) => `
         <div class="card tile"><div class="tile-ico ${tone}">${icon(ic)}</div><div><div class="stat-value">${v}</div><div class="stat-label">${label}</div></div></div>`).join('')}
       </div>
+      ${freeBanner()}
       <div class="home-bottom">
         <div class="card">
           <div class="card-head"><h3>Bugünün akışı</h3>${ctx ? `<span class="card-meta">${ctx.day.units ? unitsLabel(ctx.day.units) + ' · ' : ''}${ctx.words.length} kelime</span>` : ''}</div>
@@ -648,6 +653,216 @@
             : '<p class="muted empty-note">Henüz tamamlanmış bir gün yok. İlk gününe başlayınca sonuçların burada görünecek.</p>'}
         </div>
       </div>`;
+  }
+
+  // ---------- Serbest karışık test ----------
+  const FREE_SCOPES = { all: 'Bitirdiğin tüm kelimeler', recent: 'Son çalıştıkların', hard: 'Zor Kelimelerim' };
+  const freeSession = () => Study.freeState(examState()).session;
+
+  // Ana sayfa kartı: en az bir ünite / gün tamamlanınca görünür.
+  function freeBanner() {
+    const n = Study.completedGroups(S.data, S.progress).length;
+    if (!n) return '';
+    const s = freeSession();
+    const text = !s ? 'Bitirdiğin kelimelerden 10, 25 ya da 50 karışık soru. Günlük planını etkilemez.'
+      : s.stage === 'result' ? 'Son testinin analizi hazır.'
+        : `Yarım kalan testin var: ${Object.keys(s.test.answers).length} / ${s.test.ids.length} cevaplandı.`;
+    return `<div class="card free-card"><div class="tile-ico violet">${icon('target')}</div>
+        <div class="free-txt"><h3>Serbest Test</h3><p>${text}</p></div>
+        <button class="btn btn-primary" data-action="free-open">${s ? 'Devam Et' : 'Test Çöz'}</button></div>`;
+  }
+
+  function freePool(scope) {
+    return Study.freePool(S.data, S.progress.exam, Study.freeGroups(S.data, S.progress, scope), scope === 'hard' ? S.progress.hardWords : null);
+  }
+
+  // Süren testin soruları; içerik değiştiği için bir soru artık yoksa null.
+  function freeQmap() {
+    const s = freeSession();
+    if (!s) return null;
+    const { qmap } = Study.freePool(S.data, S.progress.exam, s.units);
+    return s.test.ids.every((id) => qmap[id]) ? qmap : null;
+  }
+
+  function viewFree() {
+    const s = freeSession();
+    if (s) {
+      const qmap = freeQmap();
+      if (!qmap) {
+        return `<div class="card empty-state"><div class="big">!</div><h2>Bu testin soruları açılamadı</h2>
+          <p>Ünite içeriği değişmiş ya da okunamamış olabilir. Bu testi kapatıp yenisini başlatabilirsin; günlük ilerlemen etkilenmez.</p>
+          <button class="btn btn-primary" data-action="free-close">Yeni Test Hazırla</button></div>`;
+      }
+      if (s.stage === 'result') return resultView('Serbest Test · Cevap Anahtarı', s.test, qmap, ['free-close', 'Yeni Test Hazırla →'], '');
+      return testView('Serbest Test', `${FREE_SCOPES[s.scope] || FREE_SCOPES.all} · ${s.test.ids.length} soru. Cevap anahtarı test sonunda gösterilir.`, s.test, qmap, false)
+        + '<div class="next-bar"><button class="btn btn-ghost btn-sm" data-action="free-quit">Testi Bırak</button></div>';
+    }
+    const pools = Object.keys(FREE_SCOPES).map((k) => { const p = freePool(k); return [k, Object.keys(p.byWord).length, Object.keys(p.qmap).length]; });
+    if (!pools[0][1]) {
+      return `<div class="card empty-state"><div class="big">${icon('target')}</div><h3>Önce bir ünite bitir</h3>
+        <p>Serbest test, tamamladığın ünitelerin kelimelerinden hazırlanır.</p>
+        <button class="btn btn-primary" data-action="nav" data-view="study">Günlük Çalışmaya Git</button></div>`;
+    }
+    const cur = pools.find(([k, n]) => k === S.ui.freeScope && n) || pools[0];
+    const total = Math.min(S.ui.freeSize, cur[2]);
+    const log = Study.freeState(examState()).log.slice(-5).reverse();
+    return `
+      <div class="page-head"><div><h1>Serbest Test</h1><p>Bitirdiğin kelimelerden karışık sorular. Bir süredir sorulmayan kelimeler önce gelir.</p></div></div>
+      <div class="card">
+        <h3>Hangi kelimeler?</h3>
+        <div class="free-scopes">${pools.map(([k, n]) => `
+          <button class="free-scope ${k === cur[0] ? 'active' : ''}" data-action="free-scope" data-scope="${k}" aria-pressed="${k === cur[0]}" ${n ? '' : 'disabled'}>
+            <b>${FREE_SCOPES[k]}</b><span>${n ? `${n} kelime` : k === 'hard' ? 'Listende bitirdiğin ünitelerden kelime yok' : 'Kelime yok'}</span></button>`).join('')}</div>
+        <h3>Kaç soru?</h3>
+        <div class="seg">${Study.FREE_SIZES.map((n) => `<button class="${n === S.ui.freeSize ? 'active' : ''}" data-action="free-size" data-size="${n}">${n} soru</button>`).join('')}</div>
+        ${total < S.ui.freeSize ? `<p class="muted free-note">Bu seçimde ${total} soru var; test ${total} soruyla başlar.</p>` : ''}
+        <div class="next-bar"><button class="btn btn-primary btn-lg" data-action="free-start">${icon('play')}${total} Soruyla Başla</button></div>
+      </div>
+      ${log.length ? `<div class="card free-log"><h3>Son serbest testler</h3><div class="hist">${log.map((x) => `
+        <div class="hist-row"><div class="hist-txt"><b>${FREE_SCOPES[x.scope] || FREE_SCOPES.all}</b><span>${new Date(x.completedAt).toLocaleDateString('tr-TR')}</span></div>
+          <div class="hist-sc"><i class="${x.score.percent < 70 ? 'low' : ''}">${x.score.correct} / ${x.score.total}</i></div></div>`).join('')}</div></div>` : ''}`;
+  }
+
+  // ---------- İlerleme aktarımı (kod / dosya, sunucusuz) ----------
+  const UNDO_KEY = 'lexis.transfer.undo';
+  const undoCopy = () => { try { const u = JSON.parse(localStorage.getItem(UNDO_KEY)); return u && u.progress ? u : null; } catch (e) { return null; } };
+  const fmtDate = (x) => new Date(x).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' });
+
+  function transferRow() {
+    if (!window.Transfer) return '';
+    const u = undoCopy();
+    return `<div class="settings-row"><div><h3>İlerlemeni başka cihaza taşı</h3>
+          <p>Bu cihazdan kodu al, diğer cihazdaki Lexis'te "Kodla yükle"ye yapıştır. İnternet gerekmez; lisansın koda girmez.</p></div>
+          <div class="btn-row"><button class="btn btn-ghost" data-action="tr-export">Kodu al</button><button class="btn btn-ghost" data-action="tr-import">Kodla yükle</button></div></div>
+        ${u ? `<div class="settings-row"><div><h3>Son yüklemeyi geri al</h3><p>${fmtDate(u.at)} tarihinde kod yüklenmeden önceki ilerlemene döner.</p></div>
+          <button class="btn btn-danger-soft" data-action="tr-undo">Geri al</button></div>` : ''}`;
+  }
+
+  // Özel içerikli pencere. actions: { ad: async () => kapansın mı }
+  function sheet(title, html, buttons, handlers) {
+    $modal.innerHTML = `<div class="modal-backdrop"><div class="card modal modal-sheet" role="dialog" aria-label="${esc(title)}"><h3>${esc(title)}</h3>${html}
+      <div class="modal-actions">${buttons.map(([label, id, cls]) => `<button class="btn ${cls || 'btn-ghost'}" data-m="${id}">${esc(label)}</button>`).join('')}</div></div></div>`;
+    const close = () => { $modal.innerHTML = ''; $modal.onclick = null; };
+    let busy = false;
+    $modal.onclick = async (e) => {
+      const b = e.target.closest('[data-m]');
+      if (!b || busy) return;
+      if (b.dataset.m === 'close') { close(); return; }
+      busy = true;
+      try { if (await handlers[b.dataset.m](b)) close(); } finally { busy = false; }
+    };
+    return close;
+  }
+
+  // Android uygulamasında (WebView) dosya indirme yok; iPhone'da paylaşma menüsü, diğerlerinde indirme.
+  const CODE_FILE = () => { const d = new Date(); const p = (n) => String(n).padStart(2, '0'); return `lexis-ilerleme-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}.txt`; };
+  function fileMode() {
+    if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) return null;
+    if (window.matchMedia('(pointer: coarse)').matches) {
+      try { if (navigator.canShare && navigator.canShare({ files: [new File(['x'], 'a.txt', { type: 'text/plain' })] })) return 'share'; } catch (e) { /* desteklenmiyor */ }
+      return null;
+    }
+    return 'download';
+  }
+
+  async function transferExport() {
+    let code;
+    try { code = await Transfer.encode(S.progress, { version: S.version }); } catch (e) { alertModal('Kod hazırlanamadı', 'Lütfen tekrar dene.'); return; }
+    const mode = fileMode();
+    sheet('Aktarım kodu', `<p>Kodu kopyalayıp kendine gönder. Diğer cihazda <b>Ayarlar > Kodla yükle</b>'ye yapıştır. Kod uzunsa birkaç mesaja bölünebilir; hepsini sırayla yapıştırman yeterli.</p>
+      <textarea class="input code-box" readonly rows="5" aria-label="Aktarım kodu">${esc(code)}</textarea>`,
+    [['Kapat', 'close'], ...(mode ? [[mode === 'share' ? 'Dosya olarak paylaş' : 'Dosyaya kaydet', 'file']] : []), ['Kodu kopyala', 'copy', 'btn-primary']], {
+      copy: async (b) => {
+        const ta = $modal.querySelector('textarea');
+        let ok = false;
+        try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {
+          ta.focus(); ta.select(); ta.setSelectionRange(0, code.length);
+          try { ok = document.execCommand('copy'); } catch (e2) { /* elle kopyalanır */ }
+        }
+        if (b.isConnected) b.textContent = ok ? 'Kopyalandı ✓' : 'Kodu seçip elle kopyala';
+      },
+      file: async () => {
+        if (mode === 'share') {
+          try { await navigator.share({ files: [new File([code], CODE_FILE(), { type: 'text/plain' })] }); } catch (e) { if (e.name !== 'AbortError') toast('Paylaşılamadı; kodu kopyalayabilirsin'); }
+          return;
+        }
+        const url = URL.createObjectURL(new Blob([code], { type: 'text/plain' }));
+        const a = document.createElement('a');
+        a.href = url; a.download = CODE_FILE();
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+      }
+    });
+  }
+
+  function transferImport() {
+    sheet('Kodla yükle', `<p>Diğer cihazda <b>Ayarlar > Kodu al</b> ile aldığın kodu yapıştır ya da kaydettiğin dosyayı seç.</p>
+      <textarea class="input code-box" rows="5" aria-label="Aktarım kodu" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="LXP2…"></textarea>
+      <label class="file-pick">Dosyadan seç<input type="file" accept=".txt,text/plain"></label>
+      <p class="form-error" role="alert"></p>`,
+    [['Vazgeç', 'close'], ['Devam', 'next', 'btn-primary']], {
+      next: async () => {
+        const err = $modal.querySelector('.form-error');
+        err.textContent = '';
+        try {
+          const got = await Transfer.decode($modal.querySelector('textarea').value);
+          transferConfirm(got);
+        } catch (e) { err.textContent = e.message || 'Kod açılamadı.'; }
+      }
+    });
+    $modal.querySelector('input[type=file]').addEventListener('change', async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const err = $modal.querySelector('.form-error');
+      const box = $modal.querySelector('textarea');
+      err.textContent = '';
+      try { if (f.size > 2000000) throw new Error('büyük'); box.value = (await f.text()).trim(); } catch (x) { err.textContent = 'Dosya okunamadı.'; }
+    });
+  }
+
+  function summaryHtml(label, progress) {
+    const s = Transfer.summary(progress);
+    return `<div class="tr-side"><b>${label}</b>
+      ${s.exams.length ? s.exams.map((x) => `<span>${esc(x.exam)}: ${x.days} gün tamamlandı${x.open ? ' + yarım kalan çalışma' : ''}</span>`).join('') : '<span>Tamamlanan gün yok</span>'}
+      <span>${s.hard} zor kelime</span><span>${s.last ? 'Son çalışma: ' + fmtDate(s.last) : ''}</span></div>`;
+  }
+
+  function transferConfirm(got) {
+    const days = (p) => Transfer.summary(p).exams.reduce((n, x) => n + x.days, 0);
+    const warn = [];
+    if (days(got.progress) < days(S.progress)) warn.push('Bu cihazda daha fazla tamamlanmış gün var. Yüklersen kodun içindeki daha eski ilerlemeye dönersin.');
+    if (got.version && Transfer.newer(got.version, S.version)) warn.push('Kod Lexis\'in daha yeni bir sürümünden. Yeni ünitelerin kelimeleri kaybolmasın diye önce bu cihazdaki Lexis\'i güncelle.');
+    const text = JSON.stringify({ at: new Date().toISOString(), progress: S.progress });
+    sheet('Bu ilerleme yüklensin mi?', `<div class="tr-compare">${summaryHtml('Bu cihaz (değişecek)', S.progress)}${summaryHtml('Koddaki ilerleme' + (got.at ? ' · ' + fmtDate(got.at) : ''), got.progress)}</div>
+      ${warn.map((w) => `<p class="tr-warn">${esc(w)}</p>`).join('')}
+      <p>İki ilerleme birleştirilmez; bu cihazdakinin yerine koddaki geçer. Sonradan Ayarlar'dan geri alabilirsin.</p><p class="form-error" role="alert"></p>`,
+    [['Vazgeç', 'close'], ['Yükle', 'ok', 'btn-primary']], {
+      ok: async () => {
+        const err = $modal.querySelector('.form-error');
+        // Geri alma kopyası yazılamıyorsa mevcut ilerlemenin üstüne yazılmaz.
+        const before = localStorage.getItem(UNDO_KEY);
+        try { localStorage.setItem(UNDO_KEY, text); } catch (e) { err.textContent = 'Bu cihazda yer kalmadığı için geri alma kopyası saklanamadı; ilerlemen değiştirilmedi.'; return false; }
+        if (await replaceProgress(got.progress)) { toast('İlerleme yüklendi'); return false; }
+        if (before) localStorage.setItem(UNDO_KEY, before); else localStorage.removeItem(UNDO_KEY);
+        err.textContent = 'İlerleme kaydedilemedi; bu cihazdaki ilerlemen değişmedi.';
+        return false;
+      }
+    });
+  }
+
+  // Yeni ilerlemeyi kaydeder ve uygulamayı (yeniden yüklemeden) onunla baştan açar; init içeriği ve kayıtları uyumlar.
+  async function replaceProgress(progress) {
+    try {
+      const r = await window.lexis.saveProgress(progress);
+      if (!r || !r.ok) return false;
+    } catch (e) { return false; }
+    $modal.innerHTML = ''; $modal.onclick = null;
+    applyInit(await window.lexis.init());
+    S.view = 'home';
+    S.reviewQ = {};
+    Object.assign(S.ui, { examDraft: null, resultFilter: 'all', hardIndex: 0, reviewFilter: 'all', wordsFilter: 'all', wordsQuery: '', freeScope: 'all' });
+    await refresh(true).catch(() => render(true));
+    return true;
   }
 
   // ---------- Flashcard ----------
@@ -798,6 +1013,11 @@
 
   // Şu an çözülen test: günlük testler ya da haftalık/aylık kontrol testleri.
   function activeTest() {
+    if (S.view === 'free' && S.progress.exam) {
+      const s = freeSession();
+      const qmap = s && s.stage === 'test' ? freeQmap() : null;
+      return qmap ? { t: s.test, done: () => { Study.finishFree(examState(), qmap); } } : null;
+    }
     if (S.view !== 'study' || !S.progress.exam) return null;
     const rs = reviewSession();
     if (rs && (rs.stage === 'cp1' || rs.stage === 'cp2')) {
@@ -1191,6 +1411,7 @@
         <div class="settings-row"><div><h3>Günlük kelime hedefi</h3><p>${goalHint()}</p></div>${goalSeg()}</div>
         <div class="settings-row"><div><h3>${esc(S.progress.exam)} ilerlemesini sıfırla</h3><p>Tamamlanan günler ve yarım kalan çalışma silinir. Zor Kelimelerim korunur.</p></div>
           <button class="btn btn-danger-soft" data-action="reset-progress">Sıfırla</button></div>
+        ${transferRow()}
         <div class="settings-row"><div><h3>Lisans</h3><p>${lic ? `Ücretsiz deneme: 10 kelime ve 10 soru açık.` : '—'}</p></div>
           <span class="badge">Sürüm ${esc(S.version)}</span></div>
         <div class="settings-row settings-col"><div><h3>Sözlük verisi</h3><p>Testlerde kelimelerin üzerine gelince açılan penceredeki İngilizce tanımlar Princeton WordNet 3.1'den alınmıştır. Türkçe karşılıklar ve örnek cümleler Lexis'e aittir.</p></div>
@@ -1213,7 +1434,7 @@
     applyAnim(scrollTop);
     if (!S.license) { $app.innerHTML = viewActivation(); bindActivation(); return; }
     if (!S.progress.exam) { $app.innerHTML = viewExamSelect(); return; }
-    const views = { home: viewHome, study: viewStudy, words: viewWords, hard: viewHard, settings: viewSettings };
+    const views = { home: viewHome, study: viewStudy, words: viewWords, hard: viewHard, settings: viewSettings, free: viewFree };
     const prev = document.getElementById('content');
     const keep = prev && !scrollTop ? prev.scrollTop : 0;
     $app.innerHTML = viewLayout(views[S.view]());
@@ -1237,6 +1458,37 @@
       S.view = el.dataset.view;
       if (S.view === 'words' && unitMode()) await ensureUnits(studiedGroups().map((g) => g.unit)).catch(() => {});
       render(true);
+    },
+    'free-open': async () => {
+      S.view = 'free';
+      if (unitMode()) await ensureUnits(Study.completedGroups(S.data, S.progress)).catch(() => {});
+      render(true);
+    },
+    'free-scope': (el) => { S.ui.freeScope = el.dataset.scope; render(); },
+    'free-size': (el) => { S.ui.freeSize = Number(el.dataset.size); render(); },
+    'free-start': () => {
+      const f = Study.freeState(examState());
+      if (f.session) return;
+      let scope = S.ui.freeScope;
+      let pool = freePool(scope);
+      if (!Object.keys(pool.qmap).length) { scope = 'all'; pool = freePool(scope); }
+      const ids = Study.pickFree(pool, S.ui.freeSize, f.recent);
+      if (!ids.length) return;
+      f.session = Study.newFreeSession(pool, ids, scope);
+      S.ui.resultFilter = 'all';
+      save(); render(true);
+    },
+    'free-quit': () => confirmModal('Test bırakılsın mı?', 'Bu serbest test kaydedilmeden kapanacak. Günlük ilerlemen etkilenmez.', 'Testi Bırak', () => actions['free-close']()),
+    'free-close': () => { Study.freeState(examState()).session = null; save(); return actions['free-open'](); },
+    'tr-export': () => transferExport(),
+    'tr-import': () => transferImport(),
+    'tr-undo': () => {
+      const u = undoCopy();
+      if (!u) return;
+      confirmModal('Son yükleme geri alınsın mı?', `${fmtDate(u.at)} tarihindeki ilerlemene dönülecek. Yüklemeden sonra bu cihazda yaptığın çalışmalar silinir.`, 'Geri Al', async () => {
+        if (await replaceProgress(u.progress)) { localStorage.removeItem(UNDO_KEY); toast('Önceki ilerlemene dönüldü'); }
+        else alertModal('Geri alınamadı', 'İlerleme kaydedilemedi. Lütfen tekrar dene.');
+      });
     },
     'words-filter': (el) => { S.ui.wordsFilter = el.dataset.filter; anim('list'); render(); },
     'peek-words': () => {
@@ -1378,7 +1630,7 @@
       const k = e.key.toUpperCase();
       if (L.includes(k)) actions.answer({ dataset: { letter: k } });
       else if (k === 'H') actions.hint();
-      else if (k === 'K' && session() && ['test1', 'test2', 'review'].includes(session().stage) && !(unitMode() && reviewSession())) actions['peek-words']();
+      else if (k === 'K' && S.view === 'study' && session() && ['test1', 'test2', 'review'].includes(session().stage) && !(unitMode() && reviewSession())) actions['peek-words']();
       else if (e.key === 'ArrowRight') actions['q-next']();
       else if (e.key === 'ArrowLeft') actions['q-prev']();
     } else if (sess && sess.stage === 'flashcards') {
@@ -1389,7 +1641,7 @@
   });
 
   // ---------- Başlangıç ----------
-  window.lexis.init().then((init) => {
+  function applyInit(init) {
     S.data = init.data;
     S.license = init.license;
     S.dailyGoal = init.dailyGoal;
@@ -1398,6 +1650,9 @@
     S.progress = init.progress || Study.defaultProgress(init.dailyGoal);
     if (!S.progress.hardWords) S.progress.hardWords = [];
     S.progress.dailyGoal = S.dailyGoal;
+  }
+  window.lexis.init().then((init) => {
+    applyInit(init);
     // Ünite kanalı: ana süreç gerekli üniteleri zaten gönderir; eksik kalan (ör. bekleyen tekrar) varsa önce yüklenir.
     // Tek çizim: açılış animasyonu ikinci bir render ile yarıda kesilmesin.
     if (S.license && S.progress.exam) refresh(true).catch(() => render(true));
