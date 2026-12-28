@@ -3,7 +3,7 @@
 // lisanslı indirmeden sonra IndexedDB'de durur. Yeni sürüm arka planda iner, kullanıcı
 // "Güncelleme Var"a dokununca devreye girer.
 /* global __BUILD__, __FILES__ */
-const BUILD = "0eb832f1c0c7";
+const BUILD = "c9e13c1281e0";
 const FILES = ["./","app.js","assets/logo.png","bridge.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest","mobile.css","pwa.css","study.js","styles.css","transfer.js"];
 const CACHE = 'lexis-shell-' + BUILD;
 
